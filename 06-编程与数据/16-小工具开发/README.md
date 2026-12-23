@@ -6,6 +6,8 @@
 
 # 小工具开发 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t16)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[重复录入](#zh-01) · [手工整理](#zh-02) · [重复计算](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[只统计人数](#zh-11) · [姓名含逗号](#zh-12) · [实时更新](#zh-13) · [三位编号](#zh-14) · [刷新后恢复](#zh-15) · [无法选中](#zh-16) · [撤销后重贴](#zh-17)
 
 **交付前检查**　[整数边界](#zh-18) · [空值处理](#zh-19) · [可访问性](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [表单重置](#zh-01) | Form reset | 明确提交后哪些值恢复初始状态。 | 重复录入 |
+| [输入规范化](#zh-02) | Input normalization | 按约定把等价输入整理成一致形式。 | 手工整理 |
+| [类型转换](#zh-03) | Type conversion | 在计算前把输入文本转为所需数值类型。 | 重复计算 |
+| [纵向切片](#zh-04) | Vertical slice | 打通一项从输入到输出的完整小功能。 | 功能切片 |
+| [换行符](#zh-05) | Line ending | 用于标记一行结束的字符，如 LF 或 CRLF。 | 换行规范 |
+| [过期状态](#zh-06) | Stale state | 显示的结果仍对应上一次输入。 | 状态过期 |
+| [轮询分配](#zh-07) | Round-robin assignment | 按固定顺序循环把项目分给各组。 | 分配逻辑 |
+| [数据最小化](#zh-08) | Data minimization | 仅处理完成任务确实需要的数据。 | 数据最小化 |
+| [可撤销操作](#zh-09) | Undoable action | 允许用户恢复到改动前的状态。 | 错误恢复 |
+| [验收测试](#zh-10) | Acceptance testing | 按事先定义的用户需求检验交付结果。 | 交付测试 |
+| [范围裁剪](#zh-11) | Scope reduction | 删掉不影响目标的功能。 | 只统计人数 |
+| [分隔符](#zh-12) | Delimiter | 标出相邻字段或记录边界的字符。 | 姓名含逗号 |
+| [响应式更新](#zh-13) | Reactive update | 输入变动后自动刷新依赖它的结果。 | 实时更新 |
+| [前导零填充](#zh-14) | Zero padding | 在数字左侧补零达到最小显示宽度。 | 三位编号 |
+| [本地持久化](#zh-15) | Local persistence | 让数据留在设备上并跨页面刷新保存。 | 刷新后恢复 |
+| [降级方案](#zh-16) | Graceful degradation | 主要功能不可用时保留基本操作。 | 无法选中 |
+| [状态一致性](#zh-17) | State consistency | 输入、显示结果和复制内容对应同一版本。 | 撤销后重贴 |
+| [边界值分析](#zh-18) | Boundary value analysis | 在规则切换点及其两侧选取测试输入。 | 整数边界 |
+| [空值校验](#zh-19) | Missing input validation | 区分未填写、纯空白和合法零值。 | 空值处理 |
+| [无障碍访问](#zh-20) | Accessibility | 让不同能力和交互方式的用户都能完成任务。 | 可访问性 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 最小可行产品 | Minimum viable product · MVP | 足以验证关键使用假设的最小可用版本。 | [最小功能](01-最小功能.md#zh) |
+| 空白字符 | Whitespace | 包括空格、制表符和换行等字符。 | [输入规则](02-输入规则.md#zh) |
+| 空状态 | Empty state | 没有可展示数据时的界面。 | [界面状态](03-界面状态.md#zh) |
+| 取余 | Remainder | 整数相除后余下的部分。 | [数据处理](04-数据处理.md#zh) |
+| 内存状态 | In-memory state | 只在当前运行环境中保留的数据。 | [数据边界](05-数据边界.md#zh) |
+| 只读控件 | Read-only control | 允许查看内容但限制直接修改的控件。 | [错误与恢复](06-错误与恢复.md#zh) |
+| 测试用例 | Test case | 一组前提、操作、输入和预期结果。 | [交付验收](07-交付验收.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t16)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　重复录入
 
 [English](#en-01) · [本页目录](#zh) · [手工整理](#zh-02)
+
+**表单重置 · Form reset**　明确提交后哪些值恢复初始状态。　[术语表](#zh-terms)
 
 **适合**　减少重复输入书名。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [重复计算](#zh-03)
 
+**输入规范化 · Input normalization**　按约定把等价输入整理成一致形式。　[术语表](#zh-terms)
+
 **适合**　按书名整理记录。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　重复计算
 
 [English](#en-03) · [本页目录](#zh) · [重复录入](#zh-01)
+
+**类型转换 · Type conversion**　在计算前把输入文本转为所需数值类型。　[术语表](#zh-terms)
 
 **适合**　自动算每日总分钟。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [最小功能](01-最小功能.md) · [只统计人数](#zh-11)
 
+**纵向切片 · Vertical slice**　打通一项从输入到输出的完整小功能。　[术语表](#zh-terms)
+
 **适合**　写最小功能清单。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　换行规范
 
 [English](#en-05) · [本页目录](#zh) · [输入规则](02-输入规则.md) · [姓名含逗号](#zh-12)
+
+**换行符 · Line ending**　用于标记一行结束的字符，如 LF 或 CRLF。　[术语表](#zh-terms)
 
 **适合**　处理不同系统的换行。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [界面状态](03-界面状态.md) · [实时更新](#zh-13)
 
+**过期状态 · Stale state**　显示的结果仍对应上一次输入。　[术语表](#zh-terms)
+
 **适合**　避免名单改了仍见旧组。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　分配逻辑
 
 [English](#en-07) · [本页目录](#zh) · [数据处理](04-数据处理.md) · [三位编号](#zh-14)
+
+**轮询分配 · Round-robin assignment**　按固定顺序循环把项目分给各组。　[术语表](#zh-terms)
 
 **适合**　写循环分配函数。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [数据边界](05-数据边界.md) · [刷新后恢复](#zh-15)
 
+**数据最小化 · Data minimization**　仅处理完成任务确实需要的数据。　[术语表](#zh-terms)
+
 **适合**　说明姓名留在哪里。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [错误与恢复](06-错误与恢复.md) · [无法选中](#zh-16)
 
+**可撤销操作 · Undoable action**　允许用户恢复到改动前的状态。　[术语表](#zh-terms)
+
 **适合**　处理空名单与误清空。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　交付测试
 
 [English](#en-10) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [撤销后重贴](#zh-17)
+
+**验收测试 · Acceptance testing**　按事先定义的用户需求检验交付结果。　[术语表](#zh-terms)
 
 **适合**　列三组验收用例。
 
@@ -401,6 +468,8 @@
 ### 11　只统计人数
 
 [English](#en-11) · [本页目录](#zh) · [最小功能](01-最小功能.md) · [功能切片](#zh-04)
+
+**范围裁剪 · Scope reduction**　删掉不影响目标的功能。　[术语表](#zh-terms)
 
 **变化**　若只要人数，哪些操作可以删去？
 
@@ -450,6 +519,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [输入规则](02-输入规则.md) · [换行规范](#zh-05)
 
+**分隔符 · Delimiter**　标出相邻字段或记录边界的字符。　[术语表](#zh-terms)
+
 **变化**　如果名字里允许逗号，还能按逗号拆分吗？
 
 **初阶**
@@ -497,6 +568,8 @@
 ### 13　实时更新
 
 [English](#en-13) · [本页目录](#zh) · [界面状态](03-界面状态.md) · [状态过期](#zh-06)
+
+**响应式更新 · Reactive update**　输入变动后自动刷新依赖它的结果。　[术语表](#zh-terms)
 
 **变化**　若改成输入时自动更新，还需要哪个状态？
 
@@ -546,6 +619,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [数据处理](04-数据处理.md) · [分配逻辑](#zh-07)
 
+**前导零填充 · Zero padding**　在数字左侧补零达到最小显示宽度。　[术语表](#zh-terms)
+
 **变化**　要把编号改成三位数，哪些测试结果不应变？
 
 **初阶**
@@ -593,6 +668,8 @@
 ### 15　刷新后恢复
 
 [English](#en-15) · [本页目录](#zh) · [数据边界](05-数据边界.md) · [数据最小化](#zh-08)
+
+**本地持久化 · Local persistence**　让数据留在设备上并跨页面刷新保存。　[术语表](#zh-terms)
 
 **变化**　若需要刷新后恢复，必须重新说明哪项存储约定？
 
@@ -642,6 +719,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [错误与恢复](06-错误与恢复.md) · [错误恢复](#zh-09)
 
+**降级方案 · Graceful degradation**　主要功能不可用时保留基本操作。　[术语表](#zh-terms)
+
 **变化**　若结果框也不能选中，该怎样提供备用路径？
 
 **初阶**
@@ -689,6 +768,8 @@
 ### 17　撤销后重贴
 
 [English](#en-17) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [交付测试](#zh-10)
+
+**状态一致性 · State consistency**　输入、显示结果和复制内容对应同一版本。　[术语表](#zh-terms)
 
 **变化**　撤销后再粘贴新名单，旧的结果还能被复制吗？
 
@@ -742,6 +823,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [空值处理](#zh-19)
 
+**边界值分析 · Boundary value analysis**　在规则切换点及其两侧选取测试输入。　[术语表](#zh-terms)
+
 **适合**　写换算函数。
 
 **初阶**
@@ -777,6 +860,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [可访问性](#zh-20)
 
+**空值校验 · Missing input validation**　区分未填写、纯空白和合法零值。　[术语表](#zh-terms)
+
 **适合**　区分空白与零。
 
 **初阶**
@@ -811,6 +896,8 @@
 ### 20　可访问性
 
 [English](#en-20) · [本页目录](#zh) · [整数边界](#zh-18)
+
+**无障碍访问 · Accessibility**　让不同能力和交互方式的用户都能完成任务。　[术语表](#zh-terms)
 
 **适合**　设计键盘操作。
 
@@ -853,6 +940,8 @@
 
 # Building a utility · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t16)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Repeated entry](#en-01) · [Manual sorting](#en-02) · [Recalculation](#en-03)
@@ -862,6 +951,51 @@
 **Change a constraint**　[Count only](#en-11) · [Embedded commas](#en-12) · [Live update](#en-13) · [Padded numbering](#en-14) · [Restore on reload](#en-15) · [Unselectable output](#en-16) · [Paste after undo](#en-17)
 
 **Check before delivery**　[Integer boundary](#en-18) · [Empty input](#en-19) · [Accessibility](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Form reset](#en-01) | 表单重置 | Determine which fields return to defaults after submission. | Repeated entry |
+| [Input normalization](#en-02) | 输入规范化 | Convert equivalent inputs into a consistent representation. | Manual sorting |
+| [Type conversion](#en-03) | 类型转换 | Convert input strings to numeric values before calculation. | Recalculation |
+| [Vertical slice](#en-04) | 纵向切片 | Implement one thin end-to-end feature. | Vertical slice |
+| [Line ending](#en-05) | 换行符 | Characters marking a line boundary, such as LF or CRLF. | Line endings |
+| [Stale state](#en-06) | 过期状态 | Displayed output still corresponds to earlier input. | Stale output |
+| [Round-robin assignment](#en-07) | 轮询分配 | Assign items to groups in repeating order. | Assignment |
+| [Data minimization](#en-08) | 数据最小化 | Handle only data needed for the task. | Data scope |
+| [Undoable action](#en-09) | 可撤销操作 | Allow restoration of the prior state. | Recovery |
+| [Acceptance testing](#en-10) | 验收测试 | Check delivered behavior against agreed needs. | Acceptance |
+| [Scope reduction](#en-11) | 范围裁剪 | Remove features unnecessary for the goal. | Count only |
+| [Delimiter](#en-12) | 分隔符 | A character marking field or record boundaries. | Embedded commas |
+| [Reactive update](#en-13) | 响应式更新 | Refresh dependent output when the input changes. | Live update |
+| [Zero padding](#en-14) | 前导零填充 | Add leading zeros to reach a minimum display width. | Padded numbering |
+| [Local persistence](#en-15) | 本地持久化 | Store data on the device across page reloads. | Restore on reload |
+| [Graceful degradation](#en-16) | 降级方案 | Keep a basic workflow when a preferred feature fails. | Unselectable output |
+| [State consistency](#en-17) | 状态一致性 | Input, display and copied output match one version. | Paste after undo |
+| [Boundary value analysis](#en-18) | 边界值分析 | Test at a transition and on either side. | Integer boundary |
+| [Missing input validation](#en-19) | 空值校验 | Distinguish missing input, whitespace and valid zero. | Empty input |
+| [Accessibility](#en-20) | 无障碍访问 | Support people with different abilities and input methods. | Accessibility |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Minimum viable product · MVP | 最小可行产品 | Smallest usable version that tests an important assumption. | [Minimum feature set](01-最小功能.md#english) |
+| Whitespace | 空白字符 | Characters such as spaces, tabs and line breaks. | [Input rules](02-输入规则.md#english) |
+| Empty state | 空状态 | Interface shown when no data is available. | [Interface states](03-界面状态.md#english) |
+| Remainder | 取余 | Amount left after integer division. | [Processing logic](04-数据处理.md#english) |
+| In-memory state | 内存状态 | Data retained in the current running instance. | [Data boundaries](05-数据边界.md#english) |
+| Read-only control | 只读控件 | A control that displays content without direct editing. | [Copy recovery](06-错误与恢复.md#english) |
+| Test case | 测试用例 | A set of conditions, actions, inputs and expected results. | [Acceptance tests](07-交付验收.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t16)
 
 ## One edit that matters
 
@@ -890,6 +1024,8 @@
 ### 01　Repeated entry
 
 [简体中文](#zh-01) · [Contents](#english) · [Manual sorting](#en-02)
+
+**Form reset · 表单重置**　Determine which fields return to defaults after submission.　[Glossary](#en-terms)
 
 **Use for**　Avoid retyping the title.
 
@@ -933,6 +1069,8 @@ minutes belong to which book.
 
 [简体中文](#zh-02) · [Contents](#english) · [Recalculation](#en-03)
 
+**Input normalization · 输入规范化**　Convert equivalent inputs into a consistent representation.　[Glossary](#en-terms)
+
 **Use for**　Group entries by title.
 
 **Beginner**
@@ -972,6 +1110,8 @@ minutes belong to which book.
 ### 03　Recalculation
 
 [简体中文](#zh-03) · [Contents](#english) · [Repeated entry](#en-01)
+
+**Type conversion · 类型转换**　Convert input strings to numeric values before calculation.　[Glossary](#en-terms)
 
 **Use for**　Total daily minutes.
 
@@ -1019,6 +1159,8 @@ minutes belong to which book.
 
 [简体中文](#zh-04) · [Contents](#english) · [Minimum feature set](01-最小功能.md#english) · [Count only](#en-11)
 
+**Vertical slice · 纵向切片**　Implement one thin end-to-end feature.　[Glossary](#en-terms)
+
 **Use for**　Scope a working slice.
 
 **Beginner**
@@ -1059,6 +1201,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 [简体中文](#zh-05) · [Contents](#english) · [Input rules](02-输入规则.md#english) · [Embedded commas](#en-12)
 
+**Line ending · 换行符**　Characters marking a line boundary, such as LF or CRLF.　[Glossary](#en-terms)
+
 **Use for**　Handle mixed line endings.
 
 **Beginner**
@@ -1096,6 +1240,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 ### 06　Stale output
 
 [简体中文](#zh-06) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Live update](#en-13)
+
+**Stale state · 过期状态**　Displayed output still corresponds to earlier input.　[Glossary](#en-terms)
 
 **Use for**　Prevent stale groups after edits.
 
@@ -1135,6 +1281,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 [简体中文](#zh-07) · [Contents](#english) · [Processing logic](04-数据处理.md#english) · [Padded numbering](#en-14)
 
+**Round-robin assignment · 轮询分配**　Assign items to groups in repeating order.　[Glossary](#en-terms)
+
 **Use for**　Write alternating assignment.
 
 **Beginner**
@@ -1173,6 +1321,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 [简体中文](#zh-08) · [Contents](#english) · [Data boundaries](05-数据边界.md#english) · [Restore on reload](#en-15)
 
+**Data minimization · 数据最小化**　Handle only data needed for the task.　[Glossary](#en-terms)
+
 **Use for**　Explain where names remain.
 
 **Beginner**
@@ -1210,6 +1360,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 ### 09　Recovery
 
 [简体中文](#zh-09) · [Contents](#english) · [Copy recovery](06-错误与恢复.md#english) · [Unselectable output](#en-16)
+
+**Undoable action · 可撤销操作**　Allow restoration of the prior state.　[Glossary](#en-terms)
 
 **Use for**　Handle empty input and accidental clear.
 
@@ -1250,6 +1402,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 ### 10　Acceptance
 
 [简体中文](#zh-10) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Paste after undo](#en-17)
+
+**Acceptance testing · 验收测试**　Check delivered behavior against agreed needs.　[Glossary](#en-terms)
 
 **Use for**　Draft three acceptance cases.
 
@@ -1294,6 +1448,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Count only
 
 [简体中文](#zh-11) · [Contents](#english) · [Minimum feature set](01-最小功能.md#english) · [Vertical slice](#en-04)
+
+**Scope reduction · 范围裁剪**　Remove features unnecessary for the goal.　[Glossary](#en-terms)
 
 **Change**　What if only the count matters?
 
@@ -1350,6 +1506,8 @@ Drop formatted numbering and copying the full list. Keep blank handling, duplica
 
 [简体中文](#zh-12) · [Contents](#english) · [Input rules](02-输入规则.md#english) · [Line endings](#en-05)
 
+**Delimiter · 分隔符**　A character marking field or record boundaries.　[Glossary](#en-terms)
+
 **Change**　Should commas start new names?
 
 **Beginner**
@@ -1402,6 +1560,8 @@ No. One line defines one name. Commas can be part of it.
 ### 13　Live update
 
 [简体中文](#zh-13) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Stale output](#en-06)
+
+**Reactive update · 响应式更新**　Refresh dependent output when the input changes.　[Glossary](#en-terms)
 
 **Change**　What changes with live updates?
 
@@ -1456,6 +1616,8 @@ The waiting state can disappear. Empty, copy success and copy failure states rem
 
 [简体中文](#zh-14) · [Contents](#english) · [Processing logic](04-数据处理.md#english) · [Assignment](#en-07)
 
+**Zero padding · 前导零填充**　Add leading zeros to reach a minimum display width.　[Glossary](#en-terms)
+
 **Change**　What should survive a move to three-digit numbers?
 
 **Beginner**
@@ -1508,6 +1670,8 @@ Order, count, duplicates and internal spaces. Update only the expected numbering
 ### 15　Restore on reload
 
 [简体中文](#zh-15) · [Contents](#english) · [Data boundaries](05-数据边界.md#english) · [Data scope](#en-08)
+
+**Local persistence · 本地持久化**　Store data on the device across page reloads.　[Glossary](#en-terms)
 
 **Change**　What if refreshing must restore the list?
 
@@ -1567,6 +1731,8 @@ Specify storage location, retention period, access and deletion behavior.
 
 [简体中文](#zh-16) · [Contents](#english) · [Copy recovery](06-错误与恢复.md#english) · [Recovery](#en-09)
 
+**Graceful degradation · 降级方案**　Keep a basic workflow when a preferred feature fails.　[Glossary](#en-terms)
+
 **Change**　What if the result isn't selectable?
 
 **Beginner**
@@ -1619,6 +1785,8 @@ Provide a selectable read-only text area and select-all action. Preserve the inp
 ### 17　Paste after undo
 
 [简体中文](#zh-17) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Acceptance](#en-10)
+
+**State consistency · 状态一致性**　Input, display and copied output match one version.　[Glossary](#en-terms)
 
 **Change**　After undo and a new paste, can you copy the old result?
 
@@ -1680,6 +1848,8 @@ Only the current result should be eligible. Mark any older result stale and disa
 
 [简体中文](#zh-18) · [Contents](#english) · [Empty input](#en-19)
 
+**Boundary value analysis · 边界值分析**　Test at a transition and on either side.　[Glossary](#en-terms)
+
 **Use for**　Write the conversion.
 
 **Beginner**
@@ -1718,6 +1888,8 @@ a prior result.
 ### 19　Empty input
 
 [简体中文](#zh-19) · [Contents](#english) · [Accessibility](#en-20)
+
+**Missing input validation · 空值校验**　Distinguish missing input, whitespace and valid zero.　[Glossary](#en-terms)
 
 **Use for**　Distinguish blank from zero.
 
@@ -1759,6 +1931,8 @@ a prior result.
 ### 20　Accessibility
 
 [简体中文](#zh-20) · [Contents](#english) · [Integer boundary](#en-18)
+
+**Accessibility · 无障碍访问**　Support people with different abilities and input methods.　[Glossary](#en-terms)
 
 **Use for**　Design keyboard use.
 
