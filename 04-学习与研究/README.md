@@ -1,3 +1,7 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
 [提示词菜单](../README.md)　/　学习与研究
 
 # 学习与研究
@@ -17,3 +21,21 @@
 | [概念理解](10-概念理解.md) | [白话定义](10-概念理解/01-白话定义.md)　·　[动手计算](10-概念理解/02-动手计算.md)　·　[概念对比](10-概念理解/03-概念对比.md)　·　[极端值](10-概念理解/04-极端值.md)　·　[边界情况](10-概念理解/05-边界情况.md)　·　[选择指标](10-概念理解/06-选择指标.md)　·　[迁移检验](10-概念理解/07-迁移检验.md) |
 | [技能学习](11-技能学习.md) | [成果定义](11-技能学习/01-成果定义.md)　·　[起点诊断](11-技能学习/02-起点诊断.md)　·　[技能依赖](11-技能学习/03-技能依赖.md)　·　[练习设计](11-技能学习/04-练习设计.md)　·　[反馈纠错](11-技能学习/05-反馈纠错.md)　·　[间隔复习](11-技能学习/06-间隔复习.md)　·　[独立验收](11-技能学习/07-独立验收.md) |
 | [论文阅读](12-论文阅读.md) | [研究问题](12-论文阅读/01-研究问题.md)　·　[研究设计](12-论文阅读/02-研究设计.md)　·　[指标含义](12-论文阅读/03-指标含义.md)　·　[差异与不确定性](12-论文阅读/04-差异与不确定性.md)　·　[因果判断](12-论文阅读/05-因果判断.md)　·　[证据定位](12-论文阅读/06-证据定位.md)　·　[组会表达](12-论文阅读/07-组会表达.md) |
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Prompt Menu](../README.md#english)
+
+# Learning & research
+
+Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
+
+| Task | What matters to you? | Go straight to a lesson |
+| --- | --- | --- |
+| [Understanding concepts](10-概念理解.md#english) | New term • confusing pair • practical use | [Plain definitions](10-概念理解/01-白话定义.md#english) · [Calculating the mean](10-概念理解/02-动手计算.md#english) · [Choosing words carefully](10-概念理解/03-概念对比.md#english) · [Extreme values](10-概念理解/04-极端值.md#english) · [Even samples](10-概念理解/05-边界情况.md#english) · [Picking a measure](10-概念理解/06-选择指标.md#english) · [Transfer test](10-概念理解/07-迁移检验.md#english) |
+| [Learning a skill](11-技能学习.md#english) | Make a project • solve a task • pass an assessment | [Defining success](11-技能学习/01-成果定义.md#english) · [Starting level](11-技能学习/02-起点诊断.md#english) · [Skill dependencies](11-技能学习/03-技能依赖.md#english) · [Lesson design](11-技能学习/04-练习设计.md#english) · [Corrective feedback](11-技能学习/05-反馈纠错.md#english) · [Spaced practice](11-技能学习/06-间隔复习.md#english) · [Independent assessment](11-技能学习/07-独立验收.md#english) |
+| [Reading papers](12-论文阅读.md#english) | Understand findings • assess evidence • present at journal club | [Research question](12-论文阅读/01-研究问题.md#english) · [Study design](12-论文阅读/02-研究设计.md#english) · [Outcome measures](12-论文阅读/03-指标含义.md#english) · [Differences and uncertainty](12-论文阅读/04-差异与不确定性.md#english) · [Causal reasoning](12-论文阅读/05-因果判断.md#english) · [Tracing evidence](12-论文阅读/06-证据定位.md#english) · [Journal club](12-论文阅读/07-组会表达.md#english) |
