@@ -6,7 +6,9 @@
 
 # 画图与设计
 
-> **按细节选提示词**　[AI 绘画 · 437 项](01-AI绘画/atlas/README.md) · [活动海报 · 66 项](02-活动海报/README.md) · [标志设计 · 63 项](03-标志设计/README.md)
+[标志设计工作室 · 从一页简报到印刷、上屏和改版](03-标志设计/studio.md#start)
+
+> **按细节选提示词**　[AI 绘画 · 437 项](01-AI绘画/atlas/README.md) · [活动海报 · 66 项](02-活动海报/README.md) · [标志设计 · 130 项](03-标志设计/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +36,9 @@
 
 # Art & design
 
-> **Browse individual choices**　[AI illustration · 437](01-AI绘画/atlas/README.md#english) · [Event posters · 66](02-活动海报/README.md#english) · [Logo design · 63](03-标志设计/README.md#english)
+[Logo studio · Take a brief through print, digital delivery and redesign](03-标志设计/studio.md#start)
+
+> **Browse individual choices**　[AI illustration · 437](01-AI绘画/atlas/README.md#english) · [Event posters · 66](02-活动海报/README.md#english) · [Logo design · 130](03-标志设计/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
