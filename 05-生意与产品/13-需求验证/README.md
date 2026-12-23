@@ -6,6 +6,8 @@
 
 # 需求验证 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t13)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[问题存在](#zh-01) · [替代够用](#zh-02) · [付费意愿](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[读书群抽样](#zh-11) · [只送不取](#zh-12) · [匹配充足](#zh-13) · [志愿者一小时](#zh-14) · [按对统计](#zh-15) · [全是新面孔](#zh-16) · [已读未回](#zh-17)
 
 **交付前检查**　[分母选择](#zh-18) · [样本偏差](#zh-19) · [投入边界](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [问题访谈](#zh-01) | Problem interview | 追问真实经历来判断困扰是否发生。 | 问题存在 |
+| [转换成本](#zh-02) | Switching cost | 更换当前做法需要付出的额外代价。 | 替代够用 |
+| [支付意愿](#zh-03) | Willingness to pay · WTP | 用户愿为特定方案付出的金额。 | 付费意愿 |
+| [招募标准](#zh-04) | Recruitment criteria | 规定什么经历符合本轮试验。 | 人群筛选 |
+| [替代方案](#zh-05) | Alternative solution | 用户当前用来解决同一需求的其他办法。 | 替代路径 |
+| [关键假设](#zh-06) | Critical assumption | 若不成立就会改变产品决定的前提。 | 风险排序 |
+| [原型测试](#zh-07) | Prototype testing | 用简化模型验证具体流程或行为。 | 模拟流程 |
+| [转化漏斗](#zh-08) | Conversion funnel | 跟踪对象从接触到完成逐步留下多少。 | 漏斗拆分 |
+| [决策阈值](#zh-09) | Decision threshold | 预先约定达到何种结果才继续投入。 | 决策阈值 |
+| [流失分析](#zh-10) | Drop-off analysis | 定位用户在哪一步没有继续。 | 失败学习 |
+| [抽样偏差](#zh-11) | Sampling bias | 招募办法使某些人更容易被纳入。 | 读书群抽样 |
+| [需求假设](#zh-12) | Demand hypothesis | 关于谁愿为哪种价值采取行动的可检验判断。 | 只送不取 |
+| [履约率](#zh-13) | Fulfillment rate | 已承诺事项中实际完成的比例。 | 匹配充足 |
+| [处理能力](#zh-14) | Processing capacity | 给定资源和时长能完成的最大工作量。 | 志愿者一小时 |
+| [分析单位](#zh-15) | Unit of analysis | 每个计数代表个人、配对或事件中的哪一种。 | 按对统计 |
+| [留存率](#zh-16) | Retention rate | 原有用户在后续指定时段仍活跃的比例。 | 全是新面孔 |
+| [未应答](#zh-17) | Nonresponse | 被联系者没有回复，原因仍未知。 | 已读未回 |
+| [分母](#zh-18) | Denominator | 计算比例时作为比较基础的总量。 | 分母选择 |
+| [覆盖偏差](#zh-19) | Coverage bias | 抽样范围遗漏部分目标对象或场景。 | 样本偏差 |
+| [阶段性投入](#zh-20) | Staged investment | 按验证进度分步承诺资源。 | 投入边界 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 早期采用者 | Early adopter | 较早尝试新方案的人。 | [目标人群](01-目标人群.md#zh) |
+| 现有替代方案 | Status quo | 用户尚未采用新方案时的当前做法。 | [现有替代](02-现有替代.md#zh) |
+| 可证伪性 | Falsifiability | 存在可推翻某个判断的观察。 | [关键假设](03-关键假设.md#zh) |
+| 人工服务原型 | Concierge prototype | 先由人手动提供核心服务来学习需求。 | [最小实验](04-最小实验.md#zh) |
+| 行为指标 | Behavioral metric | 记录实际行动的数量、比例或时长。 | [行为指标](05-行为指标.md#zh) |
+| 停止规则 | Stopping rule | 预先规定什么时候结束试验。 | [判断规则](06-判断规则.md#zh) |
+| 根因分析 | Root cause analysis | 用证据逐层追查导致问题的因素。 | [失败复盘](07-失败复盘.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t13)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　问题存在
 
 [English](#en-01) · [本页目录](#zh) · [替代够用](#zh-02)
+
+**问题访谈 · Problem interview**　追问真实经历来判断困扰是否发生。　[术语表](#zh-terms)
 
 **适合**　找出谁常缺拍摄空间。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [付费意愿](#zh-03)
 
+**转换成本 · Switching cost**　更换当前做法需要付出的额外代价。　[术语表](#zh-terms)
+
 **适合**　比较家里与借棚。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　付费意愿
 
 [English](#en-03) · [本页目录](#zh) · [问题存在](#zh-01)
+
+**支付意愿 · Willingness to pay · WTP**　用户愿为特定方案付出的金额。　[术语表](#zh-terms)
 
 **适合**　设计标价意向测试。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [目标人群](01-目标人群.md) · [读书群抽样](#zh-11)
 
+**招募标准 · Recruitment criteria**　规定什么经历符合本轮试验。　[术语表](#zh-terms)
+
 **适合**　找三类可能使用者。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　替代路径
 
 [English](#en-05) · [本页目录](#zh) · [现有替代](02-现有替代.md) · [只送不取](#zh-12)
+
+**替代方案 · Alternative solution**　用户当前用来解决同一需求的其他办法。　[术语表](#zh-terms)
 
 **适合**　画出停车原流程。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [关键假设](03-关键假设.md) · [匹配充足](#zh-13)
 
+**关键假设 · Critical assumption**　若不成立就会改变产品决定的前提。　[术语表](#zh-terms)
+
 **适合**　列最先要验证的问题。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　模拟流程
 
 [English](#en-07) · [本页目录](#zh) · [最小实验](04-最小实验.md) · [志愿者一小时](#zh-14)
+
+**原型测试 · Prototype testing**　用简化模型验证具体流程或行为。　[术语表](#zh-terms)
 
 **适合**　设计纸面预约。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [行为指标](05-行为指标.md) · [按对统计](#zh-15)
 
+**转化漏斗 · Conversion funnel**　跟踪对象从接触到完成逐步留下多少。　[术语表](#zh-terms)
+
 **适合**　定义试验分母。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [判断规则](06-判断规则.md) · [全是新面孔](#zh-16)
 
+**决策阈值 · Decision threshold**　预先约定达到何种结果才继续投入。　[术语表](#zh-terms)
+
 **适合**　拟定下次再测条件。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　失败学习
 
 [English](#en-10) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [已读未回](#zh-17)
+
+**流失分析 · Drop-off analysis**　定位用户在哪一步没有继续。　[术语表](#zh-terms)
 
 **适合**　分析零完成。
 
@@ -401,6 +468,8 @@
 ### 11　读书群抽样
 
 [English](#en-11) · [本页目录](#zh) · [目标人群](01-目标人群.md) · [人群筛选](#zh-04)
+
+**抽样偏差 · Sampling bias**　招募办法使某些人更容易被纳入。　[术语表](#zh-terms)
 
 **变化**　只从读书群招人，会低估哪种阻力？
 
@@ -450,6 +519,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [现有替代](02-现有替代.md) · [替代路径](#zh-05)
 
+**需求假设 · Demand hypothesis**　关于谁愿为哪种价值采取行动的可检验判断。　[术语表](#zh-terms)
+
 **变化**　把“换一本”改成“只送不取”，验证的需求还一样吗？
 
 **初阶**
@@ -497,6 +568,8 @@
 ### 13　匹配充足
 
 [English](#en-13) · [本页目录](#zh) · [关键假设](03-关键假设.md) · [风险排序](#zh-06)
+
+**履约率 · Fulfillment rate**　已承诺事项中实际完成的比例。　[术语表](#zh-terms)
 
 **变化**　若匹配已充足，下一次应该测什么？
 
@@ -546,6 +619,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [最小实验](04-最小实验.md) · [模拟流程](#zh-07)
 
+**处理能力 · Processing capacity**　给定资源和时长能完成的最大工作量。　[术语表](#zh-terms)
+
 **变化**　志愿者只能工作一小时，先缩减哪个环节？
 
 **初阶**
@@ -593,6 +668,8 @@
 ### 15　按对统计
 
 [English](#en-15) · [本页目录](#zh) · [行为指标](05-行为指标.md) · [漏斗拆分](#zh-08)
+
+**分析单位 · Unit of analysis**　每个计数代表个人、配对或事件中的哪一种。　[术语表](#zh-terms)
 
 **变化**　若改按交换对数统计，双方只有一人到场怎么记？
 
@@ -645,6 +722,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [判断规则](06-判断规则.md) · [决策阈值](#zh-09)
 
+**留存率 · Retention rate**　原有用户在后续指定时段仍活跃的比例。　[术语表](#zh-terms)
+
 **变化**　若第二次全是新面孔，原先的判断要改哪一条？
 
 **初阶**
@@ -692,6 +771,8 @@
 ### 17　已读未回
 
 [English](#en-17) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [失败学习](#zh-10)
+
+**未应答 · Nonresponse**　被联系者没有回复，原因仍未知。　[术语表](#zh-terms)
 
 **变化**　若确认已送达但无人回复，下一步能问哪句中性问题？
 
@@ -745,6 +826,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [样本偏差](#zh-19)
 
+**分母 · Denominator**　计算比例时作为比较基础的总量。　[术语表](#zh-terms)
+
 **适合**　计算选时率。
 
 **初阶**
@@ -780,6 +863,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [投入边界](#zh-20)
 
+**覆盖偏差 · Coverage bias**　抽样范围遗漏部分目标对象或场景。　[术语表](#zh-terms)
+
 **适合**　列缺失人群。
 
 **初阶**
@@ -814,6 +899,8 @@
 ### 20　投入边界
 
 [English](#en-20) · [本页目录](#zh) · [分母选择](#zh-18)
+
+**阶段性投入 · Staged investment**　按验证进度分步承诺资源。　[术语表](#zh-terms)
 
 **适合**　给下一步建议。
 
@@ -856,6 +943,8 @@
 
 # Testing demand · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t13)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Problem prevalence](#en-01) · [Adequate alternative](#en-02) · [Willingness to pay](#en-03)
@@ -865,6 +954,51 @@
 **Change a constraint**　[Reading group sample](#en-11) · [Giveaway](#en-12) · [Abundant matches](#en-13) · [One-hour capacity](#en-14) · [Pair unit](#en-15) · [All newcomers](#en-16) · [Delivered, no reply](#en-17)
 
 **Check before delivery**　[Denominator](#en-18) · [Sample bias](#en-19) · [Investment limit](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Problem interview](#en-01) | 问题访谈 | Reconstruct real incidents to check whether a problem occurs. | Problem prevalence |
+| [Switching cost](#en-02) | 转换成本 | Extra effort or expense of changing solutions. | Adequate alternative |
+| [Willingness to pay · WTP](#en-03) | 支付意愿 | Amount someone would pay for a particular offer. | Willingness to pay |
+| [Recruitment criteria](#en-04) | 招募标准 | Specify which experiences qualify for a test. | Recruitment |
+| [Alternative solution](#en-05) | 替代方案 | Another way users currently meet the same need. | Alternative journey |
+| [Critical assumption](#en-06) | 关键假设 | A premise whose failure would change the decision. | Assumption ranking |
+| [Prototype testing](#en-07) | 原型测试 | Test a workflow or behavior using a simplified model. | Concierge prototype |
+| [Conversion funnel](#en-08) | 转化漏斗 | Track how many progress from exposure to completion. | Funnel |
+| [Decision threshold](#en-09) | 决策阈值 | A result defined in advance for proceeding. | Decision threshold |
+| [Drop-off analysis](#en-10) | 流失分析 | Identify where users stop progressing. | Learn from failure |
+| [Sampling bias](#en-11) | 抽样偏差 | Recruitment overrepresents certain people. | Reading group sample |
+| [Demand hypothesis](#en-12) | 需求假设 | A testable claim about who will act for which benefit. | Giveaway |
+| [Fulfillment rate](#en-13) | 履约率 | Share of commitments actually completed. | Abundant matches |
+| [Processing capacity](#en-14) | 处理能力 | Maximum throughput under stated resources and time. | One-hour capacity |
+| [Unit of analysis](#en-15) | 分析单位 | What each observation represents, such as a person or pair. | Pair unit |
+| [Retention rate](#en-16) | 留存率 | Share of an original cohort active in a later window. | All newcomers |
+| [Nonresponse](#en-17) | 未应答 | A contact gives no answer and the reason remains unknown. | Delivered, no reply |
+| [Denominator](#en-18) | 分母 | The reference total used in a proportion. | Denominator |
+| [Coverage bias](#en-19) | 覆盖偏差 | A sampling frame omits target groups or settings. | Sample bias |
+| [Staged investment](#en-20) | 阶段性投入 | Commit resources in steps as evidence accumulates. | Investment limit |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Early adopter | 早期采用者 | Someone who tries a new solution early. | [Target audience](01-目标人群.md#english) |
+| Status quo | 现有替代方案 | What people currently do without the new solution. | [Existing alternatives](02-现有替代.md#english) |
+| Falsifiability | 可证伪性 | Some possible observation could refute a claim. | [Critical assumptions](03-关键假设.md#english) |
+| Concierge prototype | 人工服务原型 | Deliver the core service manually to study demand. | [Smallest useful test](04-最小实验.md#english) |
+| Behavioral metric | 行为指标 | Count, share or duration of observable behavior. | [Behavioral measures](05-行为指标.md#english) |
+| Stopping rule | 停止规则 | Predefined condition for ending a test. | [Decision rules](06-判断规则.md#english) |
+| Root cause analysis | 根因分析 | Trace contributing factors through evidence. | [Diagnosing failure](07-失败复盘.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t13)
 
 ## One edit that matters
 
@@ -893,6 +1027,8 @@
 ### 01　Problem prevalence
 
 [简体中文](#zh-01) · [Contents](#english) · [Adequate alternative](#en-02)
+
+**Problem interview · 问题访谈**　Reconstruct real incidents to check whether a problem occurs.　[Glossary](#en-terms)
 
 **Use for**　Identify frequent space problems.
 
@@ -932,6 +1068,8 @@ unsupported.
 
 [简体中文](#zh-02) · [Contents](#english) · [Willingness to pay](#en-03)
 
+**Switching cost · 转换成本**　Extra effort or expense of changing solutions.　[Glossary](#en-terms)
+
 **Use for**　Compare home and studio.
 
 **Beginner**
@@ -967,6 +1105,8 @@ unsupported.
 ### 03　Willingness to pay
 
 [简体中文](#zh-03) · [Contents](#english) · [Problem prevalence](#en-01)
+
+**Willingness to pay · WTP · 支付意愿**　Amount someone would pay for a particular offer.　[Glossary](#en-terms)
 
 **Use for**　Plan a priced interest test.
 
@@ -1010,6 +1150,8 @@ unsupported.
 
 [简体中文](#zh-04) · [Contents](#english) · [Target audience](01-目标人群.md#english) · [Reading group sample](#en-11)
 
+**Recruitment criteria · 招募标准**　Specify which experiences qualify for a test.　[Glossary](#en-terms)
+
 **Use for**　Recruit three potential groups.
 
 **Beginner**
@@ -1051,6 +1193,8 @@ voluntary dropouts.
 
 [简体中文](#zh-05) · [Contents](#english) · [Existing alternatives](02-现有替代.md#english) · [Giveaway](#en-12)
 
+**Alternative solution · 替代方案**　Another way users currently meet the same need.　[Glossary](#en-terms)
+
 **Use for**　Map existing parking.
 
 **Beginner**
@@ -1090,6 +1234,8 @@ voluntary dropouts.
 
 [简体中文](#zh-06) · [Contents](#english) · [Critical assumptions](03-关键假设.md#english) · [Abundant matches](#en-13)
 
+**Critical assumption · 关键假设**　A premise whose failure would change the decision.　[Glossary](#en-terms)
+
 **Use for**　Rank early assumptions.
 
 **Beginner**
@@ -1128,6 +1274,8 @@ voluntary dropouts.
 ### 07　Concierge prototype
 
 [简体中文](#zh-07) · [Contents](#english) · [Smallest useful test](04-最小实验.md#english) · [One-hour capacity](#en-14)
+
+**Prototype testing · 原型测试**　Test a workflow or behavior using a simplified model.　[Glossary](#en-terms)
 
 **Use for**　Prototype a paper reservation.
 
@@ -1170,6 +1318,8 @@ voluntary dropouts.
 
 [简体中文](#zh-08) · [Contents](#english) · [Behavioral measures](05-行为指标.md#english) · [Pair unit](#en-15)
 
+**Conversion funnel · 转化漏斗**　Track how many progress from exposure to completion.　[Glossary](#en-terms)
+
 **Use for**　Define trial denominators.
 
 **Beginner**
@@ -1211,6 +1361,8 @@ voluntary dropouts.
 
 [简体中文](#zh-09) · [Contents](#english) · [Decision rules](06-判断规则.md#english) · [All newcomers](#en-16)
 
+**Decision threshold · 决策阈值**　A result defined in advance for proceeding.　[Glossary](#en-terms)
+
 **Use for**　Draft retest criteria.
 
 **Beginner**
@@ -1251,6 +1403,8 @@ voluntary dropouts.
 ### 10　Learn from failure
 
 [简体中文](#zh-10) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Delivered, no reply](#en-17)
+
+**Drop-off analysis · 流失分析**　Identify where users stop progressing.　[Glossary](#en-terms)
 
 **Use for**　Investigate zero completions.
 
@@ -1294,6 +1448,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Reading group sample
 
 [简体中文](#zh-11) · [Contents](#english) · [Target audience](01-目标人群.md#english) · [Recruitment](#en-04)
+
+**Sampling bias · 抽样偏差**　Recruitment overrepresents certain people.　[Glossary](#en-terms)
 
 **Change**　What might recruiting only book-club members hide?
 
@@ -1347,6 +1503,8 @@ Others may find listing, photographing or contacting strangers harder.
 
 [简体中文](#zh-12) · [Contents](#english) · [Existing alternatives](02-现有替代.md#english) · [Alternative journey](#en-05)
 
+**Demand hypothesis · 需求假设**　A testable claim about who will act for which benefit.　[Glossary](#en-terms)
+
 **Change**　Would donation test the same need?
 
 **Beginner**
@@ -1398,6 +1556,8 @@ It tests disposal or gifting. Record motives and outcomes separately.
 ### 13　Abundant matches
 
 [简体中文](#zh-13) · [Contents](#english) · [Critical assumptions](03-关键假设.md#english) · [Assumption ranking](#en-06)
+
+**Fulfillment rate · 履约率**　Share of commitments actually completed.　[Glossary](#en-terms)
 
 **Change**　What if good matches are plentiful?
 
@@ -1451,6 +1611,8 @@ Track acceptance, attendance and completed handoffs separately.
 
 [简体中文](#zh-14) · [Contents](#english) · [Smallest useful test](04-最小实验.md#english) · [Concierge prototype](#en-07)
 
+**Processing capacity · 处理能力**　Maximum throughput under stated resources and time.　[Glossary](#en-terms)
+
 **Change**　What if the volunteer has one hour?
 
 **Beginner**
@@ -1502,6 +1664,8 @@ Shrink the list or number of sessions. Preserve the complete path to exchange. F
 ### 15　Pair unit
 
 [简体中文](#zh-15) · [Contents](#english) · [Behavioral measures](05-行为指标.md#english) · [Funnel](#en-08)
+
+**Unit of analysis · 分析单位**　What each observation represents, such as a person or pair.　[Glossary](#en-terms)
 
 **Change**　What if only one partner shows up?
 
@@ -1555,6 +1719,8 @@ Record one attendee and zero completed pairs. Keep both measures.
 
 [简体中文](#zh-16) · [Contents](#english) · [Decision rules](06-判断规则.md#english) · [Decision threshold](#en-09)
 
+**Retention rate · 留存率**　Share of an original cohort active in a later window.　[Glossary](#en-terms)
+
 **Change**　What if everyone at event two is new?
 
 **Beginner**
@@ -1606,6 +1772,8 @@ Check whether past attendees were invited and had more books before drawing rete
 ### 17　Delivered, no reply
 
 [简体中文](#zh-17) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Learn from failure](#en-10)
+
+**Nonresponse · 未应答**　A contact gives no answer and the reason remains unknown.　[Glossary](#en-terms)
 
 **Change**　The invitation arrived but went unanswered. What can you ask?
 
@@ -1660,6 +1828,8 @@ Name a falsifying observation and bound the smallest commitment after testing.
 
 [简体中文](#zh-18) · [Contents](#english) · [Sample bias](#en-19)
 
+**Denominator · 分母**　The reference total used in a proportion.　[Glossary](#en-terms)
+
 **Use for**　Calculate time-pick share.
 
 **Beginner**
@@ -1699,6 +1869,8 @@ explanations.
 
 [简体中文](#zh-19) · [Contents](#english) · [Investment limit](#en-20)
 
+**Coverage bias · 覆盖偏差**　A sampling frame omits target groups or settings.　[Glossary](#en-terms)
+
 **Use for**　List missing groups.
 
 **Beginner**
@@ -1737,6 +1909,8 @@ explanations.
 ### 20　Investment limit
 
 [简体中文](#zh-20) · [Contents](#english) · [Denominator](#en-18)
+
+**Staged investment · 阶段性投入**　Commit resources in steps as evidence accumulates.　[Glossary](#en-terms)
 
 **Use for**　Recommend a next step.
 
