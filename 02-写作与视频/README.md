@@ -6,6 +6,8 @@
 
 # 写作与视频
 
+> **按细节选提示词**　[文章写作 · 20 项](04-文章写作/README.md) · [小红书笔记 · 20 项](05-小红书笔记/README.md) · [短视频脚本 · 20 项](06-短视频脚本/README.md)
+
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
 | [文章写作](04-文章写作.md) | 把零散想法写成文章 | 明白一件事、改变一个看法、愿意试一次 |
@@ -31,6 +33,8 @@
 [Prompt Menu](../README.md#english)
 
 # Writing & video
+
+> **Browse individual choices**　[Article writing · 20](04-文章写作/README.md#english) · [Xiaohongshu posts · 20](05-小红书笔记/README.md#english) · [Short video scripts · 20](06-短视频脚本/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
