@@ -1,0 +1,1824 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../18-表格分析.md)
+
+# 表格分析 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[异常变化](#zh-01) · [贡献拆分](#zh-02) · [两表对账](#zh-03)
+
+**拆开做一遍**　[口径切换](#zh-04) · [数据约束](#zh-05) · [零分母](#zh-06) · [百分点](#zh-07) · [加权合并](#zh-08) · [图表误差](#zh-09) · [归因限制](#zh-10)
+
+**换条件再试**　[接待压力](#zh-11) · [跨日归因](#zh-12) · [浏览次数](#zh-13) · [基期为零](#zh-14) · [等权日期](#zh-15) · [两天趋势](#zh-16) · [渠道同降](#zh-17)
+
+**交付前检查**　[账面结存](#zh-18) · [差异定位](#zh-19) · [截止核对](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 报名增多所以报名率提高。 | 20/100到25/200，人数多5，报名率下降7.5个百分点。 | 分母翻倍使方向相反。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [问题与口径](01-问题与口径.md) | [口径切换](#zh-04) | [接待压力](#zh-11) |
+| [数据核对](02-数据核对.md) | [数据约束](#zh-05) | [跨日归因](#zh-12) |
+| [报名率](03-报名率.md) | [零分母](#zh-06) | [浏览次数](#zh-13) |
+| [变化幅度](04-变化幅度.md) | [百分点](#zh-07) | [基期为零](#zh-14) |
+| [跨日汇总](05-跨日汇总.md) | [加权合并](#zh-08) | [等权日期](#zh-15) |
+| [图表表达](06-图表表达.md) | [图表误差](#zh-09) | [两天趋势](#zh-16) |
+| [原因排查](07-原因排查.md) | [归因限制](#zh-10) | [渠道同降](#zh-17) |
+
+## 从用途开始
+
+> **店铺订单表**　练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+
+<a id="zh-01"></a>
+
+### 01　异常变化
+
+[English](#en-01) · [本页目录](#zh) · [贡献拆分](#zh-02)
+
+**适合**　找出变化方向相反的指标。
+
+**初阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+找出变化方向相反的指标。
+```
+
+**中阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+找出变化方向相反的指标。分别算总量、线上与线下增减。
+```
+
+**高阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+找出变化方向相反的指标。分别算总量、线上与线下增减。
+给可复算式和一句不能推出的结论。
+先核对两种渠道与总数，再指出缺少订单明细时仍不能断定的内容。
+```
+
+**数据分析师为什么这样做**　总数上升会掩盖局部下降。汇总订单不能说明每位顾客的行为。
+
+> **示例或检查点**　总量加10，线下减5。
+
+<a id="zh-02"></a>
+
+### 02　贡献拆分
+
+[English](#en-02) · [本页目录](#zh) · [两表对账](#zh-03)
+
+**适合**　拆出净增长来自哪里。
+
+**初阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+拆出净增长来自哪里。
+```
+
+**中阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+拆出净增长来自哪里。把两渠道增量加回总增量，解释负贡献。
+```
+
+**高阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+拆出净增长来自哪里。把两渠道增量加回总增量，解释负贡献。
+给可复算式和一句不能推出的结论。
+先核对两种渠道与总数，再指出缺少订单明细时仍不能断定的内容。
+```
+
+**数据分析师为什么这样做**　一个渠道可以抵消另一个。汇总订单不能说明每位顾客的行为。
+
+> **示例或检查点**　线上加15抵消线下减5。
+
+<a id="zh-03"></a>
+
+### 03　两表对账
+
+[English](#en-03) · [本页目录](#zh) · [异常变化](#zh-01)
+
+**适合**　若收款表只有58单如何排查。
+
+**初阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+若收款表只有58单如何排查。
+```
+
+**中阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+若收款表只有58单如何排查。先找订单键和时间口径，再查退款，不猜差额来源。
+```
+
+**高阶**
+
+```text
+店铺订单表。练习数据，上周线上30线下20单，本周线上45线下15单，渠道互斥。
+若收款表只有58单如何排查。先找订单键和时间口径，再查退款，不猜差额来源。
+给可复算式和一句不能推出的结论。
+先核对两种渠道与总数，再指出缺少订单明细时仍不能断定的内容。
+```
+
+**数据分析师为什么这样做**　两单差额不能直接定位具体订单。汇总订单不能说明每位顾客的行为。
+
+> **示例或检查点**　先取两表唯一订单号差集。
+
+## 拆开做一遍
+
+> **邮件报名分析**　模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+
+<a id="zh-04"></a>
+
+### 04　口径切换
+
+[English](#en-04) · [本页目录](#zh) · [问题与口径](01-问题与口径.md) · [接待压力](#zh-11)
+
+**适合**　比较发送和送达两种口径。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较发送和送达两种口径。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较发送和送达两种口径。分别解释运营全程和收到后的报名。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较发送和送达两种口径。分别解释运营全程和收到后的报名。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　只有按发送计算时，未送达者才计入分母。不同渠道可能触达同一人。
+
+> **示例或检查点**　甲按发送9%，按送达10%。
+
+<a id="zh-05"></a>
+
+### 05　数据约束
+
+[English](#en-05) · [本页目录](#zh) · [数据核对](02-数据核对.md) · [跨日归因](#zh-12)
+
+**适合**　列逐行校验条件。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+列逐行校验条件。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+列逐行校验条件。检查非负整数、报名不超送达、送达不超发送。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+列逐行校验条件。检查非负整数、报名不超送达、送达不超发送。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　同批人才能使用包含关系。不同渠道可能触达同一人。
+
+> **示例或检查点**　超出时先查跨期归因。
+
+<a id="zh-06"></a>
+
+### 06　零分母
+
+[English](#en-06) · [本页目录](#zh) · [报名率](03-报名率.md) · [浏览次数](#zh-13)
+
+**适合**　写送达为零时的处理。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+写送达为零时的处理。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+写送达为零时的处理。区分无样本和有送达无报名。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+写送达为零时的处理。区分无样本和有送达无报名。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　零除无法估计比例。不同渠道可能触达同一人。
+
+> **示例或检查点**　无送达标不可计算。
+
+<a id="zh-07"></a>
+
+### 07　百分点
+
+[English](#en-07) · [本页目录](#zh) · [变化幅度](04-变化幅度.md) · [基期为零](#zh-14)
+
+**适合**　比较两个渠道按送达人数计算的报名率。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较两个渠道按送达人数计算的报名率。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较两个渠道按送达人数计算的报名率。同时给百分点差和以甲为基准的相对差。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+比较两个渠道按送达人数计算的报名率。同时给百分点差和以甲为基准的相对差。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　百分点差由两组报名率直接相减得到，相对变化还要除以基准报名率。不同渠道可能触达同一人。
+
+> **示例或检查点**　甲为18÷180＝10%，乙为12÷80＝15%。乙高5个百分点，相对高50%。
+
+<a id="zh-08"></a>
+
+### 08　加权合并
+
+[English](#en-08) · [本页目录](#zh) · [跨日汇总](05-跨日汇总.md) · [等权日期](#zh-15)
+
+**适合**　合并两渠道送达人次。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+合并两渠道送达人次。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+合并两渠道送达人次。比较简单平均和按送达人次合并，注明不跨渠道去重。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+合并两渠道送达人次。比较简单平均和按送达人次合并，注明不跨渠道去重。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　较大渠道贡献更多触达。不同渠道可能触达同一人。
+
+> **示例或检查点**　30除260约11.54%。
+
+<a id="zh-09"></a>
+
+### 09　图表误差
+
+[English](#en-09) · [本页目录](#zh) · [图表表达](06-图表表达.md) · [两天趋势](#zh-16)
+
+**适合**　做并列柱图说明。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+做并列柱图说明。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+做并列柱图说明。零基线，标率与分母，避免双轴。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+做并列柱图说明。零基线，标率与分母，避免双轴。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　相同高度差需要相同比例尺。不同渠道可能触达同一人。
+
+> **示例或检查点**　乙柱标12/80。
+
+<a id="zh-10"></a>
+
+### 10　归因限制
+
+[English](#en-10) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [渠道同降](#zh-17)
+
+**适合**　判断乙文案是否更好。
+
+**初阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+判断乙文案是否更好。
+```
+
+**中阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+判断乙文案是否更好。先列受众和发送时间差异，建议可比较的复测。
+```
+
+**高阶**
+
+```text
+邮件报名分析。模拟数据，甲渠道发送200人，送达180人，报名18人。乙发送100人，
+送达80人，报名12人。各渠道内去重且报名来自送达者，跨渠道可能重叠。
+判断乙文案是否更好。先列受众和发送时间差异，建议可比较的复测。
+写清分子分母、单位和去重范围。
+用分母变化检验比较是否公平，标出跨渠道身份无法核对时的限制。
+```
+
+**数据分析师为什么这样做**　渠道选择并非随机分配。不同渠道可能触达同一人。
+
+> **示例或检查点**　只报告观察到的报名率差。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　接待压力
+
+[English](#en-11) · [本页目录](#zh) · [问题与口径](01-问题与口径.md) · [口径切换](#zh-04)
+
+**变化**　若目标是减少工作人员的接待压力，还需要哪列？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周二报名更多，周一报名率更高，两天到场人数均未知。
+按以下新条件处理　若目标是减少工作人员的接待压力，还需要哪列？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周二报名更多，周一报名率更高，两天到场人数均未知。
+按以下新条件处理　若目标是减少工作人员的接待压力，还需要哪列？
+列实际到场、到达时段和接待时长的采集粒度。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周二报名更多，周一报名率更高，两天到场人数均未知。
+按以下新条件处理　若目标是减少工作人员的接待压力，还需要哪列？
+列实际到场、到达时段和接待时长的采集粒度。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　接待压力由同一时段到达且尚未接待完的人数决定。一天的总报名量会掩盖短时间的拥挤。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+需要活动日期、确认到场和各时段在场人数。两天的报名数无法推算同一时刻有多少人需要接待。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　跨日归因
+
+[English](#en-12) · [本页目录](#zh) · [数据核对](02-数据核对.md) · [数据约束](#zh-05)
+
+**变化**　若报名允许跨日归因，原有哪条检查不能照搬？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　20 不超过 100、25 不超过 200，仍无法从两行汇总复查重复提交。
+按以下新条件处理　若报名允许跨日归因，原有哪条检查不能照搬？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　20 不超过 100、25 不超过 200，仍无法从两行汇总复查重复提交。
+按以下新条件处理　若报名允许跨日归因，原有哪条检查不能照搬？
+用一位周一访问周二报名者演示日期错位。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　20 不超过 100、25 不超过 200，仍无法从两行汇总复查重复提交。
+按以下新条件处理　若报名允许跨日归因，原有哪条检查不能照搬？
+用一位周一访问周二报名者演示日期错位。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　日期窗口改变后，分子未必来自当天的分母。先把访问和后续报名对应起来，再判断记录是否异常。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+如果今天的报名可以来自昨天的访问，就不能用“报名不超过当日访问”直接判错，需先对齐归因窗口。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　浏览次数
+
+[English](#en-13) · [本页目录](#zh) · [报名率](03-报名率.md) · [零分母](#zh-06)
+
+**变化**　若把访问改为浏览次数，指标名称应怎样调整？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周一 20/100 为 20%，周二 25/200 为 12.5%，
+有效行可用 =C2/B2。
+按以下新条件处理　若把访问改为浏览次数，指标名称应怎样调整？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周一 20/100 为 20%，周二 25/200 为 12.5%，
+有效行可用 =C2/B2。
+按以下新条件处理　若把访问改为浏览次数，指标名称应怎样调整？
+给新指标命名，并说明为何不能直接当每人报名概率。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　周一 20/100 为 20%，周二 25/200 为 12.5%，
+有效行可用 =C2/B2。
+按以下新条件处理　若把访问改为浏览次数，指标名称应怎样调整？
+给新指标命名，并说明为何不能直接当每人报名概率。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　一个人可以浏览多次。分母换成次数后，指标描述每次曝光对应的报名量，不能解释为个人概率。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可称“每百次浏览对应的报名人数”。同一个人能贡献多次浏览，所以它与按访客去重的报名率含义不同。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　基期为零
+
+[English](#en-14) · [本页目录](#zh) · [变化幅度](04-变化幅度.md) · [百分点](#zh-07)
+
+**变化**　若周一报名率为零，哪一种相对变化不能算？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　多 5 人即增长 25%，报名率下降 7.5 个百分点，相对下降 37.5%。
+按以下新条件处理　若周一报名率为零，哪一种相对变化不能算？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　多 5 人即增长 25%，报名率下降 7.5 个百分点，相对下降 37.5%。
+按以下新条件处理　若周一报名率为零，哪一种相对变化不能算？
+保留百分点变化，标出相对增幅不可用的原因。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　多 5 人即增长 25%，报名率下降 7.5 个百分点，相对下降 37.5%。
+按以下新条件处理　若周一报名率为零，哪一种相对变化不能算？
+保留百分点变化，标出相对增幅不可用的原因。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　百分点只需两率相减，相对变化还得除以原率。原率为零时保留可算部分能避免伪造增幅。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+报名率的相对变化没有可用的非零基数，仍可报告变化了多少个百分点。从0%到12.5%可写上升12.5个百分点，不能写相对增长12.5%。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　等权日期
+
+[English](#en-15) · [本页目录](#zh) · [跨日汇总](05-跨日汇总.md) · [加权合并](#zh-08)
+
+**变化**　若两天访问人数一样，两个平均值还会不同吗？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　两天比率均值为 16.25%，按人日合并为 45/300 即 15%。
+按以下新条件处理　若两天访问人数一样，两个平均值还会不同吗？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　两天比率均值为 16.25%，按人日合并为 45/300 即 15%。
+按以下新条件处理　若两天访问人数一样，两个平均值还会不同吗？
+假设两天均有正且相等的访问量，说明跨日去重仍缺什么？
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　两天比率均值为 16.25%，按人日合并为 45/300 即 15%。
+按以下新条件处理　若两天访问人数一样，两个平均值还会不同吗？
+假设两天均有正且相等的访问量，说明跨日去重仍缺什么？
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　相等分母让每天的权重相同。两天是否有同一个人回来，仍取决于能否跨日识别。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+在每天访问数相同且大于零时，加权和简单平均一致。跨日独立访客比例仍需要去重信息。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　两天趋势
+
+[English](#en-16) · [本页目录](#zh) · [图表表达](06-图表表达.md) · [图表误差](#zh-09)
+
+**变化**　只有两个日期时，哪些长期趋势词不该用？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　上图两根柱写 20 与 25 人，下图标 20% 与 12.5%。
+按以下新条件处理　只有两个日期时，哪些长期趋势词不该用？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　上图两根柱写 20 与 25 人，下图标 20% 与 12.5%。
+按以下新条件处理　只有两个日期时，哪些长期趋势词不该用？
+各写一条允许的描述和应撤回的趋势判断。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　上图两根柱写 20 与 25 人，下图标 20% 与 12.5%。
+按以下新条件处理　只有两个日期时，哪些长期趋势词不该用？
+各写一条允许的描述和应撤回的趋势判断。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　两个日期只能观察一次变化。缺少重复周期时，短期波动与长期走势无法分开。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+不能仅凭两天就称为持续下滑、季节性趋势或确定的长期拐点。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　渠道同降
+
+[English](#en-17) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [归因限制](#zh-10)
+
+**变化**　若每个渠道的比例也都下降，接着检查什么共同变化？
+
+**初阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　若各渠道比例不变而较低渠道流量占比增加，总率仍可能下降。
+按以下新条件处理　若每个渠道的比例也都下降，接着检查什么共同变化？
+```
+
+**中阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　若各渠道比例不变而较低渠道流量占比增加，总率仍可能下降。
+按以下新条件处理　若每个渠道的比例也都下降，接着检查什么共同变化？
+按统计变更、共同页面与受众变化列出可区分的验证。
+```
+
+**高阶**
+
+```text
+原任务　模拟活动数据。周一访问 100 人、报名 20 人，周二访问 200 人、
+报名 25 人。每天按人去重，报名者都来自当日访问者，没有跨日唯一编号。
+参考片段　若各渠道比例不变而较低渠道流量占比增加，总率仍可能下降。
+按以下新条件处理　若每个渠道的比例也都下降，接着检查什么共同变化？
+按统计变更、共同页面与受众变化列出可区分的验证。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+用第二种算法或总量核对，并给一条不可据此做出的因果判断。
+```
+
+**数据分析师的判断依据**　各渠道内部也下降时，只靠渠道占比变动解释不全。共同页面和统计规则值得先排查。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+先核对各渠道共用的报名页、统计定义、日志缺失和活动安排是否改变，再按证据继续查。
+
+</details>
+
+## 交付前检查
+
+> **库存对账**　期初50件，入库20，售出12，盘点55。
+
+<a id="zh-18"></a>
+
+### 18　账面结存
+
+[English](#en-18) · [本页目录](#zh) · [差异定位](#zh-19)
+
+**适合**　推算应有数量。
+
+**初阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+推算应有数量。
+```
+
+**中阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+推算应有数量。写每类变动的符号和单位。
+```
+
+**高阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+推算应有数量。写每类变动的符号和单位。
+保留原始记录，只列核对顺序。
+假设找到一张未入账的领用单，说明还要核对哪些字段才能解释差额。
+```
+
+**数据分析师为什么这样做**　流入流出方向决定结存。直接覆盖会抹去差额证据。
+
+> **示例或检查点**　账面58件。
+
+<a id="zh-19"></a>
+
+### 19　差异定位
+
+[English](#en-19) · [本页目录](#zh) · [截止核对](#zh-20)
+
+**适合**　列出差额方向。
+
+**初阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+列出差额方向。
+```
+
+**中阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+列出差额方向。固定实盘减账面，区分盘亏和原因。
+```
+
+**高阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+列出差额方向。固定实盘减账面，区分盘亏和原因。
+保留原始记录，只列核对顺序。
+假设找到一张未入账的领用单，说明还要核对哪些字段才能解释差额。
+```
+
+**数据分析师为什么这样做**　负差不等于遗失。直接覆盖会抹去差额证据。
+
+> **示例或检查点**　55减58等于负3。
+
+<a id="zh-20"></a>
+
+### 20　截止核对
+
+[English](#en-20) · [本页目录](#zh) · [账面结存](#zh-18)
+
+**适合**　排查在途记录。
+
+**初阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+排查在途记录。
+```
+
+**中阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+排查在途记录。先对齐盘点与系统截止点，再列跨时点单据。
+```
+
+**高阶**
+
+```text
+库存对账。期初50件，入库20，售出12，盘点55。
+排查在途记录。先对齐盘点与系统截止点，再列跨时点单据。
+保留原始记录，只列核对顺序。
+假设找到一张未入账的领用单，说明还要核对哪些字段才能解释差额。
+```
+
+**数据分析师为什么这样做**　同一笔业务可能只进入一个截面。直接覆盖会抹去差额证据。
+
+> **示例或检查点**　先查最后三笔的时间。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../18-表格分析.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../18-表格分析.md#english)
+
+# Table analysis · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Unusual movement](#en-01) · [Contribution](#en-02) · [Reconcile](#en-03)
+
+**Work through one case**　[Rate bases](#en-04) · [Integrity](#en-05) · [Zero denominator](#en-06) · [Percentage points](#en-07) · [Weighted aggregation](#en-08) · [Chart clarity](#en-09) · [Attribution](#en-10)
+
+**Change a constraint**　[Staff workload](#en-11) · [Delayed conversion](#en-12) · [Page views](#en-13) · [Zero baseline](#en-14) · [Equal traffic](#en-15) · [Two dates](#en-16) · [All channels down](#en-17)
+
+**Check before delivery**　[Book balance](#en-18) · [Variance](#en-19) · [Cutoff test](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| More signups mean a higher rate. | 20/100 to 25/200 adds five signups while the rate falls 7.5 points. | Doubling the denominator reverses the comparison. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Defining success](01-问题与口径.md#english) | [Rate bases](#en-04) | [Staff workload](#en-11) |
+| [Data checks](02-数据核对.md#english) | [Integrity](#en-05) | [Delayed conversion](#en-12) |
+| [Registration rate](03-报名率.md#english) | [Zero denominator](#en-06) | [Page views](#en-13) |
+| [Measuring change](04-变化幅度.md#english) | [Percentage points](#en-07) | [Zero baseline](#en-14) |
+| [Combining days](05-跨日汇总.md#english) | [Weighted aggregation](#en-08) | [Equal traffic](#en-15) |
+| [Charts](06-图表表达.md#english) | [Chart clarity](#en-09) | [Two dates](#en-16) |
+| [Investigating causes](07-原因排查.md#english) | [Attribution](#en-10) | [All channels down](#en-17) |
+
+## Start with your goal
+
+> **Shop orders**　Practice data. Last week 30 web and 20 store orders, this week 45 web and 15 store. Channels exclusive.
+
+<a id="en-01"></a>
+
+### 01　Unusual movement
+
+[简体中文](#zh-01) · [Contents](#english) · [Contribution](#en-02)
+
+**Use for**　Find opposing movements.
+
+**Beginner**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Find opposing movements.
+```
+
+**Intermediate**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Find opposing movements. Compute total and channel changes.
+```
+
+**Advanced**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Find opposing movements. Compute total and channel changes.
+Give reproducible arithmetic and one unsupported inference.
+Reconcile channel counts to totals and mark what cannot be concluded without order
+records.
+```
+
+**Professional reasoning · Data analyst**　Total growth can hide local loss. Order totals cannot establish individual behavior.
+
+> **Example or check**　Total up ten, store down five.
+
+<a id="en-02"></a>
+
+### 02　Contribution
+
+[简体中文](#zh-02) · [Contents](#english) · [Reconcile](#en-03)
+
+**Use for**　Decompose net growth.
+
+**Beginner**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Decompose net growth.
+```
+
+**Intermediate**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Decompose net growth. Reconcile channel changes and explain negative contribution.
+```
+
+**Advanced**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Decompose net growth. Reconcile channel changes and explain negative contribution.
+Give reproducible arithmetic and one unsupported inference.
+Reconcile channel counts to totals and mark what cannot be concluded without order
+records.
+```
+
+**Professional reasoning · Data analyst**　One channel can offset another. Order totals cannot establish individual behavior.
+
+> **Example or check**　Web gain of 15 offsets a five-order loss.
+
+<a id="en-03"></a>
+
+### 03　Reconcile
+
+[简体中文](#zh-03) · [Contents](#english) · [Unusual movement](#en-01)
+
+**Use for**　Investigate a payment report with 58 orders.
+
+**Beginner**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Investigate a payment report with 58 orders.
+```
+
+**Intermediate**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Investigate a payment report with 58 orders. Check keys and time scope before
+refunds. Avoid guessing.
+```
+
+**Advanced**
+
+```text
+Shop orders. Practice data. Last week 30 web and 20 store orders, this week 45 web
+and 15 store. Channels exclusive.
+Investigate a payment report with 58 orders. Check keys and time scope before
+refunds. Avoid guessing.
+Give reproducible arithmetic and one unsupported inference.
+Reconcile channel counts to totals and mark what cannot be concluded without order
+records.
+```
+
+**Professional reasoning · Data analyst**　A gap of two does not identify missing orders. Order totals cannot establish individual behavior.
+
+> **Example or check**　Compare unique order IDs both ways.
+
+## Work through one case
+
+> **Email signup analysis**　Simulated campaign A sent to 200, delivered to 180, signed up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel, signups from deliveries. Overlap unknown.
+
+<a id="en-04"></a>
+
+### 04　Rate bases
+
+[简体中文](#zh-04) · [Contents](#english) · [Defining success](01-问题与口径.md#english) · [Staff workload](#en-11)
+
+**Use for**　Compare sent and delivered bases.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare sent and delivered bases.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare sent and delivered bases. Separate end-to-end performance from
+post-delivery response.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare sent and delivered bases. Separate end-to-end performance from
+post-delivery response.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Only the sent base includes failed delivery. Channels may reach the same person.
+
+> **Example or check**　A yields 9 percent sent and 10 percent delivered.
+
+<a id="en-05"></a>
+
+### 05　Integrity
+
+[简体中文](#zh-05) · [Contents](#english) · [Data checks](02-数据核对.md#english) · [Delayed conversion](#en-12)
+
+**Use for**　Define row checks.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Define row checks.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Define row checks. Check nonnegative integers and nested counts.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Define row checks. Check nonnegative integers and nested counts.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Nesting assumes a shared cohort. Channels may reach the same person.
+
+> **Example or check**　Check attribution windows on violation.
+
+<a id="en-06"></a>
+
+### 06　Zero denominator
+
+[简体中文](#zh-06) · [Contents](#english) · [Registration rate](03-报名率.md#english) · [Page views](#en-13)
+
+**Use for**　Handle zero deliveries.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Handle zero deliveries.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Handle zero deliveries. Separate no exposure from no response.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Handle zero deliveries. Separate no exposure from no response.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Division by zero cannot yield a rate. Channels may reach the same person.
+
+> **Example or check**　Mark no deliveries as unavailable.
+
+<a id="en-07"></a>
+
+### 07　Percentage points
+
+[简体中文](#zh-07) · [Contents](#english) · [Measuring change](04-变化幅度.md#english) · [Zero baseline](#en-14)
+
+**Use for**　Compare response among deliveries.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare response among deliveries.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare response among deliveries. Report points and relative change from A.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Compare response among deliveries. Report points and relative change from A.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Relative and absolute changes use different units. Channels may reach the same person.
+
+> **Example or check**　A is 18/180 or 10%. B is 12/80 or 15%. B exceeds A by five percentage points, or 50% relative to A.
+
+<a id="en-08"></a>
+
+### 08　Weighted aggregation
+
+[简体中文](#zh-08) · [Contents](#english) · [Combining days](05-跨日汇总.md#english) · [Equal traffic](#en-15)
+
+**Use for**　Pool channel deliveries.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Pool channel deliveries.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Pool channel deliveries. Compare equal and delivery weights without cross-channel
+deduplication.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Pool channel deliveries. Compare equal and delivery weights without cross-channel
+deduplication.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Larger channels contribute more exposures. Channels may reach the same person.
+
+> **Example or check**　30 over 260 is about 11.54 percent.
+
+<a id="en-09"></a>
+
+### 09　Chart clarity
+
+[简体中文](#zh-09) · [Contents](#english) · [Charts](06-图表表达.md#english) · [Two dates](#en-16)
+
+**Use for**　Specify paired bars.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Specify paired bars.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Specify paired bars. Use zero baseline, rates and bases without dual axes.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Specify paired bars. Use zero baseline, rates and bases without dual axes.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Equal visual distances require a common scale. Channels may reach the same person.
+
+> **Example or check**　Label B as 12/80.
+
+<a id="en-10"></a>
+
+### 10　Attribution
+
+[简体中文](#zh-10) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [All channels down](#en-17)
+
+**Use for**　Evaluate B copy.
+
+**Beginner**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Evaluate B copy.
+```
+
+**Intermediate**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Evaluate B copy. List audience and timing differences and design a fair retest.
+```
+
+**Advanced**
+
+```text
+Email signup analysis. Simulated campaign A sent to 200, delivered to 180, signed
+up 18. B sent to 100, delivered to 80, signed up 12. Unique within each channel,
+signups from deliveries. Overlap unknown.
+Evaluate B copy. List audience and timing differences and design a fair retest.
+State numerator, denominator, units and deduplication scope.
+Test comparability under a changed denominator and state the limit of missing
+cross-channel identities.
+```
+
+**Professional reasoning · Data analyst**　Channel choice is not random assignment. Channels may reach the same person.
+
+> **Example or check**　Report the observed gap only.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Staff workload
+
+[简体中文](#zh-11) · [Contents](#english) · [Defining success](01-问题与口径.md#english) · [Rate bases](#en-04)
+
+**Change**　What else would help plan staffing?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Tuesday had more sign-ups. Monday converted a higher share. Turnout is
+unknown.
+Apply this change — What else would help plan staffing?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Tuesday had more sign-ups. Monday converted a higher share. Turnout is
+unknown.
+Apply this change — What else would help plan staffing?
+Specify granularity for turnout, arrival window and service time.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Tuesday had more sign-ups. Monday converted a higher share. Turnout is
+unknown.
+Apply this change — What else would help plan staffing?
+Specify granularity for turnout, arrival window and service time.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　Workload depends on overlapping arrivals and service times. Daily signup totals hide short bursts.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Collect session, actual arrival time and concurrent attendance. Daily registrations don't establish peak workload.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Delayed conversion
+
+[简体中文](#zh-12) · [Contents](#english) · [Data checks](02-数据核对.md#english) · [Integrity](#en-05)
+
+**Change**　What if later sign-ups credit an earlier visit?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20 ≤ 100 and 25 ≤ 200. Neither check verifies deduplication.
+Apply this change — What if later sign-ups credit an earlier visit?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20 ≤ 100 and 25 ≤ 200. Neither check verifies deduplication.
+Apply this change — What if later sign-ups credit an earlier visit?
+Illustrate date misalignment with a Monday visit and Tuesday signup.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20 ≤ 100 and 25 ≤ 200. Neither check verifies deduplication.
+Apply this change — What if later sign-ups credit an earlier visit?
+Illustrate date misalignment with a Monday visit and Tuesday signup.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　With a longer window the numerator may come from earlier visitors. Link visits to later signups before flagging anomalies.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Align attribution windows before applying a same-day upper bound.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Page views
+
+[简体中文](#zh-13) · [Contents](#english) · [Registration rate](03-报名率.md#english) · [Zero denominator](#en-06)
+
+**Change**　What if you count page views instead?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20/100 gives 20%, 25/200 gives 12.5%. Use =C2/B2 for valid rows.
+Apply this change — What if you count page views instead?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20/100 gives 20%, 25/200 gives 12.5%. Use =C2/B2 for valid rows.
+Apply this change — What if you count page views instead?
+Rename the ratio and explain why it is not per-person probability.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — 20/100 gives 20%, 25/200 gives 12.5%. Use =C2/B2 for valid rows.
+Apply this change — What if you count page views instead?
+Rename the ratio and explain why it is not per-person probability.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　A visitor can generate multiple views. The revised ratio measures signups per view and carries no individual probability.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Report sign-ups per 100 page views. One person can generate several views.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Zero baseline
+
+[简体中文](#zh-14) · [Contents](#english) · [Measuring change](04-变化幅度.md#english) · [Percentage points](#en-07)
+
+**Change**　What if Monday's rate were zero?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Five more sign-ups means 25% growth. The rate fell 7.5 percentage
+points, a relative drop of 37.5%.
+Apply this change — What if Monday's rate were zero?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Five more sign-ups means 25% growth. The rate fell 7.5 percentage
+points, a relative drop of 37.5%.
+Apply this change — What if Monday's rate were zero?
+Keep point change and explain why relative growth is unavailable.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Five more sign-ups means 25% growth. The rate fell 7.5 percentage
+points, a relative drop of 37.5%.
+Apply this change — What if Monday's rate were zero?
+Keep point change and explain why relative growth is unavailable.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　A point difference uses subtraction. Relative change divides by the baseline. Report the defined comparison when that baseline is zero.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+A relative rate change would lack a nonzero baseline. The percentage-point change remains defined. A move from 0% to 12.5% adds 12.5 percentage points. Relative growth is undefined.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Equal traffic
+
+[简体中文](#zh-15) · [Contents](#english) · [Combining days](05-跨日汇总.md#english) · [Weighted aggregation](#en-08)
+
+**Change**　What if both days had equal visitors?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — The daily average is 16.25%. Pooled visitor-days give 45/300 or 15%.
+Apply this change — What if both days had equal visitors?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — The daily average is 16.25%. Pooled visitor-days give 45/300 or 15%.
+Apply this change — What if both days had equal visitors?
+Assume equal positive volumes and identify remaining cross-day linkage needs.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — The daily average is 16.25%. Pooled visitor-days give 45/300 or 15%.
+Apply this change — What if both days had equal visitors?
+Assume equal positive volumes and identify remaining cross-day linkage needs.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　Equal denominators give each day equal weight. Identifying repeat visitors still requires a cross-day key.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+With equal positive counts the two averages match. Unique people still require deduplication.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Two dates
+
+[简体中文](#zh-16) · [Contents](#english) · [Charts](06-图表表达.md#english) · [Chart clarity](#en-09)
+
+**Change**　What claims can't two days establish?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Top bars show 20 and 25 sign-ups. Bottom labels show 20% and 12.5%.
+Apply this change — What claims can't two days establish?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Top bars show 20 and 25 sign-ups. Bottom labels show 20% and 12.5%.
+Apply this change — What claims can't two days establish?
+Give a defensible description and one trend claim to withdraw.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Top bars show 20 and 25 sign-ups. Bottom labels show 20% and 12.5%.
+Apply this change — What claims can't two days establish?
+Give a defensible description and one trend claim to withdraw.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　Two dates give one change. Without repeated periods, a temporary fluctuation cannot be separated from a trend.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Avoid a persistent decline, seasonal pattern or definite long-term turning point.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　All channels down
+
+[简体中文](#zh-17) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [Attribution](#en-10)
+
+**Change**　What if all channels declined too?
+
+**Beginner**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Overall conversion can fall if a low-converting channel grows even
+with every channel rate unchanged.
+Apply this change — What if all channels declined too?
+```
+
+**Intermediate**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Overall conversion can fall if a low-converting channel grows even
+with every channel rate unchanged.
+Apply this change — What if all channels declined too?
+Distinguish instrumentation, shared page and audience changes with checks.
+```
+
+**Advanced**
+
+```text
+Original task — Fictional event data: Monday had 100 visitors and 20 sign-ups.
+Tuesday had 200 and 25. Each day counts unique people and sign-ups came from that
+day's visitors. No cross-day IDs.
+Reference — Overall conversion can fall if a low-converting channel grows even
+with every channel rate unchanged.
+Apply this change — What if all channels declined too?
+Distinguish instrumentation, shared page and audience changes with checks.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Reconcile by a second method or total and identify one unsupported causal claim.
+```
+
+**Professional reasoning · Data analyst**　When rates fall within channels, a changing channel mix alone is insufficient. Check shared pages and tracking definitions.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Check shared registration pages, metric definitions, missing events and scheduling changes before attributing a cause.
+
+</details>
+
+## Check before delivery
+
+> **Inventory reconciliation**　Opening 50 units, received 20, sold 12, counted 55.
+
+<a id="en-18"></a>
+
+### 18　Book balance
+
+[简体中文](#zh-18) · [Contents](#english) · [Variance](#en-19)
+
+**Use for**　Compute expected stock.
+
+**Beginner**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Compute expected stock.
+```
+
+**Intermediate**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Compute expected stock. Specify signs and units for each flow.
+```
+
+**Advanced**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Compute expected stock. Specify signs and units for each flow.
+Preserve originals and give audit order.
+If an unposted withdrawal is found, list the checks required before attributing
+the difference.
+```
+
+**Professional reasoning · Data analyst**　Flow direction determines balance. Overwriting destroys discrepancy evidence.
+
+> **Example or check**　58 expected.
+
+<a id="en-19"></a>
+
+### 19　Variance
+
+[简体中文](#zh-19) · [Contents](#english) · [Cutoff test](#en-20)
+
+**Use for**　Identify variance direction.
+
+**Beginner**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Identify variance direction.
+```
+
+**Intermediate**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Identify variance direction. Use count minus book. Separate shortage from cause.
+```
+
+**Advanced**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Identify variance direction. Use count minus book. Separate shortage from cause.
+Preserve originals and give audit order.
+If an unposted withdrawal is found, list the checks required before attributing
+the difference.
+```
+
+**Professional reasoning · Data analyst**　A short count need not mean loss. Overwriting destroys discrepancy evidence.
+
+> **Example or check**　55 minus 58 is minus three.
+
+<a id="en-20"></a>
+
+### 20　Cutoff test
+
+[简体中文](#zh-20) · [Contents](#english) · [Book balance](#en-18)
+
+**Use for**　Check timing differences.
+
+**Beginner**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Check timing differences.
+```
+
+**Intermediate**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Check timing differences. Align physical and ledger cutoff before listing
+intervening records.
+```
+
+**Advanced**
+
+```text
+Inventory reconciliation. Opening 50 units, received 20, sold 12, counted 55.
+Check timing differences. Align physical and ledger cutoff before listing
+intervening records.
+Preserve originals and give audit order.
+If an unposted withdrawal is found, list the checks required before attributing
+the difference.
+```
+
+**Professional reasoning · Data analyst**　One transaction can cross a cutoff. Overwriting destroys discrepancy evidence.
+
+> **Example or check**　Check timestamps of the last three transactions.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../18-表格分析.md#english)
