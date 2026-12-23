@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../18-表格分析.md)
 
-# 表格分析 · 32 项分级菜单
+# 表格分析 · 123 项分级菜单
+
+> [**图解与专业术语 · 91 项**](field.md#zh)　[汇总与统计](field.md#zh-g1) · [查找与动态数组](field.md#zh-g2) · [文本清洗与逻辑](field.md#zh-g3) · [日期与引用](field.md#zh-g4) · [数据整理与关联](field.md#zh-g5)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t18)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[接待压力](#zh-11) · [跨日归因](#zh-12) · [浏览次数](#zh-13) · [基期为零](#zh-14) · [等权日期](#zh-15) · [两天趋势](#zh-16) · [渠道同降](#zh-17)
 
 **交付前检查**　[账面结存](#zh-18) · [差异定位](#zh-19) · [截止核对](#zh-20)
+
+![重复键会放大行数](guide.svg)
+
+两笔甲订单各匹配两条甲顾客记录，内连接产生四行。先查身份再算钱。　[内连接](field.md#zh-p80)
 
 <a id="zh-terms"></a>
 
@@ -1391,7 +1397,9 @@ B组简单题80/100、难题2/10。改写成长表。用组别、难度、答对
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../18-表格分析.md#english)
 
-# Table analysis · 32 choices at three levels
+# Table analysis · 123 choices at three levels
+
+> [**Illustrated terms · 91**](field.md#english)　[Summary formulas](field.md#en-g1) · [Lookup and arrays](field.md#en-g2) · [Text and logic](field.md#en-g3) · [Dates and references](field.md#en-g4) · [Data preparation](field.md#en-g5)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t18)
 
@@ -1404,6 +1412,10 @@ B组简单题80/100、难题2/10。改写成长表。用组别、难度、答对
 **Change a constraint**　[Staff workload](#en-11) · [Delayed conversion](#en-12) · [Page views](#en-13) · [Zero baseline](#en-14) · [Equal traffic](#en-15) · [Two dates](#en-16) · [All channels down](#en-17)
 
 **Check before delivery**　[Book balance](#en-18) · [Variance](#en-19) · [Cutoff test](#en-20)
+
+![Duplicate keys multiply](guide.svg)
+
+Two orders for A each match two customer rows for A. An inner join gives four rows. Verify identity before adding amounts.　[Inner join](field.md#en-p80)
 
 <a id="en-terms"></a>
 
