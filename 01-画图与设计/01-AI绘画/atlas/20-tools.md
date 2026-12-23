@@ -6,6 +6,8 @@
 
 # 20　模型适配
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-20-01) · [全库术语索引](../../../TERMS.md#zh-a20)
+
 同一个创意，怎样写成不同工具接受的输入？
 
 **适用范围**　以下参数仅用于标明的工具。Stable Diffusion 示例以 Hugging Face Diffusers 的 StableDiffusionPipeline 为准。实验值供对照，未逐平台实测。
@@ -13,6 +15,36 @@
 [OpenAI · Image prompting](https://developers.openai.com/api/docs/guides/image-prompting) · [Midjourney · Aspect ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio) · [Midjourney · No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No) · [Diffusers · Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)
 
 **让不同工具执行同一构图**　[GPT Image 文生图](#zh-20-01) · [GPT Image 参考图编辑](#zh-20-02) · [Midjourney 画幅](#zh-20-03) · [Midjourney 排除项](#zh-20-04) · [Stable Diffusion 正向提示](#zh-20-05) · [Stable Diffusion 负向提示](#zh-20-06) · [引导强度对照](#zh-20-07) · [随机种子对照](#zh-20-08)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [文本生成图像](#zh-20-01) | Text-to-image | 从文字描述生成一幅新图。 | GPT Image 文生图 |
+| [参考图编辑](#zh-20-02) | Reference-guided editing | 以已有图像为依据，指定保留和改变的部分。 | GPT Image 参考图编辑 |
+| [宽高比](#zh-20-03) | Aspect ratio | 画面宽度与高度之比，与实际像素数分开指定。 | Midjourney 画幅 |
+| [排除参数](#zh-20-04) | Exclusion parameter | 在支持的工具中指定想减少的元素。 | Midjourney 排除项 |
+| [正向提示词](#zh-20-05) | Positive prompt | 描述希望生成的内容和外观。 | Stable Diffusion 正向提示 |
+| [负向提示词](#zh-20-06) | Negative prompt | 在支持的流程里描述希望弱化的特征。 | Stable Diffusion 负向提示 |
+| [引导强度](#zh-20-07) | Guidance scale | 控制提示条件对生成过程影响的参数，过强可能损伤细节。 | 引导强度对照 |
+| [随机种子](#zh-20-08) | Random seed | 初始化伪随机过程的数值，复现还依赖其他设置。 | 随机种子对照 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 图生图 | Image-to-image | 根据输入图像生成相关的新版本。 |
+| 条件控制 | Conditioning | 用文字或参考信息引导生成。 |
+| 采样步数 | Sampling steps | 在支持的生成流程中执行的迭代次数。 |
+| 消融对照 | Ablation | 只移除一个条件观察它的影响。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a20)
 
 ## 窗台上的蓝瓷壶
 
@@ -25,6 +57,8 @@
 ### 20-01　GPT Image 文生图
 
 [English](#en-20-01) · [本章目录](#zh)
+
+**文本生成图像 · Text-to-image**　从文字描述生成一幅新图。　[术语表](#zh-terms)
 
 **怎么选**　画一张横向静物，光从左侧来。想换成「只把背景改为薄雾山谷」，看[GPT Image 参考图编辑](20-tools.md#zh-20-02)。
 
@@ -59,6 +93,8 @@
 
 [English](#en-20-02) · [本章目录](#zh)
 
+**参考图编辑 · Reference-guided editing**　以已有图像为依据，指定保留和改变的部分。　[术语表](#zh-terms)
+
 **怎么选**　只把背景改为薄雾山谷。想换成「画一张横向静物，光从左侧来」，看[GPT Image 文生图](20-tools.md#zh-20-01)。
 
 **初阶**
@@ -91,6 +127,8 @@
 ### 20-03　Midjourney 画幅
 
 [English](#en-20-03) · [本章目录](#zh)
+
+**宽高比 · Aspect ratio**　画面宽度与高度之比，与实际像素数分开指定。　[术语表](#zh-terms)
 
 **怎么选**　横向取景，壶放左边。想换成「窗台上只有一只壶」，看[Midjourney 排除项](20-tools.md#zh-20-04)。
 
@@ -125,6 +163,8 @@
 
 [English](#en-20-04) · [本章目录](#zh)
 
+**排除参数 · Exclusion parameter**　在支持的工具中指定想减少的元素。　[术语表](#zh-terms)
+
 **怎么选**　窗台上只有一只壶。想换成「横向取景，壶放左边」，看[Midjourney 画幅](20-tools.md#zh-20-03)。
 
 **初阶**
@@ -157,6 +197,8 @@
 ### 20-05　Stable Diffusion 正向提示
 
 [English](#en-20-05) · [本章目录](#zh)
+
+**正向提示词 · Positive prompt**　描述希望生成的内容和外观。　[术语表](#zh-terms)
 
 **怎么选**　蓝釉瓷壶，静物，侧光。想换成「干净的窗台，单只壶」，看[Stable Diffusion 负向提示](20-tools.md#zh-20-06)。
 
@@ -191,6 +233,8 @@
 
 [English](#en-20-06) · [本章目录](#zh)
 
+**负向提示词 · Negative prompt**　在支持的流程里描述希望弱化的特征。　[术语表](#zh-terms)
+
 **怎么选**　干净的窗台，单只壶。想换成「蓝釉瓷壶，静物，侧光」，看[Stable Diffusion 正向提示](20-tools.md#zh-20-05)。
 
 **初阶**
@@ -224,6 +268,8 @@
 
 [English](#en-20-07) · [本章目录](#zh)
 
+**引导强度 · Guidance scale**　控制提示条件对生成过程影响的参数，过强可能损伤细节。　[术语表](#zh-terms)
+
 **怎么选**　只让壶呈蓝色。想换成「画一张左侧光静物」，看[随机种子对照](20-tools.md#zh-20-08)。
 
 **初阶**
@@ -256,6 +302,8 @@
 ### 20-08　随机种子对照
 
 [English](#en-20-08) · [本章目录](#zh)
+
+**随机种子 · Random seed**　初始化伪随机过程的数值，复现还依赖其他设置。　[术语表](#zh-terms)
 
 **怎么选**　画一张左侧光静物。想换成「只让壶呈蓝色」，看[引导强度对照](20-tools.md#zh-20-07)。
 
@@ -296,6 +344,8 @@
 
 # 20　Adapting to tools
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-20-01) · [All terms](../../../TERMS.md#en-a20)
+
 How do you translate one brief across tools?
 
 **Scope**　Use parameters only in their named tools. Stable Diffusion examples refer to Hugging Face Diffusers StableDiffusionPipeline. These experiments have not been run across all platforms.
@@ -303,6 +353,36 @@ How do you translate one brief across tools?
 [OpenAI · Image prompting](https://developers.openai.com/api/docs/guides/image-prompting) · [Midjourney · Aspect ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio) · [Midjourney · No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No) · [Diffusers · Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)
 
 **Carry one layout across tools**　[GPT Image generation](#en-20-01) · [GPT Image reference edit](#en-20-02) · [Midjourney aspect ratio](#en-20-03) · [Midjourney exclusions](#en-20-04) · [Stable Diffusion positive prompt](#en-20-05) · [Stable Diffusion negative prompt](#en-20-06) · [Guidance scale test](#en-20-07) · [Seed comparison](#en-20-08)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Text-to-image](#en-20-01) | 文本生成图像 | Generate a new image from written instructions. | GPT Image generation |
+| [Reference-guided editing](#en-20-02) | 参考图编辑 | Use a supplied image to define what stays and what changes. | GPT Image reference edit |
+| [Aspect ratio](#en-20-03) | 宽高比 | The ratio of width to height, separate from pixel count. | Midjourney aspect ratio |
+| [Exclusion parameter](#en-20-04) | 排除参数 | Name elements to discourage in a tool supporting exclusions. | Midjourney exclusions |
+| [Positive prompt](#en-20-05) | 正向提示词 | Describe desired content and appearance. | Stable Diffusion positive prompt |
+| [Negative prompt](#en-20-06) | 负向提示词 | Describe unwanted features in workflows that support negative conditioning. | Stable Diffusion negative prompt |
+| [Guidance scale](#en-20-07) | 引导强度 | A parameter controlling prompt influence. Excess can harm detail. | Guidance scale test |
+| [Random seed](#en-20-08) | 随机种子 | Initializes pseudorandomness. Reproduction also depends on other settings. | Seed comparison |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Image-to-image | 图生图 | Generate a variant conditioned on a source image. |
+| Conditioning | 条件控制 | Guide generation with text or other references. |
+| Sampling steps | 采样步数 | Iteration count in a compatible generation process. |
+| Ablation | 消融对照 | Remove one condition to examine its effect. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a20)
 
 ## A blue ceramic pot on a windowsill
 
@@ -315,6 +395,8 @@ Hold placement, orientation, ground and ratio constant. Check the silhouette bef
 ### 20-01　GPT Image generation
 
 [中文](#zh-20-01) · [Chapter menu](#english)
+
+**Text-to-image · 文本生成图像**　Generate a new image from written instructions.　[Glossary](#en-terms)
 
 **Choose by effect**　Make a horizontal still life lit from the left. For “Replace only the background with a misty valley” try [GPT Image reference edit](20-tools.md#en-20-02).
 
@@ -355,6 +437,8 @@ Paste as prose. Select an available landscape size and check the spout.
 
 [中文](#zh-20-02) · [Chapter menu](#english)
 
+**Reference-guided editing · 参考图编辑**　Use a supplied image to define what stays and what changes.　[Glossary](#en-terms)
+
 **Choose by effect**　Replace only the background with a misty valley. For “Make a horizontal still life lit from the left” try [GPT Image generation](20-tools.md#en-20-01).
 
 **Beginner**
@@ -394,6 +478,8 @@ Attach the source first. Check the lid, handle gap and contact shadow. Restart f
 
 [中文](#zh-20-03) · [Chapter menu](#english)
 
+**Aspect ratio · 宽高比**　The ratio of width to height, separate from pixel count.　[Glossary](#en-terms)
+
 **Choose by effect**　Wide framing with pot on the left. For “One pot alone on the sill” try [Midjourney exclusions](20-tools.md#en-20-04).
 
 **Beginner**
@@ -431,6 +517,8 @@ The trailing `--ar 3:2` sets aspect. Test `--ar 4:5` alone and inspect remaining
 ### 20-04　Midjourney exclusions
 
 [中文](#zh-20-04) · [Chapter menu](#english)
+
+**Exclusion parameter · 排除参数**　Name elements to discourage in a tool supporting exclusions.　[Glossary](#en-terms)
 
 **Choose by effect**　One pot alone on the sill. For “Wide framing with pot on the left” try [Midjourney aspect ratio](20-tools.md#en-20-03).
 
@@ -470,6 +558,8 @@ Words after `--no` are interpreted independently. List unwanted nouns. Compare w
 
 [中文](#zh-20-05) · [Chapter menu](#english)
 
+**Positive prompt · 正向提示词**　Describe desired content and appearance.　[Glossary](#en-terms)
+
 **Choose by effect**　Blue glazed pot, still life, side light. For “One pot on a clear ledge” try [Stable Diffusion negative prompt](20-tools.md#en-20-06).
 
 **Beginner**
@@ -507,6 +597,8 @@ Use the `prompt` field. Hold model, resolution and seed constant. Change only th
 
 [中文](#zh-20-06) · [Chapter menu](#english)
 
+**Negative prompt · 负向提示词**　Describe unwanted features in workflows that support negative conditioning.　[Glossary](#en-terms)
+
 **Choose by effect**　One pot on a clear ledge. For “Blue glazed pot, still life, side light” try [Stable Diffusion positive prompt](20-tools.md#en-20-05).
 
 **Beginner**
@@ -543,6 +635,8 @@ The examples go in the positive field. Try `duplicate pot, letters, cropped spou
 
 [中文](#zh-20-07) · [Chapter menu](#english)
 
+**Guidance scale · 引导强度**　A parameter controlling prompt influence. Excess can harm detail.　[Glossary](#en-terms)
+
 **Choose by effect**　Keep only the pot blue. For “Light the still life from the left” try [Seed comparison](20-tools.md#en-20-08).
 
 **Beginner**
@@ -578,6 +672,8 @@ With Diffusers StableDiffusionPipeline compare `guidance_scale=4` and `guidance_
 ### 20-08　Seed comparison
 
 [中文](#zh-20-08) · [Chapter menu](#english)
+
+**Random seed · 随机种子**　Initializes pseudorandomness. Reproduction also depends on other settings.　[Glossary](#en-terms)
 
 **Choose by effect**　Light the still life from the left. For “Keep only the pot blue” try [Guidance scale test](20-tools.md#en-20-07).
 

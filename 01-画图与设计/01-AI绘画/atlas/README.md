@@ -6,6 +6,10 @@
 
 # AI 绘画 · 248 项分级菜单
 
+> [**中英专业术语索引**](../../../TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](camera.md#zh)
+>
+> 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
+
 先挑想改变的效果。每项有三段可以独立复制的提示词。初阶试方向，中阶说明画面变化，高阶安排画面里各个部分的关系。每项后面都有选择理由和调整建议。
 
 **第一次用？** 试试这三条路线。先复制一项，换成自己的主体。跨章节搭配时，只把有关光线、机位或材质的句子加回去，别把不同案例的主角一起复制。
@@ -105,6 +109,10 @@
 [Illustration basics](../README.md#english) · [Quick reference](../../../AI绘画菜单.md#english) · [Comparisons](gallery.md#english)
 
 # AI illustration · 248 choices at three levels
+
+> [**Bilingual terminology index**](../../../TERMS.md#english) · [**60 camera terms and examples**](camera.md#english)
+>
+> Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
 Pick an effect. Each entry offers three standalone prompts. Start with a direction, specify a visible change, then control relationships within the frame. Read the reasoning and adjustment after each set.
 

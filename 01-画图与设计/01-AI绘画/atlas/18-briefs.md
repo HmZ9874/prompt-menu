@@ -6,9 +6,39 @@
 
 # 18　商业应用
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-18-01) · [全库术语索引](../../../TERMS.md#zh-a18)
+
 投放位置怎样改变构图与验收？
 
 **从交付目标倒推**　[电商主图](#zh-18-01) · [广告大片](#zh-18-02) · [功能详情图](#zh-18-03) · [游戏原画](#zh-18-04) · [影视概念图](#zh-18-05) · [海报与封面](#zh-18-06)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [商品展示照](#zh-18-01) | Packshot | 以清楚展示产品外观和包装为主要任务。 | 电商主图 |
+| [主视觉](#zh-18-02) | Key visual · KV | 在多个传播版面中延续的核心视觉形象。 | 广告大片 |
+| [细节图](#zh-18-03) | Detail shot | 放大局部说明结构、材质或使用方式。 | 功能详情图 |
+| [游戏概念设计](#zh-18-04) | Game concept art | 为角色、道具或场景的后续制作确定视觉方向。 | 游戏原画 |
+| [概念关键帧](#zh-18-05) | Concept keyframe | 用一幅代表性画面确定重要场景的气氛与调度。 | 影视概念图 |
+| [排字空间](#zh-18-06) | Copy space | 为标题、说明或品牌信息保留可读区域。 | 海报与封面 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 创意简报 | Creative brief | 约定目标、用户、场景和交付物。 |
+| 品牌一致性 | Brand consistency | 让同一品牌在不同版面仍可被识别。 |
+| 出血 | Bleed | 把印刷背景延伸到裁切线之外。 |
+| 视觉焦点 | Focal point | 最先吸引目光的局部。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a18)
 
 ## 一只橙色便携收音机
 
@@ -21,6 +51,8 @@
 ### 18-01　电商主图
 
 [English](#en-18-01) · [本章目录](#zh)
+
+**商品展示照 · Packshot**　以清楚展示产品外观和包装为主要任务。　[术语表](#zh-terms)
 
 **怎么选**　白底完整展示产品。想换成「沙丘日出衬托机身」，看[广告大片](18-briefs.md#zh-18-02)。
 
@@ -53,6 +85,8 @@
 
 [English](#en-18-02) · [本章目录](#zh)
 
+**主视觉 · Key visual · KV**　在多个传播版面中延续的核心视觉形象。　[术语表](#zh-terms)
+
 **怎么选**　沙丘日出衬托机身。想换成「白底完整展示产品」，看[电商主图](18-briefs.md#zh-18-01)。
 
 **初阶**
@@ -83,6 +117,8 @@
 ### 18-03　功能详情图
 
 [English](#en-18-03) · [本章目录](#zh)
+
+**细节图 · Detail shot**　放大局部说明结构、材质或使用方式。　[术语表](#zh-terms)
 
 **怎么选**　特写手指转动旋钮。想换成「白底完整展示产品」，看[电商主图](18-briefs.md#zh-18-01)。
 
@@ -115,6 +151,8 @@
 
 [English](#en-18-04) · [本章目录](#zh)
 
+**游戏概念设计 · Game concept art**　为角色、道具或场景的后续制作确定视觉方向。　[术语表](#zh-terms)
+
 **怎么选**　旧收音机道具设定。想换成「停电后的电台值班室」，看[影视概念图](18-briefs.md#zh-18-05)。
 
 **初阶**
@@ -146,6 +184,8 @@
 
 [English](#en-18-05) · [本章目录](#zh)
 
+**概念关键帧 · Concept keyframe**　用一幅代表性画面确定重要场景的气氛与调度。　[术语表](#zh-terms)
+
 **怎么选**　停电后的电台值班室。想换成「旧收音机道具设定」，看[游戏原画](18-briefs.md#zh-18-04)。
 
 **初阶**
@@ -176,6 +216,8 @@
 ### 18-06　海报与封面
 
 [English](#en-18-06) · [本章目录](#zh)
+
+**排字空间 · Copy space**　为标题、说明或品牌信息保留可读区域。　[术语表](#zh-terms)
 
 **怎么选**　竖幅复古广播节海报底图。想换成「沙丘日出衬托机身」，看[广告大片](18-briefs.md#zh-18-02)。
 
@@ -214,9 +256,39 @@
 
 # 18　Production briefs
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-18-01) · [All terms](../../../TERMS.md#en-a18)
+
 How does delivery change composition and review?
 
 **Start from delivery**　[Catalog hero](#en-18-01) · [Campaign key visual](#en-18-02) · [Feature detail](#en-18-03) · [Game prop concept](#en-18-04) · [Film concept frame](#en-18-05) · [Poster and cover](#en-18-06)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Packshot](#en-18-01) | 商品展示照 | Show a product and its packaging clearly. | Catalog hero |
+| [Key visual · KV](#en-18-02) | 主视觉 | The central visual idea carried across campaign formats. | Campaign key visual |
+| [Detail shot](#en-18-03) | 细节图 | Enlarge a feature to explain construction, texture or use. | Feature detail |
+| [Game concept art](#en-18-04) | 游戏概念设计 | Set the visual direction for later character, prop or environment production. | Game prop concept |
+| [Concept keyframe](#en-18-05) | 概念关键帧 | Visualize the mood and staging of a pivotal scene in one frame. | Film concept frame |
+| [Copy space](#en-18-06) | 排字空间 | Reserve a legible area for titles, text or brand information. | Poster and cover |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Creative brief | 创意简报 | Define objectives, audience, use and deliverables. |
+| Brand consistency | 品牌一致性 | Keep a brand recognizable across formats. |
+| Bleed | 出血 | Extend printed backgrounds beyond trim. |
+| Focal point | 视觉焦点 | First area that draws attention. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a18)
 
 ## An orange portable radio
 
@@ -229,6 +301,8 @@ Check the sample for catalog work, reserve title space for ads and define produc
 ### 18-01　Catalog hero
 
 [中文](#zh-18-01) · [Chapter menu](#english)
+
+**Packshot · 商品展示照**　Show a product and its packaging clearly.　[Glossary](#en-terms)
 
 **Choose by effect**　Show the whole product on white. For “Set the radio against sunrise dunes” try [Campaign key visual](18-briefs.md#en-18-02).
 
@@ -265,6 +339,8 @@ contact shadow and no extra accessories.
 
 [中文](#zh-18-02) · [Chapter menu](#english)
 
+**Key visual · KV · 主视觉**　The central visual idea carried across campaign formats.　[Glossary](#en-terms)
+
 **Choose by effect**　Set the radio against sunrise dunes. For “Show the whole product on white” try [Catalog hero](18-briefs.md#en-18-01).
 
 **Beginner**
@@ -299,6 +375,8 @@ the knobs and reserve upper left for copy.
 ### 18-03　Feature detail
 
 [中文](#zh-18-03) · [Chapter menu](#english)
+
+**Detail shot · 细节图**　Enlarge a feature to explain construction, texture or use.　[Glossary](#en-terms)
 
 **Choose by effect**　Show fingers turning a knob. For “Show the whole product on white” try [Catalog hero](18-briefs.md#en-18-01).
 
@@ -335,6 +413,8 @@ pointer and verify scale labels in post.
 
 [中文](#zh-18-04) · [Chapter menu](#english)
 
+**Game concept art · 游戏概念设计**　Set the visual direction for later character, prop or environment production.　[Glossary](#en-terms)
+
 **Choose by effect**　Design a worn game prop. For “Show a radio booth after a blackout” try [Film concept frame](18-briefs.md#en-18-05).
 
 **Beginner**
@@ -368,6 +448,8 @@ hatch and screws and isolate wear areas.
 ### 18-05　Film concept frame
 
 [中文](#zh-18-05) · [Chapter menu](#english)
+
+**Concept keyframe · 概念关键帧**　Visualize the mood and staging of a pivotal scene in one frame.　[Glossary](#en-terms)
 
 **Choose by effect**　Show a radio booth after a blackout. For “Design a worn game prop” try [Game prop concept](18-briefs.md#en-18-04).
 
@@ -403,6 +485,8 @@ turn a doorway silhouette toward it and lead a cable to the knob.
 ### 18-06　Poster and cover
 
 [中文](#zh-18-06) · [Chapter menu](#english)
+
+**Copy space · 排字空间**　Reserve a legible area for titles, text or brand information.　[Glossary](#en-terms)
 
 **Choose by effect**　Vertical retro radio festival background. For “Set the radio against sunrise dunes” try [Campaign key visual](18-briefs.md#en-18-02).
 

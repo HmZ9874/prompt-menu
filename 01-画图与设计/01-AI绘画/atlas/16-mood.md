@@ -6,9 +6,43 @@
 
 # 16　情绪与叙事
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-16-01) · [全库术语索引](../../../TERMS.md#zh-a16)
+
 不写情绪词，怎样让人读懂画面？
 
 **让观众自己推断**　[温暖](#zh-16-01) · [孤独](#zh-16-02) · [安静](#zh-16-03) · [悬疑](#zh-16-04) · [浪漫](#zh-16-05) · [忙碌](#zh-16-06) · [梦幻](#zh-16-07) · [压迫](#zh-16-08) · [希望](#zh-16-09) · [冲突](#zh-16-10)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [情绪照明](#zh-16-01) | Mood lighting | 用光色和亮暗关系暗示情绪。 | 温暖 |
+| [视觉隔离](#zh-16-02) | Visual isolation | 用间距或大片空白分开人物与周围事物。 | 孤独 |
+| [静态构图](#zh-16-03) | Static composition | 以平稳线条和较少动势形成安定感。 | 安静 |
+| [信息延迟](#zh-16-04) | Withholding information | 只露出部分线索，暂时隐藏事件结果。 | 悬疑 |
+| [柔化处理](#zh-16-05) | Softening | 降低局部硬边和强反差，让画面更柔和。 | 浪漫 |
+| [视觉密度](#zh-16-06) | Visual density | 画面单位区域里可辨元素的多少。 | 忙碌 |
+| [梦境意象](#zh-16-07) | Dream imagery | 把现实线索与不合常理的空间关系并置。 | 梦幻 |
+| [紧凑取景](#zh-16-08) | Tight framing | 压缩人物与画边之间的空隙。 | 压迫 |
+| [视觉隐喻](#zh-16-09) | Visual metaphor | 用可见事物代表抽象概念，如远处的微光。 | 希望 |
+| [视觉张力](#zh-16-10) | Visual tension | 用方向、距离或力量的对立暗示冲突。 | 冲突 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 潜台词 | Subtext | 通过动作和物件暗示未明说的意义。 |
+| 伏笔 | Foreshadowing | 先放置指向后续事件的线索。 |
+| 母题 | Motif | 反复出现并积累含义的形象或元素。 |
+| 并置 | Juxtaposition | 放在一起的两个元素产生新的联想。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a16)
 
 ## 海边车站的候车人
 
@@ -21,6 +55,8 @@
 ### 16-01　温暖
 
 [English](#en-16-01) · [本章目录](#zh)
+
+**情绪照明 · Mood lighting**　用光色和亮暗关系暗示情绪。　[术语表](#zh-terms)
 
 **怎么选**　门内有人留了一碗汤。想换成「小小人影坐在长椅一端」，看[孤独](16-mood.md#zh-16-02)。
 
@@ -53,6 +89,8 @@
 
 [English](#en-16-02) · [本章目录](#zh)
 
+**视觉隔离 · Visual isolation**　用间距或大片空白分开人物与周围事物。　[术语表](#zh-terms)
+
 **怎么选**　小小人影坐在长椅一端。想换成「门内有人留了一碗汤」，看[温暖](16-mood.md#zh-16-01)。
 
 **初阶**
@@ -83,6 +121,8 @@
 ### 16-03　安静
 
 [English](#en-16-03) · [本章目录](#zh)
+
+**静态构图 · Static composition**　以平稳线条和较少动势形成安定感。　[术语表](#zh-terms)
 
 **怎么选**　海平，窗帘垂直。想换成「旅客交错穿行」，看[忙碌](16-mood.md#zh-16-06)。
 
@@ -115,6 +155,8 @@
 
 [English](#en-16-04) · [本章目录](#zh)
 
+**信息延迟 · Withholding information**　只露出部分线索，暂时隐藏事件结果。　[术语表](#zh-terms)
+
 **怎么选**　门后多出一道影子。想换成「云层裂开照亮远船」，看[希望](16-mood.md#zh-16-09)。
 
 **初阶**
@@ -145,6 +187,8 @@
 ### 16-05　浪漫
 
 [English](#en-16-05) · [本章目录](#zh)
+
+**柔化处理 · Softening**　降低局部硬边和强反差，让画面更柔和。　[术语表](#zh-terms)
 
 **怎么选**　两把湿伞靠在一起。想换成「小小人影坐在长椅一端」，看[孤独](16-mood.md#zh-16-02)。
 
@@ -177,6 +221,8 @@
 
 [English](#en-16-06) · [本章目录](#zh)
 
+**视觉密度 · Visual density**　画面单位区域里可辨元素的多少。　[术语表](#zh-terms)
+
 **怎么选**　旅客交错穿行。想换成「海平，窗帘垂直」，看[安静](16-mood.md#zh-16-03)。
 
 **初阶**
@@ -207,6 +253,8 @@
 ### 16-07　梦幻
 
 [English](#en-16-07) · [本章目录](#zh)
+
+**梦境意象 · Dream imagery**　把现实线索与不合常理的空间关系并置。　[术语表](#zh-terms)
 
 **怎么选**　薄雾把灯散成柔点。想换成「低梁压住头顶空间」，看[压迫](16-mood.md#zh-16-08)。
 
@@ -239,6 +287,8 @@
 
 [English](#en-16-08) · [本章目录](#zh)
 
+**紧凑取景 · Tight framing**　压缩人物与画边之间的空隙。　[术语表](#zh-terms)
+
 **怎么选**　低梁压住头顶空间。想换成「薄雾把灯散成柔点」，看[梦幻](16-mood.md#zh-16-07)。
 
 **初阶**
@@ -270,6 +320,8 @@
 
 [English](#en-16-09) · [本章目录](#zh)
 
+**视觉隐喻 · Visual metaphor**　用可见事物代表抽象概念，如远处的微光。　[术语表](#zh-terms)
+
 **怎么选**　云层裂开照亮远船。想换成「门后多出一道影子」，看[悬疑](16-mood.md#zh-16-04)。
 
 **初阶**
@@ -300,6 +352,8 @@
 ### 16-10　冲突
 
 [English](#en-16-10) · [本章目录](#zh)
+
+**视觉张力 · Visual tension**　用方向、距离或力量的对立暗示冲突。　[术语表](#zh-terms)
 
 **怎么选**　两个人拉住同一只箱子。想换成「两把湿伞靠在一起」，看[浪漫](16-mood.md#zh-16-05)。
 
@@ -338,9 +392,43 @@
 
 # 16　Mood and visual storytelling
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-16-01) · [All terms](../../../TERMS.md#en-a16)
+
 Which visible clues convey emotion without naming it?
 
 **Invite inference**　[Welcome](#en-16-01) · [Loneliness](#en-16-02) · [Stillness](#en-16-03) · [Suspense](#en-16-04) · [Romance](#en-16-05) · [Bustle](#en-16-06) · [Dreamlike](#en-16-07) · [Pressure](#en-16-08) · [Hope](#en-16-09) · [Conflict](#en-16-10)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Mood lighting](#en-16-01) | 情绪照明 | Light color and tonal relationships suggest a feeling. | Welcome |
+| [Visual isolation](#en-16-02) | 视觉隔离 | Distance and empty space separate a figure from its surroundings. | Loneliness |
+| [Static composition](#en-16-03) | 静态构图 | Steady lines and little implied movement suggest calm. | Stillness |
+| [Withholding information](#en-16-04) | 信息延迟 | Reveal clues while delaying the outcome. | Suspense |
+| [Softening](#en-16-05) | 柔化处理 | Reduce hard edges and contrast for a gentler image. | Romance |
+| [Visual density](#en-16-06) | 视觉密度 | The amount of visual information in a given area. | Bustle |
+| [Dream imagery](#en-16-07) | 梦境意象 | Pair familiar cues with improbable spatial relationships. | Dreamlike |
+| [Tight framing](#en-16-08) | 紧凑取景 | Reduce space between figure and frame edges. | Pressure |
+| [Visual metaphor](#en-16-09) | 视觉隐喻 | A visible element such as distant light represents an idea. | Hope |
+| [Visual tension](#en-16-10) | 视觉张力 | Opposed directions, distances or forces imply conflict. | Conflict |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Subtext | 潜台词 | Implied meaning carried by gestures or objects. |
+| Foreshadowing | 伏笔 | An early clue pointing toward later events. |
+| Motif | 母题 | A recurring element that accumulates meaning. |
+| Juxtaposition | 并置 | Placing elements together creates a new association. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a16)
 
 ## A traveler at a coastal station
 
@@ -353,6 +441,8 @@ Stage the station twice. An empty seat in cold light suggests waiting alone. Add
 ### 16-01　Welcome
 
 [中文](#zh-16-01) · [Chapter menu](#english)
+
+**Mood lighting · 情绪照明**　Light color and tonal relationships suggest a feeling.　[Glossary](#en-terms)
 
 **Choose by effect**　Leave soup waiting inside. For “Seat a tiny figure at one end” try [Loneliness](16-mood.md#en-16-02).
 
@@ -388,6 +478,8 @@ toward the traveler.
 
 [中文](#zh-16-02) · [Chapter menu](#english)
 
+**Visual isolation · 视觉隔离**　Distance and empty space separate a figure from its surroundings.　[Glossary](#en-terms)
+
 **Choose by effect**　Seat a tiny figure at one end. For “Leave soup waiting inside” try [Welcome](16-mood.md#en-16-01).
 
 **Beginner**
@@ -421,6 +513,8 @@ the adjacent gap.
 ### 16-03　Stillness
 
 [中文](#zh-16-03) · [Chapter menu](#english)
+
+**Static composition · 静态构图**　Steady lines and little implied movement suggest calm.　[Glossary](#en-terms)
 
 **Choose by effect**　Calm sea and hanging curtain. For “Cross streams of travelers” try [Bustle](16-mood.md#en-16-06).
 
@@ -456,6 +550,8 @@ above resting hands.
 
 [中文](#zh-16-04) · [Chapter menu](#english)
 
+**Withholding information · 信息延迟**　Reveal clues while delaying the outcome.　[Glossary](#en-terms)
+
 **Choose by effect**　Add an unexpected shadow behind the door. For “Open clouds onto a distant ferry” try [Hope](16-mood.md#en-16-09).
 
 **Beginner**
@@ -489,6 +585,8 @@ owner’s feet and darken the nearest lamp.
 ### 16-05　Romance
 
 [中文](#zh-16-05) · [Chapter menu](#english)
+
+**Softening · 柔化处理**　Reduce hard edges and contrast for a gentler image.　[Glossary](#en-terms)
 
 **Choose by effect**　Lean two wet umbrellas together. For “Seat a tiny figure at one end” try [Loneliness](16-mood.md#en-16-02).
 
@@ -524,6 +622,8 @@ waiting scarf to them with sunset light.
 
 [中文](#zh-16-06) · [Chapter menu](#english)
 
+**Visual density · 视觉密度**　The amount of visual information in a given area.　[Glossary](#en-terms)
+
 **Choose by effect**　Cross streams of travelers. For “Calm sea and hanging curtain” try [Stillness](16-mood.md#en-16-03).
 
 **Beginner**
@@ -557,6 +657,8 @@ keep the waiting figure sharp.
 ### 16-07　Dreamlike
 
 [中文](#zh-16-07) · [Chapter menu](#english)
+
+**Dream imagery · 梦境意象**　Pair familiar cues with improbable spatial relationships.　[Glossary](#en-terms)
 
 **Choose by effect**　Diffuse lamps into mist. For “Crowd the head under a low beam” try [Pressure](16-mood.md#en-16-08).
 
@@ -592,6 +694,8 @@ around one crisp ticket edge.
 
 [中文](#zh-16-08) · [Chapter menu](#english)
 
+**Tight framing · 紧凑取景**　Reduce space between figure and frame edges.　[Glossary](#en-terms)
+
 **Choose by effect**　Crowd the head under a low beam. For “Diffuse lamps into mist” try [Dreamlike](16-mood.md#en-16-07).
 
 **Beginner**
@@ -626,6 +730,8 @@ sliver of sea and clutch luggage.
 
 [中文](#zh-16-09) · [Chapter menu](#english)
 
+**Visual metaphor · 视觉隐喻**　A visible element such as distant light represents an idea.　[Glossary](#en-terms)
+
 **Choose by effect**　Open clouds onto a distant ferry. For “Add an unexpected shadow behind the door” try [Suspense](16-mood.md#en-16-04).
 
 **Beginner**
@@ -659,6 +765,8 @@ one warm shaft through cool shadows toward the ferry.
 ### 16-10　Conflict
 
 [中文](#zh-16-10) · [Chapter menu](#english)
+
+**Visual tension · 视觉张力**　Opposed directions, distances or forces imply conflict.　[Glossary](#en-terms)
 
 **Choose by effect**　Two people pull one case. For “Lean two wet umbrellas together” try [Romance](16-mood.md#en-16-05).
 

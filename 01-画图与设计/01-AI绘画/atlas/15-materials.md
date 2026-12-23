@@ -6,11 +6,46 @@
 
 # 15　材质表现
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-15-01) · [全库术语索引](../../../TERMS.md#zh-a15)
+
 不用写材质名，靠什么让人认出表面？
 
 **从磨损辨认材料**　[湿润石板](#zh-15-01) · [粗糙红砖](#zh-15-02) · [磨砂玻璃](#zh-15-03) · [透明玻璃](#zh-15-04) · [旧木门](#zh-15-05) · [光滑金属](#zh-15-06)
 
 **比较柔软、透光与折射**　[柔软织物](#zh-15-07) · [丝绸](#zh-15-08) · [皮肤](#zh-15-09) · [水面](#zh-15-10)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [表面湿润度](#zh-15-01) | Surface wetness | 用局部深色与反光变化表现水膜分布。 | 湿润石板 |
+| [粗糙度](#zh-15-02) | Roughness | 微小表面起伏影响反光的宽窄和清晰度。 | 粗糙红砖 |
+| [透射散射](#zh-15-03) | Diffuse transmission | 光穿过材料后扩散，让背后轮廓模糊。 | 磨砂玻璃 |
+| [折射](#zh-15-04) | Refraction | 光穿过不同介质时可能偏折，改变后方物体外观。 | 透明玻璃 |
+| [木纹](#zh-15-05) | Wood grain | 木材纤维和生长结构形成的方向纹理。 | 旧木门 |
+| [金属反射](#zh-15-06) | Metallic reflection | 金属外观很大程度取决于周围环境的反射。 | 光滑金属 |
+| [织纹](#zh-15-07) | Weave | 纱线交错形成可见的重复细节。 | 柔软织物 |
+| [各向异性高光](#zh-15-08) | Anisotropic highlights | 高光沿不同表面方向呈现不同宽度。 | 丝绸 |
+| [次表面散射](#zh-15-09) | Subsurface scattering | 光进入表面，在内部散射后从邻近位置透出。 | 皮肤 |
+| [菲涅耳效应](#zh-15-10) | Fresnel effect | 水面反射强度随观察角度变化，掠视时往往更强。 | 水面 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 反照率 | Albedo | 入射光中被表面反射的比例。 |
+| 法线贴图 | Normal map | 改变局部表面朝向的着色计算来模拟细节。 |
+| 置换贴图 | Displacement map | 用贴图数据改变实际表面几何高度。 |
+| 透明度 | Transparency | 能透过材料看到后方景物的程度。 |
+| 半透明 | Translucency | 能透光但不能清楚看见后方细节。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a15)
 
 ## 旧作坊入口
 
@@ -23,6 +58,8 @@
 ### 15-01　湿润石板
 
 [English](#en-15-01) · [本章目录](#zh)
+
+**表面湿润度 · Surface wetness**　用局部深色与反光变化表现水膜分布。　[术语表](#zh-terms)
 
 **怎么选**　板面映窗，石缝发暗。想换成「侧光照出砂粒和灰缝」，看[粗糙红砖](15-materials.md#zh-15-02)。
 
@@ -55,6 +92,8 @@
 
 [English](#en-15-02) · [本章目录](#zh)
 
+**粗糙度 · Roughness**　微小表面起伏影响反光的宽窄和清晰度。　[术语表](#zh-terms)
+
 **怎么选**　侧光照出砂粒和灰缝。想换成「板面映窗，石缝发暗」，看[湿润石板](15-materials.md#zh-15-01)。
 
 **初阶**
@@ -85,6 +124,8 @@
 ### 15-03　磨砂玻璃
 
 [English](#en-15-03) · [本章目录](#zh)
+
+**透射散射 · Diffuse transmission**　光穿过材料后扩散，让背后轮廓模糊。　[术语表](#zh-terms)
 
 **怎么选**　透光但只见背后人影。想换成「同时见窗内工具和淡倒影」，看[透明玻璃](15-materials.md#zh-15-04)。
 
@@ -117,6 +158,8 @@
 
 [English](#en-15-04) · [本章目录](#zh)
 
+**折射 · Refraction**　光穿过不同介质时可能偏折，改变后方物体外观。　[术语表](#zh-terms)
+
 **怎么选**　同时见窗内工具和淡倒影。想换成「透光但只见背后人影」，看[磨砂玻璃](15-materials.md#zh-15-03)。
 
 **初阶**
@@ -148,6 +191,8 @@
 
 [English](#en-15-05) · [本章目录](#zh)
 
+**木纹 · Wood grain**　木材纤维和生长结构形成的方向纹理。　[术语表](#zh-terms)
+
 **怎么选**　门板顺纹开裂。想换成「门把反射长条窗光」，看[光滑金属](15-materials.md#zh-15-06)。
 
 **初阶**
@@ -178,6 +223,8 @@
 ### 15-06　光滑金属
 
 [English](#en-15-06) · [本章目录](#zh)
+
+**金属反射 · Metallic reflection**　金属外观很大程度取决于周围环境的反射。　[术语表](#zh-terms)
 
 **怎么选**　门把反射长条窗光。想换成「门板顺纹开裂」，看[旧木门](15-materials.md#zh-15-05)。
 
@@ -216,6 +263,8 @@
 
 [English](#en-15-07) · [本章目录](#zh)
 
+**织纹 · Weave**　纱线交错形成可见的重复细节。　[术语表](#zh-terms)
+
 **怎么选**　布从掌缘自然垂落。想换成「光带绕过褶峰」，看[丝绸](15-materials.md#zh-15-08)。
 
 **初阶**
@@ -246,6 +295,8 @@
 ### 15-08　丝绸
 
 [English](#en-15-08) · [本章目录](#zh)
+
+**各向异性高光 · Anisotropic highlights**　高光沿不同表面方向呈现不同宽度。　[术语表](#zh-terms)
 
 **怎么选**　光带绕过褶峰。想换成「布从掌缘自然垂落」，看[柔软织物](15-materials.md#zh-15-07)。
 
@@ -278,6 +329,8 @@
 
 [English](#en-15-09) · [本章目录](#zh)
 
+**次表面散射 · Subsurface scattering**　光进入表面，在内部散射后从邻近位置透出。　[术语表](#zh-terms)
+
 **怎么选**　指腹受压发浅。想换成「杯中水线微弯」，看[水面](15-materials.md#zh-15-10)。
 
 **初阶**
@@ -308,6 +361,8 @@
 ### 15-10　水面
 
 [English](#en-15-10) · [本章目录](#zh)
+
+**菲涅耳效应 · Fresnel effect**　水面反射强度随观察角度变化，掠视时往往更强。　[术语表](#zh-terms)
 
 **怎么选**　杯中水线微弯。想换成「指腹受压发浅」，看[皮肤](15-materials.md#zh-15-09)。
 
@@ -346,11 +401,46 @@
 
 # 15　Material studies
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-15-01) · [All terms](../../../TERMS.md#en-a15)
+
 Which visual clues identify a surface?
 
 **Identify material through wear**　[Wet slate](#en-15-01) · [Rough red brick](#en-15-02) · [Frosted glass](#en-15-03) · [Clear glass](#en-15-04) · [Weathered wood](#en-15-05) · [Polished metal](#en-15-06)
 
 **Compare softness, transmission and refraction**　[Soft textile](#en-15-07) · [Silk](#en-15-08) · [Skin](#en-15-09) · [Water](#en-15-10)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Surface wetness](#en-15-01) | 表面湿润度 | Patches of darker tone and reflection suggest surface water. | Wet slate |
+| [Roughness](#en-15-02) | 粗糙度 | Microscopic irregularity affects reflection spread and clarity. | Rough red brick |
+| [Diffuse transmission](#en-15-03) | 透射散射 | Passing light scatters and blurs forms behind a material. | Frosted glass |
+| [Refraction](#en-15-04) | 折射 | Light bending between media can shift apparent shapes. | Clear glass |
+| [Wood grain](#en-15-05) | 木纹 | Directional patterns follow wood fibers and growth. | Weathered wood |
+| [Metallic reflection](#en-15-06) | 金属反射 | Reflected surroundings strongly shape a metal's appearance. | Polished metal |
+| [Weave](#en-15-07) | 织纹 | Interlaced threads form repeating surface detail. | Soft textile |
+| [Anisotropic highlights](#en-15-08) | 各向异性高光 | Highlights spread differently along different surface directions. | Silk |
+| [Subsurface scattering](#en-15-09) | 次表面散射 | Light scatters within a material and emerges nearby. | Skin |
+| [Fresnel effect](#en-15-10) | 菲涅耳效应 | Water reflections generally strengthen at grazing viewing angles. | Water |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Albedo | 反照率 | Fraction of incident light reflected by a surface. |
+| Normal map | 法线贴图 | Alter shading normals to simulate small surface detail. |
+| Displacement map | 置换贴图 | Modify surface geometry using mapped height data. |
+| Transparency | 透明度 | How clearly objects can be seen through material. |
+| Translucency | 半透明 | Light passes through without a clear view beyond. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a15)
 
 ## An old workshop entrance
 
@@ -363,6 +453,8 @@ Use one reflected window. Metal retains its shape, brick shows tiny shadows and 
 ### 15-01　Wet slate
 
 [中文](#zh-15-01) · [Chapter menu](#english)
+
+**Surface wetness · 表面湿润度**　Patches of darker tone and reflection suggest surface water.　[Glossary](#en-terms)
 
 **Choose by effect**　Reflect a window above dark joints. For “Rake grit and mortar seams with light” try [Rough red brick](15-materials.md#en-15-02).
 
@@ -398,6 +490,8 @@ on high grain and dry the step lip.
 
 [中文](#zh-15-02) · [Chapter menu](#english)
 
+**Roughness · 粗糙度**　Microscopic irregularity affects reflection spread and clarity.　[Glossary](#en-terms)
+
 **Choose by effect**　Rake grit and mortar seams with light. For “Reflect a window above dark joints” try [Wet slate](15-materials.md#en-15-01).
 
 **Beginner**
@@ -431,6 +525,8 @@ and darken damp courses near ground.
 ### 15-03　Frosted glass
 
 [中文](#zh-15-03) · [Chapter menu](#english)
+
+**Diffuse transmission · 透射散射**　Passing light scatters and blurs forms behind a material.　[Glossary](#en-terms)
 
 **Choose by effect**　Transmit light and blur the figure behind. For “Show tools through a faint reflection” try [Clear glass](15-materials.md#en-15-04).
 
@@ -466,6 +562,8 @@ diffuse face and crisp surface beads.
 
 [中文](#zh-15-04) · [Chapter menu](#english)
 
+**Refraction · 折射**　Light bending between media can shift apparent shapes.　[Glossary](#en-terms)
+
 **Choose by effect**　Show tools through a faint reflection. For “Transmit light and blur the figure behind” try [Frosted glass](15-materials.md#en-15-03).
 
 **Beginner**
@@ -500,6 +598,8 @@ glancing reflections and stop them at the frame.
 
 [中文](#zh-15-05) · [Chapter menu](#english)
 
+**Wood grain · 木纹**　Directional patterns follow wood fibers and growth.　[Glossary](#en-terms)
+
 **Choose by effect**　Split planks along the grain. For “Stretch window light along the handle” try [Polished metal](15-materials.md#en-15-06).
 
 **Beginner**
@@ -533,6 +633,8 @@ foot and change grain at joints.
 ### 15-06　Polished metal
 
 [中文](#zh-15-06) · [Chapter menu](#english)
+
+**Metallic reflection · 金属反射**　Reflected surroundings strongly shape a metal's appearance.　[Glossary](#en-terms)
 
 **Choose by effect**　Stretch window light along the handle. For “Split planks along the grain” try [Weathered wood](15-materials.md#en-15-05).
 
@@ -574,6 +676,8 @@ Use fingertips for scale. Folds show force, highlight width reveals sheen and of
 
 [中文](#zh-15-07) · [Chapter menu](#english)
 
+**Weave · 织纹**　Interlaced threads form repeating surface detail.　[Glossary](#en-terms)
+
 **Choose by effect**　Drape cloth from the palm. For “Wrap ribbons of sheen over folds” try [Silk](15-materials.md#en-15-08).
 
 **Beginner**
@@ -607,6 +711,8 @@ rim loose fibers.
 ### 15-08　Silk
 
 [中文](#zh-15-08) · [Chapter menu](#english)
+
+**Anisotropic highlights · 各向异性高光**　Highlights spread differently along different surface directions.　[Glossary](#en-terms)
 
 **Choose by effect**　Wrap ribbons of sheen over folds. For “Drape cloth from the palm” try [Soft textile](15-materials.md#en-15-07).
 
@@ -642,6 +748,8 @@ valleys and transmit light at hems.
 
 [中文](#zh-15-09) · [Chapter menu](#english)
 
+**Subsurface scattering · 次表面散射**　Light scatters within a material and emerges nearby.　[Glossary](#en-terms)
+
 **Choose by effect**　Pale fingertips under pressure. For “Curve the waterline slightly” try [Water](15-materials.md#en-15-10).
 
 **Beginner**
@@ -675,6 +783,8 @@ and slight sheen on raised skin.
 ### 15-10　Water
 
 [中文](#zh-15-10) · [Chapter menu](#english)
+
+**Fresnel effect · 菲涅耳效应**　Water reflections generally strengthen at grazing viewing angles.　[Glossary](#en-terms)
 
 **Choose by effect**　Curve the waterline slightly. For “Pale fingertips under pressure” try [Skin](15-materials.md#en-15-09).
 
