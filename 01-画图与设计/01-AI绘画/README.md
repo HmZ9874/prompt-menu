@@ -6,6 +6,16 @@
 
 # AI 绘画
 
+> [**248 项双语绘画菜单**](atlas/README.md) · [看三组对照图](atlas/gallery.md)
+>
+> 20 个模块，32 组案例。点开一个选项，直接复制初阶、中阶或高阶提示词，比较替代方案。
+
+[艺术风格](atlas/01-art.md) · [绘画媒介](atlas/02-media.md) · [摄影风格](atlas/03-photography.md) · [构图与画幅](atlas/04-composition.md) · [镜头](atlas/05-lenses.md) · [摄影机位](atlas/06-viewpoint.md) · [景别](atlas/07-shots.md)
+
+[光源与时段](atlas/08-sources.md) · [布光与方向](atlas/09-lighting.md) · [光质与光效](atlas/10-quality.md) · [色彩理论](atlas/11-color.md) · [电影调色与成像](atlas/12-grading.md) · [人物设计与动作](atlas/13-character.md)
+
+[环境与天气](atlas/14-environment.md) · [材质表现](atlas/15-materials.md) · [情绪与叙事](atlas/16-mood.md) · [画面控制](atlas/17-controls.md) · [商业应用](atlas/18-briefs.md) · [负面提示与修正](atlas/19-repairs.md) · [模型适配](atlas/20-tools.md)
+
 **先画一次，再挑一个最想改的地方。** 每一课都用同一个雨天的咖啡店举例，方便看出改了哪句话。
 
 ## 初阶 · 说清谁在做什么
@@ -78,6 +88,16 @@
 [Prompt Menu](../../README.md#english) · [Art & design](../README.md#english) · AI illustration
 
 # AI illustration
+
+> [**248 bilingual illustration choices**](atlas/README.md#english) · [Three visual comparisons](atlas/gallery.md#english)
+>
+> 20 chapters and 32 case studies. Pick a choice, copy any of three prompts and compare alternatives.
+
+[Art direction](atlas/01-art.md#english) · [Media and mark making](atlas/02-media.md#english) · [Photographic approaches](atlas/03-photography.md#english) · [Composition and framing](atlas/04-composition.md#english) · [Lens choices](atlas/05-lenses.md#english) · [Viewpoint and angle](atlas/06-viewpoint.md#english) · [Shot sizes](atlas/07-shots.md#english)
+
+[Sources and time of day](atlas/08-sources.md#english) · [Lighting patterns and direction](atlas/09-lighting.md#english) · [Light quality and effects](atlas/10-quality.md#english) · [Color relationships](atlas/11-color.md#english) · [Grading and finish](atlas/12-grading.md#english) · [Character and gesture](atlas/13-character.md#english)
+
+[Place and weather](atlas/14-environment.md#english) · [Material studies](atlas/15-materials.md#english) · [Mood and visual storytelling](atlas/16-mood.md#english) · [Focus, motion and exposure](atlas/17-controls.md#english) · [Production briefs](atlas/18-briefs.md#english) · [Exclusions and repairs](atlas/19-repairs.md#english) · [Adapting to tools](atlas/20-tools.md#english)
 
 Try the same café in the rain at three levels. Change one choice at a time.
 
