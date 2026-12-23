@@ -1,3 +1,7 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
 [提示词菜单](../README.md)　/　[工作与沟通](README.md)　/　汇报PPT
 
 # 做一份汇报 PPT
@@ -85,6 +89,102 @@
 证据缺失就标出该补的材料。
 最后列出听众最可能质疑的两个地方和回应所需的依据。
 如果时间突然减半，告诉我哪些页必须保留。
+```
+
+</details>
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Prompt Menu](../README.md#english) · [Work & communication](README.md#english) · Presentation planning
+
+# Plan a decision-ready presentation
+
+**Choose a starting point** · Update • select a plan • approve resources
+
+**Practice brief** · Pitch a trial book swap to the café owner in three minutes. Keep 18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+
+## Choose a lesson
+
+| Lesson | Starting question | Advanced request |
+| --- | --- | --- |
+| [Decision first](08-汇报PPT/01-决策目标.md#english) | Open the pitch. | Separate approval to run a trial, confirm session times and authorize spending. Focus on one. |
+| [Argument order](08-汇报PPT/02-论证顺序.md#english) | Outline four slides. | Write one audience question per slide. Make each ending lead to the next question. |
+| [Takeaway titles](08-汇报PPT/03-结论式标题.md#english) | Title the capacity slide. | Write conditional titles for simultaneous and staggered arrival. Check them without the slide body. |
+| [Chart choice](08-汇报PPT/04-图表选择.md#english) | Visualize the seat problem. | Keep units, colors and scale consistent. Distinguish reserved seats from vacant ones. |
+| [Stress-testing a plan](08-汇报PPT/05-方案与反例.md#english) | Compare one group with two. | Recalculate peak occupancy if four people linger. Give staff an observable rule for admitting group two. |
+| [Timing the talk](08-汇报PPT/06-讲稿与控时.md#english) | Shorten my presentation. | Label one essential and one optional sentence per slide. Also plan a 90-second version. |
+| [Questions and evidence](08-汇报PPT/07-答疑与附录.md#english) | Anticipate objections. | Separate known calculations, missing observations and a tracking plan. Include a log template. |
+
+[Let AI guide me](#en-guide) · [Complete prompts](#en-overview) · [Practice](#en-practice)
+
+<a id="en-overview"></a>
+
+## Beginner
+
+```text
+Give me five slide titles for a book swap planning meeting.
+```
+
+## Intermediate
+
+```text
+Pitch a trial book swap to the café owner in three minutes. Keep 18 of 30
+seats for walk-ins. Expect 18 participants. Assume one seat each.
+Outline four slides on purpose, movement around the café, staffing and
+approval. Add one spoken sentence per slide.
+```
+
+## Advanced
+
+```text
+Pitch a trial book swap to the café owner in three minutes. Keep 18 of 30
+seats for walk-ins. Expect 18 participants. Assume one seat each.
+Compare one arrival with two groups. For each of four slides give a takeaway
+title, calculation, visual and speaker line. State the seating assumption and
+what unknown walk-in traffic prevents us from claiming. End with an explicit
+approval request.
+```
+
+**Check your result** · Can the owner understand the case by reading only the titles?
+
+### Professional reasoning
+
+Both options share a 12-seat budget. Reserving 18 seats for customers expresses intent but doesn't establish actual demand.
+
+**If the first draft misses the mark** · Stress-test two groups of nine. With four people lingering, you need 13 seats. Explain how to delay entry.
+
+<a id="en-practice"></a>
+
+## Review the result like a professional
+
+Each lesson ends with an exercise and a possible answer. Substitute your own facts for the examples.
+
+| Skill | What to check | Try a change |
+| --- | --- | --- |
+| [Decision first](08-汇报PPT/01-决策目标.md#english) | Bundled permissions make a verbal yes ambiguous. | What if you're just providing an update? |
+| [Argument order](08-汇报PPT/02-论证顺序.md#english) | The owner needs to see the shortfall before considering staggered arrivals. | The owner knows the shortfall. What can you merge? |
+| [Takeaway titles](08-汇报PPT/03-结论式标题.md#english) | Missing conditions can turn a scenario into a certainty. | What if 18 is only the number registered? |
+| [Chart choice](08-汇报PPT/04-图表选择.md#english) | Inconsistent scales make similar bar lengths misleading. | How many seats should a chair icon represent? |
+| [Stress-testing a plan](08-汇报PPT/05-方案与反例.md#english) | Average attendance hides the moment two groups overlap. | What if only three linger? |
+| [Timing the talk](08-汇报PPT/06-讲稿与控时.md#english) | A short pitch still needs evidence, a trade-off and a request. | What must you return to after a minute of questions? |
+| [Questions and evidence](08-汇报PPT/07-答疑与附录.md#english) | Enough seats on paper don't establish what happens to regular trade. | What assurance should you drop without footfall data? |
+
+<a id="en-guide"></a>
+
+<details>
+<summary>Let AI guide me</summary>
+
+```text
+Ask one question at a time. Skip anything I have already answered. If I am
+unsure, show two concrete options and explain their effects.
+Ask about topic, audience, decision, time and evidence. Show two openings if I
+am unsure. Allocate slides and give each a finding, supporting evidence,
+visual and speaker line. Identify missing evidence, two likely objections and
+the slides to keep if time is halved.
 ```
 
 </details>
