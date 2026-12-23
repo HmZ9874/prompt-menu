@@ -90,6 +90,8 @@
 
 **通俗解释**　以缩写为主体。
 
+![首字母标示意图，以缩写为主体](figures/03-33.png)
+
 **初阶**
 
 ```text
@@ -121,6 +123,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　字母交织成一体。
+
+![花押字示意图，字母交织成一体](figures/03-34.png)
 
 **初阶**
 
@@ -154,6 +158,8 @@
 
 **通俗解释**　可辨物件的图形。
 
+![象形标示意图，可辨物件的图形](figures/03-35.png)
+
 **初阶**
 
 ```text
@@ -185,6 +191,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　非写实几何符号。
+
+![抽象标示意图，非写实几何符号](figures/03-36.png)
 
 **初阶**
 
@@ -218,6 +226,8 @@
 
 **通俗解释**　图文嵌在边框中。
 
+![徽章标示意图，图文嵌在边框中](figures/03-37.png)
+
 **初阶**
 
 ```text
@@ -249,6 +259,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　角色代表品牌。
+
+![吉祥物标示意图，角色代表品牌](figures/03-38.png)
 
 **初阶**
 
@@ -282,6 +294,8 @@
 
 **通俗解释**　固定规则下变化的标志。
 
+![动态标志示意图，固定规则下变化的标志](figures/03-39.png)
+
 **初阶**
 
 ```text
@@ -313,6 +327,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　延展主标的图案。
+
+![辅助图形示意图，延展主标的图案](figures/03-40.png)
 
 **初阶**
 
@@ -346,6 +362,8 @@
 
 **通俗解释**　路径定位节点。
 
+![锚点示意图，路径定位节点](figures/03-41.png)
+
 **初阶**
 
 ```text
@@ -376,6 +394,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　决定曲线走势的手柄。
+
+![控制柄示意图，决定曲线走势的手柄](figures/03-42.png)
 
 **初阶**
 
@@ -408,6 +428,8 @@
 
 **通俗解释**　两侧切向连续的点。
 
+![平滑点示意图，两侧切向连续的点](figures/03-43.png)
+
 **初阶**
 
 ```text
@@ -438,6 +460,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　可独立改变两侧方向的节点。
+
+![角点示意图，可独立改变两侧方向的节点](figures/03-44.png)
 
 **初阶**
 
@@ -470,6 +494,8 @@
 
 **通俗解释**　首尾未接合的轮廓。
 
+![开放路径示意图，首尾未接合的轮廓](figures/03-45.png)
+
 **初阶**
 
 ```text
@@ -500,6 +526,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　首尾相接的轮廓。
+
+![闭合路径示意图，首尾相接的轮廓](figures/03-46.png)
 
 **初阶**
 
@@ -532,6 +560,8 @@
 
 **通俗解释**　多个子路径共定填充区。
 
+![复合路径示意图，多个子路径共定填充区](figures/03-47.png)
+
 **初阶**
 
 ```text
@@ -562,6 +592,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　线宽相对路径的位置。
+
+![描边对齐示意图，线宽相对路径的位置](figures/03-48.png)
 
 **初阶**
 
@@ -594,6 +626,8 @@
 
 **通俗解释**　开放线条的收尾方式。
 
+![端帽示意图，开放线条的收尾方式](figures/03-49.png)
+
 **初阶**
 
 ```text
@@ -624,6 +658,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　延长两边直到相交。
+
+![斜接示意图，延长两边直到相交](figures/03-50.png)
 
 **初阶**
 
@@ -656,6 +692,8 @@
 
 **通俗解释**　把线宽改为实形。
 
+![扩展描边示意图，把线宽改为实形](figures/03-51.png)
+
 **初阶**
 
 ```text
@@ -686,6 +724,8 @@
 [English](#en-p20) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　笔画末端附加的小脚。
+
+![衬线示意图，笔画末端附加的小脚](figures/03-52.png)
 
 **初阶**
 
@@ -718,6 +758,8 @@
 
 **通俗解释**　字腔通往外部的缺口。
 
+![字腔开口示意图，字腔通往外部的缺口](figures/03-53.png)
+
 **初阶**
 
 ```text
@@ -748,6 +790,8 @@
 [English](#en-p22) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　最粗和最细笔画差异。
+
+![粗细对比示意图，最粗和最细笔画差异](figures/03-54.png)
 
 **初阶**
 
@@ -780,6 +824,8 @@
 
 **通俗解释**　图文左右并置。
 
+![横式组合示意图，图文左右并置](figures/03-55.png)
+
 **初阶**
 
 ```text
@@ -810,6 +856,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　图文上下排列。
+
+![竖式组合示意图，图文上下排列](figures/03-56.png)
 
 **初阶**
 
@@ -842,6 +890,8 @@
 
 **通俗解释**　主识别色。
 
+![品牌标准色示意图，主识别色](figures/03-57.png)
+
 **初阶**
 
 ```text
@@ -872,6 +922,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　强化明暗区别的版本。
+
+![反差版示意图，强化明暗区别的版本](figures/03-58.png)
 
 **初阶**
 
@@ -904,6 +956,8 @@
 
 **通俗解释**　转印箔层形成图案。
 
+![烫箔示意图，转印箔层形成图案](figures/03-59.png)
+
 **初阶**
 
 ```text
@@ -934,6 +988,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　压出低于表面的形状。
+
+![压凹示意图，压出低于表面的形状](figures/03-60.png)
 
 **初阶**
 
@@ -966,6 +1022,8 @@
 
 **通俗解释**　把图形编排为针迹。
 
+![刺绣数字化示意图，把图形编排为针迹](figures/03-61.png)
+
 **初阶**
 
 ```text
@@ -997,6 +1055,8 @@
 
 **通俗解释**　派生各尺寸的基准图。
 
+![图标母版示意图，派生各尺寸的基准图](figures/03-62.png)
+
 **初阶**
 
 ```text
@@ -1027,6 +1087,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　矢量变像素。
+
+![栅格化示意图，矢量变像素](figures/03-63.png)
 
 **初阶**
 
@@ -1147,6 +1209,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Initials as identity.
 
+![Lettermark — Initials as identity](figures/03-33.png)
+
 **Beginner**
 
 ```text
@@ -1178,6 +1242,8 @@ the choice of “Lettermark” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Interwoven initials.
+
+![Monogram — Interwoven initials](figures/03-34.png)
 
 **Beginner**
 
@@ -1211,6 +1277,8 @@ the choice of “Monogram” and show where this rule could fail.
 
 **Plain meaning**　Recognizable object.
 
+![Pictorial mark — Recognizable object](figures/03-35.png)
+
 **Beginner**
 
 ```text
@@ -1242,6 +1310,8 @@ Explain the choice of “Pictorial mark” and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Nonliteral geometry.
+
+![Abstract mark — Nonliteral geometry](figures/03-36.png)
 
 **Beginner**
 
@@ -1276,6 +1346,8 @@ fail.
 
 **Plain meaning**　Type enclosed with imagery.
 
+![Emblem — Type enclosed with imagery](figures/03-37.png)
+
 **Beginner**
 
 ```text
@@ -1308,6 +1380,8 @@ could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Character-led identity.
+
+![Mascot logo — Character-led identity](figures/03-38.png)
 
 **Beginner**
 
@@ -1342,6 +1416,8 @@ fail.
 
 **Plain meaning**　Variable marks with fixed rules.
 
+![Dynamic identity — Variable marks with fixed rules](figures/03-39.png)
+
 **Beginner**
 
 ```text
@@ -1374,6 +1450,8 @@ could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Supporting brand motif.
+
+![Secondary graphic — Supporting brand motif](figures/03-40.png)
 
 **Beginner**
 
@@ -1409,6 +1487,8 @@ could fail.
 
 **Plain meaning**　Point defining a path.
 
+![Anchor point — Point defining a path](figures/03-41.png)
+
 **Beginner**
 
 ```text
@@ -1440,6 +1520,8 @@ point” and show where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Curve direction control.
+
+![Control handle — Curve direction control](figures/03-42.png)
 
 **Beginner**
 
@@ -1473,6 +1555,8 @@ handle” and show where this rule could fail.
 
 **Plain meaning**　Join with aligned tangents.
 
+![Smooth point — Join with aligned tangents](figures/03-43.png)
+
 **Beginner**
 
 ```text
@@ -1504,6 +1588,8 @@ point” and show where this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Join allowing separate directions.
+
+![Corner point — Join allowing separate directions](figures/03-44.png)
 
 **Beginner**
 
@@ -1537,6 +1623,8 @@ point” and show where this rule could fail.
 
 **Plain meaning**　Unjoined endpoints.
 
+![Open path — Unjoined endpoints](figures/03-45.png)
+
 **Beginner**
 
 ```text
@@ -1568,6 +1656,8 @@ and show where this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Joined contour.
+
+![Closed path — Joined contour](figures/03-46.png)
 
 **Beginner**
 
@@ -1601,6 +1691,8 @@ path” and show where this rule could fail.
 
 **Plain meaning**　Subpaths defining one fill.
 
+![Compound path — Subpaths defining one fill](figures/03-47.png)
+
 **Beginner**
 
 ```text
@@ -1632,6 +1724,8 @@ path” and show where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Stroke placement relative to path.
+
+![Stroke alignment — Stroke placement relative to path](figures/03-48.png)
 
 **Beginner**
 
@@ -1665,6 +1759,8 @@ of “Stroke alignment” and show where this rule could fail.
 
 **Plain meaning**　End of an open stroke.
 
+![Line cap — End of an open stroke](figures/03-49.png)
+
 **Beginner**
 
 ```text
@@ -1696,6 +1792,8 @@ and show where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Extended edges meeting at a point.
+
+![Miter join — Extended edges meeting at a point](figures/03-50.png)
 
 **Beginner**
 
@@ -1729,6 +1827,8 @@ join” and show where this rule could fail.
 
 **Plain meaning**　Stroke converted to filled shape.
 
+![Outline stroke — Stroke converted to filled shape](figures/03-51.png)
+
 **Beginner**
 
 ```text
@@ -1760,6 +1860,8 @@ stroke” and show where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Small finishing strokes.
+
+![Serif — Small finishing strokes](figures/03-52.png)
 
 **Beginner**
 
@@ -1793,6 +1895,8 @@ show where this rule could fail.
 
 **Plain meaning**　Opening into a letterform.
 
+![Aperture — Opening into a letterform](figures/03-53.png)
+
 **Beginner**
 
 ```text
@@ -1824,6 +1928,8 @@ where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Variation in stroke thickness.
+
+![Stroke contrast — Variation in stroke thickness](figures/03-54.png)
 
 **Beginner**
 
@@ -1857,6 +1963,8 @@ Check enlarged outlines and tiny raster output. Explain the choice of
 
 **Plain meaning**　Side-by-side arrangement.
 
+![Horizontal lockup — Side-by-side arrangement](figures/03-55.png)
+
 **Beginner**
 
 ```text
@@ -1888,6 +1996,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Vertical arrangement.
+
+![Stacked lockup — Vertical arrangement](figures/03-56.png)
 
 **Beginner**
 
@@ -1921,6 +2031,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Principal identity color.
 
+![Primary brand color — Principal identity color](figures/03-57.png)
+
 **Beginner**
 
 ```text
@@ -1952,6 +2064,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Variant with stronger contrast.
+
+![High-contrast variant — Variant with stronger contrast](figures/03-58.png)
 
 **Beginner**
 
@@ -1985,6 +2099,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Transferring foil to a surface.
 
+![Foil stamping — Transferring foil to a surface](figures/03-59.png)
+
 **Beginner**
 
 ```text
@@ -2016,6 +2132,8 @@ stamping” and show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Recessed impression.
+
+![Debossing — Recessed impression](figures/03-60.png)
 
 **Beginner**
 
@@ -2049,6 +2167,8 @@ List deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Translating art into stitches.
 
+![Embroidery digitizing — Translating art into stitches](figures/03-61.png)
+
 **Beginner**
 
 ```text
@@ -2081,6 +2201,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Source for size variants.
 
+![Master icon — Source for size variants](figures/03-62.png)
+
 **Beginner**
 
 ```text
@@ -2112,6 +2234,8 @@ deliverables and rejection criteria by channel. Explain the choice of
 [中文](#zh-p31) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Rendering vectors to pixels.
+
+![Rasterization — Rendering vectors to pixels](figures/03-63.png)
 
 **Beginner**
 
