@@ -6,6 +6,8 @@
 
 # 小红书笔记 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t05)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[步骤收藏](#zh-01) · [横向比较](#zh-02) · [避坑提醒](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[已报名读者](#zh-11) · [规则更新](#zh-12) · [书脊抢字](#zh-13) · [结伴参加](#zh-14) · [素材仅一张](#zh-15) · [容量已知](#zh-16) · [评论与确认](#zh-17)
 
 **交付前检查**　[前后对照](#zh-18) · [经验边界](#zh-19) · [更新记录](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [操作指南](#zh-01) | How-to guide | 按执行顺序拆解一项任务。 | 步骤收藏 |
+| [对比表](#zh-02) | Comparison table | 用共同维度并列不同选项。 | 横向比较 |
+| [风险提示](#zh-03) | Cautionary note | 指出容易踩错的条件和应对办法。 | 避坑提醒 |
+| [长尾关键词](#zh-04) | Long-tail keyword | 更具体、通常搜索频次较低的查询词。 | 长尾问题 |
+| [标题与内容一致性](#zh-05) | Headline–content alignment | 正文实际回答标题提出的问题。 | 标题兑现 |
+| [缩略图可读性](#zh-06) | Thumbnail legibility | 封面缩小时还能辨认关键信息。 | 封面可读性 |
+| [首屏信息](#zh-07) | Above-the-fold content | 滚动或展开前能看到的内容。 | 首屏答疑 |
+| [轮播图文](#zh-08) | Carousel | 多张可依次滑看的图卡共同叙事。 | 轮播脚本 |
+| [身份披露](#zh-09) | Disclosure | 说明作者与活动或商品的关系。 | 身份披露 |
+| [互动提问](#zh-10) | Engagement question | 邀请读者给出具体反馈的问题。 | 评论引导 |
+| [搜索意图](#zh-11) | Search intent | 读者输入关键词时想解决的任务。 | 已报名读者 |
+| [事实核查](#zh-12) | Fact-checking | 核对数量、限制和来源是否仍有效。 | 规则更新 |
+| [图文对比](#zh-13) | Text–image contrast | 让叠加文字从图片背景中分离。 | 书脊抢字 |
+| [共同背景](#zh-14) | Common ground | 沟通双方已经共享的知识。 | 结伴参加 |
+| [素材清单](#zh-15) | Asset inventory | 记录已有、缺少和可替代的材料。 | 素材仅一张 |
+| [容量上限](#zh-16) | Capacity | 活动最多能容纳的人数。 | 容量已知 |
+| [转化事件](#zh-17) | Conversion event | 达到目标所需的可记录行为。 | 评论与确认 |
+| [前后对照](#zh-18) | Before-and-after comparison | 用共同参照展示同一对象的变化。 | 前后对照 |
+| [经验性陈述](#zh-19) | Firsthand claim | 作者凭亲身经历可以证实的说法。 | 经验边界 |
+| [补拍](#zh-20) | Pickup shot | 首次拍摄结束后补充的画面。 | 更新记录 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 核心关键词 | Primary keyword | 最直接描述主题的检索词。 | [搜索意图](01-搜索意图.md#zh) |
+| 信息缺口 | Information gap | 已知内容与读者想知道的部分之差。 | [标题承诺](02-标题承诺.md#zh) |
+| 封面焦点 | Cover focal point | 缩略图里最先吸引注意的对象。 | [封面短句](03-封面短句.md#zh) |
+| 展开前预览 | Preview snippet | 打开全文前露出的短段文字。 | [开头两行](04-开头两行.md#zh) |
+| 图文互补 | Image–text complementarity | 图和文字提供不同而互补的信息。 | [图文分工](05-图文分工.md#zh) |
+| 体验证据 | Firsthand evidence | 能支持个人体验陈述的原始记录。 | [真实体验](06-真实体验.md#zh) |
+| 互动率 | Engagement rate | 指定互动数与明确曝光基数之比。 | [结尾互动](07-结尾互动.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t05)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　步骤收藏
 
 [English](#en-01) · [本页目录](#zh) · [横向比较](#zh-02)
+
+**操作指南 · How-to guide**　按执行顺序拆解一项任务。　[术语表](#zh-terms)
 
 **适合**　写进门三步卡。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [避坑提醒](#zh-03)
 
+**对比表 · Comparison table**　用共同维度并列不同选项。　[术语表](#zh-terms)
+
 **适合**　对比两个区。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　避坑提醒
 
 [English](#en-03) · [本页目录](#zh) · [步骤收藏](#zh-01)
+
+**风险提示 · Cautionary note**　指出容易踩错的条件和应对办法。　[术语表](#zh-terms)
 
 **适合**　写两条到场误区。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [搜索意图](01-搜索意图.md) · [已报名读者](#zh-11)
 
+**长尾关键词 · Long-tail keyword**　更具体、通常搜索频次较低的查询词。　[术语表](#zh-terms)
+
 **适合**　用新手会搜的问题开篇。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　标题兑现
 
 [English](#en-05) · [本页目录](#zh) · [标题承诺](02-标题承诺.md) · [规则更新](#zh-12)
+
+**标题与内容一致性 · Headline–content alignment**　正文实际回答标题提出的问题。　[术语表](#zh-terms)
 
 **适合**　检查当天做完当天拿。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [封面短句](03-封面短句.md) · [书脊抢字](#zh-13)
 
+**缩略图可读性 · Thumbnail legibility**　封面缩小时还能辨认关键信息。　[术语表](#zh-terms)
+
 **适合**　给材料照片配六字内短句。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　首屏答疑
 
 [English](#en-07) · [本页目录](#zh) · [开头两行](04-开头两行.md) · [结伴参加](#zh-14)
+
+**首屏信息 · Above-the-fold content**　滚动或展开前能看到的内容。　[术语表](#zh-terms)
 
 **适合**　写前两行说明。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [图文分工](05-图文分工.md) · [素材仅一张](#zh-15)
 
+**轮播图文 · Carousel**　多张可依次滑看的图卡共同叙事。　[术语表](#zh-terms)
+
 **适合**　规划三张卡片。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [真实体验](06-真实体验.md) · [容量已知](#zh-16)
 
+**身份披露 · Disclosure**　说明作者与活动或商品的关系。　[术语表](#zh-terms)
+
 **适合**　把伪体验改成主办方招募。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　评论引导
 
 [English](#en-10) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论与确认](#zh-17)
+
+**互动提问 · Engagement question**　邀请读者给出具体反馈的问题。　[术语表](#zh-terms)
 
 **适合**　问读者最需要哪类信息。
 
@@ -401,6 +468,8 @@
 ### 11　已报名读者
 
 [English](#en-11) · [本页目录](#zh) · [搜索意图](01-搜索意图.md) · [长尾问题](#zh-04)
+
+**搜索意图 · Search intent**　读者输入关键词时想解决的任务。　[术语表](#zh-terms)
 
 **变化**　换成已报名的读者，他们会搜什么？
 
@@ -450,6 +519,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [标题承诺](02-标题承诺.md) · [标题兑现](#zh-05)
 
+**事实核查 · Fact-checking**　核对数量、限制和来源是否仍有效。　[术语表](#zh-terms)
+
 **变化**　如果规则改为最多三本，哪些标题要改？
 
 **初阶**
@@ -497,6 +568,8 @@
 ### 13　书脊抢字
 
 [English](#en-13) · [本页目录](#zh) · [封面短句](03-封面短句.md) · [封面可读性](#zh-06)
+
+**图文对比 · Text–image contrast**　让叠加文字从图片背景中分离。　[术语表](#zh-terms)
 
 **变化**　若照片中书脊已有大字，文字放哪里？
 
@@ -546,6 +619,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [开头两行](04-开头两行.md) · [首屏答疑](#zh-07)
 
+**共同背景 · Common ground**　沟通双方已经共享的知识。　[术语表](#zh-terms)
+
 **变化**　改给熟人结伴参加，开场还需要破冰吗？
 
 **初阶**
@@ -593,6 +668,8 @@
 ### 15　素材仅一张
 
 [English](#en-15) · [本页目录](#zh) · [图文分工](05-图文分工.md) · [轮播脚本](#zh-08)
+
+**素材清单 · Asset inventory**　记录已有、缺少和可替代的材料。　[术语表](#zh-terms)
 
 **变化**　只有一张真实店门照，哪两步改用文字？
 
@@ -642,6 +719,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [真实体验](06-真实体验.md) · [身份披露](#zh-09)
 
+**容量上限 · Capacity**　活动最多能容纳的人数。　[术语表](#zh-terms)
+
 **变化**　拿到报名上限后，哪句话可以从疑问改成陈述？
 
 **初阶**
@@ -689,6 +768,8 @@
 ### 17　评论与确认
 
 [English](#en-17) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论引导](#zh-10)
+
+**转化事件 · Conversion event**　达到目标所需的可记录行为。　[术语表](#zh-terms)
 
 **变化**　若目标是估算人数，需要增加哪一步确认？
 
@@ -742,6 +823,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [经验边界](#zh-19)
 
+**前后对照 · Before-and-after comparison**　用共同参照展示同一对象的变化。　[术语表](#zh-terms)
+
 **适合**　排两张图的先后。
 
 **初阶**
@@ -777,6 +860,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [更新记录](#zh-20)
 
+**经验性陈述 · Firsthand claim**　作者凭亲身经历可以证实的说法。　[术语表](#zh-terms)
+
 **适合**　检查五分钟搞定的说法。
 
 **初阶**
@@ -811,6 +896,8 @@
 ### 20　更新记录
 
 [English](#en-20) · [本页目录](#zh) · [前后对照](#zh-18)
+
+**补拍 · Pickup shot**　首次拍摄结束后补充的画面。　[术语表](#zh-terms)
 
 **适合**　拟补拍后的更新说明。
 
@@ -853,6 +940,8 @@
 
 # Xiaohongshu posts · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t05)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Save a checklist](#en-01) · [Compare options](#en-02) · [Avoid mistakes](#en-03)
@@ -862,6 +951,51 @@
 **Change a constraint**　[Registered readers](#en-11) · [Rule change](#en-12) · [Competing type](#en-13) · [Coming together](#en-14) · [One available photo](#en-15) · [Confirmed cap](#en-16) · [Comments versus confirmation](#en-17)
 
 **Check before delivery**　[Before and after](#en-18) · [Experience limits](#en-19) · [Update log](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [How-to guide](#en-01) | 操作指南 | Break a task into ordered actions. | Save a checklist |
+| [Comparison table](#en-02) | 对比表 | Compare options against common criteria. | Compare options |
+| [Cautionary note](#en-03) | 风险提示 | Identify a likely pitfall and remedy. | Avoid mistakes |
+| [Long-tail keyword](#en-04) | 长尾关键词 | A specific query typically searched less often. | Specific query |
+| [Headline–content alignment](#en-05) | 标题与内容一致性 | The body delivers the headline's promise. | Title payoff |
+| [Thumbnail legibility](#en-06) | 缩略图可读性 | Critical details survive a smaller preview. | Cover legibility |
+| [Above-the-fold content](#en-07) | 首屏信息 | Material visible before scrolling or expanding. | First screen |
+| [Carousel](#en-08) | 轮播图文 | A story told through successive swipeable cards. | Carousel storyboard |
+| [Disclosure](#en-09) | 身份披露 | State the author's relationship to the offer. | Disclosure |
+| [Engagement question](#en-10) | 互动提问 | A prompt inviting a specific reader response. | Comment prompt |
+| [Search intent](#en-11) | 搜索意图 | The need behind a search query. | Registered readers |
+| [Fact-checking](#en-12) | 事实核查 | Recheck quantities, limits and sources. | Rule change |
+| [Text–image contrast](#en-13) | 图文对比 | Separate overlaid type from the underlying image. | Competing type |
+| [Common ground](#en-14) | 共同背景 | Knowledge the participants already share. | Coming together |
+| [Asset inventory](#en-15) | 素材清单 | Track available, missing and substitute assets. | One available photo |
+| [Capacity](#en-16) | 容量上限 | The maximum number that can be accommodated. | Confirmed cap |
+| [Conversion event](#en-17) | 转化事件 | An observable action defining goal completion. | Comments versus confirmation |
+| [Before-and-after comparison](#en-18) | 前后对照 | Show change in the same subject using a shared reference. | Before and after |
+| [Firsthand claim](#en-19) | 经验性陈述 | A statement grounded in the author's own experience. | Experience limits |
+| [Pickup shot](#en-20) | 补拍 | Additional footage captured after the original shoot. | Update log |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Primary keyword | 核心关键词 | Search term most directly naming the subject. | [Search intent](01-搜索意图.md#english) |
+| Information gap | 信息缺口 | Gap between current knowledge and desired information. | [Headline promises](02-标题承诺.md#english) |
+| Cover focal point | 封面焦点 | First attention anchor in a thumbnail. | [Cover copy](03-封面短句.md#english) |
+| Preview snippet | 展开前预览 | Short text visible before opening the full post. | [First two lines](04-开头两行.md#english) |
+| Image–text complementarity | 图文互补 | Images and words contribute different information. | [Image sequence](05-图文分工.md#english) |
+| Firsthand evidence | 体验证据 | Original material supporting firsthand claims. | [Credibility](06-真实体验.md#english) |
+| Engagement rate | 互动率 | Specified interactions divided by a defined exposure base. | [Closing interaction](07-结尾互动.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t05)
 
 ## One edit that matters
 
@@ -890,6 +1024,8 @@
 ### 01　Save a checklist
 
 [简体中文](#zh-01) · [Contents](#english) · [Compare options](#en-02)
+
+**How-to guide · 操作指南**　Break a task into ordered actions.　[Glossary](#en-terms)
 
 **Use for**　Write a three-step arrival card.
 
@@ -930,6 +1066,8 @@ for calls.
 
 [简体中文](#zh-02) · [Contents](#english) · [Avoid mistakes](#en-03)
 
+**Comparison table · 对比表**　Compare options against common criteria.　[Glossary](#en-terms)
+
 **Use for**　Compare the zones.
 
 **Beginner**
@@ -968,6 +1106,8 @@ for calls.
 ### 03　Avoid mistakes
 
 [简体中文](#zh-03) · [Contents](#english) · [Save a checklist](#en-01)
+
+**Cautionary note · 风险提示**　Identify a likely pitfall and remedy.　[Glossary](#en-terms)
 
 **Use for**　List two arrival mistakes.
 
@@ -1012,6 +1152,8 @@ for calls.
 
 [简体中文](#zh-04) · [Contents](#english) · [Search intent](01-搜索意图.md#english) · [Registered readers](#en-11)
 
+**Long-tail keyword · 长尾关键词**　A specific query typically searched less often.　[Glossary](#en-terms)
+
 **Use for**　Open with a beginner search question.
 
 **Beginner**
@@ -1053,6 +1195,8 @@ only the cover.
 
 [简体中文](#zh-05) · [Contents](#english) · [Headline promises](02-标题承诺.md#english) · [Rule change](#en-12)
 
+**Headline–content alignment · 标题与内容一致性**　The body delivers the headline's promise.　[Glossary](#en-terms)
+
 **Use for**　Check a same-day pickup headline.
 
 **Beginner**
@@ -1091,6 +1235,8 @@ only the cover.
 ### 06　Cover legibility
 
 [简体中文](#zh-06) · [Contents](#english) · [Cover copy](03-封面短句.md#english) · [Competing type](#en-13)
+
+**Thumbnail legibility · 缩略图可读性**　Critical details survive a smaller preview.　[Glossary](#en-terms)
 
 **Use for**　Give the materials photo a short caption.
 
@@ -1133,6 +1279,8 @@ only the cover.
 
 [简体中文](#zh-07) · [Contents](#english) · [First two lines](04-开头两行.md#english) · [Coming together](#en-14)
 
+**Above-the-fold content · 首屏信息**　Material visible before scrolling or expanding.　[Glossary](#en-terms)
+
 **Use for**　Write two opening lines.
 
 **Beginner**
@@ -1172,6 +1320,8 @@ only the cover.
 
 [简体中文](#zh-08) · [Contents](#english) · [Image sequence](05-图文分工.md#english) · [One available photo](#en-15)
 
+**Carousel · 轮播图文**　A story told through successive swipeable cards.　[Glossary](#en-terms)
+
 **Use for**　Plan three cards.
 
 **Beginner**
@@ -1210,6 +1360,8 @@ only the cover.
 ### 09　Disclosure
 
 [简体中文](#zh-09) · [Contents](#english) · [Credibility](06-真实体验.md#english) · [Confirmed cap](#en-16)
+
+**Disclosure · 身份披露**　State the author's relationship to the offer.　[Glossary](#en-terms)
 
 **Use for**　Replace a fake review with organizer copy.
 
@@ -1251,6 +1403,8 @@ only the cover.
 ### 10　Comment prompt
 
 [简体中文](#zh-10) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comments versus confirmation](#en-17)
+
+**Engagement question · 互动提问**　A prompt inviting a specific reader response.　[Glossary](#en-terms)
 
 **Use for**　Ask which details matter most.
 
@@ -1296,6 +1450,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Registered readers
 
 [简体中文](#zh-11) · [Contents](#english) · [Search intent](01-搜索意图.md#english) · [Specific query](#en-04)
+
+**Search intent · 搜索意图**　The need behind a search query.　[Glossary](#en-terms)
 
 **Change**　What might confirmed attendees search for?
 
@@ -1352,6 +1508,8 @@ Check-in point, book count and cancellation process. Start with a verified answe
 
 [简体中文](#zh-12) · [Contents](#english) · [Headline promises](02-标题承诺.md#english) · [Title payoff](#en-05)
 
+**Fact-checking · 事实核查**　Recheck quantities, limits and sources.　[Glossary](#en-terms)
+
 **Change**　What if the maximum becomes three?
 
 **Beginner**
@@ -1407,6 +1565,8 @@ Revise any title saying only one is allowed. A maximum doesn't establish a minim
 
 [简体中文](#zh-13) · [Contents](#english) · [Cover copy](03-封面短句.md#english) · [Cover legibility](#en-06)
 
+**Text–image contrast · 图文对比**　Separate overlaid type from the underlying image.　[Glossary](#en-terms)
+
 **Change**　What if the book spines already carry large lettering?
 
 **Beginner**
@@ -1459,6 +1619,8 @@ Move the words onto open tabletop or a solid patch, then preview at feed size.
 
 [简体中文](#zh-14) · [Contents](#english) · [First two lines](04-开头两行.md#english) · [First screen](#en-07)
 
+**Common ground · 共同背景**　Knowledge the participants already share.　[Glossary](#en-terms)
+
 **Change**　What if friends come together?
 
 **Beginner**
@@ -1510,6 +1672,8 @@ Try “Which books will you trade?” They may care more about shared activities
 ### 15　One available photo
 
 [简体中文](#zh-15) · [Contents](#english) · [Image sequence](05-图文分工.md#english) · [Carousel storyboard](#en-08)
+
+**Asset inventory · 素材清单**　Track available, missing and substitute assets.　[Glossary](#en-terms)
 
 **Change**　What if you only have a photo of the entrance?
 
@@ -1566,6 +1730,8 @@ Use it for wayfinding. Explain bringing and trading a book in text.
 
 [简体中文](#zh-16) · [Contents](#english) · [Credibility](06-真实体验.md#english) · [Disclosure](#en-09)
 
+**Capacity · 容量上限**　The maximum number that can be accommodated.　[Glossary](#en-terms)
+
 **Change**　What can you say once capacity is confirmed?
 
 **Beginner**
@@ -1620,6 +1786,8 @@ State the limit. Check availability and reservation requirements separately.
 ### 17　Comments versus confirmation
 
 [简体中文](#zh-17) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comment prompt](#en-10)
+
+**Conversion event · 转化事件**　An observable action defining goal completion.　[Glossary](#en-terms)
 
 **Change**　What would let us estimate attendance?
 
@@ -1677,6 +1845,8 @@ Add explicit confirmation, decide who records it and remove duplicate responses.
 
 [简体中文](#zh-18) · [Contents](#english) · [Experience limits](#en-19)
 
+**Before-and-after comparison · 前后对照**　Show change in the same subject using a shared reference.　[Glossary](#en-terms)
+
 **Use for**　Sequence two photos.
 
 **Beginner**
@@ -1715,6 +1885,8 @@ List visible changes separately from claims requiring new shots or timing record
 
 [简体中文](#zh-19) · [Contents](#english) · [Update log](#en-20)
 
+**Firsthand claim · 经验性陈述**　A statement grounded in the author's own experience.　[Glossary](#en-terms)
+
 **Use for**　Review a five-minute claim.
 
 **Beginner**
@@ -1752,6 +1924,8 @@ List visible changes separately from claims requiring new shots or timing record
 ### 20　Update log
 
 [简体中文](#zh-20) · [Contents](#english) · [Before and after](#en-18)
+
+**Pickup shot · 补拍**　Additional footage captured after the original shoot.　[Glossary](#en-terms)
 
 **Use for**　Draft a reshoot notice.
 
