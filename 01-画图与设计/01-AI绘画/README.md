@@ -6,6 +6,8 @@
 
 # AI 绘画
 
+[论文练习 · 手指数量、持物接触与遮挡怎么查](../../workbook/CLASSICS.md#task-01)　·　[图像生成研究与适用范围](../../workbook/EVIDENCE.md#group-1)
+
 > [**中英专业术语索引**](../../TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](atlas/camera.md#zh)
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
@@ -92,6 +94,8 @@
 [Prompt Menu](../../README.md#english) · [Art & design](../README.md#english) · AI illustration
 
 # AI illustration
+
+[Research exercise · fingers, contact and occlusion](../../workbook/CLASSICS.md#task-01)　·　[Image research and limits](../../workbook/EVIDENCE.md#group-1)
 
 > [**Bilingual terminology index**](../../TERMS.md#english) · [**60 camera terms and examples**](atlas/camera.md#english)
 >
