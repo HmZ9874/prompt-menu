@@ -6,6 +6,10 @@
 
 # 07　景别
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-07-01) · [全库术语索引](../../../TERMS.md#zh-a07)
+
+> [**摄影机位与运镜 · 60 个术语**](camera.md#zh)
+
 要看懂地点、动作，还是触感？
 
 ![远景交代街角，中景交代回头与开门，特写让观众看见手指和湿金属。三格的动作也有细微变化。](shots.png)
@@ -13,6 +17,36 @@
 远景交代街角，中景交代回头与开门，特写让观众看见手指和湿金属。三格的动作也有细微变化。 [生成提示词与读图说明](gallery.md)
 
 **安排一组分镜**　[大远景](#zh-07-01) · [远景](#zh-07-02) · [全景](#zh-07-03) · [中景](#zh-07-04) · [近景](#zh-07-05) · [特写](#zh-07-06) · [大特写](#zh-07-07)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [大远景](#zh-07-01) | Extreme long shot · ELS | 环境占绝大部分，人物可能只是一个点。 | 大远景 |
+| [远景](#zh-07-02) | Long shot · LS | 人物全身可辨，周围环境仍占较大比例。 | 远景 |
+| [全景](#zh-07-03) | Full shot · FS | 人物头脚完整，身高接近画面高度。 | 全景 |
+| [中景](#zh-07-04) | Medium shot · MS | 常从腰部附近取到头顶，兼顾手势与表情。 | 中景 |
+| [近景](#zh-07-05) | Medium close-up · MCU | 常取胸口以上，保留部分肩部姿态。 | 近景 |
+| [特写](#zh-07-06) | Close-up · CU | 让一张脸或一个物件成为主要画面。 | 特写 |
+| [大特写](#zh-07-07) | Extreme close-up · ECU | 让局部细节单独占据画面。 | 大特写 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 中远景 | Medium long shot · MLS | 常从膝附近取到头顶，能读出整体姿态。 |
+| 牛仔镜头 | Cowboy shot | 常从大腿附近取景，保留腰侧的手部动作。 |
+| 双人近景 | Two-shot close-up | 两张脸同时在较紧画面里占据重点。 |
+| 群像镜头 | Group shot | 在同一画面组织多个人物及其关系。 |
+| 切出镜头 | Cutaway | 暂时切到主动作之外的相关内容。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a07)
 
 ## 黄雨衣女子走近街角面包店
 
@@ -25,6 +59,8 @@
 ### 07-01　大远景
 
 [English](#en-07-01) · [本章目录](#zh)
+
+**大远景 · Extreme long shot · ELS**　环境占绝大部分，人物可能只是一个点。　[术语表](#zh-terms)
 
 **怎么选**　从高处看整个街区。想换成「隔街看整间店和来人」，看[远景](07-shots.md#zh-07-02)。
 
@@ -57,6 +93,8 @@
 
 [English](#en-07-02) · [本章目录](#zh)
 
+**远景 · Long shot · LS**　人物全身可辨，周围环境仍占较大比例。　[术语表](#zh-terms)
+
 **怎么选**　隔街看整间店和来人。想换成「从高处看整个街区」，看[大远景](07-shots.md#zh-07-01)。
 
 **初阶**
@@ -87,6 +125,8 @@
 ### 07-03　全景
 
 [English](#en-07-03) · [本章目录](#zh)
+
+**全景 · Full shot · FS**　人物头脚完整，身高接近画面高度。　[术语表](#zh-terms)
 
 **怎么选**　帽顶到鞋底完整入画。想换成「从腰部以上看伸手」，看[中景](07-shots.md#zh-07-04)。
 
@@ -119,6 +159,8 @@
 
 [English](#en-07-04) · [本章目录](#zh)
 
+**中景 · Medium shot · MS**　常从腰部附近取到头顶，兼顾手势与表情。　[术语表](#zh-terms)
+
 **怎么选**　从腰部以上看伸手。想换成「只看肩部以上和湿发」，看[近景](07-shots.md#zh-07-05)。
 
 **初阶**
@@ -149,6 +191,8 @@
 ### 07-05　近景
 
 [English](#en-07-05) · [本章目录](#zh)
+
+**近景 · Medium close-up · MCU**　常取胸口以上，保留部分肩部姿态。　[术语表](#zh-terms)
 
 **怎么选**　只看肩部以上和湿发。想换成「手指按住黄铜门把」，看[特写](07-shots.md#zh-07-06)。
 
@@ -181,6 +225,8 @@
 
 [English](#en-07-06) · [本章目录](#zh)
 
+**特写 · Close-up · CU**　让一张脸或一个物件成为主要画面。　[术语表](#zh-terms)
+
 **怎么选**　手指按住黄铜门把。想换成「放大袖口一滴水」，看[大特写](07-shots.md#zh-07-07)。
 
 **初阶**
@@ -211,6 +257,8 @@
 ### 07-07　大特写
 
 [English](#en-07-07) · [本章目录](#zh)
+
+**大特写 · Extreme close-up · ECU**　让局部细节单独占据画面。　[术语表](#zh-terms)
 
 **怎么选**　放大袖口一滴水。想换成「手指按住黄铜门把」，看[特写](07-shots.md#zh-07-06)。
 
@@ -249,6 +297,10 @@
 
 # 07　Shot sizes
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-07-01) · [All terms](../../../TERMS.md#en-a07)
+
+> [**Camera placement and movement · 60 terms**](camera.md#english)
+
 Do we need place, action or touch?
 
 ![Wide establishes the corner, medium reveals the turn, close-up isolates fingers on wet brass. The gesture varies slightly across frames.](shots.png)
@@ -256,6 +308,36 @@ Do we need place, action or touch?
 Wide establishes the corner, medium reveals the turn, close-up isolates fingers on wet brass. The gesture varies slightly across frames. [Generation prompts and reading notes](gallery.md#english)
 
 **Build a shot sequence**　[Extreme wide](#en-07-01) · [Wide shot](#en-07-02) · [Full shot](#en-07-03) · [Medium shot](#en-07-04) · [Medium close-up](#en-07-05) · [Close-up](#en-07-06) · [Extreme close-up](#en-07-07)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Extreme long shot · ELS](#en-07-01) | 大远景 | Setting dominates and a figure may be a dot. | Extreme wide |
+| [Long shot · LS](#en-07-02) | 远景 | A recognizable whole figure sits in substantial surroundings. | Wide shot |
+| [Full shot · FS](#en-07-03) | 全景 | A complete figure fills much of the frame height. | Full shot |
+| [Medium shot · MS](#en-07-04) | 中景 | Often frame from waist to head for gestures and expression. | Medium shot |
+| [Medium close-up · MCU](#en-07-05) | 近景 | Often frame from the chest up to retain shoulders. | Medium close-up |
+| [Close-up · CU](#en-07-06) | 特写 | A face or object fills most of the frame. | Close-up |
+| [Extreme close-up · ECU](#en-07-07) | 大特写 | One small detail fills the frame. | Extreme close-up |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Medium long shot · MLS | 中远景 | A knee-up framing that retains posture. |
+| Cowboy shot | 牛仔镜头 | Frame from the thigh to show hands at the hip. |
+| Two-shot close-up | 双人近景 | Two faces share a tight frame. |
+| Group shot | 群像镜头 | Compose multiple people and their relationships. |
+| Cutaway | 切出镜头 | Briefly leave the main action for related material. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a07)
 
 ## A woman in yellow rainwear approaching a corner bakery
 
@@ -268,6 +350,8 @@ Establish place in a wide, purpose in a medium and the pause in a close shot. Ke
 ### 07-01　Extreme wide
 
 [中文](#zh-07-01) · [Chapter menu](#english)
+
+**Extreme long shot · ELS · 大远景**　Setting dominates and a figure may be a dot.　[Glossary](#en-terms)
 
 **Choose by effect**　Show the whole district from above. For “See the whole shop and visitor across the street” try [Wide shot](07-shots.md#en-07-02).
 
@@ -303,6 +387,8 @@ a red spot and visitor to a yellow speck.
 
 [中文](#zh-07-02) · [Chapter menu](#english)
 
+**Long shot · LS · 远景**　A recognizable whole figure sits in substantial surroundings.　[Glossary](#en-terms)
+
 **Choose by effect**　See the whole shop and visitor across the street. For “Show the whole district from above” try [Extreme wide](07-shots.md#en-07-01).
 
 **Beginner**
@@ -336,6 +422,8 @@ with figure about a sixth of frame height.
 ### 07-03　Full shot
 
 [中文](#zh-07-03) · [Chapter menu](#english)
+
+**Full shot · FS · 全景**　A complete figure fills much of the frame height.　[Glossary](#en-terms)
 
 **Choose by effect**　Show hood to soles. For “Frame the reach from waist up” try [Medium shot](07-shots.md#en-07-04).
 
@@ -371,6 +459,8 @@ clear the awning above the head.
 
 [中文](#zh-07-04) · [Chapter menu](#english)
 
+**Medium shot · MS · 中景**　Often frame from waist to head for gestures and expression.　[Glossary](#en-terms)
+
 **Choose by effect**　Frame the reach from waist up. For “Show shoulders up and wet hair” try [Medium close-up](07-shots.md#en-07-05).
 
 **Beginner**
@@ -404,6 +494,8 @@ together and inset the handle.
 ### 07-05　Medium close-up
 
 [中文](#zh-07-05) · [Chapter menu](#english)
+
+**Medium close-up · MCU · 近景**　Often frame from the chest up to retain shoulders.　[Glossary](#en-terms)
 
 **Choose by effect**　Show shoulders up and wet hair. For “Frame fingers pressing brass” try [Close-up](07-shots.md#en-07-06).
 
@@ -439,6 +531,8 @@ soft gold bread shapes behind.
 
 [中文](#zh-07-06) · [Chapter menu](#english)
 
+**Close-up · CU · 特写**　A face or object fills most of the frame.　[Glossary](#en-terms)
+
 **Choose by effect**　Frame fingers pressing brass. For “Magnify one cuff droplet” try [Extreme close-up](07-shots.md#en-07-07).
 
 **Beginner**
@@ -472,6 +566,8 @@ pressure marks.
 ### 07-07　Extreme close-up
 
 [中文](#zh-07-07) · [Chapter menu](#english)
+
+**Extreme close-up · ECU · 大特写**　One small detail fills the frame.　[Glossary](#en-terms)
 
 **Choose by effect**　Magnify one cuff droplet. For “Frame fingers pressing brass” try [Close-up](07-shots.md#en-07-06).
 

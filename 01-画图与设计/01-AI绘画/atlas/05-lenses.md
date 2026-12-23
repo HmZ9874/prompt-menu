@@ -6,11 +6,56 @@
 
 # 05　镜头
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-05-01) · [全库术语索引](../../../TERMS.md#zh-a05)
+
+> [**摄影机位与运镜 · 60 个术语**](camera.md#zh)
+
+以下焦段采用全画幅等效视角。先选站位控制近远比例，再用焦距取景。
+
 站位怎样改变近处和远处的大小关系？
 
 **比较近大远小**　[14–20 mm 超广角](#zh-05-01) · [24–28 mm 广角](#zh-05-02) · [35 mm 小广角](#zh-05-03) · [50 mm 标准](#zh-05-04) · [85 mm 中长焦](#zh-05-05) · [135–200 mm 长焦](#zh-05-06) · [鱼眼](#zh-05-07)
 
 **选择光学效果**　[微距](#zh-05-08) · [移轴校正](#zh-05-09) · [倾斜焦平面](#zh-05-10)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [超广角](#zh-05-01) | Ultra-wide angle | 以全画幅为例，极宽视野能纳入大量近景和环境。 | 14–20 mm 超广角 |
+| [广角](#zh-05-02) | Wide angle | 同一位置比标准镜头收进更多周边。 | 24–28 mm 广角 |
+| [小广角](#zh-05-03) | Moderate wide angle | 在全画幅上，35毫米常兼顾人物和附近环境。 | 35 mm 小广角 |
+| [标准镜头](#zh-05-04) | Normal lens | 视角适中，50毫米是常见全画幅示例。 | 50 mm 标准 |
+| [中长焦](#zh-05-05) | Short telephoto | 较窄视角让摄影师在较远处取得紧凑肖像。 | 85 mm 中长焦 |
+| [长焦镜头](#zh-05-06) | Telephoto | 同机位放大远物，常见的透视压缩感来自退远拍摄。 | 135–200 mm 长焦 |
+| [鱼眼镜头](#zh-05-07) | Fisheye | 用非直线投影容纳极宽视角，离中心的直线常弯曲。 | 鱼眼 |
+| [微距摄影](#zh-05-08) | Macro photography | 在近处以较大放大倍率记录微小物体。 | 微距 |
+| [移轴平移](#zh-05-09) | Lens shift | 平移镜头取景，保持机身水平以减少建筑竖线汇聚。 | 移轴校正 |
+| [镜头倾斜](#zh-05-10) | Lens tilt | 让镜头平面相对感光面倾斜，改变清晰平面的方向。 | 倾斜焦平面 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 焦距 | Focal length | 影响给定画幅下的视角，以毫米表示。 |
+| 等效焦距 | Equivalent focal length | 用参照画幅上相同视角的焦距作比较。 |
+| 光圈 | Aperture | 控制通过镜头光束的孔径，也影响景深。 |
+| 定焦镜头 | Prime lens | 只有一个标称焦距的镜头。 |
+| 变焦镜头 | Zoom lens | 焦距可在一定范围内变化。 |
+| 直线投影 | Rectilinear projection | 尽量让空间直线在影像里仍呈直线。 |
+| 变形宽银幕镜头 | Anamorphic lens | 在一个方向压缩影像，显示时再反向展开。 |
+| 桶形畸变 | Barrel distortion | 边缘直线向画面外侧弓起。 |
+| 枕形畸变 | Pincushion distortion | 边缘直线向画面中心弯入。 |
+
+**延伸阅读**　[Canon · Perspective](https://files.canon-europe.com/files/webcontent/rf-lens-world/knowledge/perspective/index.html)
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a05)
 
 ## 自行车手穿过石桥
 
@@ -23,6 +68,8 @@
 ### 05-01　14–20 mm 超广角
 
 [English](#en-05-01) · [本章目录](#zh)
+
+**超广角 · Ultra-wide angle**　以全画幅为例，极宽视野能纳入大量近景和环境。　[术语表](#zh-terms)
 
 **怎么选**　贴近前轮看桥面急速后退。想换成「近距离带入两侧桥栏」，看[24–28 mm 广角](05-lenses.md#zh-05-02)。
 
@@ -55,6 +102,8 @@
 
 [English](#en-05-02) · [本章目录](#zh)
 
+**广角 · Wide angle**　同一位置比标准镜头收进更多周边。　[术语表](#zh-terms)
+
 **怎么选**　近距离带入两侧桥栏。想换成「贴近前轮看桥面急速后退」，看[14–20 mm 超广角](05-lenses.md#zh-05-01)。
 
 **初阶**
@@ -85,6 +134,8 @@
 ### 05-03　35 mm 小广角
 
 [English](#en-05-03) · [本章目录](#zh)
+
+**小广角 · Moderate wide angle**　在全画幅上，35毫米常兼顾人物和附近环境。　[术语表](#zh-terms)
 
 **怎么选**　隔几步带入一段街景。想换成「退到能装下车身的位置」，看[50 mm 标准](05-lenses.md#zh-05-04)。
 
@@ -117,6 +168,8 @@
 
 [English](#en-05-04) · [本章目录](#zh)
 
+**标准镜头 · Normal lens**　视角适中，50毫米是常见全画幅示例。　[术语表](#zh-terms)
+
 **怎么选**　退到能装下车身的位置。想换成「隔几步带入一段街景」，看[35 mm 小广角](05-lenses.md#zh-05-03)。
 
 **初阶**
@@ -147,6 +200,8 @@
 ### 05-05　85 mm 中长焦
 
 [English](#en-05-05) · [本章目录](#zh)
+
+**中长焦 · Short telephoto**　较窄视角让摄影师在较远处取得紧凑肖像。　[术语表](#zh-terms)
 
 **怎么选**　退远收紧到骑手上身。想换成「从桥头远拍层叠车流」，看[135–200 mm 长焦](05-lenses.md#zh-05-06)。
 
@@ -179,6 +234,8 @@
 
 [English](#en-05-06) · [本章目录](#zh)
 
+**长焦镜头 · Telephoto**　同机位放大远物，常见的透视压缩感来自退远拍摄。　[术语表](#zh-terms)
+
 **怎么选**　从桥头远拍层叠车流。想换成「退远收紧到骑手上身」，看[85 mm 中长焦](05-lenses.md#zh-05-05)。
 
 **初阶**
@@ -209,6 +266,8 @@
 ### 05-07　鱼眼
 
 [English](#en-05-07) · [本章目录](#zh)
+
+**鱼眼镜头 · Fisheye**　用非直线投影容纳极宽视角，离中心的直线常弯曲。　[术语表](#zh-terms)
 
 **怎么选**　桥栏在画边弯成弧线。想换成「贴近前轮看桥面急速后退」，看[14–20 mm 超广角](05-lenses.md#zh-05-01)。
 
@@ -247,6 +306,8 @@
 
 [English](#en-05-08) · [本章目录](#zh)
 
+**微距摄影 · Macro photography**　在近处以较大放大倍率记录微小物体。　[术语表](#zh-terms)
+
 **怎么选**　靠近钟面螺钉上的水滴。想换成「保持塔身竖线平行」，看[移轴校正](05-lenses.md#zh-05-09)。
 
 **初阶**
@@ -278,6 +339,8 @@
 
 [English](#en-05-09) · [本章目录](#zh)
 
+**移轴平移 · Lens shift**　平移镜头取景，保持机身水平以减少建筑竖线汇聚。　[术语表](#zh-terms)
+
 **怎么选**　保持塔身竖线平行。想换成「从高处留一条清晰站台」，看[倾斜焦平面](05-lenses.md#zh-05-10)。
 
 **初阶**
@@ -308,6 +371,8 @@
 ### 05-10　倾斜焦平面
 
 [English](#en-05-10) · [本章目录](#zh)
+
+**镜头倾斜 · Lens tilt**　让镜头平面相对感光面倾斜，改变清晰平面的方向。　[术语表](#zh-terms)
 
 **怎么选**　从高处留一条清晰站台。想换成「保持塔身竖线平行」，看[移轴校正](05-lenses.md#zh-05-09)。
 
@@ -346,11 +411,56 @@
 
 # 05　Lens choices
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-05-01) · [All terms](../../../TERMS.md#en-a05)
+
+> [**Camera placement and movement · 60 terms**](camera.md#english)
+
+Focal lengths below use full-frame equivalents. Choose viewpoint for perspective, then focal length for framing.
+
 How does camera position change relative sizes?
 
 **Compare perspective**　[14–20 mm ultra-wide](#en-05-01) · [24–28 mm wide](#en-05-02) · [35 mm moderate wide](#en-05-03) · [50 mm normal](#en-05-04) · [85 mm short telephoto](#en-05-05) · [135–200 mm telephoto](#en-05-06) · [Fisheye](#en-05-07)
 
 **Choose an optical effect**　[Macro](#en-05-08) · [Shift correction](#en-05-09) · [Tilted focus plane](#en-05-10)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Ultra-wide angle](#en-05-01) | 超广角 | On full frame, a very wide field includes foreground and setting. | 14–20 mm ultra-wide |
+| [Wide angle](#en-05-02) | 广角 | Includes more surroundings than a normal lens from the same position. | 24–28 mm wide |
+| [Moderate wide angle](#en-05-03) | 小广角 | On full frame, 35 mm often balances a person and their setting. | 35 mm moderate wide |
+| [Normal lens](#en-05-04) | 标准镜头 | A moderate field of view, often exemplified by 50 mm on full frame. | 50 mm normal |
+| [Short telephoto](#en-05-05) | 中长焦 | A narrower field permits a tight portrait from farther away. | 85 mm short telephoto |
+| [Telephoto](#en-05-06) | 长焦镜头 | Magnifies distant subjects. Perspective compression comes from stepping back. | 135–200 mm telephoto |
+| [Fisheye](#en-05-07) | 鱼眼镜头 | A nonlinear projection bends many off-center lines across a broad field. | Fisheye |
+| [Macro photography](#en-05-08) | 微距摄影 | Photograph small objects close up at high magnification. | Macro |
+| [Lens shift](#en-05-09) | 移轴平移 | Shift the lens while keeping the camera level to preserve verticals. | Shift correction |
+| [Lens tilt](#en-05-10) | 镜头倾斜 | Tilting the lens relative to the sensor changes focus-plane orientation. | Tilted focus plane |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Focal length | 焦距 | Optical measure in millimeters affecting field of view for a given format. |
+| Equivalent focal length | 等效焦距 | Compare fields of view using a common reference format. |
+| Aperture | 光圈 | Opening controlling the light cone and affecting depth of field. |
+| Prime lens | 定焦镜头 | A lens with a single nominal focal length. |
+| Zoom lens | 变焦镜头 | A lens with adjustable focal length. |
+| Rectilinear projection | 直线投影 | Render straight scene lines as straight image lines. |
+| Anamorphic lens | 变形宽银幕镜头 | Compress the image along one axis for later desqueezing. |
+| Barrel distortion | 桶形畸变 | Straight lines near the edges bow outward. |
+| Pincushion distortion | 枕形畸变 | Straight lines near the edges bend inward. |
+
+**Further reading**　[Canon · Perspective](https://files.canon-europe.com/files/webcontent/rf-lens-world/knowledge/perspective/index.html)
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a05)
 
 ## A cyclist crossing a stone bridge
 
@@ -363,6 +473,8 @@ Use helmet size as a reference. Up close the wheel is proportionally much nearer
 ### 05-01　14–20 mm ultra-wide
 
 [中文](#zh-05-01) · [Chapter menu](#english)
+
+**Ultra-wide angle · 超广角**　On full frame, a very wide field includes foreground and setting.　[Glossary](#en-terms)
 
 **Choose by effect**　Go close to the wheel with deck receding fast. For “Work close and include both rails” try [24–28 mm wide](05-lenses.md#en-05-02).
 
@@ -398,6 +510,8 @@ center the face and draw cables inward from both edges.
 
 [中文](#zh-05-02) · [Chapter menu](#english)
 
+**Wide angle · 广角**　Includes more surroundings than a normal lens from the same position.　[Glossary](#en-terms)
+
 **Choose by effect**　Work close and include both rails. For “Go close to the wheel with deck receding fast” try [14–20 mm ultra-wide](05-lenses.md#en-05-01).
 
 **Beginner**
@@ -431,6 +545,8 @@ whole and include arch and sky.
 ### 05-03　35 mm moderate wide
 
 [中文](#zh-05-03) · [Chapter menu](#english)
+
+**Moderate wide angle · 小广角**　On full frame, 35 mm often balances a person and their setting.　[Glossary](#en-terms)
 
 **Choose by effect**　Include street context from a few paces. For “Step back to fit the bike” try [50 mm normal](05-lenses.md#en-05-04).
 
@@ -466,6 +582,8 @@ the tower clear of the shoulder and road ahead.
 
 [中文](#zh-05-04) · [Chapter menu](#english)
 
+**Normal lens · 标准镜头**　A moderate field of view, often exemplified by 50 mm on full frame.　[Glossary](#en-terms)
+
 **Choose by effect**　Step back to fit the bike. For “Include street context from a few paces” try [35 mm moderate wide](05-lenses.md#en-05-03).
 
 **Beginner**
@@ -498,6 +616,8 @@ sizes against one arch.
 ### 05-05　85 mm short telephoto
 
 [中文](#zh-05-05) · [Chapter menu](#english)
+
+**Short telephoto · 中长焦**　A narrower field permits a tight portrait from farther away.　[Glossary](#en-terms)
 
 **Choose by effect**　Step away for an upper-body view. For “Shoot stacked traffic from a distant approach” try [135–200 mm telephoto](05-lenses.md#en-05-06).
 
@@ -533,6 +653,8 @@ behind and soften pedestrians.
 
 [中文](#zh-05-06) · [Chapter menu](#english)
 
+**Telephoto · 长焦镜头**　Magnifies distant subjects. Perspective compression comes from stepping back.　[Glossary](#en-terms)
+
 **Choose by effect**　Shoot stacked traffic from a distant approach. For “Step away for an upper-body view” try [85 mm short telephoto](05-lenses.md#en-05-05).
 
 **Beginner**
@@ -566,6 +688,8 @@ Reveal rider between two posts over a thin strip of road.
 ### 05-07　Fisheye
 
 [中文](#zh-05-07) · [Chapter menu](#english)
+
+**Fisheye · 鱼眼镜头**　A nonlinear projection bends many off-center lines across a broad field.　[Glossary](#en-terms)
 
 **Choose by effect**　Bend rails around the edges. For “Go close to the wheel with deck receding fast” try [14–20 mm ultra-wide](05-lenses.md#en-05-01).
 
@@ -606,6 +730,8 @@ Enlarge a screw for detail, preserve verticals for architecture or shape focus f
 
 [中文](#zh-05-08) · [Chapter menu](#english)
 
+**Macro photography · 微距摄影**　Photograph small objects close up at high magnification.　[Glossary](#en-terms)
+
 **Choose by effect**　Move close to a drop on a dial screw. For “Keep tower verticals parallel” try [Shift correction](05-lenses.md#en-05-09).
 
 **Beginner**
@@ -638,6 +764,8 @@ on its rim and reveal oxidation.
 ### 05-09　Shift correction
 
 [中文](#zh-05-09) · [Chapter menu](#english)
+
+**Lens shift · 移轴平移**　Shift the lens while keeping the camera level to preserve verticals.　[Glossary](#en-terms)
 
 **Choose by effect**　Keep tower verticals parallel. For “Keep a sharp strip of platform from high above” try [Tilted focus plane](05-lenses.md#en-05-10).
 
@@ -672,6 +800,8 @@ include the crown while eaves recede.
 ### 05-10　Tilted focus plane
 
 [中文](#zh-05-10) · [Chapter menu](#english)
+
+**Lens tilt · 镜头倾斜**　Tilting the lens relative to the sensor changes focus-plane orientation.　[Glossary](#en-terms)
 
 **Choose by effect**　Keep a sharp strip of platform from high above. For “Keep tower verticals parallel” try [Shift correction](05-lenses.md#en-05-09).
 

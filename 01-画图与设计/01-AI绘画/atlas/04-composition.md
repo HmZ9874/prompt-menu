@@ -6,6 +6,8 @@
 
 # 04　构图与画幅
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-04-01) · [全库术语索引](../../../TERMS.md#zh-a04)
+
 观众先看到什么，视线接着去哪里？
 
 **为投放位置选比例**　[1:1 方形](#zh-04-01) · [4:5 竖幅](#zh-04-02) · [2:3 竖幅](#zh-04-03) · [9:16 竖屏](#zh-04-04) · [4:3 横幅](#zh-04-05) · [3:2 横幅](#zh-04-06) · [16:9 宽屏](#zh-04-07) · [2.39:1 超宽幅](#zh-04-08)
@@ -13,6 +15,69 @@
 **让交接动作读得出来**　[人物主角](#zh-04-09) · [店铺主角](#zh-04-10) · [单件物品主角](#zh-04-11) · [环境主角](#zh-04-12) · [中心构图](#zh-04-13) · [三分法](#zh-04-14) · [对称构图](#zh-04-15) · [对角线](#zh-04-16) · [三角形](#zh-04-17) · [框式构图](#zh-04-18) · [负空间构图](#zh-04-19) · [倒影构图](#zh-04-20) · [重复与打破](#zh-04-21) · [开放式构图](#zh-04-22) · [黄金螺旋](#zh-04-23)
 
 **把观众带到目的地**　[引导线](#zh-04-24) · [S 形曲线](#zh-04-25) · [明暗引导](#zh-04-26) · [色彩引导](#zh-04-27) · [人物视线](#zh-04-28) · [透视汇聚](#zh-04-29) · [平面构图](#zh-04-30) · [前中后景](#zh-04-31) · [前景遮挡](#zh-04-32) · [雾中层次](#zh-04-33) · [上方留白](#zh-04-34) · [侧面留白](#zh-04-35) · [满版](#zh-04-36)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [方形画幅](#zh-04-01) | Square format · 1:1 | 宽高相等，四边到中心距离相同。 | 1:1 方形 |
+| [4:5 竖幅](#zh-04-02) | 4:5 portrait | 每四份宽配五份高，比方形多一点上下空间。 | 4:5 竖幅 |
+| [2:3 竖幅](#zh-04-03) | 2:3 portrait | 高为宽的1.5倍，适合完整站姿。 | 2:3 竖幅 |
+| [9:16 竖屏](#zh-04-04) | 9:16 vertical | 狭长竖幅适合沿高度分配主次。 | 9:16 竖屏 |
+| [4:3 横幅](#zh-04-05) | 4:3 landscape | 宽度只比高度多三分之一，便于上下分层。 | 4:3 横幅 |
+| [3:2 横幅](#zh-04-06) | 3:2 landscape | 宽为高的1.5倍，可同时容纳人物和环境。 | 3:2 横幅 |
+| [16:9 宽屏](#zh-04-07) | 16:9 widescreen | 在主体左右给动作和环境留下横向空间。 | 16:9 宽屏 |
+| [2.39:1 宽银幕](#zh-04-08) | 2.39:1 scope | 宽约为高的2.39倍，便于横向调度多人。 | 2.39:1 超宽幅 |
+| [主体突出](#zh-04-09) | Subject emphasis | 用面积、对比或清晰度让人物最先被看见。 | 人物主角 |
+| [建筑立面构图](#zh-04-10) | Facade composition | 围绕建筑正立面的开口、招牌和轮廓组织画面。 | 店铺主角 |
+| [静物构图](#zh-04-11) | Still-life composition | 围绕物件的形体、朝向和投影安排空间。 | 单件物品主角 |
+| [环境主导构图](#zh-04-12) | Environmental framing | 放大场所所占比例，让人物提供尺度。 | 环境主角 |
+| [中心构图](#zh-04-13) | Central composition | 把视觉重点放在画面中心附近。 | 中心构图 |
+| [三分法](#zh-04-14) | Rule of thirds | 横竖各三等分，用分界线或交点定位主体。 | 三分法 |
+| [对称构图](#zh-04-15) | Symmetry | 让形状或视觉重量在轴线两侧相互对应。 | 对称构图 |
+| [对角线构图](#zh-04-16) | Diagonal composition | 用倾斜走势连接不同高度的区域。 | 对角线 |
+| [三角构图](#zh-04-17) | Triangular composition | 用三个视觉支点组织稳定或倾斜的三角关系。 | 三角形 |
+| [框中框](#zh-04-18) | Frame within a frame | 用门窗等内部边界再次围住视线重点。 | 框式构图 |
+| [负空间](#zh-04-19) | Negative space | 主体周围和内部的空隙也参与造型。 | 负空间构图 |
+| [反射构图](#zh-04-20) | Reflection composition | 利用反射面让实景和镜像相互呼应。 | 倒影构图 |
+| [节奏与破格](#zh-04-21) | Repetition and interruption | 先形成有规律的单元，再用一处差异引人注意。 | 重复与打破 |
+| [开放式构图](#zh-04-22) | Open composition | 让物体或动作越出画框，暗示画外仍在继续。 | 开放式构图 |
+| [黄金螺旋](#zh-04-23) | Golden spiral | 每转四分之一圈半径按黄金比例变化的曲线，可近似引导视线。 | 黄金螺旋 |
+| [引导线](#zh-04-24) | Leading lines | 用道路、边缘等线条把视线引向目标。 | 引导线 |
+| [S形构图](#zh-04-25) | S-curve | 让路线来回转折，串起近处与远处。 | S 形曲线 |
+| [明度对比](#zh-04-26) | Value contrast | 利用相邻明暗差确定观看顺序。 | 明暗引导 |
+| [色彩对比](#zh-04-27) | Color contrast | 用色相或饱和度差异突出重点。 | 色彩引导 |
+| [视线引导](#zh-04-28) | Gaze cueing | 让观众顺着人物目光寻找另一个目标。 | 人物视线 |
+| [消失点](#zh-04-29) | Vanishing point | 空间中一组同向平行线在透视图上趋向的点。 | 透视汇聚 |
+| [平面化构图](#zh-04-30) | Planar composition | 弱化纵深，让轮廓和色块关系占主导。 | 平面构图 |
+| [空间分层](#zh-04-31) | Depth planes | 以近景、中景和远景标出空间距离。 | 前中后景 |
+| [遮挡关系](#zh-04-32) | Occlusion | 前物挡住后物的一部分，提示谁近谁远。 | 前景遮挡 |
+| [空气透视](#zh-04-33) | Atmospheric perspective | 远处因空气散射而减弱细节和反差。 | 雾中层次 |
+| [上方负空间](#zh-04-34) | Upper negative space | 在主体上沿与画框之间保留空白。 | 上方留白 |
+| [侧向负空间](#zh-04-35) | Lateral negative space | 在主体一侧留出可用于引导视线或排字的空白。 | 侧面留白 |
+| [满版构图](#zh-04-36) | Full bleed | 图像延伸到成品边缘，不留白边。 | 满版 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 视觉重心 | Visual center of gravity | 画面重量看似汇集的位置。 |
+| 视觉重量 | Visual weight | 元素因面积、色彩等吸引视线的程度。 |
+| 一点透视 | One-point perspective | 主要纵深线汇向一个消失点。 |
+| 两点透视 | Two-point perspective | 两组水平退线分别汇向两个消失点。 |
+| 三点透视 | Three-point perspective | 竖向边线也汇向第三个消失点。 |
+| 视平线 | Horizon line | 对应观察者眼高的水平参照。 |
+| 引导空间 | Lead room | 在主体运动方向留出的空间。 |
+| 切线 | Tangency | 两条轮廓刚好相碰，可能误读成相连。 |
+| 非对称平衡 | Asymmetrical balance | 用不同形状或面积取得视觉平衡。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a04)
 
 ## 灯塔下的小帆船
 
@@ -25,6 +90,8 @@
 ### 04-01　1:1 方形
 
 [English](#en-04-01) · [本章目录](#zh)
+
+**方形画幅 · Square format · 1:1**　宽高相等，四边到中心距离相同。　[术语表](#zh-terms)
 
 **怎么选**　塔和帆聚在中心圆内。想换成「塔顶、帆和波纹纵向排列」，看[4:5 竖幅](04-composition.md#zh-04-02)。
 
@@ -57,6 +124,8 @@
 
 [English](#en-04-02) · [本章目录](#zh)
 
+**4:5 竖幅 · 4:5 portrait**　每四份宽配五份高，比方形多一点上下空间。　[术语表](#zh-terms)
+
 **怎么选**　塔顶、帆和波纹纵向排列。想换成「用长塔身撑起窄幅海报」，看[2:3 竖幅](04-composition.md#zh-04-03)。
 
 **初阶**
@@ -87,6 +156,8 @@
 ### 04-03　2:3 竖幅
 
 [English](#en-04-03) · [本章目录](#zh)
+
+**2:3 竖幅 · 2:3 portrait**　高为宽的1.5倍，适合完整站姿。　[术语表](#zh-terms)
 
 **怎么选**　用长塔身撑起窄幅海报。想换成「上方四分之一只有天空」，看[9:16 竖屏](04-composition.md#zh-04-04)。
 
@@ -119,6 +190,8 @@
 
 [English](#en-04-04) · [本章目录](#zh)
 
+**9:16 竖屏 · 9:16 vertical**　狭长竖幅适合沿高度分配主次。　[术语表](#zh-terms)
+
 **怎么选**　上方四分之一只有天空。想换成「塔顶、帆和波纹纵向排列」，看[4:5 竖幅](04-composition.md#zh-04-02)。
 
 **初阶**
@@ -149,6 +222,8 @@
 ### 04-05　4:3 横幅
 
 [English](#en-04-05) · [本章目录](#zh)
+
+**4:3 横幅 · 4:3 landscape**　宽度只比高度多三分之一，便于上下分层。　[术语表](#zh-terms)
 
 **怎么选**　岸与海各占一侧。想换成「帆船前方留航向空间」，看[3:2 横幅](04-composition.md#zh-04-06)。
 
@@ -181,6 +256,8 @@
 
 [English](#en-04-06) · [本章目录](#zh)
 
+**3:2 横幅 · 3:2 landscape**　宽为高的1.5倍，可同时容纳人物和环境。　[术语表](#zh-terms)
+
 **怎么选**　帆船前方留航向空间。想换成「塔和船分别占左右三分位」，看[16:9 宽屏](04-composition.md#zh-04-07)。
 
 **初阶**
@@ -212,6 +289,8 @@
 
 [English](#en-04-07) · [本章目录](#zh)
 
+**16:9 宽屏 · 16:9 widescreen**　在主体左右给动作和环境留下横向空间。　[术语表](#zh-terms)
+
 **怎么选**　塔和船分别占左右三分位。想换成「狭长海面串起远塔和小船」，看[2.39:1 超宽幅](04-composition.md#zh-04-08)。
 
 **初阶**
@@ -242,6 +321,8 @@
 ### 04-08　2.39:1 超宽幅
 
 [English](#en-04-08) · [本章目录](#zh)
+
+**2.39:1 宽银幕 · 2.39:1 scope**　宽约为高的2.39倍，便于横向调度多人。　[术语表](#zh-terms)
 
 **怎么选**　狭长海面串起远塔和小船。想换成「塔和船分别占左右三分位」，看[16:9 宽屏](04-composition.md#zh-04-07)。
 
@@ -280,6 +361,8 @@
 
 [English](#en-04-09) · [本章目录](#zh)
 
+**主体突出 · Subject emphasis**　用面积、对比或清晰度让人物最先被看见。　[术语表](#zh-terms)
+
 **怎么选**　先看到摊主的脸。想换成「摊位缩成市场一处亮点」，看[环境主角](04-composition.md#zh-04-12)。
 
 **初阶**
@@ -310,6 +393,8 @@
 ### 04-10　店铺主角
 
 [English](#en-04-10) · [本章目录](#zh)
+
+**建筑立面构图 · Facade composition**　围绕建筑正立面的开口、招牌和轮廓组织画面。　[术语表](#zh-terms)
 
 **怎么选**　完整展示摊位立面。想换成「先看到摊主的脸」，看[人物主角](04-composition.md#zh-04-09)。
 
@@ -342,6 +427,8 @@
 
 [English](#en-04-11) · [本章目录](#zh)
 
+**静物构图 · Still-life composition**　围绕物件的形体、朝向和投影安排空间。　[术语表](#zh-terms)
+
 **怎么选**　纸灯占大半画面。想换成「完整展示摊位立面」，看[店铺主角](04-composition.md#zh-04-10)。
 
 **初阶**
@@ -372,6 +459,8 @@
 ### 04-12　环境主角
 
 [English](#en-04-12) · [本章目录](#zh)
+
+**环境主导构图 · Environmental framing**　放大场所所占比例，让人物提供尺度。　[术语表](#zh-terms)
 
 **怎么选**　摊位缩成市场一处亮点。想换成「先看到摊主的脸」，看[人物主角](04-composition.md#zh-04-09)。
 
@@ -404,6 +493,8 @@
 
 [English](#en-04-13) · [本章目录](#zh)
 
+**中心构图 · Central composition**　把视觉重点放在画面中心附近。　[术语表](#zh-terms)
+
 **怎么选**　灯芯落在正中央。想换成「灯挂在右上交点」，看[三分法](04-composition.md#zh-04-14)。
 
 **初阶**
@@ -434,6 +525,8 @@
 ### 04-14　三分法
 
 [English](#en-04-14) · [本章目录](#zh)
+
+**三分法 · Rule of thirds**　横竖各三等分，用分界线或交点定位主体。　[术语表](#zh-terms)
 
 **怎么选**　灯挂在右上交点。想换成「两排货架夹住摊主」，看[对称构图](04-composition.md#zh-04-15)。
 
@@ -466,6 +559,8 @@
 
 [English](#en-04-15) · [本章目录](#zh)
 
+**对称构图 · Symmetry**　让形状或视觉重量在轴线两侧相互对应。　[术语表](#zh-terms)
+
 **怎么选**　两排货架夹住摊主。想换成「灯芯落在正中央」，看[中心构图](04-composition.md#zh-04-13)。
 
 **初阶**
@@ -496,6 +591,8 @@
 ### 04-16　对角线
 
 [English](#en-04-16) · [本章目录](#zh)
+
+**对角线构图 · Diagonal composition**　用倾斜走势连接不同高度的区域。　[术语表](#zh-terms)
 
 **怎么选**　手臂从左下伸向右上。想换成「透过棚布开口看递灯」，看[框式构图](04-composition.md#zh-04-18)。
 
@@ -528,6 +625,8 @@
 
 [English](#en-04-17) · [本章目录](#zh)
 
+**三角构图 · Triangular composition**　用三个视觉支点组织稳定或倾斜的三角关系。　[术语表](#zh-terms)
+
 **怎么选**　两张脸和纸灯形成三角。想换成「左侧大块暗蓝空棚布」，看[负空间构图](04-composition.md#zh-04-19)。
 
 **初阶**
@@ -558,6 +657,8 @@
 ### 04-18　框式构图
 
 [English](#en-04-18) · [本章目录](#zh)
+
+**框中框 · Frame within a frame**　用门窗等内部边界再次围住视线重点。　[术语表](#zh-terms)
 
 **怎么选**　透过棚布开口看递灯。想换成「手臂从左下伸向右上」，看[对角线](04-composition.md#zh-04-16)。
 
@@ -590,6 +691,8 @@
 
 [English](#en-04-19) · [本章目录](#zh)
 
+**负空间 · Negative space**　主体周围和内部的空隙也参与造型。　[术语表](#zh-terms)
+
 **怎么选**　左侧大块暗蓝空棚布。想换成「两张脸和纸灯形成三角」，看[三角形](04-composition.md#zh-04-17)。
 
 **初阶**
@@ -620,6 +723,8 @@
 ### 04-20　倒影构图
 
 [English](#en-04-20) · [本章目录](#zh)
+
+**反射构图 · Reflection composition**　利用反射面让实景和镜像相互呼应。　[术语表](#zh-terms)
 
 **怎么选**　主要看水里的交接动作。想换成「两排货架夹住摊主」，看[对称构图](04-composition.md#zh-04-15)。
 
@@ -652,6 +757,8 @@
 
 [English](#en-04-21) · [本章目录](#zh)
 
+**节奏与破格 · Repetition and interruption**　先形成有规律的单元，再用一处差异引人注意。　[术语表](#zh-terms)
+
 **怎么选**　一排暗灯仅一盏亮。想换成「灯芯落在正中央」，看[中心构图](04-composition.md#zh-04-13)。
 
 **初阶**
@@ -683,6 +790,8 @@
 
 [English](#en-04-22) · [本章目录](#zh)
 
+**开放式构图 · Open composition**　让物体或动作越出画框，暗示画外仍在继续。　[术语表](#zh-terms)
+
 **怎么选**　路人从两侧出画。想换成「主要看水里的交接动作」，看[倒影构图](04-composition.md#zh-04-20)。
 
 **初阶**
@@ -713,6 +822,8 @@
 ### 04-23　黄金螺旋
 
 [English](#en-04-23) · [本章目录](#zh)
+
+**黄金螺旋 · Golden spiral**　每转四分之一圈半径按黄金比例变化的曲线，可近似引导视线。　[术语表](#zh-terms)
 
 **怎么选**　灯串从外圈向纸灯卷入。想换成「手臂从左下伸向右上」，看[对角线](04-composition.md#zh-04-16)。
 
@@ -751,6 +862,8 @@
 
 [English](#en-04-24) · [本章目录](#zh)
 
+**引导线 · Leading lines**　用道路、边缘等线条把视线引向目标。　[术语表](#zh-terms)
+
 **怎么选**　石阶指向门洞。想换成「小径左右绕过杉树」，看[S 形曲线](04-composition.md#zh-04-25)。
 
 **初阶**
@@ -781,6 +894,8 @@
 ### 04-25　S 形曲线
 
 [English](#en-04-25) · [本章目录](#zh)
+
+**S形构图 · S-curve**　让路线来回转折，串起近处与远处。　[术语表](#zh-terms)
 
 **怎么选**　小径左右绕过杉树。想换成「石阶指向门洞」，看[引导线](04-composition.md#zh-04-24)。
 
@@ -813,6 +928,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-26) · [本章目录](#zh)
 
+**明度对比 · Value contrast**　利用相邻明暗差确定观看顺序。　[术语表](#zh-terms)
+
 **怎么选**　亮门旁藏着暗衣人。想换成「灰绿山林里露出朱门」，看[色彩引导](04-composition.md#zh-04-27)。
 
 **初阶**
@@ -843,6 +960,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 ### 04-27　色彩引导
 
 [English](#en-04-27) · [本章目录](#zh)
+
+**色彩对比 · Color contrast**　用色相或饱和度差异突出重点。　[术语表](#zh-terms)
 
 **怎么选**　灰绿山林里露出朱门。想换成「亮门旁藏着暗衣人」，看[明暗引导](04-composition.md#zh-04-26)。
 
@@ -875,6 +994,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-28) · [本章目录](#zh)
 
+**视线引导 · Gaze cueing**　让观众顺着人物目光寻找另一个目标。　[术语表](#zh-terms)
+
 **怎么选**　旅人抬头看门。想换成「石阶指向门洞」，看[引导线](04-composition.md#zh-04-24)。
 
 **初阶**
@@ -905,6 +1026,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 ### 04-29　透视汇聚
 
 [English](#en-04-29) · [本章目录](#zh)
+
+**消失点 · Vanishing point**　空间中一组同向平行线在透视图上趋向的点。　[术语表](#zh-terms)
 
 **怎么选**　两排栏杆向门收窄。想换成「石阶指向门洞」，看[引导线](04-composition.md#zh-04-24)。
 
@@ -937,6 +1060,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-30) · [本章目录](#zh)
 
+**平面化构图 · Planar composition**　弱化纵深，让轮廓和色块关系占主导。　[术语表](#zh-terms)
+
 **怎么选**　正对门面，减少遮挡。想换成「近石、中人、远寺」，看[前中后景](04-composition.md#zh-04-31)。
 
 **初阶**
@@ -967,6 +1092,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 ### 04-31　前中后景
 
 [English](#en-04-31) · [本章目录](#zh)
+
+**空间分层 · Depth planes**　以近景、中景和远景标出空间距离。　[术语表](#zh-terms)
 
 **怎么选**　近石、中人、远寺。想换成「正对门面，减少遮挡」，看[平面构图](04-composition.md#zh-04-30)。
 
@@ -999,6 +1126,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-32) · [本章目录](#zh)
 
+**遮挡关系 · Occlusion**　前物挡住后物的一部分，提示谁近谁远。　[术语表](#zh-terms)
+
 **怎么选**　近枝挡住一角。想换成「近石、中人、远寺」，看[前中后景](04-composition.md#zh-04-31)。
 
 **初阶**
@@ -1029,6 +1158,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 ### 04-33　雾中层次
 
 [English](#en-04-33) · [本章目录](#zh)
+
+**空气透视 · Atmospheric perspective**　远处因空气散射而减弱细节和反差。　[术语表](#zh-terms)
 
 **怎么选**　远处林线逐层淡去。想换成「近枝挡住一角」，看[前景遮挡](04-composition.md#zh-04-32)。
 
@@ -1061,6 +1192,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-34) · [本章目录](#zh)
 
+**上方负空间 · Upper negative space**　在主体上沿与画框之间保留空白。　[术语表](#zh-terms)
+
 **怎么选**　山峰上留净空。想换成「左半幅只留雾」，看[侧面留白](04-composition.md#zh-04-35)。
 
 **初阶**
@@ -1092,6 +1225,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 [English](#en-04-35) · [本章目录](#zh)
 
+**侧向负空间 · Lateral negative space**　在主体一侧留出可用于引导视线或排字的空白。　[术语表](#zh-terms)
+
 **怎么选**　左半幅只留雾。想换成「山峰上留净空」，看[上方留白](04-composition.md#zh-04-34)。
 
 **初阶**
@@ -1122,6 +1257,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 ### 04-36　满版
 
 [English](#en-04-36) · [本章目录](#zh)
+
+**满版构图 · Full bleed**　图像延伸到成品边缘，不留白边。　[术语表](#zh-terms)
 
 **怎么选**　林冠延伸出四边。想换成「山峰上留净空」，看[上方留白](04-composition.md#zh-04-34)。
 
@@ -1160,6 +1297,8 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 # 04　Composition and framing
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-04-01) · [All terms](../../../TERMS.md#en-a04)
+
 Where does the eye land and where does it travel?
 
 **Choose a delivery format**　[1:1 square](#en-04-01) · [4:5 portrait](#en-04-02) · [2:3 poster](#en-04-03) · [9:16 wallpaper](#en-04-04) · [4:3 landscape](#en-04-05) · [3:2 landscape](#en-04-06) · [16:9 widescreen](#en-04-07) · [2.39:1 panorama](#en-04-08)
@@ -1167,6 +1306,69 @@ Where does the eye land and where does it travel?
 **Make an exchange legible**　[Person as subject](#en-04-09) · [Shop as subject](#en-04-10) · [Object as subject](#en-04-11) · [Setting as subject](#en-04-12) · [Centered](#en-04-13) · [Rule of thirds](#en-04-14) · [Symmetry](#en-04-15) · [Diagonal](#en-04-16) · [Triangular grouping](#en-04-17) · [Frame within frame](#en-04-18) · [Negative space](#en-04-19) · [Reflection composition](#en-04-20) · [Broken repetition](#en-04-21) · [Open frame](#en-04-22) · [Golden spiral](#en-04-23)
 
 **Guide the eye to a destination**　[Leading line](#en-04-24) · [S-curve](#en-04-25) · [Light and dark](#en-04-26) · [Color path](#en-04-27) · [Eye line](#en-04-28) · [Convergence](#en-04-29) · [Flat staging](#en-04-30) · [Three planes](#en-04-31) · [Foreground occlusion](#en-04-32) · [Atmospheric layers](#en-04-33) · [Headroom for type](#en-04-34) · [Side copy space](#en-04-35) · [Full bleed](#en-04-36)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Square format · 1:1](#en-04-01) | 方形画幅 | Equal width and height give the center equal margins. | 1:1 square |
+| [4:5 portrait](#en-04-02) | 4:5 竖幅 | Five units high for four wide add modest vertical room. | 4:5 portrait |
+| [2:3 portrait](#en-04-03) | 2:3 竖幅 | Height is 1.5 times width, useful for standing figures. | 2:3 poster |
+| [9:16 vertical](#en-04-04) | 9:16 竖屏 | A tall frame stacks visual priorities vertically. | 9:16 wallpaper |
+| [4:3 landscape](#en-04-05) | 4:3 横幅 | A width one third greater than height allows vertical layers. | 4:3 landscape |
+| [3:2 landscape](#en-04-06) | 3:2 横幅 | Width is 1.5 times height, balancing figure and setting. | 3:2 landscape |
+| [16:9 widescreen](#en-04-07) | 16:9 宽屏 | Extra lateral room accommodates action and surroundings. | 16:9 widescreen |
+| [2.39:1 scope](#en-04-08) | 2.39:1 宽银幕 | A broad frame supports lateral staging of several people. | 2.39:1 panorama |
+| [Subject emphasis](#en-04-09) | 主体突出 | Scale, contrast or sharpness gives the figure priority. | Person as subject |
+| [Facade composition](#en-04-10) | 建筑立面构图 | Organize a storefront around openings, signage and silhouette. | Shop as subject |
+| [Still-life composition](#en-04-11) | 静物构图 | Arrange space around an object's shape, orientation and shadow. | Object as subject |
+| [Environmental framing](#en-04-12) | 环境主导构图 | Give the setting most of the frame and use people for scale. | Setting as subject |
+| [Central composition](#en-04-13) | 中心构图 | Place visual emphasis near the center. | Centered |
+| [Rule of thirds](#en-04-14) | 三分法 | Position subjects along thirds or their intersections. | Rule of thirds |
+| [Symmetry](#en-04-15) | 对称构图 | Balance corresponding forms or visual weight across an axis. | Symmetry |
+| [Diagonal composition](#en-04-16) | 对角线构图 | Sloping lines connect areas at different heights. | Diagonal |
+| [Triangular composition](#en-04-17) | 三角构图 | Three visual anchors form a stable or tilted triangle. | Triangular grouping |
+| [Frame within a frame](#en-04-18) | 框中框 | Internal boundaries such as windows enclose the focus. | Frame within frame |
+| [Negative space](#en-04-19) | 负空间 | Spaces around and within a subject contribute to its shape. | Negative space |
+| [Reflection composition](#en-04-20) | 反射构图 | A reflective surface sets an image against its reflection. | Reflection composition |
+| [Repetition and interruption](#en-04-21) | 节奏与破格 | Establish a pattern and draw attention by breaking it once. | Broken repetition |
+| [Open composition](#en-04-22) | 开放式构图 | Cropped forms or actions imply continuation outside the frame. | Open frame |
+| [Golden spiral](#en-04-23) | 黄金螺旋 | A spiral scaling by the golden ratio each quarter turn can guide the eye. | Golden spiral |
+| [Leading lines](#en-04-24) | 引导线 | Paths and edges direct attention toward a target. | Leading line |
+| [S-curve](#en-04-25) | S形构图 | Successive bends connect near and distant areas. | S-curve |
+| [Value contrast](#en-04-26) | 明度对比 | Local light-dark differences guide viewing order. | Light and dark |
+| [Color contrast](#en-04-27) | 色彩对比 | Hue or saturation differences emphasize a focal point. | Color path |
+| [Gaze cueing](#en-04-28) | 视线引导 | The viewer follows a character's gaze to another target. | Eye line |
+| [Vanishing point](#en-04-29) | 消失点 | The apparent meeting point of a family of receding parallel lines. | Convergence |
+| [Planar composition](#en-04-30) | 平面化构图 | Reduce depth cues to emphasize silhouettes and color shapes. | Flat staging |
+| [Depth planes](#en-04-31) | 空间分层 | Foreground, middle ground and background convey distance. | Three planes |
+| [Occlusion](#en-04-32) | 遮挡关系 | Partial obstruction indicates which form is closer. | Foreground occlusion |
+| [Atmospheric perspective](#en-04-33) | 空气透视 | Air scattering reduces distant detail and contrast. | Atmospheric layers |
+| [Upper negative space](#en-04-34) | 上方负空间 | Leave empty space between the subject and upper frame. | Headroom for type |
+| [Lateral negative space](#en-04-35) | 侧向负空间 | Open space to one side can direct attention or accommodate type. | Side copy space |
+| [Full bleed](#en-04-36) | 满版构图 | The image extends to the finished edge with no white margin. | Full bleed |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Visual center of gravity | 视觉重心 | Where the picture's visual weight seems to balance. |
+| Visual weight | 视觉重量 | Attention drawn by size, color and other features. |
+| One-point perspective | 一点透视 | Principal depth lines converge at one vanishing point. |
+| Two-point perspective | 两点透视 | Two sets of receding horizontals meet distinct vanishing points. |
+| Three-point perspective | 三点透视 | Verticals converge toward a third vanishing point. |
+| Horizon line | 视平线 | Horizontal reference at the viewer's eye height. |
+| Lead room | 引导空间 | Space ahead of a moving subject. |
+| Tangency | 切线 | Edges just touch and can appear joined. |
+| Asymmetrical balance | 非对称平衡 | Balance unlike shapes or sizes across a frame. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a04)
 
 ## A sailboat below a lighthouse
 
@@ -1179,6 +1381,8 @@ Use an eye-level wide view to fix relative size. Stagger objects vertically for 
 ### 04-01　1:1 square
 
 [中文](#zh-04-01) · [Chapter menu](#english)
+
+**Square format · 1:1 · 方形画幅**　Equal width and height give the center equal margins.　[Glossary](#en-terms)
 
 **Choose by effect**　Group tower and sail in a central circle. For “Stack lantern, sail and ripples vertically” try [4:5 portrait](04-composition.md#en-04-02).
 
@@ -1214,6 +1418,8 @@ beacon and stern well inside the circle.
 
 [中文](#zh-04-02) · [Chapter menu](#english)
 
+**4:5 portrait · 4:5 竖幅**　Five units high for four wide add modest vertical room.　[Glossary](#en-terms)
+
 **Choose by effect**　Stack lantern, sail and ripples vertically. For “Carry a tall poster with the tower shaft” try [2:3 poster](04-composition.md#en-04-03).
 
 **Beginner**
@@ -1247,6 +1453,8 @@ clear line above the lamp and keep one full wave below.
 ### 04-03　2:3 poster
 
 [中文](#zh-04-03) · [Chapter menu](#english)
+
+**2:3 portrait · 2:3 竖幅**　Height is 1.5 times width, useful for standing figures.　[Glossary](#en-terms)
 
 **Choose by effect**　Carry a tall poster with the tower shaft. For “Reserve the top quarter for sky” try [9:16 wallpaper](04-composition.md#en-04-04).
 
@@ -1282,6 +1490,8 @@ lower-right sail. Extend the gaze with vertical cloud streaks.
 
 [中文](#zh-04-04) · [Chapter menu](#english)
 
+**9:16 vertical · 9:16 竖屏**　A tall frame stacks visual priorities vertically.　[Glossary](#en-terms)
+
 **Choose by effect**　Reserve the top quarter for sky. For “Stack lantern, sail and ripples vertically” try [4:5 portrait](04-composition.md#en-04-02).
 
 **Beginner**
@@ -1316,6 +1526,8 @@ the clock and the boat above controls.
 
 [中文](#zh-04-05) · [Chapter menu](#english)
 
+**4:3 landscape · 4:3 横幅**　A width one third greater than height allows vertical layers.　[Glossary](#en-terms)
+
 **Choose by effect**　Give shore and sea a side each. For “Give the boat room to travel” try [3:2 landscape](04-composition.md#en-04-06).
 
 **Beginner**
@@ -1348,6 +1560,8 @@ shore and foreground rocks.
 ### 04-06　3:2 landscape
 
 [中文](#zh-04-06) · [Chapter menu](#english)
+
+**3:2 landscape · 3:2 横幅**　Width is 1.5 times height, balancing figure and setting.　[Glossary](#en-terms)
 
 **Choose by effect**　Give the boat room to travel. For “Set tower and boat on opposing thirds” try [16:9 widescreen](04-composition.md#en-04-07).
 
@@ -1382,6 +1596,8 @@ Leave the right third open.
 
 [中文](#zh-04-07) · [Chapter menu](#english)
 
+**16:9 widescreen · 16:9 宽屏**　Extra lateral room accommodates action and surroundings.　[Glossary](#en-terms)
+
 **Choose by effect**　Set tower and boat on opposing thirds. For “Join a distant tower and boat across a narrow sea strip” try [2.39:1 panorama](04-composition.md#en-04-08).
 
 **Beginner**
@@ -1415,6 +1631,8 @@ the middle. Lift the sail above the crests.
 ### 04-08　2.39:1 panorama
 
 [中文](#zh-04-08) · [Chapter menu](#english)
+
+**2.39:1 scope · 2.39:1 宽银幕**　A broad frame supports lateral staging of several people.　[Glossary](#en-terms)
 
 **Choose by effect**　Join a distant tower and boat across a narrow sea strip. For “Set tower and boat on opposing thirds” try [16:9 widescreen](04-composition.md#en-04-07).
 
@@ -1456,6 +1674,8 @@ Use a 35 mm medium shot for relationships or move in to isolate hands. If the ha
 
 [中文](#zh-04-09) · [Chapter menu](#english)
 
+**Subject emphasis · 主体突出**　Scale, contrast or sharpness gives the figure priority.　[Glossary](#en-terms)
+
 **Choose by effect**　Show the face first. For “Reduce the stall to a light in the market” try [Setting as subject](04-composition.md#en-04-12).
 
 **Beginner**
@@ -1489,6 +1709,8 @@ half a shade below.
 ### 04-10　Shop as subject
 
 [中文](#zh-04-10) · [Chapter menu](#english)
+
+**Facade composition · 建筑立面构图**　Organize a storefront around openings, signage and silhouette.　[Glossary](#en-terms)
 
 **Choose by effect**　Show the full stall front. For “Show the face first” try [Person as subject](04-composition.md#en-04-09).
 
@@ -1524,6 +1746,8 @@ corner and trace the edges with bulbs.
 
 [中文](#zh-04-11) · [Chapter menu](#english)
 
+**Still-life composition · 静物构图**　Arrange space around an object's shape, orientation and shadow.　[Glossary](#en-terms)
+
 **Choose by effect**　Fill most of the frame with the lantern. For “Show the full stall front” try [Shop as subject](04-composition.md#en-04-10).
 
 **Beginner**
@@ -1558,6 +1782,8 @@ the face and retain paper fibers.
 ### 04-12　Setting as subject
 
 [中文](#zh-04-12) · [Chapter menu](#english)
+
+**Environmental framing · 环境主导构图**　Give the setting most of the frame and use people for scale.　[Glossary](#en-terms)
 
 **Choose by effect**　Reduce the stall to a light in the market. For “Show the face first” try [Person as subject](04-composition.md#en-04-09).
 
@@ -1595,6 +1821,8 @@ Reduce the exchange to silhouettes above a broad pavement.
 
 [中文](#zh-04-13) · [Chapter menu](#english)
 
+**Central composition · 中心构图**　Place visual emphasis near the center.　[Glossary](#en-terms)
+
 **Choose by effect**　Center the wick. For “Place lantern at upper right intersection” try [Rule of thirds](04-composition.md#en-04-14).
 
 **Beginner**
@@ -1627,6 +1855,8 @@ canvas. Leave room for the tassel.
 ### 04-14　Rule of thirds
 
 [中文](#zh-04-14) · [Chapter menu](#english)
+
+**Rule of thirds · 三分法**　Position subjects along thirds or their intersections.　[Glossary](#en-terms)
 
 **Choose by effect**　Place lantern at upper right intersection. For “Flank the vendor with matching shelves” try [Symmetry](04-composition.md#en-04-15).
 
@@ -1662,6 +1892,8 @@ Reach in from lower left under a quiet blue area.
 
 [中文](#zh-04-15) · [Chapter menu](#english)
 
+**Symmetry · 对称构图**　Balance corresponding forms or visual weight across an axis.　[Glossary](#en-terms)
+
 **Choose by effect**　Flank the vendor with matching shelves. For “Center the wick” try [Centered](04-composition.md#en-04-13).
 
 **Beginner**
@@ -1695,6 +1927,8 @@ spacing. Break symmetry only with the hand.
 ### 04-16　Diagonal
 
 [中文](#zh-04-16) · [Chapter menu](#english)
+
+**Diagonal composition · 对角线构图**　Sloping lines connect areas at different heights.　[Glossary](#en-terms)
 
 **Choose by effect**　Run the arm from lower left to upper right. For “See the handoff through a canvas opening” try [Frame within frame](04-composition.md#en-04-18).
 
@@ -1730,6 +1964,8 @@ ending at the lantern. Keep poles upright.
 
 [中文](#zh-04-17) · [Chapter menu](#english)
 
+**Triangular composition · 三角构图**　Three visual anchors form a stable or tilted triangle.　[Glossary](#en-terms)
+
 **Choose by effect**　Arrange two faces and lantern as a triangle. For “Leave broad blank navy canvas left” try [Negative space](04-composition.md#en-04-19).
 
 **Beginner**
@@ -1763,6 +1999,8 @@ Aim both gazes at its handle. Dim the right face.
 ### 04-18　Frame within frame
 
 [中文](#zh-04-18) · [Chapter menu](#english)
+
+**Frame within a frame · 框中框**　Internal boundaries such as windows enclose the focus.　[Glossary](#en-terms)
 
 **Choose by effect**　See the handoff through a canvas opening. For “Run the arm from lower left to upper right” try [Diagonal](04-composition.md#en-04-16).
 
@@ -1798,6 +2036,8 @@ Separate the lamp from the opening.
 
 [中文](#zh-04-19) · [Chapter menu](#english)
 
+**Negative space · 负空间**　Spaces around and within a subject contribute to its shape.　[Glossary](#en-terms)
+
 **Choose by effect**　Leave broad blank navy canvas left. For “Arrange two faces and lantern as a triangle” try [Triangular grouping](04-composition.md#en-04-17).
 
 **Beginner**
@@ -1831,6 +2071,8 @@ fine cloth texture on the left.
 ### 04-20　Reflection composition
 
 [中文](#zh-04-20) · [Chapter menu](#english)
+
+**Reflection composition · 反射构图**　A reflective surface sets an image against its reflection.　[Glossary](#en-terms)
 
 **Choose by effect**　Show the exchange mostly in reflection. For “Flank the vendor with matching shelves” try [Symmetry](04-composition.md#en-04-15).
 
@@ -1866,6 +2108,8 @@ the inverted lantern split by a ripple.
 
 [中文](#zh-04-21) · [Chapter menu](#english)
 
+**Repetition and interruption · 节奏与破格**　Establish a pattern and draw attention by breaking it once.　[Glossary](#en-terms)
+
 **Choose by effect**　Light one shade in a row of dark ones. For “Center the wick” try [Centered](04-composition.md#en-04-13).
 
 **Beginner**
@@ -1900,6 +2144,8 @@ empty third hook above the lit lantern.
 
 [中文](#zh-04-22) · [Chapter menu](#english)
 
+**Open composition · 开放式构图**　Cropped forms or actions imply continuation outside the frame.　[Glossary](#en-terms)
+
 **Choose by effect**　Let passersby run off both edges. For “Show the exchange mostly in reflection” try [Reflection composition](04-composition.md#en-04-20).
 
 **Beginner**
@@ -1933,6 +2179,8 @@ Keep both exchanging hands complete.
 ### 04-23　Golden spiral
 
 [中文](#zh-04-23) · [Chapter menu](#english)
+
+**Golden spiral · 黄金螺旋**　A spiral scaling by the golden ratio each quarter turn can guide the eye.　[Glossary](#en-terms)
 
 **Choose by effect**　Curl a string of bulbs inward to the lantern. For “Run the arm from lower left to upper right” try [Diagonal](04-composition.md#en-04-16).
 
@@ -1974,6 +2222,8 @@ Look down slightly to map the route or move behind a shoulder for immersion. Str
 
 [中文](#zh-04-24) · [Chapter menu](#english)
 
+**Leading lines · 引导线**　Paths and edges direct attention toward a target.　[Glossary](#en-terms)
+
 **Choose by effect**　Aim steps into the gate. For “Wind the trail around cedars” try [S-curve](04-composition.md#en-04-25).
 
 **Beginner**
@@ -2006,6 +2256,8 @@ Aim steps into the gate. Taper broad steps until the last meets a boot.
 ### 04-25　S-curve
 
 [中文](#zh-04-25) · [Chapter menu](#english)
+
+**S-curve · S形构图**　Successive bends connect near and distant areas.　[Glossary](#en-terms)
 
 **Choose by effect**　Wind the trail around cedars. For “Aim steps into the gate” try [Leading line](04-composition.md#en-04-24).
 
@@ -2041,6 +2293,8 @@ hide a short stretch behind a trunk.
 
 [中文](#zh-04-26) · [Chapter menu](#english)
 
+**Value contrast · 明度对比**　Local light-dark differences guide viewing order.　[Glossary](#en-terms)
+
 **Choose by effect**　Hide a dark coat beside the lit gate. For “Reveal a red gate in gray green woods” try [Color path](04-composition.md#en-04-27).
 
 **Beginner**
@@ -2074,6 +2328,8 @@ glint on a shoulder.
 ### 04-27　Color path
 
 [中文](#zh-04-27) · [Chapter menu](#english)
+
+**Color contrast · 色彩对比**　Hue or saturation differences emphasize a focal point.　[Glossary](#en-terms)
 
 **Choose by effect**　Reveal a red gate in gray green woods. For “Hide a dark coat beside the lit gate” try [Light and dark](04-composition.md#en-04-26).
 
@@ -2109,6 +2365,8 @@ other warm hues.
 
 [中文](#zh-04-28) · [Chapter menu](#english)
 
+**Gaze cueing · 视线引导**　The viewer follows a character's gaze to another target.　[Glossary](#en-terms)
+
 **Choose by effect**　Turn the face up to the gate. For “Aim steps into the gate” try [Leading line](04-composition.md#en-04-24).
 
 **Beginner**
@@ -2142,6 +2400,8 @@ unobstructed line to the gate.
 ### 04-29　Convergence
 
 [中文](#zh-04-29) · [Chapter menu](#english)
+
+**Vanishing point · 消失点**　The apparent meeting point of a family of receding parallel lines.　[Glossary](#en-terms)
 
 **Choose by effect**　Narrow two railings toward the gate. For “Aim steps into the gate” try [Leading line](04-composition.md#en-04-24).
 
@@ -2177,6 +2437,8 @@ inside the gate and compress post spacing.
 
 [中文](#zh-04-30) · [Chapter menu](#english)
 
+**Planar composition · 平面化构图**　Reduce depth cues to emphasize silhouettes and color shapes.　[Glossary](#en-terms)
+
 **Choose by effect**　Face the facade squarely with minimal overlap. For “Near rocks, middle traveler, distant temple” try [Three planes](04-composition.md#en-04-31).
 
 **Beginner**
@@ -2210,6 +2472,8 @@ Separate the profile from trunks and keep edges equally sharp.
 ### 04-31　Three planes
 
 [中文](#zh-04-31) · [Chapter menu](#english)
+
+**Depth planes · 空间分层**　Foreground, middle ground and background convey distance.　[Glossary](#en-terms)
 
 **Choose by effect**　Near rocks, middle traveler, distant temple. For “Face the facade squarely with minimal overlap” try [Flat staging](04-composition.md#en-04-30).
 
@@ -2245,6 +2509,8 @@ the figure crisp and soften the red gate.
 
 [中文](#zh-04-32) · [Chapter menu](#english)
 
+**Occlusion · 遮挡关系**　Partial obstruction indicates which form is closer.　[Glossary](#en-terms)
+
 **Choose by effect**　Overlap a corner with a near branch. For “Near rocks, middle traveler, distant temple” try [Three planes](04-composition.md#en-04-31).
 
 **Beginner**
@@ -2278,6 +2544,8 @@ the hat.
 ### 04-33　Atmospheric layers
 
 [中文](#zh-04-33) · [Chapter menu](#english)
+
+**Atmospheric perspective · 空气透视**　Air scattering reduces distant detail and contrast.　[Glossary](#en-terms)
 
 **Choose by effect**　Fade successive tree lines. For “Overlap a corner with a near branch” try [Foreground occlusion](04-composition.md#en-04-32).
 
@@ -2313,6 +2581,8 @@ distant peaks close to sky value.
 
 [中文](#zh-04-34) · [Chapter menu](#english)
 
+**Upper negative space · 上方负空间**　Leave empty space between the subject and upper frame.　[Glossary](#en-terms)
+
 **Choose by effect**　Leave clear sky above the peaks. For “Keep only mist on the left” try [Side copy space](04-composition.md#en-04-35).
 
 **Beginner**
@@ -2347,6 +2617,8 @@ edges below the title area.
 
 [中文](#zh-04-35) · [Chapter menu](#english)
 
+**Lateral negative space · 侧向负空间**　Open space to one side can direct attention or accommodate type.　[Glossary](#en-terms)
+
 **Choose by effect**　Keep only mist on the left. For “Leave clear sky above the peaks” try [Headroom for type](04-composition.md#en-04-34).
 
 **Beginner**
@@ -2380,6 +2652,8 @@ center and even out the left.
 ### 04-36　Full bleed
 
 [中文](#zh-04-36) · [Chapter menu](#english)
+
+**Full bleed · 满版构图**　The image extends to the finished edge with no white margin.　[Glossary](#en-terms)
 
 **Choose by effect**　Extend canopy past all edges. For “Leave clear sky above the peaks” try [Headroom for type](04-composition.md#en-04-34).
 

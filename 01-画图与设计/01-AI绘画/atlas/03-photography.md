@@ -6,9 +6,41 @@
 
 # 03　摄影风格
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-03-01) · [全库术语索引](../../../TERMS.md#zh-a03)
+
 同一地点，摄影师为什么会选择不同的瞬间？
 
 **给工作现场选叙述重点**　[写实摄影](#zh-03-01) · [生活纪实](#zh-03-02) · [叙事电影](#zh-03-03) · [黑色电影](#zh-03-04) · [日系清新](#zh-03-05) · [商业摄影](#zh-03-06) · [时尚摄影](#zh-03-07)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [自然主义摄影](#zh-03-01) | Naturalistic photography | 让光线、质感和动作符合现场观察。 | 写实摄影 |
+| [纪实摄影](#zh-03-02) | Documentary photography | 以真实情境和可核查背景记录事件，生成图只能模拟其外观。 | 生活纪实 |
+| [场面调度](#zh-03-03) | Mise-en-scène | 安排人物、环境、灯光与道具，让一帧包含事件线索。 | 叙事电影 |
+| [黑色电影](#zh-03-04) | Film noir | 常以低调布光、遮挡和斜线营造不安。 | 黑色电影 |
+| [高明度配色](#zh-03-05) | High-value palette | 让浅色占较大面积，同时保留少量深色支点。 | 日系清新 |
+| [商业摄影](#zh-03-06) | Commercial photography | 按传播目的安排产品、卖点和版面空间。 | 商业摄影 |
+| [时装摄影](#zh-03-07) | Fashion photography | 让姿势、光线和场景呈现服装的结构与风格。 | 时尚摄影 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 环境肖像 | Environmental portrait | 把职业或生活环境作为人物信息。 |
+| 街头摄影 | Street photography | 观察公共空间中自然发生的瞬间。 |
+| 静物摄影 | Still-life photography | 围绕静止物件安排摆放和用光。 |
+| 微缩摄影 | Miniature photography | 拍摄比例模型并控制尺度线索。 |
+| 建筑摄影 | Architectural photography | 用视点和明暗描述建筑空间。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a03)
 
 ## 凌晨开工的面包师
 
@@ -21,6 +53,8 @@
 ### 03-01　写实摄影
 
 [English](#en-03-01) · [本章目录](#zh)
+
+**自然主义摄影 · Naturalistic photography**　让光线、质感和动作符合现场观察。　[术语表](#zh-terms)
 
 **怎么选**　面粉粘在湿指尖。想换成「趁师傅低头称面时抓拍」，看[生活纪实](03-photography.md#zh-03-02)。
 
@@ -53,6 +87,8 @@
 
 [English](#en-03-02) · [本章目录](#zh)
 
+**纪实摄影 · Documentary photography**　以真实情境和可核查背景记录事件，生成图只能模拟其外观。　[术语表](#zh-terms)
+
 **怎么选**　趁师傅低头称面时抓拍。想换成「面粉粘在湿指尖」，看[写实摄影](03-photography.md#zh-03-01)。
 
 **初阶**
@@ -83,6 +119,8 @@
 ### 03-03　叙事电影
 
 [English](#en-03-03) · [本章目录](#zh)
+
+**场面调度 · Mise-en-scène**　安排人物、环境、灯光与道具，让一帧包含事件线索。　[术语表](#zh-terms)
 
 **怎么选**　听见敲门声，手停在半空。想换成「百叶窗影切过半张脸」，看[黑色电影](03-photography.md#zh-03-04)。
 
@@ -115,6 +153,8 @@
 
 [English](#en-03-04) · [本章目录](#zh)
 
+**黑色电影 · Film noir**　常以低调布光、遮挡和斜线营造不安。　[术语表](#zh-terms)
+
 **怎么选**　百叶窗影切过半张脸。想换成「听见敲门声，手停在半空」，看[叙事电影](03-photography.md#zh-03-03)。
 
 **初阶**
@@ -145,6 +185,8 @@
 ### 03-05　日系清新
 
 [English](#en-03-05) · [本章目录](#zh)
+
+**高明度配色 · High-value palette**　让浅色占较大面积，同时保留少量深色支点。　[术语表](#zh-terms)
 
 **怎么选**　侧窗透白，浅木台反光。想换成「百叶窗影切过半张脸」，看[黑色电影](03-photography.md#zh-03-04)。
 
@@ -177,6 +219,8 @@
 
 [English](#en-03-06) · [本章目录](#zh)
 
+**商业摄影 · Commercial photography**　按传播目的安排产品、卖点和版面空间。　[术语表](#zh-terms)
+
 **怎么选**　刚切开的面包占前景。想换成「重点展示靛蓝工装的剪裁」，看[时尚摄影](03-photography.md#zh-03-07)。
 
 **初阶**
@@ -207,6 +251,8 @@
 ### 03-07　时尚摄影
 
 [English](#en-03-07) · [本章目录](#zh)
+
+**时装摄影 · Fashion photography**　让姿势、光线和场景呈现服装的结构与风格。　[术语表](#zh-terms)
 
 **怎么选**　重点展示靛蓝工装的剪裁。想换成「刚切开的面包占前景」，看[商业摄影](03-photography.md#zh-03-06)。
 
@@ -245,9 +291,41 @@
 
 # 03　Photographic approaches
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-03-01) · [All terms](../../../TERMS.md#en-a03)
+
 Which moment would a photographer wait for?
 
 **Choose an editorial focus**　[Realistic photography](#en-03-01) · [Documentary](#en-03-02) · [Cinematic still](#en-03-03) · [Film noir](#en-03-04) · [Airy daylight](#en-03-05) · [Commercial photography](#en-03-06) · [Fashion editorial](#en-03-07)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Naturalistic photography](#en-03-01) | 自然主义摄影 | Light, texture and gestures follow observed conditions. | Realistic photography |
+| [Documentary photography](#en-03-02) | 纪实摄影 | Documents real events in context. Synthetic images can emulate the look only. | Documentary |
+| [Mise-en-scène](#en-03-03) | 场面调度 | Arrange actors, setting, light and props to suggest a story. | Cinematic still |
+| [Film noir](#en-03-04) | 黑色电影 | Low-key light, obstructions and diagonals often suggest unease. | Film noir |
+| [High-value palette](#en-03-05) | 高明度配色 | Light colors dominate with a few dark anchors. | Airy daylight |
+| [Commercial photography](#en-03-06) | 商业摄影 | Stage products, benefits and layout space for a communication goal. | Commercial photography |
+| [Fashion photography](#en-03-07) | 时装摄影 | Pose, lighting and setting reveal garment construction and style. | Fashion editorial |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Environmental portrait | 环境肖像 | Use surroundings to describe a sitter. |
+| Street photography | 街头摄影 | Observe unscripted moments in public places. |
+| Still-life photography | 静物摄影 | Stage and light stationary objects. |
+| Miniature photography | 微缩摄影 | Photograph scale models while controlling cues to size. |
+| Architectural photography | 建筑摄影 | Describe built spaces through viewpoint and light. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a03)
 
 ## A baker starting before dawn
 
@@ -260,6 +338,8 @@ Decide whom viewers meet, what they learn or what they buy. Preserve context in 
 ### 03-01　Realistic photography
 
 [中文](#zh-03-01) · [Chapter menu](#english)
+
+**Naturalistic photography · 自然主义摄影**　Light, texture and gestures follow observed conditions.　[Glossary](#en-terms)
 
 **Choose by effect**　Flour sticks to damp fingertips. For “Catch the baker looking down at the scale” try [Documentary](03-photography.md#en-03-02).
 
@@ -295,6 +375,8 @@ under the palm and retain worn edges.
 
 [中文](#zh-03-02) · [Chapter menu](#english)
 
+**Documentary photography · 纪实摄影**　Documents real events in context. Synthetic images can emulate the look only.　[Glossary](#en-terms)
+
 **Choose by effect**　Catch the baker looking down at the scale. For “Flour sticks to damp fingertips” try [Realistic photography](03-photography.md#en-03-01).
 
 **Beginner**
@@ -329,6 +411,8 @@ worn aprons behind and keep eyes off camera.
 
 [中文](#zh-03-03) · [Chapter menu](#english)
 
+**Mise-en-scène · 场面调度**　Arrange actors, setting, light and props to suggest a story.　[Glossary](#en-terms)
+
 **Choose by effect**　Hands pause at a knock. For “Blind shadows cut across half the face” try [Film noir](03-photography.md#en-03-04).
 
 **Beginner**
@@ -361,6 +445,8 @@ timer glows behind on the left.
 ### 03-04　Film noir
 
 [中文](#zh-03-04) · [Chapter menu](#english)
+
+**Film noir · 黑色电影**　Low-key light, obstructions and diagonals often suggest unease.　[Glossary](#en-terms)
 
 **Choose by effect**　Blind shadows cut across half the face. For “Hands pause at a knock” try [Cinematic still](03-photography.md#en-03-03).
 
@@ -396,6 +482,8 @@ shadow, exposing one eye and the scale needle.
 
 [中文](#zh-03-05) · [Chapter menu](#english)
 
+**High-value palette · 高明度配色**　Light colors dominate with a few dark anchors.　[Glossary](#en-terms)
+
 **Choose by effect**　Use a luminous window and pale wood bounce. For “Blind shadows cut across half the face” try [Film noir](03-photography.md#en-03-04).
 
 **Beginner**
@@ -428,6 +516,8 @@ apron seams, cool gray shadows and pale gold crust.
 ### 03-06　Commercial photography
 
 [中文](#zh-03-06) · [Chapter menu](#english)
+
+**Commercial photography · 商业摄影**　Stage products, benefits and layout space for a communication goal.　[Glossary](#en-terms)
 
 **Choose by effect**　Feature a freshly split loaf up front. For “Feature the cut of an indigo work jacket” try [Fashion editorial](03-photography.md#en-03-07).
 
@@ -462,6 +552,8 @@ forward and support it from below. Reserve the right for pricing.
 ### 03-07　Fashion editorial
 
 [中文](#zh-03-07) · [Chapter menu](#english)
+
+**Fashion photography · 时装摄影**　Pose, lighting and setting reveal garment construction and style.　[Glossary](#en-terms)
 
 **Choose by effect**　Feature the cut of an indigo work jacket. For “Feature a freshly split loaf up front” try [Commercial photography](03-photography.md#en-03-06).
 

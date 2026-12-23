@@ -6,11 +6,51 @@
 
 # 01　艺术风格
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01-01) · [全库术语索引](../../../TERMS.md#zh-a01)
+
 怎样让一件普通物品看起来属于另一个世界？
 
 **让建筑承担情绪**　[印象派](#zh-01-01) · [表现主义](#zh-01-02) · [巴洛克](#zh-01-03) · [新艺术风格](#zh-01-04) · [北欧极简](#zh-01-05)
 
 **让日常物件变得陌生**　[复古港风](#zh-01-06) · [童话绘本](#zh-01-07) · [赛博朋克](#zh-01-08) · [超现实主义](#zh-01-09) · [写实主义](#zh-01-10)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [印象派](#zh-01-01) | Impressionism | 用相邻色块和短笔触捕捉瞬时光色。 | 印象派 |
+| [表现主义](#zh-01-02) | Expressionism | 改变形体和色彩来外化主观感受。 | 表现主义 |
+| [巴洛克](#zh-01-03) | Baroque | 常以强明暗、动势与纵深组织戏剧场面。 | 巴洛克 |
+| [新艺术运动](#zh-01-04) | Art Nouveau | 用植物般连续的曲线把结构和装饰连起来。 | 新艺术风格 |
+| [斯堪的纳维亚设计](#zh-01-05) | Scandinavian design | 这里取其功能清楚、自然材料和简洁轮廓的倾向。 | 北欧极简 |
+| [年代美术设计](#zh-01-06) | Period production design | 用特定时期的招牌、交通和陈设交代年代地域。 | 复古港风 |
+| [绘本插画](#zh-01-07) | Picture-book illustration | 靠角色动作、形状和翻页节奏推进故事。 | 童话绘本 |
+| [赛博朋克](#zh-01-08) | Cyberpunk | 把先进科技与受挤压的日常生活并置。 | 赛博朋克 |
+| [超现实主义](#zh-01-09) | Surrealism | 把可辨认的事物放入梦境般的反常关系。 | 超现实主义 |
+| [写实主义](#zh-01-10) | Realism | 以可观察的日常生活为依据，保留普通细节。 | 写实主义 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 立体主义 | Cubism | 将同一对象的多个观察角度重组到平面上。 |
+| 野兽派 | Fauvism | 用强烈的非自然色块组织形体。 |
+| 点彩主义 | Pointillism | 细小异色点在观看距离下形成混色感。 |
+| 包豪斯 | Bauhaus | 设计与艺术教育传统，常强调材料、功能与几何结构。 |
+| 装饰艺术 | Art Deco | 常用阶梯几何、对称和装饰性材质。 |
+| 极简主义 | Minimalism | 减少形体和装饰，让尺度和空间关系突出。 |
+| 浮世绘 | Ukiyo-e | 日本绘画与版画传统，常以轮廓和平涂表现世俗生活。 |
+| 波普艺术 | Pop art | 把广告、商品和大众图像带入艺术表达。 |
+| 未来主义 | Futurism | 以重复、斜线和碎片化形体表现速度。 |
+| 浪漫主义 | Romanticism | 强调个人情感、想象和自然的崇高感。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a01)
 
 ## 港口山坡上的小城
 
@@ -23,6 +63,8 @@
 ### 01-01　印象派
 
 [English](#en-01-01) · [本章目录](#zh)
+
+**印象派 · Impressionism**　用相邻色块和短笔触捕捉瞬时光色。　[术语表](#zh-terms)
 
 **怎么选**　短笔触并排点出粉墙和海光。想换成「屋墙内倾，天空翻卷成酸绿色」，看[表现主义](01-art.md#zh-01-02)。
 
@@ -55,6 +97,8 @@
 
 [English](#en-01-02) · [本章目录](#zh)
 
+**表现主义 · Expressionism**　改变形体和色彩来外化主观感受。　[术语表](#zh-terms)
+
 **怎么选**　屋墙内倾，天空翻卷成酸绿色。想换成「短笔触并排点出粉墙和海光」，看[印象派](01-art.md#zh-01-01)。
 
 **初阶**
@@ -85,6 +129,8 @@
 ### 01-03　巴洛克
 
 [English](#en-01-03) · [本章目录](#zh)
+
+**巴洛克 · Baroque**　常以强明暗、动势与纵深组织戏剧场面。　[术语表](#zh-terms)
 
 **怎么选**　斜光穿过翻滚的云，照到石阶。想换成「灰白立面只留一盏铜灯」，看[北欧极简](01-art.md#zh-01-05)。
 
@@ -117,6 +163,8 @@
 
 [English](#en-01-04) · [本章目录](#zh)
 
+**新艺术运动 · Art Nouveau**　用植物般连续的曲线把结构和装饰连起来。　[术语表](#zh-terms)
+
 **怎么选**　海浪曲线接到藤蔓边框。想换成「斜光穿过翻滚的云，照到石阶」，看[巴洛克](01-art.md#zh-01-03)。
 
 **初阶**
@@ -147,6 +195,8 @@
 ### 01-05　北欧极简
 
 [English](#en-01-05) · [本章目录](#zh)
+
+**斯堪的纳维亚设计 · Scandinavian design**　这里取其功能清楚、自然材料和简洁轮廓的倾向。　[术语表](#zh-terms)
 
 **怎么选**　灰白立面只留一盏铜灯。想换成「海浪曲线接到藤蔓边框」，看[新艺术风格](01-art.md#zh-01-04)。
 
@@ -185,6 +235,8 @@
 
 [English](#en-01-06) · [本章目录](#zh)
 
+**年代美术设计 · Period production design**　用特定时期的招牌、交通和陈设交代年代地域。　[术语表](#zh-terms)
+
 **怎么选**　旧灯箱叠在窄巷上方。想换成「旧砖墙上挂着自动分拣机械臂」，看[赛博朋克](01-art.md#zh-01-08)。
 
 **初阶**
@@ -215,6 +267,8 @@
 ### 01-07　童话绘本
 
 [English](#en-01-07) · [本章目录](#zh)
+
+**绘本插画 · Picture-book illustration**　靠角色动作、形状和翻页节奏推进故事。　[术语表](#zh-terms)
 
 **怎么选**　屋顶像软帽，圆窗透着蜂蜜色。想换成「转筒里是一片晴朗海岸」，看[超现实主义](01-art.md#zh-01-09)。
 
@@ -247,6 +301,8 @@
 
 [English](#en-01-08) · [本章目录](#zh)
 
+**赛博朋克 · Cyberpunk**　把先进科技与受挤压的日常生活并置。　[术语表](#zh-terms)
+
 **怎么选**　旧砖墙上挂着自动分拣机械臂。想换成「旧灯箱叠在窄巷上方」，看[复古港风](01-art.md#zh-01-06)。
 
 **初阶**
@@ -278,6 +334,8 @@
 
 [English](#en-01-09) · [本章目录](#zh)
 
+**超现实主义 · Surrealism**　把可辨认的事物放入梦境般的反常关系。　[术语表](#zh-terms)
+
 **怎么选**　转筒里是一片晴朗海岸。想换成「屋顶像软帽，圆窗透着蜂蜜色」，看[童话绘本](01-art.md#zh-01-07)。
 
 **初阶**
@@ -308,6 +366,8 @@
 ### 01-10　写实主义
 
 [English](#en-01-10) · [本章目录](#zh)
+
+**写实主义 · Realism**　以可观察的日常生活为依据，保留普通细节。　[术语表](#zh-terms)
 
 **怎么选**　描绘工人洗去袖口的油渍。想换成「转筒里是一片晴朗海岸」，看[超现实主义](01-art.md#zh-01-09)。
 
@@ -346,11 +406,51 @@
 
 # 01　Art direction
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01-01) · [All terms](../../../TERMS.md#en-a01)
+
 How can a familiar object belong to another world?
 
 **Let architecture carry emotion**　[Impressionism](#en-01-01) · [Expressionism](#en-01-02) · [Baroque](#en-01-03) · [Art Nouveau](#en-01-04) · [Nordic minimalism](#en-01-05)
 
 **Make the familiar strange**　[Retro Hong Kong streetscape](#en-01-06) · [Storybook](#en-01-07) · [Cyberpunk](#en-01-08) · [Surrealism](#en-01-09) · [Realism](#en-01-10)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Impressionism](#en-01-01) | 印象派 | Broken strokes and adjacent colors register fleeting light. | Impressionism |
+| [Expressionism](#en-01-02) | 表现主义 | Distorted shapes and colors convey inner feeling. | Expressionism |
+| [Baroque](#en-01-03) | 巴洛克 | Dramatic scenes often use strong tonal contrast, movement and depth. | Baroque |
+| [Art Nouveau](#en-01-04) | 新艺术运动 | Flowing organic curves unite structure and ornament. | Art Nouveau |
+| [Scandinavian design](#en-01-05) | 斯堪的纳维亚设计 | Here the emphasis is on function, natural materials and simple forms. | Nordic minimalism |
+| [Period production design](#en-01-06) | 年代美术设计 | Signs, transport and props locate a place in time. | Retro Hong Kong streetscape |
+| [Picture-book illustration](#en-01-07) | 绘本插画 | Gestures, shapes and page turns carry a story. | Storybook |
+| [Cyberpunk](#en-01-08) | 赛博朋克 | Advanced technology meets precarious everyday life. | Cyberpunk |
+| [Surrealism](#en-01-09) | 超现实主义 | Familiar objects enter improbable dreamlike relationships. | Surrealism |
+| [Realism](#en-01-10) | 写实主义 | Depict observable daily life with its ordinary particulars. | Realism |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Cubism | 立体主义 | Reassemble several viewpoints on one surface. |
+| Fauvism | 野兽派 | Model forms with bold non-naturalistic color. |
+| Pointillism | 点彩主义 | Small colored dots blend perceptually at a distance. |
+| Bauhaus | 包豪斯 | Design school associated with material, function and geometry. |
+| Art Deco | 装饰艺术 | Stepped geometry, symmetry and luxurious surfaces are common. |
+| Minimalism | 极简主义 | Reduce forms to foreground scale and space. |
+| Ukiyo-e | 浮世绘 | Japanese prints and paintings often depicting everyday life in outlined shapes. |
+| Pop art | 波普艺术 | Use commercial and popular imagery within art. |
+| Futurism | 未来主义 | Suggest speed with repetition, diagonals and fragmented forms. |
+| Romanticism | 浪漫主义 | Emphasize emotion, imagination and sublime nature. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a01)
 
 ## A hillside port
 
@@ -363,6 +463,8 @@ For covers, hold the tower upright and vary surrounding strokes. For wayfinding 
 ### 01-01　Impressionism
 
 [中文](#zh-01-01) · [Chapter menu](#english)
+
+**Impressionism · 印象派**　Broken strokes and adjacent colors register fleeting light.　[Glossary](#en-terms)
 
 **Choose by effect**　Set short strokes of pink walls beside glints of sea. For “Lean walls inward beneath a curling acid-green sky” try [Expressionism](01-art.md#en-01-02).
 
@@ -398,6 +500,8 @@ through pink light. Anchor the tower with three dark violet strokes.
 
 [中文](#zh-01-02) · [Chapter menu](#english)
 
+**Expressionism · 表现主义**　Distorted shapes and colors convey inner feeling.　[Glossary](#en-terms)
+
 **Choose by effect**　Lean walls inward beneath a curling acid-green sky. For “Set short strokes of pink walls beside glints of sea” try [Impressionism](01-art.md#en-01-01).
 
 **Beginner**
@@ -431,6 +535,8 @@ under an upright tower. Cut windows into black slits.
 ### 01-03　Baroque
 
 [中文](#zh-01-03) · [Chapter menu](#english)
+
+**Baroque · 巴洛克**　Dramatic scenes often use strong tonal contrast, movement and depth.　[Glossary](#en-terms)
 
 **Choose by effect**　Break rolling clouds with diagonal light on stone steps. For “Keep one brass lamp on a chalk facade” try [Nordic minimalism](01-art.md#en-01-05).
 
@@ -466,6 +572,8 @@ under a dark arch. Alternate light and shade up to a radiant spire.
 
 [中文](#zh-01-04) · [Chapter menu](#english)
 
+**Art Nouveau · 新艺术运动**　Flowing organic curves unite structure and ornament.　[Glossary](#en-terms)
+
 **Choose by effect**　Turn wave crests into curling vine borders. For “Break rolling clouds with diagonal light on stone steps” try [Baroque](01-art.md#en-01-03).
 
 **Beginner**
@@ -498,6 +606,8 @@ railing curves around a flat gold sun.
 ### 01-05　Nordic minimalism
 
 [中文](#zh-01-05) · [Chapter menu](#english)
+
+**Scandinavian design · 斯堪的纳维亚设计**　Here the emphasis is on function, natural materials and simple forms.　[Glossary](#en-terms)
 
 **Choose by effect**　Keep one brass lamp on a chalk facade. For “Turn wave crests into curling vine borders” try [Art Nouveau](01-art.md#en-01-04).
 
@@ -538,6 +648,8 @@ A frontal medium view keeps the window comparable. Enlarge the sock for children
 
 [中文](#zh-01-06) · [Chapter menu](#english)
 
+**Period production design · 年代美术设计**　Signs, transport and props locate a place in time.　[Glossary](#en-terms)
+
 **Choose by effect**　Stack faded lightboxes above the tight alley. For “Mount a sorting arm on battered brick” try [Cyberpunk](01-art.md#en-01-08).
 
 **Beginner**
@@ -571,6 +683,8 @@ tiles. Keep rust along the wet shutter and turn sign faces away.
 ### 01-07　Storybook
 
 [中文](#zh-01-07) · [Chapter menu](#english)
+
+**Picture-book illustration · 绘本插画**　Gestures, shapes and page turns carry a story.　[Glossary](#en-terms)
 
 **Choose by effect**　Bend the roof like a cap over honey light. For “Put a sunlit coast inside the drum” try [Surrealism](01-art.md#en-01-09).
 
@@ -606,6 +720,8 @@ door. Show a striped sock in the drum with rounded contours.
 
 [中文](#zh-01-08) · [Chapter menu](#english)
 
+**Cyberpunk · 赛博朋克**　Advanced technology meets precarious everyday life.　[Glossary](#en-terms)
+
 **Choose by effect**　Mount a sorting arm on battered brick. For “Stack faded lightboxes above the tight alley” try [Retro Hong Kong streetscape](01-art.md#en-01-06).
 
 **Beginner**
@@ -640,6 +756,8 @@ Expose wiring and reserve red for the coin slot.
 
 [中文](#zh-01-09) · [Chapter menu](#english)
 
+**Surrealism · 超现实主义**　Familiar objects enter improbable dreamlike relationships.　[Glossary](#en-terms)
+
 **Choose by effect**　Put a sunlit coast inside the drum. For “Bend the roof like a cap over honey light” try [Storybook](01-art.md#en-01-07).
 
 **Beginner**
@@ -673,6 +791,8 @@ trickle of seawater down the sloped tiles.
 ### 01-10　Realism
 
 [中文](#zh-01-10) · [Chapter menu](#english)
+
+**Realism · 写实主义**　Depict observable daily life with its ordinary particulars.　[Glossary](#en-terms)
 
 **Choose by effect**　Show a worker rinsing grease from a cuff. For “Put a sunlit coast inside the drum” try [Surrealism](01-art.md#en-01-09).
 
