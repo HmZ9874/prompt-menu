@@ -6,6 +6,8 @@
 
 # 表格分析 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t18)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[异常变化](#zh-01) · [贡献拆分](#zh-02) · [两表对账](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[接待压力](#zh-11) · [跨日归因](#zh-12) · [浏览次数](#zh-13) · [基期为零](#zh-14) · [等权日期](#zh-15) · [两天趋势](#zh-16) · [渠道同降](#zh-17)
 
 **交付前检查**　[账面结存](#zh-18) · [差异定位](#zh-19) · [截止核对](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [绝对变化量](#zh-01) | Absolute change | 本期数减基期数，保留正负方向和原单位。 | 异常变化 |
+| [贡献分解](#zh-02) | Contribution analysis | 把总变化拆到各个组成部分。 | 贡献拆分 |
+| [对账](#zh-03) | Reconciliation | 按同一标识和时间范围核对两组记录。 | 两表对账 |
+| [转化率](#zh-04) | Conversion rate | 目标行为数占符合条件基数的比例。 | 口径切换 |
+| [包含关系](#zh-05) | Subset relationship | 每个下游对象都应属于指定上游集合。 | 数据约束 |
+| [零分母](#zh-06) | Zero denominator | 分母为零时比率没有定义。 | 零分母 |
+| [百分点](#zh-07) | Percentage point · pp | 两个百分率直接相减所得差值的单位。 | 百分点 |
+| [加权合并率](#zh-08) | Pooled rate | 同口径下合计分子除以合计分母。 | 加权合并 |
+| [坐标轴基线](#zh-09) | Axis baseline | 柱形长度开始计算的参照数值。 | 图表误差 |
+| [因果归因](#zh-10) | Causal attribution | 判断某因素是否真正造成观察到的变化。 | 归因限制 |
+| [并发量](#zh-11) | Concurrency | 同一时刻同时需要处理的对象数量。 | 接待压力 |
+| [归因窗口](#zh-12) | Attribution window | 允许把后续行为归入某次接触的时间范围。 | 跨日归因 |
+| [浏览量](#zh-13) | Page views · PV | 页面被浏览的总次数，可含重复访问。 | 浏览次数 |
+| [相对变化率](#zh-14) | Relative change | 差额除以非零基期值。 | 基期为零 |
+| [简单平均](#zh-15) | Simple mean | 各项相加后除以项数，每项权重相同。 | 等权日期 |
+| [时间趋势](#zh-16) | Time trend | 跨多个观察时点呈现的方向性变化。 | 两天趋势 |
+| [分层分析](#zh-17) | Stratified analysis | 按渠道等维度分组后比较组内结果。 | 渠道同降 |
+| [账面结存](#zh-18) | Book inventory | 期初加流入减流出所得的记录余额。 | 账面结存 |
+| [盘点差异](#zh-19) | Inventory variance | 此处按实盘数量减账面数量计算。 | 差异定位 |
+| [截止测试](#zh-20) | Cutoff testing | 核对临近截止时刻的业务是否计入正确期间。 | 截止核对 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 统计粒度 | Granularity | 每条记录所代表的最小观察单位。 | [问题与口径](01-问题与口径.md#zh) |
+| 唯一键 | Unique key | 能唯一区分记录的字段或字段组合。 | [数据核对](02-数据核对.md#zh) |
+| 独立访客 | Unique visitors · UV | 指定时段按同一身份规则去重的访客。 | [报名率](03-报名率.md#zh) |
+| 基数效应 | Base effect | 基期大小使相同增量对应不同相对变化。 | [变化幅度](04-变化幅度.md#zh) |
+| 加权平均 | Weighted average | 按各自权重合并数值并除以权重总和。 | [跨日汇总](05-跨日汇总.md#zh) |
+| 双轴图 | Dual-axis chart | 同一图上使用两套尺度，视觉相关需谨慎解释。 | [图表表达](06-图表表达.md#zh) |
+| 辛普森悖论 | Simpson’s paradox | 分组内关系在合并后可能反转。 | [原因排查](07-原因排查.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t18)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　异常变化
 
 [English](#en-01) · [本页目录](#zh) · [贡献拆分](#zh-02)
+
+**绝对变化量 · Absolute change**　本期数减基期数，保留正负方向和原单位。　[术语表](#zh-terms)
 
 **适合**　找出变化方向相反的指标。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [两表对账](#zh-03)
 
+**贡献分解 · Contribution analysis**　把总变化拆到各个组成部分。　[术语表](#zh-terms)
+
 **适合**　拆出净增长来自哪里。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　两表对账
 
 [English](#en-03) · [本页目录](#zh) · [异常变化](#zh-01)
+
+**对账 · Reconciliation**　按同一标识和时间范围核对两组记录。　[术语表](#zh-terms)
 
 **适合**　若收款表只有58单如何排查。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [问题与口径](01-问题与口径.md) · [接待压力](#zh-11)
 
+**转化率 · Conversion rate**　目标行为数占符合条件基数的比例。　[术语表](#zh-terms)
+
 **适合**　比较发送和送达两种口径。
 
 **初阶**
@@ -190,6 +245,8 @@
 ### 05　数据约束
 
 [English](#en-05) · [本页目录](#zh) · [数据核对](02-数据核对.md) · [跨日归因](#zh-12)
+
+**包含关系 · Subset relationship**　每个下游对象都应属于指定上游集合。　[术语表](#zh-terms)
 
 **适合**　列逐行校验条件。
 
@@ -229,6 +286,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [报名率](03-报名率.md) · [浏览次数](#zh-13)
 
+**零分母 · Zero denominator**　分母为零时比率没有定义。　[术语表](#zh-terms)
+
 **适合**　写送达为零时的处理。
 
 **初阶**
@@ -266,6 +325,8 @@
 ### 07　百分点
 
 [English](#en-07) · [本页目录](#zh) · [变化幅度](04-变化幅度.md) · [基期为零](#zh-14)
+
+**百分点 · Percentage point · pp**　两个百分率直接相减所得差值的单位。　[术语表](#zh-terms)
 
 **适合**　比较两个渠道按送达人数计算的报名率。
 
@@ -305,6 +366,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [跨日汇总](05-跨日汇总.md) · [等权日期](#zh-15)
 
+**加权合并率 · Pooled rate**　同口径下合计分子除以合计分母。　[术语表](#zh-terms)
+
 **适合**　合并两渠道送达人次。
 
 **初阶**
@@ -343,6 +406,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [图表表达](06-图表表达.md) · [两天趋势](#zh-16)
 
+**坐标轴基线 · Axis baseline**　柱形长度开始计算的参照数值。　[术语表](#zh-terms)
+
 **适合**　做并列柱图说明。
 
 **初阶**
@@ -380,6 +445,8 @@
 ### 10　归因限制
 
 [English](#en-10) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [渠道同降](#zh-17)
+
+**因果归因 · Causal attribution**　判断某因素是否真正造成观察到的变化。　[术语表](#zh-terms)
 
 **适合**　判断乙文案是否更好。
 
@@ -422,6 +489,8 @@
 ### 11　接待压力
 
 [English](#en-11) · [本页目录](#zh) · [问题与口径](01-问题与口径.md) · [口径切换](#zh-04)
+
+**并发量 · Concurrency**　同一时刻同时需要处理的对象数量。　[术语表](#zh-terms)
 
 **变化**　若目标是减少工作人员的接待压力，还需要哪列？
 
@@ -471,6 +540,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [数据核对](02-数据核对.md) · [数据约束](#zh-05)
 
+**归因窗口 · Attribution window**　允许把后续行为归入某次接触的时间范围。　[术语表](#zh-terms)
+
 **变化**　若报名允许跨日归因，原有哪条检查不能照搬？
 
 **初阶**
@@ -518,6 +589,8 @@
 ### 13　浏览次数
 
 [English](#en-13) · [本页目录](#zh) · [报名率](03-报名率.md) · [零分母](#zh-06)
+
+**浏览量 · Page views · PV**　页面被浏览的总次数，可含重复访问。　[术语表](#zh-terms)
 
 **变化**　若把访问改为浏览次数，指标名称应怎样调整？
 
@@ -570,6 +643,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [变化幅度](04-变化幅度.md) · [百分点](#zh-07)
 
+**相对变化率 · Relative change**　差额除以非零基期值。　[术语表](#zh-terms)
+
 **变化**　若周一报名率为零，哪一种相对变化不能算？
 
 **初阶**
@@ -617,6 +692,8 @@
 ### 15　等权日期
 
 [English](#en-15) · [本页目录](#zh) · [跨日汇总](05-跨日汇总.md) · [加权合并](#zh-08)
+
+**简单平均 · Simple mean**　各项相加后除以项数，每项权重相同。　[术语表](#zh-terms)
 
 **变化**　若两天访问人数一样，两个平均值还会不同吗？
 
@@ -666,6 +743,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [图表表达](06-图表表达.md) · [图表误差](#zh-09)
 
+**时间趋势 · Time trend**　跨多个观察时点呈现的方向性变化。　[术语表](#zh-terms)
+
 **变化**　只有两个日期时，哪些长期趋势词不该用？
 
 **初阶**
@@ -713,6 +792,8 @@
 ### 17　渠道同降
 
 [English](#en-17) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [归因限制](#zh-10)
+
+**分层分析 · Stratified analysis**　按渠道等维度分组后比较组内结果。　[术语表](#zh-terms)
 
 **变化**　若每个渠道的比例也都下降，接着检查什么共同变化？
 
@@ -766,6 +847,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [差异定位](#zh-19)
 
+**账面结存 · Book inventory**　期初加流入减流出所得的记录余额。　[术语表](#zh-terms)
+
 **适合**　推算应有数量。
 
 **初阶**
@@ -801,6 +884,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [截止核对](#zh-20)
 
+**盘点差异 · Inventory variance**　此处按实盘数量减账面数量计算。　[术语表](#zh-terms)
+
 **适合**　列出差额方向。
 
 **初阶**
@@ -835,6 +920,8 @@
 ### 20　截止核对
 
 [English](#en-20) · [本页目录](#zh) · [账面结存](#zh-18)
+
+**截止测试 · Cutoff testing**　核对临近截止时刻的业务是否计入正确期间。　[术语表](#zh-terms)
 
 **适合**　排查在途记录。
 
@@ -877,6 +964,8 @@
 
 # Table analysis · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t18)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Unusual movement](#en-01) · [Contribution](#en-02) · [Reconcile](#en-03)
@@ -886,6 +975,51 @@
 **Change a constraint**　[Staff workload](#en-11) · [Delayed conversion](#en-12) · [Page views](#en-13) · [Zero baseline](#en-14) · [Equal traffic](#en-15) · [Two dates](#en-16) · [All channels down](#en-17)
 
 **Check before delivery**　[Book balance](#en-18) · [Variance](#en-19) · [Cutoff test](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Absolute change](#en-01) | 绝对变化量 | Current minus prior value in the original unit, retaining sign. | Unusual movement |
+| [Contribution analysis](#en-02) | 贡献分解 | Break total change into component contributions. | Contribution |
+| [Reconciliation](#en-03) | 对账 | Match records by common keys and time window. | Reconcile |
+| [Conversion rate](#en-04) | 转化率 | Share of an eligible base completing a target action. | Rate bases |
+| [Subset relationship](#en-05) | 包含关系 | Every downstream member belongs to the defined upstream set. | Integrity |
+| [Zero denominator](#en-06) | 零分母 | A ratio is undefined when its denominator is zero. | Zero denominator |
+| [Percentage point · pp](#en-07) | 百分点 | Unit of the arithmetic difference between percentages. | Percentage points |
+| [Pooled rate](#en-08) | 加权合并率 | Divide summed numerators by summed denominators on a consistent basis. | Weighted aggregation |
+| [Axis baseline](#en-09) | 坐标轴基线 | The reference value from which bar lengths start. | Chart clarity |
+| [Causal attribution](#en-10) | 因果归因 | Assess whether a factor caused the observed change. | Attribution |
+| [Concurrency](#en-11) | 并发量 | Number of cases requiring service at the same time. | Staff workload |
+| [Attribution window](#en-12) | 归因窗口 | Time within which an action may count toward a prior contact. | Delayed conversion |
+| [Page views · PV](#en-13) | 浏览量 | Total page views including repeat visits. | Page views |
+| [Relative change](#en-14) | 相对变化率 | Difference divided by a nonzero baseline. | Zero baseline |
+| [Simple mean](#en-15) | 简单平均 | Sum divided by count with equal weights. | Equal traffic |
+| [Time trend](#en-16) | 时间趋势 | A directional pattern across repeated observations. | Two dates |
+| [Stratified analysis](#en-17) | 分层分析 | Compare outcomes within groups such as channels. | All channels down |
+| [Book inventory](#en-18) | 账面结存 | Opening balance plus inflows less outflows. | Book balance |
+| [Inventory variance](#en-19) | 盘点差异 | Here, physical count minus book quantity. | Variance |
+| [Cutoff testing](#en-20) | 截止测试 | Check whether transactions near a boundary enter the proper period. | Cutoff test |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Granularity | 统计粒度 | The observation level represented by each row. | [Defining success](01-问题与口径.md#english) |
+| Unique key | 唯一键 | A field or combination identifying a record uniquely. | [Data checks](02-数据核对.md#english) |
+| Unique visitors · UV | 独立访客 | Visitors deduplicated within a period by one identity rule. | [Registration rate](03-报名率.md#english) |
+| Base effect | 基数效应 | Equal changes produce different rates on different bases. | [Measuring change](04-变化幅度.md#english) |
+| Weighted average | 加权平均 | Sum weighted values and divide by total weight. | [Combining days](05-跨日汇总.md#english) |
+| Dual-axis chart | 双轴图 | Two scales share a chart and may suggest misleading associations. | [Charts](06-图表表达.md#english) |
+| Simpson’s paradox | 辛普森悖论 | An association within groups can reverse after aggregation. | [Investigating causes](07-原因排查.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t18)
 
 ## One edit that matters
 
@@ -914,6 +1048,8 @@
 ### 01　Unusual movement
 
 [简体中文](#zh-01) · [Contents](#english) · [Contribution](#en-02)
+
+**Absolute change · 绝对变化量**　Current minus prior value in the original unit, retaining sign.　[Glossary](#en-terms)
 
 **Use for**　Find opposing movements.
 
@@ -954,6 +1090,8 @@ records.
 
 [简体中文](#zh-02) · [Contents](#english) · [Reconcile](#en-03)
 
+**Contribution analysis · 贡献分解**　Break total change into component contributions.　[Glossary](#en-terms)
+
 **Use for**　Decompose net growth.
 
 **Beginner**
@@ -992,6 +1130,8 @@ records.
 ### 03　Reconcile
 
 [简体中文](#zh-03) · [Contents](#english) · [Unusual movement](#en-01)
+
+**Reconciliation · 对账**　Match records by common keys and time window.　[Glossary](#en-terms)
 
 **Use for**　Investigate a payment report with 58 orders.
 
@@ -1038,6 +1178,8 @@ records.
 
 [简体中文](#zh-04) · [Contents](#english) · [Defining success](01-问题与口径.md#english) · [Staff workload](#en-11)
 
+**Conversion rate · 转化率**　Share of an eligible base completing a target action.　[Glossary](#en-terms)
+
 **Use for**　Compare sent and delivered bases.
 
 **Beginner**
@@ -1082,6 +1224,8 @@ cross-channel identities.
 
 [简体中文](#zh-05) · [Contents](#english) · [Data checks](02-数据核对.md#english) · [Delayed conversion](#en-12)
 
+**Subset relationship · 包含关系**　Every downstream member belongs to the defined upstream set.　[Glossary](#en-terms)
+
 **Use for**　Define row checks.
 
 **Beginner**
@@ -1123,6 +1267,8 @@ cross-channel identities.
 ### 06　Zero denominator
 
 [简体中文](#zh-06) · [Contents](#english) · [Registration rate](03-报名率.md#english) · [Page views](#en-13)
+
+**Zero denominator · 零分母**　A ratio is undefined when its denominator is zero.　[Glossary](#en-terms)
 
 **Use for**　Handle zero deliveries.
 
@@ -1166,6 +1312,8 @@ cross-channel identities.
 
 [简体中文](#zh-07) · [Contents](#english) · [Measuring change](04-变化幅度.md#english) · [Zero baseline](#en-14)
 
+**Percentage point · pp · 百分点**　Unit of the arithmetic difference between percentages.　[Glossary](#en-terms)
+
 **Use for**　Compare response among deliveries.
 
 **Beginner**
@@ -1207,6 +1355,8 @@ cross-channel identities.
 ### 08　Weighted aggregation
 
 [简体中文](#zh-08) · [Contents](#english) · [Combining days](05-跨日汇总.md#english) · [Equal traffic](#en-15)
+
+**Pooled rate · 加权合并率**　Divide summed numerators by summed denominators on a consistent basis.　[Glossary](#en-terms)
 
 **Use for**　Pool channel deliveries.
 
@@ -1252,6 +1402,8 @@ cross-channel identities.
 
 [简体中文](#zh-09) · [Contents](#english) · [Charts](06-图表表达.md#english) · [Two dates](#en-16)
 
+**Axis baseline · 坐标轴基线**　The reference value from which bar lengths start.　[Glossary](#en-terms)
+
 **Use for**　Specify paired bars.
 
 **Beginner**
@@ -1293,6 +1445,8 @@ cross-channel identities.
 ### 10　Attribution
 
 [简体中文](#zh-10) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [All channels down](#en-17)
+
+**Causal attribution · 因果归因**　Assess whether a factor caused the observed change.　[Glossary](#en-terms)
 
 **Use for**　Evaluate B copy.
 
@@ -1339,6 +1493,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Staff workload
 
 [简体中文](#zh-11) · [Contents](#english) · [Defining success](01-问题与口径.md#english) · [Rate bases](#en-04)
+
+**Concurrency · 并发量**　Number of cases requiring service at the same time.　[Glossary](#en-terms)
 
 **Change**　What else would help plan staffing?
 
@@ -1395,6 +1551,8 @@ Collect session, actual arrival time and concurrent attendance. Daily registrati
 
 [简体中文](#zh-12) · [Contents](#english) · [Data checks](02-数据核对.md#english) · [Integrity](#en-05)
 
+**Attribution window · 归因窗口**　Time within which an action may count toward a prior contact.　[Glossary](#en-terms)
+
 **Change**　What if later sign-ups credit an earlier visit?
 
 **Beginner**
@@ -1447,6 +1605,8 @@ Align attribution windows before applying a same-day upper bound.
 
 [简体中文](#zh-13) · [Contents](#english) · [Registration rate](03-报名率.md#english) · [Zero denominator](#en-06)
 
+**Page views · PV · 浏览量**　Total page views including repeat visits.　[Glossary](#en-terms)
+
 **Change**　What if you count page views instead?
 
 **Beginner**
@@ -1498,6 +1658,8 @@ Report sign-ups per 100 page views. One person can generate several views.
 ### 14　Zero baseline
 
 [简体中文](#zh-14) · [Contents](#english) · [Measuring change](04-变化幅度.md#english) · [Percentage points](#en-07)
+
+**Relative change · 相对变化率**　Difference divided by a nonzero baseline.　[Glossary](#en-terms)
 
 **Change**　What if Monday's rate were zero?
 
@@ -1554,6 +1716,8 @@ A relative rate change would lack a nonzero baseline. The percentage-point chang
 
 [简体中文](#zh-15) · [Contents](#english) · [Combining days](05-跨日汇总.md#english) · [Weighted aggregation](#en-08)
 
+**Simple mean · 简单平均**　Sum divided by count with equal weights.　[Glossary](#en-terms)
+
 **Change**　What if both days had equal visitors?
 
 **Beginner**
@@ -1606,6 +1770,8 @@ With equal positive counts the two averages match. Unique people still require d
 
 [简体中文](#zh-16) · [Contents](#english) · [Charts](06-图表表达.md#english) · [Chart clarity](#en-09)
 
+**Time trend · 时间趋势**　A directional pattern across repeated observations.　[Glossary](#en-terms)
+
 **Change**　What claims can't two days establish?
 
 **Beginner**
@@ -1657,6 +1823,8 @@ Avoid a persistent decline, seasonal pattern or definite long-term turning point
 ### 17　All channels down
 
 [简体中文](#zh-17) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [Attribution](#en-10)
+
+**Stratified analysis · 分层分析**　Compare outcomes within groups such as channels.　[Glossary](#en-terms)
 
 **Change**　What if all channels declined too?
 
@@ -1717,6 +1885,8 @@ Check shared registration pages, metric definitions, missing events and scheduli
 
 [简体中文](#zh-18) · [Contents](#english) · [Variance](#en-19)
 
+**Book inventory · 账面结存**　Opening balance plus inflows less outflows.　[Glossary](#en-terms)
+
 **Use for**　Compute expected stock.
 
 **Beginner**
@@ -1753,6 +1923,8 @@ the difference.
 
 [简体中文](#zh-19) · [Contents](#english) · [Cutoff test](#en-20)
 
+**Inventory variance · 盘点差异**　Here, physical count minus book quantity.　[Glossary](#en-terms)
+
 **Use for**　Identify variance direction.
 
 **Beginner**
@@ -1788,6 +1960,8 @@ the difference.
 ### 20　Cutoff test
 
 [简体中文](#zh-20) · [Contents](#english) · [Book balance](#en-18)
+
+**Cutoff testing · 截止测试**　Check whether transactions near a boundary enter the proper period.　[Glossary](#en-terms)
 
 **Use for**　Check timing differences.
 
