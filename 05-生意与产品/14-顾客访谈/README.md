@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../14-顾客访谈.md)
 
-# 顾客访谈 · 20 项分级菜单
+# 顾客访谈 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t14)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t14)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 目的抽样 | Purposive sampling | 按研究问题有意选择相关经历者。 | [筛选对象](01-筛选对象.md#zh) |
-| 参与者说明 | Participant information | 交代访谈目的、参与方式和退出选择。 | [访谈邀请](02-访谈邀请.md#zh) |
-| 关键事件法 | Critical incident technique | 围绕影响结果的具体事件还原经过。 | [回放经过](03-回放经过.md#zh) |
-| 社会赞许偏差 | Social desirability bias | 人们可能倾向给出显得得体的答案。 | [中性提问](04-中性提问.md#zh) |
-| 追问 | Probe | 根据前一个回答继续查明细节。 | [分支追问](05-分支追问.md#zh) |
-| 逐字稿 | Verbatim transcript | 按实际说出的内容记录访谈。 | [记录与编码](06-记录与编码.md#zh) |
-| 主题分析 | Thematic analysis | 从多份材料中识别反复出现的意义模式。 | [综合发现](07-综合发现.md#zh) |
+| [目的抽样](#zh-x01) | Purposive sampling | 按研究问题有意选择相关经历者。 | [筛选对象](01-筛选对象.md#zh) |
+| [参与者说明](#zh-x02) | Participant information | 交代访谈目的、参与方式和退出选择。 | [访谈邀请](02-访谈邀请.md#zh) |
+| [关键事件法](#zh-x03) | Critical incident technique | 围绕影响结果的具体事件还原经过。 | [回放经过](03-回放经过.md#zh) |
+| [社会赞许偏差](#zh-x04) | Social desirability bias | 人们可能倾向给出显得得体的答案。 | [中性提问](04-中性提问.md#zh) |
+| [追问](#zh-x05) | Probe | 根据前一个回答继续查明细节。 | [分支追问](05-分支追问.md#zh) |
+| [逐字稿](#zh-x06) | Verbatim transcript | 按实际说出的内容记录访谈。 | [记录与编码](06-记录与编码.md#zh) |
+| [主题分析](#zh-x07) | Thematic analysis | 从多份材料中识别反复出现的意义模式。 | [综合发现](07-综合发现.md#zh) |
+| [访谈提纲](#zh-x08) | Discussion guide | 按主题安排的问题和可选追问。 | [本页示例](#zh-x08) |
+| [受访者核对](#zh-x09) | Member checking | 请参与者核实研究者对其经历的理解。 | [本页示例](#zh-x09) |
+| [编码本](#zh-x10) | Codebook | 规定分析标签何时使用的手册。 | [本页示例](#zh-x10) |
+| [反思备忘录](#zh-x11) | Reflexive memo | 记录研究者自身立场可能怎样影响分析。 | [本页示例](#zh-x11) |
+| [资料三角验证](#zh-x12) | Data triangulation | 用不同来源对照同一判断。 | [本页示例](#zh-x12) |
 
 **延伸阅读**　[BCcampus · Qualitative interviews](https://pressbooks.bccampus.ca/jibcresearchmethods/chapter/10-3-conducting-qualitative-interviews/)
 
@@ -930,6 +935,409 @@
 
 > **示例或检查点**　不能说多数人找不到入口。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　目的抽样 · Purposive sampling
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按研究问题有意选择相关经历者。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。选择下一位受访者。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。选择下一位受访者。补访没有代取人又要上晚班的用户，
+说明筛选条件。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。选择下一位受访者。补访没有代取人又要上晚班的用户，
+说明筛选条件。输出访谈笔记和下一问，把原话、解释和未证实猜测分开。
+以「目的抽样」为重点，解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　刻意补空缺能看到尚未覆盖的经历。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　参与者说明 · Participant information
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　交代访谈目的、参与方式和退出选择。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写访谈开场。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写访谈开场。交代用途、时长和可跳过问题，录音另征同意。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写访谈开场。交代用途、时长和可跳过问题，录音另征同意。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「参与者说明」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　事前说明让参与者知道自己接受了什么。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　关键事件法 · Critical incident technique
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　围绕影响结果的具体事件还原经过。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。问一次具体的取件过程。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。问一次具体的取件过程。让甲复述到达、发现关门和后续安排。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。问一次具体的取件过程。让甲复述到达、发现关门和后续安排。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「关键事件法」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　按事件顺序更容易定位服务中断点。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　社会赞许偏差 · Social desirability bias
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　人们可能倾向给出显得得体的答案。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。减少讨好式回答。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。减少讨好式回答。先说明不同体验都欢迎，
+再问上一次不方便的地方或是否顺利。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。减少讨好式回答。先说明不同体验都欢迎，
+再问上一次不方便的地方或是否顺利。输出访谈笔记和下一问，把原话、
+解释和未证实猜测分开。以「社会赞许偏差」为重点，解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　受访者可能为了显得配合而隐藏麻烦。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　追问 · Probe
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　根据前一个回答继续查明细节。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。接着乙的话问一句。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。接着乙的话问一句。问当时怎么决定找邻居，不预设关门原因。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。接着乙的话问一句。问当时怎么决定找邻居，不预设关门原因。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「追问」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　相同代取行为可能出于不同动机。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　逐字稿 · Verbatim transcript
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按实际说出的内容记录访谈。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。逐人整理原话。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。逐人整理原话。保留代号和原措辞，未提供的停顿不补写。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。逐人整理原话。保留代号和原措辞，未提供的停顿不补写。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「逐字稿」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　原始措辞让后续解释可以复查。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　主题分析 · Thematic analysis
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从多份材料中识别反复出现的意义模式。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。归纳取件主题。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。归纳取件主题。用甲乙丙分别支持、
+限定或质疑时间不便这一解释。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。归纳取件主题。用甲乙丙分别支持、
+限定或质疑时间不便这一解释。输出访谈笔记和下一问，把原话、
+解释和未证实猜测分开。以「主题分析」为重点，解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　相反经历能指出主题适用的人群。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　访谈提纲 · Discussion guide
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按主题安排的问题和可选追问。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。排三道主问题。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。排三道主问题。先还原最近一次，再问选择，最后问期望。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。排三道主问题。先还原最近一次，再问选择，最后问期望。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「访谈提纲」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　先谈事实能减少期望对回忆的引导。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　受访者核对 · Member checking
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　请参与者核实研究者对其经历的理解。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。请乙确认理解。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。请乙确认理解。给出代取摘要，保留改正或补充的余地。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。请乙确认理解。给出代取摘要，保留改正或补充的余地。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「受访者核对」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　当事人的纠正可暴露对代取动机的误读。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　编码本 · Codebook
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　规定分析标签何时使用的手册。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。定义时间障碍标签。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。定义时间障碍标签。列纳入、排除与边界例，
+测试乙的话能否归入。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。定义时间障碍标签。列纳入、排除与边界例，
+测试乙的话能否归入。输出访谈笔记和下一问，把原话、解释和未证实猜测分开。
+以「编码本」为重点，解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　同一规则能减少不同分析员的漂移。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　反思备忘录 · Reflexive memo
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　记录研究者自身立场可能怎样影响分析。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写一段自查。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写一段自查。假设自己负责排班，指出可能忽略谁的意见。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。写一段自查。假设自己负责排班，指出可能忽略谁的意见。
+输出访谈笔记和下一问，把原话、解释和未证实猜测分开。以「反思备忘录」为重点，
+解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　对自己方案的偏爱会影响证据选择。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　资料三角验证 · Data triangulation
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用不同来源对照同一判断。
+
+**初阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。找可对照记录。
+```
+
+**中阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。找可对照记录。对照开放时段与匿名取件时间，
+说明仍未知的情况。
+```
+
+**高阶**
+
+```text
+访谈社区工具借用者。甲说「下班时已经关门」，乙说「我请邻居代取」，
+丙说「周六很方便」。找可对照记录。对照开放时段与匿名取件时间，
+说明仍未知的情况。输出访谈笔记和下一问，把原话、解释和未证实猜测分开。
+以「资料三角验证」为重点，解释一处判断及其依据。
+```
+
+**用户研究员为什么这样做**　成功记录看不到扑空的人。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../14-顾客访谈.md)
 
 ---
@@ -940,9 +1348,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../14-顾客访谈.md#english)
 
-# Customer interviews · 20 choices at three levels
+# Customer interviews · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t14)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t14)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -985,17 +1393,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Purposive sampling | 目的抽样 | Deliberately select people with relevant experience. | [Participant screening](01-筛选对象.md#english) |
-| Participant information | 参与者说明 | Explain purpose, participation and withdrawal. | [Invitation](02-访谈邀请.md#english) |
-| Critical incident technique | 关键事件法 | Reconstruct a specific incident affecting an outcome. | [Reconstructing events](03-回放经过.md#english) |
-| Social desirability bias | 社会赞许偏差 | Respondents may favor socially acceptable answers. | [Neutral wording](04-中性提问.md#english) |
-| Probe | 追问 | Follow up on a previous answer for detail. | [Branching follow-ups](05-分支追问.md#english) |
-| Verbatim transcript | 逐字稿 | Record an interview in the words actually spoken. | [Interview notes](06-记录与编码.md#english) |
-| Thematic analysis | 主题分析 | Identify recurring patterns of meaning across accounts. | [Synthesis](07-综合发现.md#english) |
+| [Purposive sampling](#en-x01) | 目的抽样 | Deliberately select people with relevant experience. | [Participant screening](01-筛选对象.md#english) |
+| [Participant information](#en-x02) | 参与者说明 | Explain purpose, participation and withdrawal. | [Invitation](02-访谈邀请.md#english) |
+| [Critical incident technique](#en-x03) | 关键事件法 | Reconstruct a specific incident affecting an outcome. | [Reconstructing events](03-回放经过.md#english) |
+| [Social desirability bias](#en-x04) | 社会赞许偏差 | Respondents may favor socially acceptable answers. | [Neutral wording](04-中性提问.md#english) |
+| [Probe](#en-x05) | 追问 | Follow up on a previous answer for detail. | [Branching follow-ups](05-分支追问.md#english) |
+| [Verbatim transcript](#en-x06) | 逐字稿 | Record an interview in the words actually spoken. | [Interview notes](06-记录与编码.md#english) |
+| [Thematic analysis](#en-x07) | 主题分析 | Identify recurring patterns of meaning across accounts. | [Synthesis](07-综合发现.md#english) |
+| [Discussion guide](#en-x08) | 访谈提纲 | A structured list of topics and optional probes. | [Worked example](#en-x08) |
+| [Member checking](#en-x09) | 受访者核对 | Inviting participants to check interpretations of their experiences. | [Worked example](#en-x09) |
+| [Codebook](#en-x10) | 编码本 | Rules for applying analytic labels. | [Worked example](#en-x10) |
+| [Reflexive memo](#en-x11) | 反思备忘录 | A note on how the researcher’s position may shape analysis. | [Worked example](#en-x11) |
+| [Data triangulation](#en-x12) | 资料三角验证 | Checking an interpretation across data sources. | [Worked example](#en-x12) |
 
 **Further reading**　[BCcampus · Qualitative interviews](https://pressbooks.bccampus.ca/jibcresearchmethods/chapter/10-3-conducting-qualitative-interviews/)
 
@@ -1966,5 +2379,436 @@ next.
 **Professional reasoning · User researcher**　Teams need observation separated from conjecture. Findings need a traceable case.
 
 > **Example or check**　Do not claim most missed the entry.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Purposive sampling · 目的抽样
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Deliberately select people with relevant experience.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Select the next participant.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Select the next participant.
+Seek a late-shift user without a proxy and specify criteria.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Select the next participant.
+Seek a late-shift user without a proxy and specify criteria. Write field notes
+and a next question. Separate quotations, interpretations and untested
+guesses. Explain one decision about Purposive sampling and the evidence behind
+it.
+```
+
+**Professional reasoning · User researcher**　Sampling for gaps uncovers missing experiences.
+
+<a id="en-x02"></a>
+
+### Extension 02　Participant information · 参与者说明
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Explain purpose, participation and withdrawal.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Draft an introduction.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Draft an introduction. State
+purpose, duration and right to skip and ask separately about recording.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Draft an introduction. State
+purpose, duration and right to skip and ask separately about recording. Write
+field notes and a next question. Separate quotations, interpretations and
+untested guesses. Explain one decision about Participant information and the
+evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Advance disclosure supports informed participation.
+
+<a id="en-x03"></a>
+
+### Extension 03　Critical incident technique · 关键事件法
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reconstruct a specific incident affecting an outcome.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask about one pickup
+incident.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask about one pickup
+incident. Ask A about arrival, discovering closure and what followed.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask about one pickup
+incident. Ask A about arrival, discovering closure and what followed. Write
+field notes and a next question. Separate quotations, interpretations and
+untested guesses. Explain one decision about Critical incident technique and
+the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　An event sequence locates where service broke down.
+
+<a id="en-x04"></a>
+
+### Extension 04　Social desirability bias · 社会赞许偏差
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Respondents may favor socially acceptable answers.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Reduce approval seeking.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Reduce approval seeking.
+Welcome mixed experiences and ask how the last attempt went.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Reduce approval seeking.
+Welcome mixed experiences and ask how the last attempt went. Write field notes
+and a next question. Separate quotations, interpretations and untested
+guesses. Explain one decision about Social desirability bias and the evidence
+behind it.
+```
+
+**Professional reasoning · User researcher**　People may hide problems to seem cooperative.
+
+<a id="en-x05"></a>
+
+### Extension 05　Probe · 追问
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Follow up on a previous answer for detail.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Follow up with B.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Follow up with B. Ask how
+the neighbor was chosen without assuming closure.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Follow up with B. Ask how
+the neighbor was chosen without assuming closure. Write field notes and a next
+question. Separate quotations, interpretations and untested guesses. Explain
+one decision about Probe and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Identical pickup arrangements can have different motives.
+
+<a id="en-x06"></a>
+
+### Extension 06　Verbatim transcript · 逐字稿
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Record an interview in the words actually spoken.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Transcribe each speaker.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Transcribe each speaker.
+Retain IDs and wording without inventing pauses.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Transcribe each speaker.
+Retain IDs and wording without inventing pauses. Write field notes and a next
+question. Separate quotations, interpretations and untested guesses. Explain
+one decision about Verbatim transcript and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Original wording makes later interpretations auditable.
+
+<a id="en-x07"></a>
+
+### Extension 07　Thematic analysis · 主题分析
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Identify recurring patterns of meaning across accounts.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify pickup themes.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify pickup themes. Use
+each account to support, qualify or challenge scheduling friction.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify pickup themes. Use
+each account to support, qualify or challenge scheduling friction. Write field
+notes and a next question. Separate quotations, interpretations and untested
+guesses. Explain one decision about Thematic analysis and the evidence behind
+it.
+```
+
+**Professional reasoning · User researcher**　Contrasting accounts delimit a theme.
+
+<a id="en-x08"></a>
+
+### Extension 08　Discussion guide · 访谈提纲
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A structured list of topics and optional probes.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Order three main questions.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Order three main questions.
+Move from recent events through choices to expectations.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Order three main questions.
+Move from recent events through choices to expectations. Write field notes and
+a next question. Separate quotations, interpretations and untested guesses.
+Explain one decision about Discussion guide and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Events first reduce priming from hypothetical wishes.
+
+<a id="en-x09"></a>
+
+### Extension 09　Member checking · 受访者核对
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Inviting participants to check interpretations of their experiences.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask B to check a summary.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask B to check a summary.
+Summarize the pickup and explicitly invite correction.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Ask B to check a summary.
+Summarize the pickup and explicitly invite correction. Write field notes and a
+next question. Separate quotations, interpretations and untested guesses.
+Explain one decision about Member checking and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　A correction can expose mistaken motives.
+
+<a id="en-x10"></a>
+
+### Extension 10　Codebook · 编码本
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Rules for applying analytic labels.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Define a timing barrier
+code.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Define a timing barrier
+code. Give inclusion, exclusion and borderline cases and test B.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Define a timing barrier
+code. Give inclusion, exclusion and borderline cases and test B. Write field
+notes and a next question. Separate quotations, interpretations and untested
+guesses. Explain one decision about Codebook and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Shared rules reduce variation between analysts.
+
+<a id="en-x11"></a>
+
+### Extension 11　Reflexive memo · 反思备忘录
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A note on how the researcher’s position may shape analysis.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Write a reflexive note.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Write a reflexive note. As a
+scheduler identify whose experience you might discount.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Write a reflexive note. As a
+scheduler identify whose experience you might discount. Write field notes and
+a next question. Separate quotations, interpretations and untested guesses.
+Explain one decision about Reflexive memo and the evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Attachment to a plan can bias evidence selection.
+
+<a id="en-x12"></a>
+
+### Extension 12　Data triangulation · 资料三角验证
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Checking an interpretation across data sources.
+
+**Beginner**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify corroborating
+records.
+```
+
+**Intermediate**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify corroborating
+records. Compare opening hours with anonymous pickup times and flag gaps.
+```
+
+**Advanced**
+
+```text
+Interview tool borrowers. A said “Closed after work.” B said “My neighbor
+picked it up.” C said “Saturday was convenient.”. Identify corroborating
+records. Compare opening hours with anonymous pickup times and flag gaps.
+Write field notes and a next question. Separate quotations, interpretations
+and untested guesses. Explain one decision about Data triangulation and the
+evidence behind it.
+```
+
+**Professional reasoning · User researcher**　Successful transactions omit failed visits.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../14-顾客访谈.md#english)
