@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../21-晚餐安排.md)
 
-# 晚餐安排 · 32 项分级菜单
+# 晚餐安排 · 80 项分级菜单
+
+> [**图解与专业术语 · 48 项**](field.md#zh)　[刀工与形状](field.md#zh-g1) · [传热与火候](field.md#zh-g2) · [调味与质地](field.md#zh-g3) · [厨房调度](field.md#zh-g4)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t21)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[米饭较干](#zh-11) · [偏好多蛋](#zh-12) · [无备用盘](#zh-13) · [备菜延误](#zh-14) · [大块炒蛋](#zh-15) · [番茄偏干](#zh-16) · [错峰吃饭](#zh-17)
 
 **交付前检查**　[偏好分配](#zh-18) · [色彩摆盘](#zh-19) · [复盘下次用量](#zh-20)
+
+![从条到丁](guide.svg)
+
+从左到右，将片切成粗条，再横切成丁。保持相近厚度有助于同时煮熟。　[粗条](field.md#zh-p03)
 
 <a id="zh-terms"></a>
 
@@ -1365,7 +1371,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../21-晚餐安排.md#english)
 
-# Dinner planning · 32 choices at three levels
+# Dinner planning · 80 choices at three levels
+
+> [**Illustrated terms · 48**](field.md#english)　[Knife cuts](field.md#en-g1) · [Heat and technique](field.md#en-g2) · [Seasoning and texture](field.md#en-g3) · [Kitchen scheduling](field.md#en-g4)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t21)
 
@@ -1378,6 +1386,10 @@
 **Change a constraint**　[Drier rice](#en-11) · [Unequal portions](#en-12) · [No spare plate](#en-13) · [Prep overrun](#en-14) · [Large curds](#en-15) · [Dry tomatoes](#en-16) · [Staggered serving](#en-17)
 
 **Check before delivery**　[Preferences](#en-18) · [Presentation](#en-19) · [Next time](#en-20)
+
+![From batons to dice](guide.svg)
+
+Slice, cut into batons, then crosscut into dice. Similar thickness helps pieces cook evenly.　[Batonnet](field.md#en-p03)
 
 <a id="en-terms"></a>
 
