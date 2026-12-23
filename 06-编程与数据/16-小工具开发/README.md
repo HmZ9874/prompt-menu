@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../16-小工具开发.md)
 
-# 小工具开发 · 20 项分级菜单
+# 小工具开发 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t16)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t16)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 最小可行产品 | Minimum viable product · MVP | 足以验证关键使用假设的最小可用版本。 | [最小功能](01-最小功能.md#zh) |
-| 空白字符 | Whitespace | 包括空格、制表符和换行等字符。 | [输入规则](02-输入规则.md#zh) |
-| 空状态 | Empty state | 没有可展示数据时的界面。 | [界面状态](03-界面状态.md#zh) |
-| 取余 | Remainder | 整数相除后余下的部分。 | [数据处理](04-数据处理.md#zh) |
-| 内存状态 | In-memory state | 只在当前运行环境中保留的数据。 | [数据边界](05-数据边界.md#zh) |
-| 只读控件 | Read-only control | 允许查看内容但限制直接修改的控件。 | [错误与恢复](06-错误与恢复.md#zh) |
-| 测试用例 | Test case | 一组前提、操作、输入和预期结果。 | [交付验收](07-交付验收.md#zh) |
+| [最小可行产品](#zh-x01) | Minimum viable product · MVP | 足以验证关键使用假设的最小可用版本。 | [最小功能](01-最小功能.md#zh) |
+| [空白字符](#zh-x02) | Whitespace | 包括空格、制表符和换行等字符。 | [输入规则](02-输入规则.md#zh) |
+| [空状态](#zh-x03) | Empty state | 没有可展示数据时的界面。 | [界面状态](03-界面状态.md#zh) |
+| [取余](#zh-x04) | Remainder | 整数相除后余下的部分。 | [数据处理](04-数据处理.md#zh) |
+| [内存状态](#zh-x05) | In-memory state | 只在当前运行环境中保留的数据。 | [数据边界](05-数据边界.md#zh) |
+| [只读控件](#zh-x06) | Read-only control | 允许查看内容但限制直接修改的控件。 | [错误与恢复](06-错误与恢复.md#zh) |
+| [测试用例](#zh-x07) | Test case | 一组前提、操作、输入和预期结果。 | [交付验收](07-交付验收.md#zh) |
+| [纯函数](#zh-x08) | Pure function | 同样输入得到相同结果且不改动外部状态的函数。 | [本页示例](#zh-x08) |
+| [幂等性](#zh-x09) | Idempotence | 相同操作重复执行后状态与执行一次一致。 | [本页示例](#zh-x09) |
+| [事件驱动](#zh-x10) | Event-driven design | 由点击等事件触发相应处理。 | [本页示例](#zh-x10) |
+| [语义化标记](#zh-x11) | Semantic HTML | 选择能表达内容角色的网页元素。 | [本页示例](#zh-x11) |
+| [时间复杂度](#zh-x12) | Time complexity | 输入规模增加时计算工作量的变化趋势。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t16)
 
@@ -928,6 +933,406 @@
 
 > **示例或检查点**　写明请输入非负整数。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　最小可行产品 · Minimum viable product · MVP
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　足以验证关键使用假设的最小可用版本。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+限定第一版范围。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+限定第一版范围。只做输入、分组和结果区，说明为何不用账号。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+限定第一版范围。只做输入、分组和结果区，说明为何不用账号。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「最小可行产品」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　先验证核心流程可避免为未知需求增加负担。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　空白字符 · Whitespace
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　包括空格、制表符和换行等字符。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+清理多余空格。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+清理多余空格。去掉行首尾空白，保留姓名内部空格。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+清理多余空格。去掉行首尾空白，保留姓名内部空格。提供可运行的单页代码，以甲、
+空行、乙、甲测试，写出两组预期结果并检查重复点击。以「空白字符」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　按所有空格拆分会破坏复姓或多词姓名。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　空状态 · Empty state
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　没有可展示数据时的界面。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+处理无人输入。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+处理无人输入。纯空白时清空旧名单并显示输入提示。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+处理无人输入。纯空白时清空旧名单并显示输入提示。提供可运行的单页代码，以甲、
+空行、乙、甲测试，写出两组预期结果并检查重复点击。以「空状态」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　旧名单会让用户误认新分组已成功。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　取余 · Remainder
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　整数相除后余下的部分。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+计算分组下标。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+计算分组下标。过滤空行后从零编号，用序号除二的余数选组。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+计算分组下标。过滤空行后从零编号，用序号除二的余数选组。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「取余」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　先编号会让空行占掉轮次。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　内存状态 · In-memory state
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　只在当前运行环境中保留的数据。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+说明名单保存在哪。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+说明名单保存在哪。仅在当前页面变量中维护结果，不写持久存储。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+说明名单保存在哪。仅在当前页面变量中维护结果，不写持久存储。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「内存状态」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　短期任务无需跨会话保留名单。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　只读控件 · Read-only control
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　允许查看内容但限制直接修改的控件。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+让结果可复制。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+让结果可复制。用带标签的只读文本框并保留键盘选择。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+让结果可复制。用带标签的只读文本框并保留键盘选择。提供可运行的单页代码，
+以甲、空行、乙、甲测试，写出两组预期结果并检查重复点击。
+以「只读控件」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　只读可减少误改，同时允许选择内容。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　测试用例 · Test case
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　一组前提、操作、输入和预期结果。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+列三个功能测试。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+列三个功能测试。覆盖全空、奇数行和同名，分别列输入输出。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+列三个功能测试。覆盖全空、奇数行和同名，分别列输入输出。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「测试用例」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　只有明确预期才能判断行为有没有变。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　纯函数 · Pure function
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同样输入得到相同结果且不改动外部状态的函数。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+抽出分组函数。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+抽出分组函数。以字符串为输入返回新数组，函数内不读页面。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+抽出分组函数。以字符串为输入返回新数组，函数内不读页面。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「纯函数」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　计算与界面分离便于独立测试。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　幂等性 · Idempotence
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相同操作重复执行后状态与执行一次一致。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+防止重复追加。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+防止重复追加。每次重新计算并替换结果，不去重姓名。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+防止重复追加。每次重新计算并替换结果，不去重姓名。提供可运行的单页代码，
+以甲、空行、乙、甲测试，写出两组预期结果并检查重复点击。以「幂等性」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　重复操作和重复输入代表不同问题。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　事件驱动 · Event-driven design
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　由点击等事件触发相应处理。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+绑定分组动作。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+绑定分组动作。只初始化一次处理器，让按键提交也走同一路径。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+绑定分组动作。只初始化一次处理器，让按键提交也走同一路径。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「事件驱动」为重点，解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　两条独立路径容易产生不同结果。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　语义化标记 · Semantic HTML
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　选择能表达内容角色的网页元素。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+改进表单结构。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+改进表单结构。使用标签、提交按钮和两组标题。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+改进表单结构。使用标签、提交按钮和两组标题。提供可运行的单页代码，以甲、
+空行、乙、甲测试，写出两组预期结果并检查重复点击。以「语义化标记」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　清楚的元素角色帮助辅助技术识别控件。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　时间复杂度 · Time complexity
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　输入规模增加时计算工作量的变化趋势。
+
+**初阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+分析分组效率。
+```
+
+**中阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+分析分组效率。区分字符总数和行数，逐步计算扫描与分配成本。
+```
+
+**高阶**
+
+```text
+做一个离线网页分组器。逐行输入姓名，忽略空行，按顺序轮流分到两组，同名保留。
+分析分组效率。区分字符总数和行数，逐步计算扫描与分配成本。
+提供可运行的单页代码，以甲、空行、乙、甲测试，
+写出两组预期结果并检查重复点击。以「时间复杂度」为重点，
+解释一处判断及其依据。
+```
+
+**开发者为什么这样做**　超长姓名让行数无法完全表示输入大小。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../16-小工具开发.md)
 
 ---
@@ -938,9 +1343,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../16-小工具开发.md#english)
 
-# Building a utility · 20 choices at three levels
+# Building a utility · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t16)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t16)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1388,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Minimum viable product · MVP | 最小可行产品 | Smallest usable version that tests an important assumption. | [Minimum feature set](01-最小功能.md#english) |
-| Whitespace | 空白字符 | Characters such as spaces, tabs and line breaks. | [Input rules](02-输入规则.md#english) |
-| Empty state | 空状态 | Interface shown when no data is available. | [Interface states](03-界面状态.md#english) |
-| Remainder | 取余 | Amount left after integer division. | [Processing logic](04-数据处理.md#english) |
-| In-memory state | 内存状态 | Data retained in the current running instance. | [Data boundaries](05-数据边界.md#english) |
-| Read-only control | 只读控件 | A control that displays content without direct editing. | [Copy recovery](06-错误与恢复.md#english) |
-| Test case | 测试用例 | A set of conditions, actions, inputs and expected results. | [Acceptance tests](07-交付验收.md#english) |
+| [Minimum viable product · MVP](#en-x01) | 最小可行产品 | Smallest usable version that tests an important assumption. | [Minimum feature set](01-最小功能.md#english) |
+| [Whitespace](#en-x02) | 空白字符 | Characters such as spaces, tabs and line breaks. | [Input rules](02-输入规则.md#english) |
+| [Empty state](#en-x03) | 空状态 | Interface shown when no data is available. | [Interface states](03-界面状态.md#english) |
+| [Remainder](#en-x04) | 取余 | Amount left after integer division. | [Processing logic](04-数据处理.md#english) |
+| [In-memory state](#en-x05) | 内存状态 | Data retained in the current running instance. | [Data boundaries](05-数据边界.md#english) |
+| [Read-only control](#en-x06) | 只读控件 | A control that displays content without direct editing. | [Copy recovery](06-错误与恢复.md#english) |
+| [Test case](#en-x07) | 测试用例 | A set of conditions, actions, inputs and expected results. | [Acceptance tests](07-交付验收.md#english) |
+| [Pure function](#en-x08) | 纯函数 | A function with deterministic output and no side effects. | [Worked example](#en-x08) |
+| [Idempotence](#en-x09) | 幂等性 | Repeating an operation leaves the same state as applying it once. | [Worked example](#en-x09) |
+| [Event-driven design](#en-x10) | 事件驱动 | Handling work in response to events such as clicks. | [Worked example](#en-x10) |
+| [Semantic HTML](#en-x11) | 语义化标记 | Using elements that convey the role of content. | [Worked example](#en-x11) |
+| [Time complexity](#en-x12) | 时间复杂度 | How computation grows with input size. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t16)
 
@@ -1966,5 +2376,439 @@ a prior result.
 **Professional reasoning · Software engineer**　Color alone cannot explain failure. Examples help define the contract.
 
 > **Example or check**　Say enter a nonnegative integer.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Minimum viable product · MVP · 最小可行产品
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Smallest usable version that tests an important assumption.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Scope the first version.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Scope the first version. Limit
+it to input, grouping and results and explain skipping accounts.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Scope the first version. Limit
+it to input, grouping and results and explain skipping accounts. Provide
+runnable single-page code. Test A, blank, B, A on separate lines. State both
+expected groups and check repeated clicks. Explain one decision about Minimum
+viable product · MVP and the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Testing the core flow first avoids speculative features.
+
+<a id="en-x02"></a>
+
+### Extension 02　Whitespace · 空白字符
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Characters such as spaces, tabs and line breaks.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Clean extra spaces.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Clean extra spaces. Trim line
+ends and retain spaces inside names.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Clean extra spaces. Trim line
+ends and retain spaces inside names. Provide runnable single-page code. Test
+A, blank, B, A on separate lines. State both expected groups and check
+repeated clicks. Explain one decision about Whitespace and the evidence behind
+it.
+```
+
+**Professional reasoning · Developer**　Splitting on all whitespace breaks multiword names.
+
+<a id="en-x03"></a>
+
+### Extension 03　Empty state · 空状态
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Interface shown when no data is available.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Handle no entries.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Handle no entries. Clear old
+lists and show guidance on whitespace only.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Handle no entries. Clear old
+lists and show guidance on whitespace only. Provide runnable single-page code.
+Test A, blank, B, A on separate lines. State both expected groups and check
+repeated clicks. Explain one decision about Empty state and the evidence
+behind it.
+```
+
+**Professional reasoning · Developer**　Stale results can suggest a successful new run.
+
+<a id="en-x04"></a>
+
+### Extension 04　Remainder · 取余
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Amount left after integer division.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Compute the group index.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Compute the group index. Index
+filtered rows from zero and use the remainder modulo two.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Compute the group index. Index
+filtered rows from zero and use the remainder modulo two. Provide runnable
+single-page code. Test A, blank, B, A on separate lines. State both expected
+groups and check repeated clicks. Explain one decision about Remainder and the
+evidence behind it.
+```
+
+**Professional reasoning · Developer**　Indexing before filtering gives blank rows a turn.
+
+<a id="en-x05"></a>
+
+### Extension 05　In-memory state · 内存状态
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Data retained in the current running instance.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Explain where names live.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Explain where names live. Keep
+results in page variables without persistent storage.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Explain where names live. Keep
+results in page variables without persistent storage. Provide runnable
+single-page code. Test A, blank, B, A on separate lines. State both expected
+groups and check repeated clicks. Explain one decision about In-memory state
+and the evidence behind it.
+```
+
+**Professional reasoning · Developer**　A short task needs no cross-session roster.
+
+<a id="en-x06"></a>
+
+### Extension 06　Read-only control · 只读控件
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A control that displays content without direct editing.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Make output copyable.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Make output copyable. Use
+labeled read-only fields with keyboard selection.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Make output copyable. Use
+labeled read-only fields with keyboard selection. Provide runnable single-page
+code. Test A, blank, B, A on separate lines. State both expected groups and
+check repeated clicks. Explain one decision about Read-only control and the
+evidence behind it.
+```
+
+**Professional reasoning · Developer**　Read-only output limits edits while allowing selection.
+
+<a id="en-x07"></a>
+
+### Extension 07　Test case · 测试用例
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A set of conditions, actions, inputs and expected results.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. List three functional tests.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. List three functional tests.
+Cover all blanks, odd counts and duplicates with expected outputs.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. List three functional tests.
+Cover all blanks, odd counts and duplicates with expected outputs. Provide
+runnable single-page code. Test A, blank, B, A on separate lines. State both
+expected groups and check repeated clicks. Explain one decision about Test
+case and the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Explicit expectations expose changed behavior.
+
+<a id="en-x08"></a>
+
+### Extension 08　Pure function · 纯函数
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A function with deterministic output and no side effects.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Extract a grouping function.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Extract a grouping function.
+Return new arrays from a string without reading the page.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Extract a grouping function.
+Return new arrays from a string without reading the page. Provide runnable
+single-page code. Test A, blank, B, A on separate lines. State both expected
+groups and check repeated clicks. Explain one decision about Pure function and
+the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Isolated logic can be tested independently.
+
+<a id="en-x09"></a>
+
+### Extension 09　Idempotence · 幂等性
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Repeating an operation leaves the same state as applying it once.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Prevent duplicate appends.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Prevent duplicate appends.
+Recompute and replace output without deduplicating names.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Prevent duplicate appends.
+Recompute and replace output without deduplicating names. Provide runnable
+single-page code. Test A, blank, B, A on separate lines. State both expected
+groups and check repeated clicks. Explain one decision about Idempotence and
+the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Repeated actions and repeated names are different cases.
+
+<a id="en-x10"></a>
+
+### Extension 10　Event-driven design · 事件驱动
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Handling work in response to events such as clicks.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Connect the grouping action.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Connect the grouping action.
+Bind once and route keyboard submission through the same path.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Connect the grouping action.
+Bind once and route keyboard submission through the same path. Provide
+runnable single-page code. Test A, blank, B, A on separate lines. State both
+expected groups and check repeated clicks. Explain one decision about
+Event-driven design and the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Independent paths can drift apart.
+
+<a id="en-x11"></a>
+
+### Extension 11　Semantic HTML · 语义化标记
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Using elements that convey the role of content.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Improve form structure.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Improve form structure. Use
+labels, a submit button and two group headings.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Improve form structure. Use
+labels, a submit button and two group headings. Provide runnable single-page
+code. Test A, blank, B, A on separate lines. State both expected groups and
+check repeated clicks. Explain one decision about Semantic HTML and the
+evidence behind it.
+```
+
+**Professional reasoning · Developer**　Element roles help assistive tools identify controls.
+
+<a id="en-x12"></a>
+
+### Extension 12　Time complexity · 时间复杂度
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How computation grows with input size.
+
+**Beginner**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Analyze grouping work.
+```
+
+**Intermediate**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Analyze grouping work.
+Distinguish characters from lines and count scanning and assignment work.
+```
+
+**Advanced**
+
+```text
+Build an offline web grouper. Take one name per line, skip blanks and
+alternate between two groups. Keep duplicates. Analyze grouping work.
+Distinguish characters from lines and count scanning and assignment work.
+Provide runnable single-page code. Test A, blank, B, A on separate lines.
+State both expected groups and check repeated clicks. Explain one decision
+about Time complexity and the evidence behind it.
+```
+
+**Professional reasoning · Developer**　Long names make row count an incomplete size measure.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../16-小工具开发.md#english)
