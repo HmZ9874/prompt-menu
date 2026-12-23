@@ -1,4 +1,10 @@
-# 提示词菜单
+<a id="zh"></a>
+
+# 提示词菜单 · Prompt Menu
+
+**简体中文** · [English ↓](#english)
+
+[Jump to the English menu and all 147 lessons](#english)
 
 **从你想做的事出发，学会把要求说清楚。**
 
@@ -73,4 +79,76 @@
 写清目标、已有材料、关键选择、限制、交付形式和怎样算做好。
 把需要我补充的事实标出来，不要替我编。
 另用一句话提醒我，这个领域最容易漏掉的一个细节是什么。
+```
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+# Prompt Menu
+
+**Start with something you want to do. Learn what details a specialist would ask about.**
+
+Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an English section. The links below open the English text.
+
+## Browse by task
+
+| Area | Pick a task |
+| --- | --- |
+| [Art & design](01-画图与设计/README.md#english) | [AI illustration](01-画图与设计/01-AI绘画/README.md#english) · [Event posters](01-画图与设计/02-活动海报.md#english) · [Logo design](01-画图与设计/03-标志设计.md#english) |
+| [Writing & video](02-写作与视频/README.md#english) | [Article writing](02-写作与视频/04-文章写作.md#english) · [Xiaohongshu posts](02-写作与视频/05-小红书笔记.md#english) · [Short video scripts](02-写作与视频/06-短视频脚本.md#english) |
+| [Work & communication](03-工作与沟通/README.md#english) | [Weekly updates](03-工作与沟通/07-工作周报.md#english) · [Presentation planning](03-工作与沟通/08-汇报PPT.md#english) · [Difficult messages](03-工作与沟通/09-沟通消息.md#english) |
+| [Learning & research](04-学习与研究/README.md#english) | [Understanding concepts](04-学习与研究/10-概念理解.md#english) · [Learning a skill](04-学习与研究/11-技能学习.md#english) · [Reading papers](04-学习与研究/12-论文阅读.md#english) |
+| [Business & product](05-生意与产品/README.md#english) | [Testing demand](05-生意与产品/13-需求验证.md#english) · [Customer interviews](05-生意与产品/14-顾客访谈.md#english) · [Product copy](05-生意与产品/15-商品文案.md#english) |
+| [Programming & data](06-编程与数据/README.md#english) | [Building a utility](06-编程与数据/16-小工具开发.md#english) · [Debugging](06-编程与数据/17-报错排查.md#english) · [Table analysis](06-编程与数据/18-表格分析.md#english) |
+| [Everyday decisions](07-日常与选择/README.md#english) | [Trip planning](07-日常与选择/19-旅行规划.md#english) · [Product comparisons](07-日常与选择/20-选购比较.md#english) · [Dinner planning](07-日常与选择/21-晚餐安排.md#english) |
+
+## Pick a level
+
+| Level | Use it when | Example from the lighting lesson |
+| --- | --- | --- |
+| Beginner | Try one effect. | Warm light catches the rain at the door. |
+| Intermediate | Specify where the effect belongs. | Light from behind and to the right outlines the hood and nearby rain. |
+| Advanced | Decide what catches the eye first. | Let warm light skim the right shoulder. Cool skylight barely reveals folds in the coat. Keep reflections dimmer than the shoulder. |
+
+Copy a full prompt and replace the example details. When you don't know where to begin, open **Let AI guide me** in a task.
+
+## One book swap, six professional perspectives
+
+These are fictional practice scenarios. Try a version, change one condition and see what needs to change in the result.
+
+| Question | Lesson |
+| --- | --- |
+| How can passersby read the poster at a glance? | [Reading order](01-画图与设计/02-活动海报/02-信息层级.md#english) |
+| Can viewers follow a book exchange in twenty seconds? | [Continuity](02-写作与视频/06-短视频脚本/04-动作连续性.md#english) |
+| Do two groups of nine always fit in twelve seats? | [Stress-testing a plan](03-工作与沟通/08-汇报PPT/05-方案与反例.md#english) |
+| What if a registration is canceled later? | [Skill dependencies](04-学习与研究/11-技能学习/03-技能依赖.md#english) |
+| Why did someone leave without signing up? | [Neutral wording](05-生意与产品/14-顾客访谈/04-中性提问.md#english) |
+| How can sign-ups grow while the registration rate falls? | [Measuring change](06-编程与数据/18-表格分析/04-变化幅度.md#english) |
+
+**Everyday examples** · [When to turn back](07-日常与选择/19-旅行规划/07-途中决策.md#english) · [Compare two backpacks](07-日常与选择/20-选购比较/05-对照试背.md#english) · [Schedule a one-pan dinner](07-日常与选择/21-晚餐安排/04-一口锅排程.md#english)
+
+**Start with a picture** · [AI illustration](01-画图与设计/01-AI绘画/README.md#english) · [Visual glossary](AI绘画菜单.md#english) · [Choose a wallpaper](01-画图与设计/01-AI绘画/跟着选.md#english)
+
+## Can't find your task?
+
+Tell the AI about a problem, such as turning old family photos into an album. Copy this prompt to get started.
+
+```text
+Help me turn a rough idea into a prompt I can use in a fresh conversation.
+Assume I know very little about the field.
+Ask what I want to accomplish or where I got stuck, unless I already told you.
+Pick the most important detail a specialist would check that a beginner might
+miss.
+Ask one question per round. Show three options A, B and C using my situation
+and explain the likely outcome of each. Let me mix options or suggest my own.
+If I choose D for unsure, show two contrasting samples, recommend one and say
+why.
+Adapt the next question to my answer. Stop after three rounds or when I say to
+finish.
+Give a self-contained prompt with the goal, materials, decisions, constraints,
+deliverable and success criteria. Flag facts I need to supply. Never invent
+them. Add one sentence about an easy-to-miss detail.
 ```

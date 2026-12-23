@@ -1,3 +1,7 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
 [提示词菜单](README.md)　/　[画图与设计](01-画图与设计/README.md)　/　[AI 绘画分级教程](01-画图与设计/01-AI绘画/README.md)
 
 # AI 绘画菜单 · 同一家咖啡店，怎么画出不同的感觉？
@@ -349,4 +353,324 @@ D 表示你替我选并说明理由。我说“展开”时再列出这一组的
 
 最后输出一段完整的中文绘图提示词，另列画幅比例和我明确要求避开的内容。
 用一句话说明你替我补了什么，再给一个只改变光线的对照版本，便于我试画比较。
+```
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Prompt Menu](README.md#english) · [Art & design](01-画图与设计/README.md#english) · [Illustration lessons](01-画图与设计/01-AI绘画/README.md#english)
+
+# AI illustration menu
+
+**Shared scene** · A visitor in a yellow raincoat opens the door of a glowing corner café in the rain. Choose the changes you want. Skip the rest. The stars build recipe A.
+
+[Style](#en-style) · [Composition](#en-composition) · [Lighting](#en-light) · [Camera](#en-camera) · [Finishing touches](#en-details) · [Recipes](#en-recipes)
+
+<a id="en-style"></a>
+
+## 1. Style and medium
+
+### Choose a medium
+
+| Choice | What to describe |
+| --- | --- |
+| Realistic photo ★ | Wet seams, worn handle and beads on glass |
+| Watercolor | Wet washes, bleeding light, white paper for highlights |
+| Oils | Thick shadows and knife marks in the gold reflections |
+| Gouache | Opaque blue-gray blocks and one yellow coat |
+| Colored pencil | Hatched rain with paper grain showing through |
+| Ink and wash | Black architectural lines with touches of color |
+| Chinese ink painting | Deep eaves, thin mist and one yellow accent |
+| Woodcut | Black and white masses with diagonal carved rain |
+| Vector illustration | Simple shop, umbrella and person silhouettes |
+| Hand-drawn animation | Clear character shapes and painted surroundings |
+| Comic halftone | Varied line weights and dot shading |
+| Pixel art | A limited palette, glowing grids and bright single drops |
+| Paper collage | Cut street and storefront layers casting small shadows |
+| Clay stop-motion | Rounded figures and visible fingerprints |
+| Miniature 3D model | A tabletop shop with tiny seats and lamps |
+| Realistic 3D render | Distinct glass, metal, wet pavement and fabric |
+
+### Add a visual direction
+
+| Choice | What to describe |
+| --- | --- |
+| Documentary | An accidental moment with imperfect edges |
+| Cinematic ★ | The door barely opens and the visitor hesitates |
+| Vintage film | Lifted blacks, fine grain and a little glow |
+| Film noir | Deep shadow, angled light and a silhouette |
+| Japanese airy photography | Pale wood, clear drops and soft whites |
+| Retro Hong Kong | Dense lanes, old signs and red-green reflections |
+| Nordic minimalism | An empty wall and a single lamp |
+| Storybook | Curved roofs and a welcoming window |
+| Impressionism | Short strokes that merge figures into rain |
+| Art Nouveau | Plant-like curls and a decorative border |
+| Cyberpunk | Electronic signs on wet futuristic streets |
+| Surrealism | A sunny shore inside a rainy doorway |
+
+### Pick one or two emotions
+
+| Choice | What to describe |
+| --- | --- |
+| Welcome ★ | A warm crack of light and a waiting chair |
+| Loneliness | A tiny figure on an empty street |
+| Stillness | Straight drizzle and nearly intact reflections |
+| Suspense | A second shadow inside the door |
+| Romance | Paired umbrellas and two cups |
+| Busy street | Crossing umbrellas and streaks of traffic |
+| Dreamlike | Mist and diffused points of light |
+| Pressure | High walls and a narrow sliver of space |
+
+<a id="en-composition"></a>
+
+## 2. Composition and canvas
+
+### Aspect ratio
+
+| Choice | What to describe |
+| --- | --- |
+| 1:1 | Center the door for a square avatar |
+| 4:5 | Stack sign, figure and reflection on a feed cover |
+| 2:3 | Extra room for roof and pavement on a poster |
+| 9:16 | Phone wallpaper with space for clock and controls |
+| 4:3 | A compact horizontal scene |
+| 3:2 | Street photo with room on the sides |
+| 16:9 ★ | A visitor alongside a long street |
+| 2.39:1 | Ultrawide strip of lamps and distance |
+
+**Choose a subject** · Person ★ for action, shop for architecture, object for texture, or a whole street with the shop as one small light.
+
+### Where the eye lands
+
+| Choice | What to describe |
+| --- | --- |
+| Center | Immediate emphasis on the visitor |
+| Thirds ★ | Person on the right third, street on the left |
+| Symmetry | Matching windows flank the door |
+| Diagonal | Curb rises from bottom left to the entrance |
+| Triangle | Two lamps and the visitor form three corners |
+| Frame within a frame | Look through an arch or beneath an umbrella |
+| Negative space | Quiet misty wall for text |
+| Reflection | Puddle dominates, real scene at the top |
+| Repetition and contrast | One bright door among dark windows |
+| Open frame | Passersby and umbrellas cut off at the edges |
+
+### How the eye moves
+
+| Choice | What to describe |
+| --- | --- |
+| Leading line ★ | Gold reflection connects the lower left to the door |
+| S-curve | A path winds around planters and cars |
+| Light and dark | A lit door reveals someone in shadow |
+| Color | The only bright yellow in a gray street |
+| Gaze | A passerby looks at the shop |
+| Convergence | Roof and curb lines meet at the shop |
+
+**Depth and empty space** · Choose a flat facade, three layers ★ (puddle, visitor, seats), a blurred foreground umbrella, fading mist, a quiet upper area, a clear side for titles or a detailed full bleed.
+
+<a id="en-light"></a>
+
+## 3. Lighting
+
+### Ambient light
+
+| Choice | What to describe |
+| --- | --- |
+| Dawn mist | Pale distance and the first lamp |
+| Overcast rain | Broad sky, soft shadows and silvery pavement |
+| After rain | A shaft of sunlight through clouds |
+| Golden hour | Low warm light and long shadows |
+| Blue hour ★ | Blue sky detail and emerging shop lights |
+| Deep night | Streetlights and windows define what is visible |
+
+### Main and optional fill sources
+
+| Choice | What to describe |
+| --- | --- |
+| Cloudy sky | Even illumination |
+| Shop window ★ | A warm destination at the doorway |
+| Incandescent bulb | Amber light on wood and leather |
+| Streetlight | A pool of visible rain |
+| Headlights | A low beam across puddles |
+| Neon | Colored bands on glass and clothing |
+| Flash | Bright near drops and a dark background |
+| Bounce | Weak fill from a light wall or wet road |
+
+### Direction relative to the camera
+
+| Choice | What to describe |
+| --- | --- |
+| Front | See the print and color of the coat |
+| Front-side | Light and shaded surfaces both visible |
+| Side | Grazing light reveals creases and brick |
+| Rear-side ★ | Door light outlines one shoulder and hood |
+| Back | Dark body against a glowing window |
+| Top | Bright hood, deep shadow beneath |
+| Below | Unusual light reflected up from a puddle |
+
+- **Quality** · Hard, distinct shadows or soft transitions ★ through frosted glass.
+- **Contrast** · Low for haze, medium ★ for readable shadows, high for graphic silhouettes.
+- **Overall brightness** · High-key for pale surfaces, midtones for everyday light, low-key ★ for small pools of brightness.
+- **Light color** · Warm, cool, mixed ★ with a cold street and warm café, or colored neon.
+
+### Add up to two effects
+
+| Choice | What to describe |
+| --- | --- |
+| Rim light | Separate shoulders from the background |
+| Volumetric light | A visible shaft through mist |
+| Wet reflections ★ | Ripples interrupt window reflections |
+| Bokeh | Soft discs from distant out-of-focus lamps |
+| Bloom | A light halo around the brightest sign |
+| Lens flare | A bright source sends rings across the lens |
+| Patterned shadows | Window frames or blinds cast stripes |
+| Silhouette | Tell the story through shape alone |
+
+<a id="en-camera"></a>
+
+## 4. Camera and viewpoint
+
+### Shot size
+
+| Choice | What to describe |
+| --- | --- |
+| Extreme wide | A district with one glowing shop |
+| Wide | A street and an identifiable small visitor |
+| Full shot ★ | Head to toe, doorway, canopy and reflection |
+| Medium | Waist up, emphasis on the gesture |
+| Medium close-up | Shoulders, expression and dripping hood |
+| Close-up | Fingers touching metal |
+| Extreme close-up | An inverted lamp inside one drop |
+
+### Observer position
+
+| Choice | What to describe |
+| --- | --- |
+| Across the street | Detached observer |
+| Same sidewalk ★ | A few steps away with a view inside |
+| Following behind | Enter with the visitor |
+| Over the shoulder | A hood frames what lies ahead |
+| First person | My yellow sleeve reaching for the handle |
+| Inside looking out | Someone waiting behind wet glass |
+| Beside a puddle | A visitor crossing their own reflection |
+
+### Height and tilt
+
+| Choice | What to describe |
+| --- | --- |
+| Eye level ★ | A standing observer |
+| Low looking up | Tall figure and doorway |
+| High looking down | Show umbrellas, street and positions |
+| Vertical overhead | Geometric paving and umbrella shapes |
+| Ground level | Shoes, splashes and reflections |
+| Dutch angle | Tilted horizon creates unease |
+
+**Focal lengths** below are full-frame equivalents. For similar subject size, change your distance as well. From one fixed viewpoint, focal length primarily changes framing. Position determines perspective.
+
+### Field of view
+
+| Choice | What to describe |
+| --- | --- |
+| 14–20 mm | Move close for enlarged hands and dramatic receding lines |
+| 24–28 mm | Fit a shop and street from nearby |
+| 35 mm ★ | Show action with its surroundings |
+| 50 mm | Narrow attention to the person and door |
+| 85 mm | Step back for a cleaner portrait and closer-looking background |
+| 135–200 mm | Stack distant signs, lamps and figures from far away |
+
+**Special lenses** · Macro for droplets, fisheye for curved edges, shift for upright architecture, or tilt for a narrow band of focus and a miniature effect.
+
+**Focus point** · Eyes, coat and hand ★, window droplets, a chair or a reflection.
+
+### Depth of field
+
+| Choice | What to describe |
+| --- | --- |
+| Very shallow | One glass droplet against soft blocks of color |
+| Shallow | Sharp visitor with blurred lights, try f/1.8–f/2.8 |
+| Moderate ★ | Doorframe distinct, seats soft but legible, try f/4–f/5.6 |
+| Deep | Near paving and distant buildings recognizable, try a wide lens at f/8–f/11 |
+
+Describe the intended sharp and blurred areas first. Distance, lens, aperture and subject-to-background separation all matter.
+
+### Motion
+
+| Choice | What to describe |
+| --- | --- |
+| Freeze | Individual drops suspended |
+| Natural capture ★ | Sharp hand and short rain trails |
+| Slow shutter | Still architecture with blurred people |
+| Panning | Follow a moving figure against a streaked background |
+| Long exposure | Light trails, fixed buildings and faint moving figures |
+
+<a id="en-details"></a>
+
+## 5. Color, texture and atmosphere
+
+### Finishing touches
+
+| Choice | What to describe |
+| --- | --- |
+| Palette | Blue-gray and amber ★, dark green and wine, cream and brown, indigo and neon pink, monochrome or selective yellow |
+| Saturation | Nearly gray, muted with vivid subject ★, natural or bold |
+| Surfaces | Wet stone ★, rough brick, frosted glass, old wood, metal or fabric |
+| Weather | Drizzle ★, downpour, mist after rain, dripping eaves or windblown rain |
+| Finish | Crisp detail, fine grain ★, soft focus, fading, paper fibers or visible brushstrokes |
+| Action | Reaching, opening a crack ★, glancing back, folding an umbrella or shaking off water |
+| Exclude | Extra people, illegible signs, excessive glow, clutter or cropped hands and feet |
+
+<a id="en-recipes"></a>
+
+## 6. Try three combinations
+
+### A. Home through the rain ★
+
+```text
+16:9 realistic cinematic still at blue hour in light drizzle. A visitor in a
+bright yellow coat on the right third cracks open a café door. Full figure,
+eye level, 35 mm view from the same sidewalk. A broken golden reflection leads
+from lower left across wet stone to the door.
+Soft amber light outlines the shoulder and hood. A waiting chair is visible
+inside. Keep blue-gray brick texture in the dark street. Moderate contrast,
+clear hand and doorframe, slightly soft chairs, short rain trails and fine
+film grain. Quiet relief at coming home.
+```
+
+### B. Waiting inside
+
+```text
+4:5 realistic portrait from inside the café. A smiling visitor under a wet
+yellow hood looks into the lens. Frame from the shoulders up with an 85 mm
+feel. Focus on the eyes. Traffic becomes soft discs. A narrow wood frame at
+left, warm side-front light on natural skin, sharp drops on the hood and a
+cool street beyond.
+```
+
+### C. The corner shop
+
+```text
+Vertical 9:16 watercolor storybook wallpaper, looking across a rainy street.
+Place a small warm café and a tiny yellow figure pushing the door in the lower
+half. Blend blue-gray mist wet on wet. Break the orange reflection into
+patches. Outline only the handle, person and windows. Leave the top quarter
+pale for the clock. No lettering or icons.
+```
+
+## 7. Ask the AI to build a menu
+
+```text
+Act as my art director. Ask about subject and use, skipping facts I gave you.
+If I supply a menu, choose relevant options. Otherwise design choices for my
+subject.
+Work through medium and mood, composition and space, lighting, then camera and
+motion. Preserve earlier choices. In each round ask one question and give
+three concrete scenes labeled A, B and C. Put jargon in parentheses. Option D
+means choose for me and explain. Expand a category when asked.
+Explain any conflicting effects and ask which to prioritize. Stop asking when
+I say to generate. Provide one self-contained English image prompt, aspect
+ratio and explicit exclusions. Explain one assumption and give a second
+version changing only the light.
 ```
