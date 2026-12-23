@@ -6,7 +6,7 @@
 
 # 02　绘画媒介
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-02-01) · [全库术语索引](../../../TERMS.md#zh-a02)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-02-01) · [全库术语索引](../../../TERMS.md#zh-a02)
 
 怎样让画法落实到纸纹、边缘和笔触？
 
@@ -48,17 +48,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 湿画法 | Wet-on-wet | 在未干底层继续落色，使边缘融合。 |
-| 干笔 | Drybrush | 用少量颜料掠过纸面凸起处。 |
-| 厚涂 | Impasto | 堆出有实际厚度和投影的颜料脊线。 |
-| 罩染 | Glazing | 在已干底层覆盖透明或半透明薄色。 |
-| 排线 | Hatching | 以平行线间距控制明暗。 |
-| 交叉排线 | Cross-hatching | 叠加不同方向的排线加深暗面。 |
-| 留白液 | Masking fluid | 暂时遮住纸面局部以保留纸白。 |
+| [湿画法](#zh-x01) | Wet-on-wet | 在未干底层继续落色，使边缘融合。 |
+| [干笔](#zh-x02) | Drybrush | 用少量颜料掠过纸面凸起处。 |
+| [厚涂](#zh-x03) | Impasto | 堆出有实际厚度和投影的颜料脊线。 |
+| [罩染](#zh-x04) | Glazing | 在已干底层覆盖透明或半透明薄色。 |
+| [排线](#zh-x05) | Hatching | 以平行线间距控制明暗。 |
+| [交叉排线](#zh-x06) | Cross-hatching | 叠加不同方向的排线加深暗面。 |
+| [留白液](#zh-x07) | Masking fluid | 暂时遮住纸面局部以保留纸白。 |
+| [晕涂法](#zh-x08) | Sfumato | 用细小明暗过渡软化轮廓。 |
+| [刮刀画](#zh-x09) | Palette knife painting | 用刀面铺色或刀边刻出笔迹。 |
+| [单版画](#zh-x10) | Monotype | 把版面上的颜料转印成独特印痕。 |
+| [丝网印刷](#zh-x11) | Screen printing | 借网版让油墨穿过开放区域。 |
+| [白描](#zh-x12) | Baimiao line drawing | 主要用墨线勾勒形体。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a02)
 
@@ -701,6 +706,356 @@
 
 **调整与取舍**　塑料感重时先减布面高光。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　湿画法 · Wet-on-wet
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在未干底层继续落色，使边缘融合。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「湿画法」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「湿画法」。海面蓝色自然渗开。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「湿画法」。海面蓝色自然渗开。
+让倒影融进湿底，等干后再补船沿。
+```
+
+**插画师为什么这样做**　干湿交界能把实体从倒影中分出。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　干笔 · Drybrush
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用少量颜料掠过纸面凸起处。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「干笔」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「干笔」。用断开的白痕画浪。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「干笔」。用断开的白痕画浪。只擦过纸峰，
+暗水保留连续底色。
+```
+
+**插画师为什么这样做**　空隙能让水光显得断续闪动。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　厚涂 · Impasto
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　堆出有实际厚度和投影的颜料脊线。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「厚涂」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「厚涂」。船头堆起蓝白颜料。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「厚涂」。船头堆起蓝白颜料。厚笔沿船板转折，
+水面薄涂。
+```
+
+**插画师为什么这样做**　厚薄反差让船体向前突出。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　罩染 · Glazing
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在已干底层覆盖透明或半透明薄色。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「罩染」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「罩染」。在干底上罩一层透明蓝。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「罩染」。在干底上罩一层透明蓝。暗面叠两层，
+绳结高光不罩。
+```
+
+**插画师为什么这样做**　罩色过多会压掉亮部层次。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　排线 · Hatching
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以平行线间距控制明暗。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「排线」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「排线」。用平行铅笔线画侧板。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「排线」。用平行铅笔线画侧板。
+沿船腹弧度排线，向龙骨逐渐加密。
+```
+
+**插画师为什么这样做**　疏密改变明暗，线向交代形状。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　交叉排线 · Cross-hatching
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　叠加不同方向的排线加深暗面。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「交叉排线」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「交叉排线」。给桩底加第二组斜线。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「交叉排线」。给桩底加第二组斜线。
+只在接触阴影叠第三层，绳子仍用单向线。
+```
+
+**插画师为什么这样做**　全图同样密会失去重点。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　留白液 · Masking fluid
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　暂时遮住纸面局部以保留纸白。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「留白液」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「留白液」。保住绳结和水面亮点的纸白。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「留白液」。保住绳结和水面亮点的纸白。
+揭除后用淡灰压低次要亮点。
+```
+
+**插画师为什么这样做**　等亮白点会彼此抢眼。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　晕涂法 · Sfumato
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用细小明暗过渡软化轮廓。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「晕涂法」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「晕涂法」。让远处船尾融入雾气。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「晕涂法」。让远处船尾融入雾气。
+保留船头锐边，把远端轮廓逐层淡去。
+```
+
+**插画师为什么这样做**　软硬边共同给出距离。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　刮刀画 · Palette knife painting
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用刀面铺色或刀边刻出笔迹。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「刮刀画」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「刮刀画」。以刀面刮出宽阔水纹。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「刮刀画」。以刀面刮出宽阔水纹。
+用刀棱压出细缆绳，避免所有纹路同粗。
+```
+
+**插画师为什么这样做**　刀面与刀边能分开面和线。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　单版画 · Monotype
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把版面上的颜料转印成独特印痕。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「单版画」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「单版画」。表现压印后残缺的蓝色船身。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「单版画」。表现压印后残缺的蓝色船身。
+桩前擦出反光，边缘保留滚筒痕。
+```
+
+**插画师为什么这样做**　局部擦除能从墨层中取回光。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　丝网印刷 · Screen printing
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　借网版让油墨穿过开放区域。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「丝网印刷」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「丝网印刷」。拆成蓝、黑两色版。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「丝网印刷」。拆成蓝、黑两色版。
+套印重合处加暗，绳结保留纸色。
+```
+
+**插画师为什么这样做**　明确分版才能检查少色印刷是否可行。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　白描 · Baimiao line drawing
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主要用墨线勾勒形体。
+
+**初阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「白描」。
+```
+
+**中阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「白描」。只用墨线画船。
+```
+
+**高阶**
+
+```text
+画一艘系在木桩上的蓝船。重点表现「白描」。只用墨线画船。船体线重，绳丝线轻，
+不铺明暗。
+```
+
+**插画师为什么这样做**　线粗能承担远近与重量关系。
+
 [艺术风格](01-art.md) · [全部选项](README.md) · [摄影风格](03-photography.md)
 
 ---
@@ -713,7 +1068,7 @@
 
 # 02　Media and mark making
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-02-01) · [All terms](../../../TERMS.md#en-a02)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-02-01) · [All terms](../../../TERMS.md#en-a02)
 
 How do edges, surfaces and marks reveal the medium?
 
@@ -755,17 +1110,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Wet-on-wet | 湿画法 | Apply paint to a wet layer for blending. |
-| Drybrush | 干笔 | Drag a lightly loaded brush over raised texture. |
-| Impasto | 厚涂 | Raise ridges of paint that cast shadows. |
-| Glazing | 罩染 | Lay transparent color over a dry layer. |
-| Hatching | 排线 | Vary parallel line spacing to shade. |
-| Cross-hatching | 交叉排线 | Cross sets of hatch marks to deepen tone. |
-| Masking fluid | 留白液 | Temporarily protect paper white during painting. |
+| [Wet-on-wet](#en-x01) | 湿画法 | Apply paint to a wet layer for blending. |
+| [Drybrush](#en-x02) | 干笔 | Drag a lightly loaded brush over raised texture. |
+| [Impasto](#en-x03) | 厚涂 | Raise ridges of paint that cast shadows. |
+| [Glazing](#en-x04) | 罩染 | Lay transparent color over a dry layer. |
+| [Hatching](#en-x05) | 排线 | Vary parallel line spacing to shade. |
+| [Cross-hatching](#en-x06) | 交叉排线 | Cross sets of hatch marks to deepen tone. |
+| [Masking fluid](#en-x07) | 留白液 | Temporarily protect paper white during painting. |
+| [Sfumato](#en-x08) | 晕涂法 | Fine tonal transitions soften outlines. |
+| [Palette knife painting](#en-x09) | 刮刀画 | Use the blade face or edge to lay paint. |
+| [Monotype](#en-x10) | 单版画 | Transfer a painted plate to make a unique impression. |
+| [Screen printing](#en-x11) | 丝网印刷 | Ink passes through open areas of a mesh. |
+| [Baimiao line drawing](#en-x12) | 白描 | Define form primarily with ink contours. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a02)
 
@@ -1462,5 +1822,368 @@ ribs through cloth, fragment reflections in ripples and darken joints.
 **Why it works**　Roughness separates surfaces. A shared window makes narrow bamboo glints comparable with broad fabric highlights.
 
 **Adjust or reconsider**　Reduce cloth highlights if plastic.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Wet-on-wet · 湿画法
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Apply paint to a wet layer for blending.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Wet-on-wet.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Wet-on-wet. Let blue bleed
+across the water.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Wet-on-wet. Let blue bleed
+across the water. Merge reflections into damp paper and sharpen the rim once
+dry.
+```
+
+**Professional reasoning · Illustrator**　A dry edge distinguishes hull from reflection.
+
+<a id="en-x02"></a>
+
+### Extension 02　Drybrush · 干笔
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Drag a lightly loaded brush over raised texture.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Drybrush.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Drybrush. Drag broken white
+marks into waves.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Drybrush. Drag broken white
+marks into waves. Skim paper peaks and preserve continuous dark water.
+```
+
+**Professional reasoning · Illustrator**　Intermittent gaps suggest glinting water.
+
+<a id="en-x03"></a>
+
+### Extension 03　Impasto · 厚涂
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Raise ridges of paint that cast shadows.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Impasto.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Impasto. Build blue and white
+ridges at the bow.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Impasto. Build blue and white
+ridges at the bow. Follow planks with raised strokes and keep water thin.
+```
+
+**Professional reasoning · Illustrator**　Relief contrast advances the hull.
+
+<a id="en-x04"></a>
+
+### Extension 04　Glazing · 罩染
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Lay transparent color over a dry layer.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Glazing.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Glazing. Glaze a dry base with
+transparent blue.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Glazing. Glaze a dry base with
+transparent blue. Double the glaze in shade and spare the knot highlights.
+```
+
+**Professional reasoning · Illustrator**　Excess glazing can bury light values.
+
+<a id="en-x05"></a>
+
+### Extension 05　Hatching · 排线
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Vary parallel line spacing to shade.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Hatching.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Hatching. Shade planks with
+parallel strokes.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Hatching. Shade planks with
+parallel strokes. Curve hatching around the hull and tighten it near the keel.
+```
+
+**Professional reasoning · Illustrator**　Spacing shades while direction describes form.
+
+<a id="en-x06"></a>
+
+### Extension 06　Cross-hatching · 交叉排线
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Cross sets of hatch marks to deepen tone.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Cross-hatching.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Cross-hatching. Crosshatch the
+post base.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Cross-hatching. Crosshatch the
+post base. Add a third layer only at contact shadows and hatch rope once.
+```
+
+**Professional reasoning · Illustrator**　Uniform density flattens emphasis.
+
+<a id="en-x07"></a>
+
+### Extension 07　Masking fluid · 留白液
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Temporarily protect paper white during painting.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Masking fluid.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Masking fluid. Reserve paper
+white on knots and glints.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Masking fluid. Reserve paper
+white on knots and glints. Tint secondary whites gray after lifting the mask.
+```
+
+**Professional reasoning · Illustrator**　Equally bright spots compete.
+
+<a id="en-x08"></a>
+
+### Extension 08　Sfumato · 晕涂法
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Fine tonal transitions soften outlines.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Sfumato.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Sfumato. Dissolve the stern
+into mist.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Sfumato. Dissolve the stern
+into mist. Retain a sharp bow and fade distant contours gradually.
+```
+
+**Professional reasoning · Illustrator**　Contrasting edge clarity establishes depth.
+
+<a id="en-x09"></a>
+
+### Extension 09　Palette knife painting · 刮刀画
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Use the blade face or edge to lay paint.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Palette knife painting.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Palette knife painting. Spread
+broad ripples with a knife.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Palette knife painting. Spread
+broad ripples with a knife. Incise a fine line for rope with the blade edge.
+```
+
+**Professional reasoning · Illustrator**　The blade has distinct tools for planes and lines.
+
+<a id="en-x10"></a>
+
+### Extension 10　Monotype · 单版画
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Transfer a painted plate to make a unique impression.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Monotype.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Monotype. Show a broken blue
+plate impression.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Monotype. Show a broken blue
+plate impression. Wipe light near the post and leave roller marks at the edge.
+```
+
+**Professional reasoning · Illustrator**　Wiping restores light inside an ink mass.
+
+<a id="en-x11"></a>
+
+### Extension 11　Screen printing · 丝网印刷
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ink passes through open areas of a mesh.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Screen printing.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Screen printing. Separate into
+blue and black screens.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Screen printing. Separate into
+blue and black screens. Darken overlaps and leave paper in the knot.
+```
+
+**Professional reasoning · Illustrator**　Explicit separations reveal whether two inks suffice.
+
+<a id="en-x12"></a>
+
+### Extension 12　Baimiao line drawing · 白描
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Define form primarily with ink contours.
+
+**Beginner**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Baimiao line drawing.
+```
+
+**Intermediate**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Baimiao line drawing. Outline
+the boat in ink alone.
+```
+
+**Advanced**
+
+```text
+Illustrate a blue boat tied to a post. Focus on Baimiao line drawing. Outline
+the boat in ink alone. Use heavy hull lines and fine rope fibers without wash.
+```
+
+**Professional reasoning · Illustrator**　Line weight can carry depth and mass.
 
 [Art direction](01-art.md#english) · [All options](README.md#english) · [Photographic approaches](03-photography.md#english)

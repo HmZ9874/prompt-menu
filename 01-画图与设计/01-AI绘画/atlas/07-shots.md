@@ -6,7 +6,7 @@
 
 # 07　景别
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-07-01) · [全库术语索引](../../../TERMS.md#zh-a07)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-07-01) · [全库术语索引](../../../TERMS.md#zh-a07)
 
 > [**摄影机位与运镜 · 60 个术语**](camera.md#zh)
 
@@ -36,15 +36,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 中远景 | Medium long shot · MLS | 常从膝附近取到头顶，能读出整体姿态。 |
-| 牛仔镜头 | Cowboy shot | 常从大腿附近取景，保留腰侧的手部动作。 |
-| 双人近景 | Two-shot close-up | 两张脸同时在较紧画面里占据重点。 |
-| 群像镜头 | Group shot | 在同一画面组织多个人物及其关系。 |
-| 切出镜头 | Cutaway | 暂时切到主动作之外的相关内容。 |
+| [中远景](#zh-x01) | Medium long shot · MLS | 常从膝附近取到头顶，能读出整体姿态。 |
+| [牛仔镜头](#zh-x02) | Cowboy shot | 常从大腿附近取景，保留腰侧的手部动作。 |
+| [双人近景](#zh-x03) | Two-shot close-up | 两张脸同时在较紧画面里占据重点。 |
+| [群像镜头](#zh-x04) | Group shot | 在同一画面组织多个人物及其关系。 |
+| [切出镜头](#zh-x05) | Cutaway | 暂时切到主动作之外的相关内容。 |
+| [单人镜头](#zh-x06) | Single shot | 画面以一个人物为主要观察对象。 |
+| [细节特写](#zh-x07) | Detail close-up | 以一个小部件说明关键变化。 |
+| [双层构图](#zh-x08) | Two-plane staging | 前后两层人物各执行一个动作。 |
+| [越肩反打](#zh-x09) | Reverse OTS | 从对方肩后反向看回原角色。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a07)
 
@@ -285,6 +289,276 @@
 
 **调整与取舍**　若看不出大小，保留一道缝线。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　中远景 · Medium long shot · MLS
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　常从膝附近取到头顶，能读出整体姿态。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「中远景」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「中远景」。取到两人膝部附近。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「中远景」。取到两人膝部附近。
+让两人屈膝程度不同，保留琴脚。
+```
+
+**分镜师为什么这样做**　下肢动作能说明谁先用力。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　牛仔镜头 · Cowboy shot
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　常从大腿附近取景，保留腰侧的手部动作。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「牛仔镜头」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「牛仔镜头」。
+裁到两人大腿中段。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「牛仔镜头」。
+裁到两人大腿中段。手、琴边和腰带之间留清楚边界。
+```
+
+**分镜师为什么这样做**　腰侧动作比脚步更重要时可缩紧。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　双人近景 · Two-shot close-up
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　两张脸同时在较紧画面里占据重点。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双人近景」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双人近景」。
+让两张脸同时入画。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双人近景」。
+让两张脸同时入画。两眼线同高，等点头信号后才抬。
+```
+
+**分镜师为什么这样做**　同框能交代默契的时机。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　群像镜头 · Group shot
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在同一画面组织多个人物及其关系。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「群像镜头」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「群像镜头」。
+加两位引导方向的同事。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「群像镜头」。
+加两位引导方向的同事。按前后分层，一个人指向门口，别遮住主手。
+```
+
+**分镜师为什么这样做**　手势分配能解释每人的职责。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　切出镜头 · Cutaway
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　暂时切到主动作之外的相关内容。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「切出镜头」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「切出镜头」。
+切到门外焦急的接应者。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「切出镜头」。
+切到门外焦急的接应者。接回原动作时琴仍离地相同高度。
+```
+
+**分镜师为什么这样做**　切出给情绪，接回要守住时间连续。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　单人镜头 · Single shot
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　画面以一个人物为主要观察对象。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「单人镜头」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「单人镜头」。
+单拍领头人发信号。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「单人镜头」。
+单拍领头人发信号。指尖不出画，视线指向伙伴所在侧。
+```
+
+**分镜师为什么这样做**　单人镜头仍需交代对方位置。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　细节特写 · Detail close-up
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以一个小部件说明关键变化。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「细节特写」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「细节特写」。
+切近手套握住的琴沿。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「细节特写」。
+切近手套握住的琴沿。压痕清楚，保留一角木纹定位。
+```
+
+**分镜师为什么这样做**　接触纹理让观众感到受力。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　双层构图 · Two-plane staging
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　前后两层人物各执行一个动作。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双层构图」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双层构图」。近人握琴，
+远人开门。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「双层构图」。近人握琴，
+远人开门。让门的亮区避开近处手背。
+```
+
+**分镜师为什么这样做**　两层动作可同时读出因果。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　越肩反打 · Reverse OTS
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从对方肩后反向看回原角色。
+
+**初阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「越肩反打」。
+```
+
+**中阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「越肩反打」。换到另一人肩后。
+```
+
+**高阶**
+
+```text
+为两名乐器修复师合力抬琴的场面画分镜。重点表现「越肩反打」。换到另一人肩后。
+让近肩换边，保持琴头朝向。
+```
+
+**分镜师为什么这样做**　道具方向能暴露左右错接。
+
 [摄影机位](06-viewpoint.md) · [全部选项](README.md) · [光源与时段](08-sources.md)
 
 ---
@@ -297,7 +571,7 @@
 
 # 07　Shot sizes
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-07-01) · [All terms](../../../TERMS.md#en-a07)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-07-01) · [All terms](../../../TERMS.md#en-a07)
 
 > [**Camera placement and movement · 60 terms**](camera.md#english)
 
@@ -327,15 +601,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Medium long shot · MLS | 中远景 | A knee-up framing that retains posture. |
-| Cowboy shot | 牛仔镜头 | Frame from the thigh to show hands at the hip. |
-| Two-shot close-up | 双人近景 | Two faces share a tight frame. |
-| Group shot | 群像镜头 | Compose multiple people and their relationships. |
-| Cutaway | 切出镜头 | Briefly leave the main action for related material. |
+| [Medium long shot · MLS](#en-x01) | 中远景 | A knee-up framing that retains posture. |
+| [Cowboy shot](#en-x02) | 牛仔镜头 | Frame from the thigh to show hands at the hip. |
+| [Two-shot close-up](#en-x03) | 双人近景 | Two faces share a tight frame. |
+| [Group shot](#en-x04) | 群像镜头 | Compose multiple people and their relationships. |
+| [Cutaway](#en-x05) | 切出镜头 | Briefly leave the main action for related material. |
+| [Single shot](#en-x06) | 单人镜头 | Frame one primary character. |
+| [Detail close-up](#en-x07) | 细节特写 | Isolate a small feature that reveals a change. |
+| [Two-plane staging](#en-x08) | 双层构图 | Stage separate actions at two depths. |
+| [Reverse OTS](#en-x09) | 越肩反打 | Reverse the view over the other shoulder. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a07)
 
@@ -596,5 +874,282 @@ bulb. Resolve fibers at its edge.
 **Why it works**　A tiny field shows texture. A seam at one edge gives scale without competing with the droplet.
 
 **Adjust or reconsider**　Keep one seam for scale.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Medium long shot · MLS · 中远景
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A knee-up framing that retains posture.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Medium long shot ·
+MLS.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Medium long shot ·
+MLS. Frame both from around the knees up.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Medium long shot ·
+MLS. Frame both from around the knees up. Show different knee bends and keep a
+piano leg.
+```
+
+**Professional reasoning · Storyboard artist**　Leg action shows who lifts first.
+
+<a id="en-x02"></a>
+
+### Extension 02　Cowboy shot · 牛仔镜头
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Frame from the thigh to show hands at the hip.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cowboy shot.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cowboy shot. Crop
+around mid-thigh.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cowboy shot. Crop
+around mid-thigh. Separate grips, piano edge and belts.
+```
+
+**Professional reasoning · Storyboard artist**　A tighter frame favors grips over footwork.
+
+<a id="en-x03"></a>
+
+### Extension 03　Two-shot close-up · 双人近景
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Two faces share a tight frame.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-shot close-up.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-shot close-up.
+Include both faces closely.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-shot close-up.
+Include both faces closely. Match eye heights and show a nod before lifting.
+```
+
+**Professional reasoning · Storyboard artist**　Shared framing reveals the timing of agreement.
+
+<a id="en-x04"></a>
+
+### Extension 04　Group shot · 群像镜头
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Compose multiple people and their relationships.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Group shot.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Group shot.
+Include two colleagues guiding the way.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Group shot.
+Include two colleagues guiding the way. Stagger the group and keep a pointing
+arm clear of the grip.
+```
+
+**Professional reasoning · Storyboard artist**　Distinct gestures identify roles.
+
+<a id="en-x05"></a>
+
+### Extension 05　Cutaway · 切出镜头
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Briefly leave the main action for related material.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cutaway.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cutaway. Cut to a
+waiting helper outside.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Cutaway. Cut to a
+waiting helper outside. Return at the same piano height.
+```
+
+**Professional reasoning · Storyboard artist**　A cutaway adds feeling while the return preserves time.
+
+<a id="en-x06"></a>
+
+### Extension 06　Single shot · 单人镜头
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Frame one primary character.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Single shot.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Single shot.
+Isolate the lead restorer signaling.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Single shot.
+Isolate the lead restorer signaling. Keep fingertips visible and gaze toward
+the partner.
+```
+
+**Professional reasoning · Storyboard artist**　A single still needs an offscreen partner cue.
+
+<a id="en-x07"></a>
+
+### Extension 07　Detail close-up · 细节特写
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Isolate a small feature that reveals a change.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Detail close-up.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Detail close-up.
+Close in on the gloved grip.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Detail close-up.
+Close in on the gloved grip. Show compression against a sliver of wood.
+```
+
+**Professional reasoning · Storyboard artist**　Contact texture conveys force.
+
+<a id="en-x08"></a>
+
+### Extension 08　Two-plane staging · 双层构图
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Stage separate actions at two depths.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-plane staging.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-plane staging.
+Stage a near grip and distant door opening.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Two-plane staging.
+Stage a near grip and distant door opening. Separate lit doorway and near
+glove.
+```
+
+**Professional reasoning · Storyboard artist**　Two planes connect action and purpose.
+
+<a id="en-x09"></a>
+
+### Extension 09　Reverse OTS · 越肩反打
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reverse the view over the other shoulder.
+
+**Beginner**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Reverse OTS.
+```
+
+**Intermediate**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Reverse OTS. Move
+behind the partner.
+```
+
+**Advanced**
+
+```text
+Storyboard two restorers lifting a piano together. Focus on Reverse OTS. Move
+behind the partner. Switch shoulder edges and preserve piano orientation.
+```
+
+**Professional reasoning · Storyboard artist**　Prop orientation reveals screen reversals.
 
 [Viewpoint and angle](06-viewpoint.md#english) · [All options](README.md#english) · [Sources and time of day](08-sources.md#english)

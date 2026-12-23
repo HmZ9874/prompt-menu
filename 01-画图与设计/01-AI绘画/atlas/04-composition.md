@@ -6,7 +6,7 @@
 
 # 04　构图与画幅
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-04-01) · [全库术语索引](../../../TERMS.md#zh-a04)
+> [本页术语表](#zh-terms) · [扩展术语 · 13 项](#zh-more) · [直接看提示词](#zh-04-01) · [全库术语索引](../../../TERMS.md#zh-a04)
 
 观众先看到什么，视线接着去哪里？
 
@@ -63,19 +63,23 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 13 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 视觉重心 | Visual center of gravity | 画面重量看似汇集的位置。 |
-| 视觉重量 | Visual weight | 元素因面积、色彩等吸引视线的程度。 |
-| 一点透视 | One-point perspective | 主要纵深线汇向一个消失点。 |
-| 两点透视 | Two-point perspective | 两组水平退线分别汇向两个消失点。 |
-| 三点透视 | Three-point perspective | 竖向边线也汇向第三个消失点。 |
-| 视平线 | Horizon line | 对应观察者眼高的水平参照。 |
-| 引导空间 | Lead room | 在主体运动方向留出的空间。 |
-| 切线 | Tangency | 两条轮廓刚好相碰，可能误读成相连。 |
-| 非对称平衡 | Asymmetrical balance | 用不同形状或面积取得视觉平衡。 |
+| [视觉重心](#zh-x01) | Visual center of gravity | 画面重量看似汇集的位置。 |
+| [视觉重量](#zh-x02) | Visual weight | 元素因面积、色彩等吸引视线的程度。 |
+| [一点透视](#zh-x03) | One-point perspective | 主要纵深线汇向一个消失点。 |
+| [两点透视](#zh-x04) | Two-point perspective | 两组水平退线分别汇向两个消失点。 |
+| [三点透视](#zh-x05) | Three-point perspective | 竖向边线也汇向第三个消失点。 |
+| [视平线](#zh-x06) | Horizon line | 对应观察者眼高的水平参照。 |
+| [引导空间](#zh-x07) | Lead room | 在主体运动方向留出的空间。 |
+| [切线](#zh-x08) | Tangency | 两条轮廓刚好相碰，可能误读成相连。 |
+| [非对称平衡](#zh-x09) | Asymmetrical balance | 用不同形状或面积取得视觉平衡。 |
+| [黄金分割](#zh-x10) | Golden section | 长短两段约为1.618比1。 |
+| [放射构图](#zh-x11) | Radial composition | 多条线从共同中心向外伸展。 |
+| [层叠构图](#zh-x12) | Layering | 借相互遮挡的平面建立距离。 |
+| [明暗块面](#zh-x13) | Notan | 用大块明暗检验构图关系。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a04)
 
@@ -1285,6 +1289,395 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 **调整与取舍**　印刷出血量按印厂要求设置。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　视觉重心 · Visual center of gravity
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　画面重量看似汇集的位置。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重心」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重心」。
+把旅客放在偏右处。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重心」。
+把旅客放在偏右处。降低右侧钟面的亮度，让人先看到红衣。
+```
+
+**分镜师为什么这样做**　过亮的钟会把视线拖向边缘。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　视觉重量 · Visual weight
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　元素因面积、色彩等吸引视线的程度。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重量」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重量」。
+用小红点平衡大灰墙。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视觉重量」。
+用小红点平衡大灰墙。灰墙不加花纹，把箱子轮廓压深。
+```
+
+**分镜师为什么这样做**　对比强的小形也能压住大色块。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　一点透视 · One-point perspective
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主要纵深线汇向一个消失点。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「一点透视」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「一点透视」。
+沿站台看向远处一个点。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「一点透视」。
+沿站台看向远处一个点。棚梁与站台边汇向同一点，人物避开交点。
+```
+
+**分镜师为什么这样做**　同向边线各自汇聚会扭曲空间。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　两点透视 · Two-point perspective
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　两组水平退线分别汇向两个消失点。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「两点透视」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「两点透视」。
+从街角看两面站房。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「两点透视」。
+从街角看两面站房。两组檐口向左右消失，竖线保持直立。
+```
+
+**分镜师为什么这样做**　共同视平线使两面墙属于同一栋楼。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　三点透视 · Three-point perspective
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　竖向边线也汇向第三个消失点。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「三点透视」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「三点透视」。贴近钟楼向上望。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「三点透视」。贴近钟楼向上望。
+两侧屋檐各自退远，竖边在上方汇聚。
+```
+
+**分镜师为什么这样做**　第三个点交代向上看的强度。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　视平线 · Horizon line
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对应观察者眼高的水平参照。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视平线」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视平线」。采用站立旅客眼高。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「视平线」。采用站立旅客眼高。
+同高地面上等高行人的眼睛落在同一水平线。
+```
+
+**分镜师为什么这样做**　用眼高检查远处人物的比例。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　引导空间 · Lead room
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在主体运动方向留出的空间。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「引导空间」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「引导空间」。旅客向右走，
+前方留空。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「引导空间」。旅客向右走，
+前方留空。让空处延伸到站口，后边贴近画框。
+```
+
+**分镜师为什么这样做**　前方空间交代下一步去向。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　切线 · Tangency
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　两条轮廓刚好相碰，可能误读成相连。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「切线」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「切线」。
+检查帽檐与棚梁相碰的位置。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「切线」。
+检查帽檐与棚梁相碰的位置。上移梁线留缝，或明确让帽子遮梁。
+```
+
+**分镜师为什么这样做**　刚好相切会让帽子粘在背景上。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　非对称平衡 · Asymmetrical balance
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用不同形状或面积取得视觉平衡。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「非对称平衡」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「非对称平衡」。
+左上钟面对应右下人物。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「非对称平衡」。
+左上钟面对应右下人物。缩小钟面，保留中间空站台。
+```
+
+**分镜师为什么这样做**　两端有呼应，中间才能表现距离。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　黄金分割 · Golden section
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　长短两段约为1.618比1。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「黄金分割」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「黄金分割」。
+让红衣靠近画宽的六成处。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「黄金分割」。
+让红衣靠近画宽的六成处。用柱列分隔两区，别让柱子穿头。
+```
+
+**分镜师为什么这样做**　比例只是起点，遮挡优先处理。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　放射构图 · Radial composition
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　多条线从共同中心向外伸展。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「放射构图」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「放射构图」。伞骨向外展开。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「放射构图」。伞骨向外展开。
+把轮轴放在旅客头顶以外的空白处。
+```
+
+**分镜师为什么这样做**　轴心会吸引注意，放错会压过人物。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　层叠构图 · Layering
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　借相互遮挡的平面建立距离。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「层叠构图」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「层叠构图」。让行李、
+旅客和列车分层。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「层叠构图」。让行李、
+旅客和列车分层。三个轮廓有交叠但把手保持完整。
+```
+
+**分镜师为什么这样做**　部分遮挡告诉观众谁在前面。
+
+<a id="zh-x13"></a>
+
+### 扩展 13　明暗块面 · Notan
+
+[English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用大块明暗检验构图关系。
+
+**初阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「明暗块面」。
+```
+
+**中阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「明暗块面」。
+把车站概括成黑白两色。
+```
+
+**高阶**
+
+```text
+画旧火车站，一名红衣旅客提箱穿过站台。重点表现「明暗块面」。
+把车站概括成黑白两色。把旅客做成亮门洞中的深色剪影。
+```
+
+**分镜师为什么这样做**　先读清剪影才能承受更多细节。
+
 [摄影风格](03-photography.md) · [全部选项](README.md) · [镜头](05-lenses.md)
 
 ---
@@ -1297,7 +1690,7 @@ S 形曲线。走向山寺的旅人。远足插画，横幅，朱红寺门，青
 
 # 04　Composition and framing
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-04-01) · [All terms](../../../TERMS.md#en-a04)
+> [Glossary](#en-terms) · [13 additional terms](#en-more) · [Jump to prompts](#en-04-01) · [All terms](../../../TERMS.md#en-a04)
 
 Where does the eye land and where does it travel?
 
@@ -1354,19 +1747,23 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**13 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Visual center of gravity | 视觉重心 | Where the picture's visual weight seems to balance. |
-| Visual weight | 视觉重量 | Attention drawn by size, color and other features. |
-| One-point perspective | 一点透视 | Principal depth lines converge at one vanishing point. |
-| Two-point perspective | 两点透视 | Two sets of receding horizontals meet distinct vanishing points. |
-| Three-point perspective | 三点透视 | Verticals converge toward a third vanishing point. |
-| Horizon line | 视平线 | Horizontal reference at the viewer's eye height. |
-| Lead room | 引导空间 | Space ahead of a moving subject. |
-| Tangency | 切线 | Edges just touch and can appear joined. |
-| Asymmetrical balance | 非对称平衡 | Balance unlike shapes or sizes across a frame. |
+| [Visual center of gravity](#en-x01) | 视觉重心 | Where the picture's visual weight seems to balance. |
+| [Visual weight](#en-x02) | 视觉重量 | Attention drawn by size, color and other features. |
+| [One-point perspective](#en-x03) | 一点透视 | Principal depth lines converge at one vanishing point. |
+| [Two-point perspective](#en-x04) | 两点透视 | Two sets of receding horizontals meet distinct vanishing points. |
+| [Three-point perspective](#en-x05) | 三点透视 | Verticals converge toward a third vanishing point. |
+| [Horizon line](#en-x06) | 视平线 | Horizontal reference at the viewer's eye height. |
+| [Lead room](#en-x07) | 引导空间 | Space ahead of a moving subject. |
+| [Tangency](#en-x08) | 切线 | Edges just touch and can appear joined. |
+| [Asymmetrical balance](#en-x09) | 非对称平衡 | Balance unlike shapes or sizes across a frame. |
+| [Golden section](#en-x10) | 黄金分割 | A division with a longer-to-shorter ratio near 1.618. |
+| [Radial composition](#en-x11) | 放射构图 | Lines radiate from a shared center. |
+| [Layering](#en-x12) | 层叠构图 | Overlapping planes establish distance. |
+| [Notan](#en-x13) | 明暗块面 | Test a design with light and dark masses. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a04)
 
@@ -2682,5 +3079,419 @@ and mute corner contrast.
 **Why it works**　Fill edges while protecting subjects. Background may trim away while vital subjects stay inset.
 
 **Adjust or reconsider**　Set bleed to printer specifications.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Visual center of gravity · 视觉重心
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Where the picture's visual weight seems to balance.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+center of gravity.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+center of gravity. Place the traveler right of center.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+center of gravity. Place the traveler right of center. Dim the clock on the
+right to favor the coat.
+```
+
+**Professional reasoning · Storyboard artist**　A bright clock pulls attention to the edge.
+
+<a id="en-x02"></a>
+
+### Extension 02　Visual weight · 视觉重量
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Attention drawn by size, color and other features.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+weight.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+weight. Balance a tiny red figure against a gray wall.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Visual
+weight. Balance a tiny red figure against a gray wall. Keep the wall plain and
+darken the case outline.
+```
+
+**Professional reasoning · Storyboard artist**　Small high-contrast forms can balance large masses.
+
+<a id="en-x03"></a>
+
+### Extension 03　One-point perspective · 一点透视
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Principal depth lines converge at one vanishing point.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on One-point
+perspective.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on One-point
+perspective. Look along the platform to one point.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on One-point
+perspective. Look along the platform to one point. Converge beams and edges
+together with the figure off their meeting point.
+```
+
+**Professional reasoning · Storyboard artist**　Separate vanishing points for parallel edges break the space.
+
+<a id="en-x04"></a>
+
+### Extension 04　Two-point perspective · 两点透视
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Two sets of receding horizontals meet distinct vanishing points.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Two-point
+perspective.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Two-point
+perspective. View two station facades from a corner.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Two-point
+perspective. View two station facades from a corner. Send rooflines left and
+right while keeping verticals upright.
+```
+
+**Professional reasoning · Storyboard artist**　A common horizon joins the facades.
+
+<a id="en-x05"></a>
+
+### Extension 05　Three-point perspective · 三点透视
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Verticals converge toward a third vanishing point.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Three-point perspective.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Three-point perspective. Look up beside the clock tower.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Three-point perspective. Look up beside the clock tower. Send rooflines
+outward and verticals toward a point above.
+```
+
+**Professional reasoning · Storyboard artist**　The third point controls the upward impression.
+
+<a id="en-x06"></a>
+
+### Extension 06　Horizon line · 视平线
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Horizontal reference at the viewer's eye height.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Horizon
+line.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Horizon
+line. Use standing eye height.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Horizon
+line. Use standing eye height. Align eyes of equally tall people on level
+ground.
+```
+
+**Professional reasoning · Storyboard artist**　Eye level checks distant figure scale.
+
+<a id="en-x07"></a>
+
+### Extension 07　Lead room · 引导空间
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Space ahead of a moving subject.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Lead
+room.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Lead
+room. Leave room ahead of rightward motion.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Lead
+room. Leave room ahead of rightward motion. Extend the gap to the exit and
+crop closer behind.
+```
+
+**Professional reasoning · Storyboard artist**　Forward space anticipates destination.
+
+<a id="en-x08"></a>
+
+### Extension 08　Tangency · 切线
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Edges just touch and can appear joined.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Tangency.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Tangency.
+Inspect a hat brim touching a beam.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Tangency.
+Inspect a hat brim touching a beam. Raise the beam for a gap or overlap it
+decisively.
+```
+
+**Professional reasoning · Storyboard artist**　A tangent binds the hat to the background.
+
+<a id="en-x09"></a>
+
+### Extension 09　Asymmetrical balance · 非对称平衡
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Balance unlike shapes or sizes across a frame.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Asymmetrical balance.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Asymmetrical balance. Balance a high left clock with a low right figure.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on
+Asymmetrical balance. Balance a high left clock with a low right figure.
+Shrink the clock and preserve the empty middle.
+```
+
+**Professional reasoning · Storyboard artist**　Paired anchors give the gap meaning.
+
+<a id="en-x10"></a>
+
+### Extension 10　Golden section · 黄金分割
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A division with a longer-to-shorter ratio near 1.618.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Golden
+section.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Golden
+section. Set the coat near 62% of frame width.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Golden
+section. Set the coat near 62% of frame width. Divide with columns kept clear
+of the head.
+```
+
+**Professional reasoning · Storyboard artist**　A ratio guides placement but overlap takes priority.
+
+<a id="en-x11"></a>
+
+### Extension 11　Radial composition · 放射构图
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Lines radiate from a shared center.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Radial
+composition.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Radial
+composition. Fan canopy ribs outward.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Radial
+composition. Fan canopy ribs outward. Place the hub in open space away from
+the head.
+```
+
+**Professional reasoning · Storyboard artist**　A dominant hub can eclipse the figure.
+
+<a id="en-x12"></a>
+
+### Extension 12　Layering · 层叠构图
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Overlapping planes establish distance.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Layering.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Layering.
+Layer luggage, traveler and train.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Layering.
+Layer luggage, traveler and train. Overlap forms but preserve the handle.
+```
+
+**Professional reasoning · Storyboard artist**　Partial overlap establishes depth order.
+
+<a id="en-x13"></a>
+
+### Extension 13　Notan · 明暗块面
+
+[简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Test a design with light and dark masses.
+
+**Beginner**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Notan.
+```
+
+**Intermediate**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Notan.
+Reduce the station to two values.
+```
+
+**Advanced**
+
+```text
+Draw an old station with a traveler in red carrying a case. Focus on Notan.
+Reduce the station to two values. Silhouette the traveler against the bright
+exit.
+```
+
+**Professional reasoning · Storyboard artist**　A readable silhouette survives added detail.
 
 [Photographic approaches](03-photography.md#english) · [All options](README.md#english) · [Lens choices](05-lenses.md#english)

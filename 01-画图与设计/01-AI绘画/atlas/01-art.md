@@ -6,7 +6,7 @@
 
 # 01　艺术风格
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01-01) · [全库术语索引](../../../TERMS.md#zh-a01)
+> [本页术语表](#zh-terms) · [扩展术语 · 15 项](#zh-more) · [直接看提示词](#zh-01-01) · [全库术语索引](../../../TERMS.md#zh-a01)
 
 怎样让一件普通物品看起来属于另一个世界？
 
@@ -35,20 +35,25 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 15 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 立体主义 | Cubism | 将同一对象的多个观察角度重组到平面上。 |
-| 野兽派 | Fauvism | 用强烈的非自然色块组织形体。 |
-| 点彩主义 | Pointillism | 细小异色点在观看距离下形成混色感。 |
-| 包豪斯 | Bauhaus | 设计与艺术教育传统，常强调材料、功能与几何结构。 |
-| 装饰艺术 | Art Deco | 常用阶梯几何、对称和装饰性材质。 |
-| 极简主义 | Minimalism | 减少形体和装饰，让尺度和空间关系突出。 |
-| 浮世绘 | Ukiyo-e | 日本绘画与版画传统，常以轮廓和平涂表现世俗生活。 |
-| 波普艺术 | Pop art | 把广告、商品和大众图像带入艺术表达。 |
-| 未来主义 | Futurism | 以重复、斜线和碎片化形体表现速度。 |
-| 浪漫主义 | Romanticism | 强调个人情感、想象和自然的崇高感。 |
+| [立体主义](#zh-x01) | Cubism | 将同一对象的多个观察角度重组到平面上。 |
+| [野兽派](#zh-x02) | Fauvism | 用强烈的非自然色块组织形体。 |
+| [点彩主义](#zh-x03) | Pointillism | 细小异色点在观看距离下形成混色感。 |
+| [包豪斯](#zh-x04) | Bauhaus | 设计与艺术教育传统，常强调材料、功能与几何结构。 |
+| [装饰艺术](#zh-x05) | Art Deco | 常用阶梯几何、对称和装饰性材质。 |
+| [极简主义](#zh-x06) | Minimalism | 减少形体和装饰，让尺度和空间关系突出。 |
+| [浮世绘](#zh-x07) | Ukiyo-e | 日本绘画与版画传统，常以轮廓和平涂表现世俗生活。 |
+| [波普艺术](#zh-x08) | Pop art | 把广告、商品和大众图像带入艺术表达。 |
+| [未来主义](#zh-x09) | Futurism | 以重复、斜线和碎片化形体表现速度。 |
+| [浪漫主义](#zh-x10) | Romanticism | 强调个人情感、想象和自然的崇高感。 |
+| [新古典主义](#zh-x11) | Neoclassicism | 借古典比例与清晰轮廓表达秩序。 |
+| [达达拼贴](#zh-x12) | Dada collage | 让来源不同的碎片产生意外关联。 |
+| [构成主义](#zh-x13) | Constructivism | 以几何形和结构组织图像传达信息。 |
+| [新印象派分色法](#zh-x14) | Divisionism | 用分离色触形成光学混色。 |
+| [象征主义](#zh-x15) | Symbolism | 让物象承载心理或抽象意义。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a01)
 
@@ -394,6 +399,446 @@
 
 **调整与取舍**　过度戏剧化时撤去聚光。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　立体主义 · Cubism
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　将同一对象的多个观察角度重组到平面上。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「立体主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「立体主义」。正面车灯与侧窗并置。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「立体主义」。正面车灯与侧窗并置。
+分解车体为三组折面，轨道保留一个转弯。
+```
+
+**美术指导为什么这样做**　视点碎裂时连贯轨道还能指明行进方向。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　野兽派 · Fauvism
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用强烈的非自然色块组织形体。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「野兽派」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「野兽派」。用朱红车身撞上青绿海面。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「野兽派」。用朱红车身撞上青绿海面。
+让紫影跨过街面，最亮的黄只落在车灯。
+```
+
+**美术指导为什么这样做**　非自然色仍要靠明暗分出主次。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　点彩主义 · Pointillism
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　细小异色点在观看距离下形成混色感。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「点彩主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「点彩主义」。用蓝橙细点铺出潮湿路面。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「点彩主义」。用蓝橙细点铺出潮湿路面。
+近处点大且疏，远处密集，车轮外缘留清楚。
+```
+
+**美术指导为什么这样做**　观看距离改变混色效果，实边能防止车轮消失。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　包豪斯 · Bauhaus
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　设计与艺术教育传统，常强调材料、功能与几何结构。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「包豪斯」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「包豪斯」。
+把车厢和车轮概括成长方形与圆。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「包豪斯」。
+把车厢和车轮概括成长方形与圆。以窗宽作网格，站牌和车门沿同一竖线对齐。
+```
+
+**美术指导为什么这样做**　统一模数让不同部件产生秩序。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　装饰艺术 · Art Deco
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　常用阶梯几何、对称和装饰性材质。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「装饰艺术」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「装饰艺术」。把车顶画成阶梯轮廓。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「装饰艺术」。把车顶画成阶梯轮廓。
+从车灯发散细金线，重复窗格控制在两侧。
+```
+
+**美术指导为什么这样做**　放射纹样既装饰又指向主体。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　极简主义 · Minimalism
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　减少形体和装饰，让尺度和空间关系突出。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「极简主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「极简主义」。只留车身、轨道和海平线。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「极简主义」。只留车身、轨道和海平线。
+用一块红色和两条灰线，靠车窗缺口识别车型。
+```
+
+**美术指导为什么这样做**　减掉细节后要留一个能认物的特征。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　浮世绘 · Ukiyo-e
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　日本绘画与版画传统，常以轮廓和平涂表现世俗生活。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浮世绘」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浮世绘」。用墨线和套色平面表现雨街。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浮世绘」。用墨线和套色平面表现雨街。
+前景斜切伞沿，远海用渐变色带，雨线方向一致。
+```
+
+**美术指导为什么这样做**　近大远小的遮挡能替代厚重明暗塑形。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　波普艺术 · Pop art
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把广告、商品和大众图像带入艺术表达。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「波普艺术」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「波普艺术」。
+把车票和车头当作重复图案。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「波普艺术」。
+把车票和车头当作重复图案。排成四格，只在末格把车票换成海浪。
+```
+
+**美术指导为什么这样做**　重复建立惯例，变化才突出。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　未来主义 · Futurism
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以重复、斜线和碎片化形体表现速度。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「未来主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「未来主义」。让轮辐和速度线重复。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「未来主义」。让轮辐和速度线重复。
+以同一车头为锚，把轮廓沿轨道错开三次。
+```
+
+**美术指导为什么这样做**　固定参照能避免被看成三辆车。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　浪漫主义 · Romanticism
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　强调个人情感、想象和自然的崇高感。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浪漫主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浪漫主义」。暴风云笼罩微小的电车。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「浪漫主义」。暴风云笼罩微小的电车。
+冷色海浪占下方，车窗留一线暖光。
+```
+
+**美术指导为什么这样做**　人造光给自然尺度提供对照。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　新古典主义 · Neoclassicism
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　借古典比例与清晰轮廓表达秩序。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新古典主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新古典主义」。让车站柱廊左右均衡。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新古典主义」。让车站柱廊左右均衡。
+轨道对准中轴，车停在柱间，减弱风雨。
+```
+
+**美术指导为什么这样做**　稳定轴线让建筑秩序先于戏剧效果。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　达达拼贴 · Dada collage
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让来源不同的碎片产生意外关联。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「达达拼贴」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「达达拼贴」。剪开时刻表重组海面。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「达达拼贴」。剪开时刻表重组海面。
+车轮换成钟面，保留纸边和错位。
+```
+
+**美术指导为什么这样做**　不合逻辑的替换让人重新理解时间。
+
+<a id="zh-x13"></a>
+
+### 扩展 13　构成主义 · Constructivism
+
+[English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以几何形和结构组织图像传达信息。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「构成主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「构成主义」。用强斜线安排轨道。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「构成主义」。用强斜线安排轨道。
+红色楔形指向车头，右上留标题位。
+```
+
+**美术指导为什么这样做**　方向可以把图像和标题连成一条阅读路径。
+
+<a id="zh-x14"></a>
+
+### 扩展 14　新印象派分色法 · Divisionism
+
+[English](#en-x14) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用分离色触形成光学混色。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新印象派分色法」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新印象派分色法」。
+用纯色短线交替铺设海光。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「新印象派分色法」。
+用纯色短线交替铺设海光。暗处降低明度而不把色线全混灰。
+```
+
+**美术指导为什么这样做**　分色强调颜色分离，笔触可以不限于圆点。
+
+<a id="zh-x15"></a>
+
+### 扩展 15　象征主义 · Symbolism
+
+[English](#en-x15) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让物象承载心理或抽象意义。
+
+**初阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「象征主义」。
+```
+
+**中阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「象征主义」。用空车票暗示告别。
+```
+
+**高阶**
+
+```text
+画一辆穿过雨中港区的有轨电车。重点表现「象征主义」。用空车票暗示告别。
+票角与远去的车窗同色，不画送行者。
+```
+
+**美术指导为什么这样做**　同色将两个分散的线索连起来。
+
 [全部选项](README.md) · [绘画媒介](02-media.md)
 
 ---
@@ -406,7 +851,7 @@
 
 # 01　Art direction
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01-01) · [All terms](../../../TERMS.md#en-a01)
+> [Glossary](#en-terms) · [15 additional terms](#en-more) · [Jump to prompts](#en-01-01) · [All terms](../../../TERMS.md#en-a01)
 
 How can a familiar object belong to another world?
 
@@ -435,20 +880,25 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**15 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Cubism | 立体主义 | Reassemble several viewpoints on one surface. |
-| Fauvism | 野兽派 | Model forms with bold non-naturalistic color. |
-| Pointillism | 点彩主义 | Small colored dots blend perceptually at a distance. |
-| Bauhaus | 包豪斯 | Design school associated with material, function and geometry. |
-| Art Deco | 装饰艺术 | Stepped geometry, symmetry and luxurious surfaces are common. |
-| Minimalism | 极简主义 | Reduce forms to foreground scale and space. |
-| Ukiyo-e | 浮世绘 | Japanese prints and paintings often depicting everyday life in outlined shapes. |
-| Pop art | 波普艺术 | Use commercial and popular imagery within art. |
-| Futurism | 未来主义 | Suggest speed with repetition, diagonals and fragmented forms. |
-| Romanticism | 浪漫主义 | Emphasize emotion, imagination and sublime nature. |
+| [Cubism](#en-x01) | 立体主义 | Reassemble several viewpoints on one surface. |
+| [Fauvism](#en-x02) | 野兽派 | Model forms with bold non-naturalistic color. |
+| [Pointillism](#en-x03) | 点彩主义 | Small colored dots blend perceptually at a distance. |
+| [Bauhaus](#en-x04) | 包豪斯 | Design school associated with material, function and geometry. |
+| [Art Deco](#en-x05) | 装饰艺术 | Stepped geometry, symmetry and luxurious surfaces are common. |
+| [Minimalism](#en-x06) | 极简主义 | Reduce forms to foreground scale and space. |
+| [Ukiyo-e](#en-x07) | 浮世绘 | Japanese prints and paintings often depicting everyday life in outlined shapes. |
+| [Pop art](#en-x08) | 波普艺术 | Use commercial and popular imagery within art. |
+| [Futurism](#en-x09) | 未来主义 | Suggest speed with repetition, diagonals and fragmented forms. |
+| [Romanticism](#en-x10) | 浪漫主义 | Emphasize emotion, imagination and sublime nature. |
+| [Neoclassicism](#en-x11) | 新古典主义 | Classical proportions and clear contours express order. |
+| [Dada collage](#en-x12) | 达达拼贴 | Unrelated fragments meet in unexpected combinations. |
+| [Constructivism](#en-x13) | 构成主义 | Geometric structure drives graphic communication. |
+| [Divisionism](#en-x14) | 新印象派分色法 | Separate strokes mix optically. |
+| [Symbolism](#en-x15) | 象征主义 | Objects embody psychological or abstract meaning. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a01)
 
@@ -821,5 +1271,472 @@ laminate. Let wet cloth sag. Keep knuckle folds and a faint fluorescent cast.
 **Why it works**　Wear reveals occupation. A damp cuff clings more than a dry one, conveying effort through weight.
 
 **Adjust or reconsider**　Lose the spotlight if theatrical.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Cubism · 立体主义
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reassemble several viewpoints on one surface.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Cubism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Cubism. Combine
+frontal lamps and side windows.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Cubism. Combine
+frontal lamps and side windows. Facet the body into three planes and retain
+one bend in the tracks.
+```
+
+**Professional reasoning · Art director**　A continuous track orients the viewer across fractured viewpoints.
+
+<a id="en-x02"></a>
+
+### Extension 02　Fauvism · 野兽派
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Model forms with bold non-naturalistic color.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Fauvism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Fauvism. Set
+vermilion against turquoise water.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Fauvism. Set
+vermilion against turquoise water. Sweep violet shadows across the street and
+reserve bright yellow for lamps.
+```
+
+**Professional reasoning · Art director**　Value separates priorities even when color departs from nature.
+
+<a id="en-x03"></a>
+
+### Extension 03　Pointillism · 点彩主义
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Small colored dots blend perceptually at a distance.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pointillism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pointillism. Build
+the wet road with blue and orange dots.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pointillism. Build
+the wet road with blue and orange dots. Open up larger near dots, tighten
+distant dots and retain wheel edges.
+```
+
+**Professional reasoning · Art director**　Viewing distance alters optical mixing. Defined edges preserve the wheels.
+
+<a id="en-x04"></a>
+
+### Extension 04　Bauhaus · 包豪斯
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Design school associated with material, function and geometry.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Bauhaus.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Bauhaus. Reduce
+carriage and wheels to rectangles and circles.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Bauhaus. Reduce
+carriage and wheels to rectangles and circles. Use window width as a module
+and align sign and door vertically.
+```
+
+**Professional reasoning · Art director**　A common module organizes unrelated elements.
+
+<a id="en-x05"></a>
+
+### Extension 05　Art Deco · 装饰艺术
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Stepped geometry, symmetry and luxurious surfaces are common.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Art Deco.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Art Deco. Give the
+roof a stepped silhouette.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Art Deco. Give the
+roof a stepped silhouette. Radiate gold lines from lamps and repeat windows
+along the sides.
+```
+
+**Professional reasoning · Art director**　Radiating ornament doubles as an attention cue.
+
+<a id="en-x06"></a>
+
+### Extension 06　Minimalism · 极简主义
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reduce forms to foreground scale and space.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Minimalism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Minimalism. Retain
+only tram, track and horizon.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Minimalism. Retain
+only tram, track and horizon. Use one red shape and two gray lines with window
+cutouts.
+```
+
+**Professional reasoning · Art director**　Recognition needs one distinctive feature after reduction.
+
+<a id="en-x07"></a>
+
+### Extension 07　Ukiyo-e · 浮世绘
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Japanese prints and paintings often depicting everyday life in outlined shapes.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Ukiyo-e.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Ukiyo-e. Use ink
+outlines and flat printed colors.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Ukiyo-e. Use ink
+outlines and flat printed colors. Crop a near umbrella, grade the sea in bands
+and align rain strokes.
+```
+
+**Professional reasoning · Art director**　Overlapping scales create depth with little tonal modeling.
+
+<a id="en-x08"></a>
+
+### Extension 08　Pop art · 波普艺术
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Use commercial and popular imagery within art.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pop art.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pop art. Repeat
+tickets and tram fronts as motifs.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Pop art. Repeat
+tickets and tram fronts as motifs. Use four panels and replace the last ticket
+with a wave.
+```
+
+**Professional reasoning · Art director**　Repetition establishes the expectation a variation can break.
+
+<a id="en-x09"></a>
+
+### Extension 09　Futurism · 未来主义
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Suggest speed with repetition, diagonals and fragmented forms.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Futurism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Futurism. Repeat
+spokes and streaks.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Futurism. Repeat
+spokes and streaks. Anchor one tram front and offset contours three times
+along the track.
+```
+
+**Professional reasoning · Art director**　One fixed reference prevents the impression of three trams.
+
+<a id="en-x10"></a>
+
+### Extension 10　Romanticism · 浪漫主义
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Emphasize emotion, imagination and sublime nature.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Romanticism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Romanticism. Tower
+storm clouds above a tiny tram.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Romanticism. Tower
+storm clouds above a tiny tram. Fill the lower edge with cold surf and keep
+one line of warm windows.
+```
+
+**Professional reasoning · Art director**　Human light gives the landscape a measure of scale.
+
+<a id="en-x11"></a>
+
+### Extension 11　Neoclassicism · 新古典主义
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Classical proportions and clear contours express order.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Neoclassicism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Neoclassicism.
+Balance the station colonnade.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Neoclassicism.
+Balance the station colonnade. Center the rails and frame the stationary tram
+between columns in light rain.
+```
+
+**Professional reasoning · Art director**　Axial symmetry favors order over drama.
+
+<a id="en-x12"></a>
+
+### Extension 12　Dada collage · 达达拼贴
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Unrelated fragments meet in unexpected combinations.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Dada collage.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Dada collage.
+Reshape torn timetables into a sea.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Dada collage.
+Reshape torn timetables into a sea. Use clock faces for wheels and retain torn
+misalignments.
+```
+
+**Professional reasoning · Art director**　An irrational substitution makes time visible.
+
+<a id="en-x13"></a>
+
+### Extension 13　Constructivism · 构成主义
+
+[简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Geometric structure drives graphic communication.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Constructivism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Constructivism.
+Build the tracks on a strong diagonal.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Constructivism.
+Build the tracks on a strong diagonal. Point a red wedge at the tram and
+reserve the upper right for type.
+```
+
+**Professional reasoning · Art director**　Direction joins image and title in one reading path.
+
+<a id="en-x14"></a>
+
+### Extension 14　Divisionism · 新印象派分色法
+
+[简体中文](#zh-x14) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Separate strokes mix optically.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Divisionism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Divisionism.
+Alternate pure short strokes in the water.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Divisionism.
+Alternate pure short strokes in the water. Darken the shadows while keeping
+strokes chromatically distinct.
+```
+
+**Professional reasoning · Art director**　Separation matters more than round dots.
+
+<a id="en-x15"></a>
+
+### Extension 15　Symbolism · 象征主义
+
+[简体中文](#zh-x15) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Objects embody psychological or abstract meaning.
+
+**Beginner**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Symbolism.
+```
+
+**Intermediate**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Symbolism. Suggest
+farewell with a blank ticket.
+```
+
+**Advanced**
+
+```text
+Paint a tram crossing a harbor district in rain. Focus on Symbolism. Suggest
+farewell with a blank ticket. Match the corner to a departing window and omit
+the crowd.
+```
+
+**Professional reasoning · Art director**　Repeated color links two distant clues.
 
 [All options](README.md#english) · [Media and mark making](02-media.md#english)

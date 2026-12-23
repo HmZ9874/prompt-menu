@@ -6,7 +6,7 @@
 
 # 03　摄影风格
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-03-01) · [全库术语索引](../../../TERMS.md#zh-a03)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-03-01) · [全库术语索引](../../../TERMS.md#zh-a03)
 
 同一地点，摄影师为什么会选择不同的瞬间？
 
@@ -30,15 +30,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 环境肖像 | Environmental portrait | 把职业或生活环境作为人物信息。 |
-| 街头摄影 | Street photography | 观察公共空间中自然发生的瞬间。 |
-| 静物摄影 | Still-life photography | 围绕静止物件安排摆放和用光。 |
-| 微缩摄影 | Miniature photography | 拍摄比例模型并控制尺度线索。 |
-| 建筑摄影 | Architectural photography | 用视点和明暗描述建筑空间。 |
+| [环境肖像](#zh-x01) | Environmental portrait | 把职业或生活环境作为人物信息。 |
+| [街头摄影](#zh-x02) | Street photography | 观察公共空间中自然发生的瞬间。 |
+| [静物摄影](#zh-x03) | Still-life photography | 围绕静止物件安排摆放和用光。 |
+| [微缩摄影](#zh-x04) | Miniature photography | 拍摄比例模型并控制尺度线索。 |
+| [建筑摄影](#zh-x05) | Architectural photography | 用视点和明暗描述建筑空间。 |
+| [纪实肖像](#zh-x06) | Documentary portrait | 用具体人物和现场信息记录身份。 |
+| [生活方式摄影](#zh-x07) | Lifestyle photography | 把产品或空间放进生活动作。 |
+| [平铺摄影](#zh-x08) | Flat lay | 物品置于平面并从上方取景。 |
+| [长曝光夜景](#zh-x09) | Night light trails | 记录移动光源随时间形成的轨迹。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a03)
 
@@ -279,6 +283,270 @@
 
 **调整与取舍**　图案变形时先放松扭腰。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　环境肖像 · Environmental portrait
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把职业或生活环境作为人物信息。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「环境肖像」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「环境肖像」。让店主坐在修补台前。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「环境肖像」。让店主坐在修补台前。
+眼睛最清楚，身边保留磨旧的压书板。
+```
+
+**摄影师为什么这样做**　工具交代职业，背景全虚会丢信息。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　街头摄影 · Street photography
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　观察公共空间中自然发生的瞬间。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「街头摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「街头摄影」。街边行人经过书窗。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「街头摄影」。街边行人经过书窗。
+等脚步与窗内人物照片错开，保留街道反光。
+```
+
+**摄影师为什么这样做**　错开轮廓才读得出两层空间。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　静物摄影 · Still-life photography
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　围绕静止物件安排摆放和用光。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「静物摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「静物摄影」。摆旧书、放大镜和书签。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「静物摄影」。摆旧书、放大镜和书签。
+镜片放大纸纹，避开书脊的最亮反射。
+```
+
+**摄影师为什么这样做**　一处放大就能说明材质。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　微缩摄影 · Miniature photography
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　拍摄比例模型并控制尺度线索。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「微缩摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「微缩摄影」。用纸模重搭整间店铺。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「微缩摄影」。用纸模重搭整间店铺。
+用小人眼高拍，门缝露出纸板厚度。
+```
+
+**摄影师为什么这样做**　低视点产生代入，纸边保留模型感。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　建筑摄影 · Architectural photography
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用视点和明暗描述建筑空间。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「建筑摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「建筑摄影」。拍下店面和阁楼。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「建筑摄影」。拍下店面和阁楼。竖线平行，
+略向侧面露出入口的深度。
+```
+
+**摄影师为什么这样做**　只拍正面会隐藏凹进的空间。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　纪实肖像 · Documentary portrait
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用具体人物和现场信息记录身份。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「纪实肖像」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「纪实肖像」。
+拟一幅店主整理旧报的模拟肖像。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「纪实肖像」。
+拟一幅店主整理旧报的模拟肖像。只用已给细节，标明生成示意，别假造店史。
+```
+
+**摄影师为什么这样做**　拟真风格不能证明事件发生。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　生活方式摄影 · Lifestyle photography
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把产品或空间放进生活动作。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「生活方式摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「生活方式摄影」。读者在窗边翻页。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「生活方式摄影」。读者在窗边翻页。
+保留手指压页和书袋落点，清开杂物。
+```
+
+**摄影师为什么这样做**　使用动作比摆拍道具更能说明体验。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　平铺摄影 · Flat lay
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　物品置于平面并从上方取景。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「平铺摄影」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「平铺摄影」。俯看一天的购书物件。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「平铺摄影」。俯看一天的购书物件。
+书脊同向，票根斜放打破秩序。
+```
+
+**摄影师为什么这样做**　一处偏转就能形成观看起点。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　长曝光夜景 · Night light trails
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　记录移动光源随时间形成的轨迹。
+
+**初阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「长曝光夜景」。
+```
+
+**中阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「长曝光夜景」。书店前有车灯轨迹。
+```
+
+**高阶**
+
+```text
+为旧书店设计一张摄影作品。重点表现「长曝光夜景」。书店前有车灯轨迹。
+店招固定清楚，光轨只掠过下方。
+```
+
+**摄影师为什么这样做**　静止建筑是读懂运动的参照。
+
 [绘画媒介](02-media.md) · [全部选项](README.md) · [构图与画幅](04-composition.md)
 
 ---
@@ -291,7 +559,7 @@
 
 # 03　Photographic approaches
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-03-01) · [All terms](../../../TERMS.md#en-a03)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-03-01) · [All terms](../../../TERMS.md#en-a03)
 
 Which moment would a photographer wait for?
 
@@ -315,15 +583,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Environmental portrait | 环境肖像 | Use surroundings to describe a sitter. |
-| Street photography | 街头摄影 | Observe unscripted moments in public places. |
-| Still-life photography | 静物摄影 | Stage and light stationary objects. |
-| Miniature photography | 微缩摄影 | Photograph scale models while controlling cues to size. |
-| Architectural photography | 建筑摄影 | Describe built spaces through viewpoint and light. |
+| [Environmental portrait](#en-x01) | 环境肖像 | Use surroundings to describe a sitter. |
+| [Street photography](#en-x02) | 街头摄影 | Observe unscripted moments in public places. |
+| [Still-life photography](#en-x03) | 静物摄影 | Stage and light stationary objects. |
+| [Miniature photography](#en-x04) | 微缩摄影 | Photograph scale models while controlling cues to size. |
+| [Architectural photography](#en-x05) | 建筑摄影 | Describe built spaces through viewpoint and light. |
+| [Documentary portrait](#en-x06) | 纪实肖像 | Describe identity through a person and real context. |
+| [Lifestyle photography](#en-x07) | 生活方式摄影 | Show a product or space in ordinary use. |
+| [Flat lay](#en-x08) | 平铺摄影 | Arrange items on a surface and shoot from above. |
+| [Night light trails](#en-x09) | 长曝光夜景 | Record paths of moving lights at night. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a03)
 
@@ -582,5 +854,285 @@ from torso. Rake seams with light and mute flour sacks.
 **Why it works**　Pose reveals cut. Separating arm and torso reveals armhole and waist so viewers can judge fit.
 
 **Adjust or reconsider**　Untwist the torso if patterns warp.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Environmental portrait · 环境肖像
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Use surroundings to describe a sitter.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Environmental portrait.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Environmental portrait.
+Seat the owner at a repair bench.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Environmental portrait.
+Seat the owner at a repair bench. Focus on eyes while keeping the worn press
+recognizable.
+```
+
+**Professional reasoning · Photographer**　An identifiable tool adds occupational context.
+
+<a id="en-x02"></a>
+
+### Extension 02　Street photography · 街头摄影
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Observe unscripted moments in public places.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Street photography.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Street photography.
+Show a passerby beside the display.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Street photography.
+Show a passerby beside the display. Separate the stride from a portrait in the
+window and retain reflections.
+```
+
+**Professional reasoning · Photographer**　Separated contours distinguish spatial layers.
+
+<a id="en-x03"></a>
+
+### Extension 03　Still-life photography · 静物摄影
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Stage and light stationary objects.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Still-life photography.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Still-life photography.
+Arrange a book, loupe and bookmark.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Still-life photography.
+Arrange a book, loupe and bookmark. Magnify paper grain without competing
+spine glare.
+```
+
+**Professional reasoning · Photographer**　One enlarged detail establishes texture.
+
+<a id="en-x04"></a>
+
+### Extension 04　Miniature photography · 微缩摄影
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Photograph scale models while controlling cues to size.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Miniature photography.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Miniature photography.
+Rebuild the shop in paper miniatures.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Miniature photography.
+Rebuild the shop in paper miniatures. Use model eye height and reveal
+cardboard at the doorway.
+```
+
+**Professional reasoning · Photographer**　A low viewpoint immerses while paper edges reveal scale.
+
+<a id="en-x05"></a>
+
+### Extension 05　Architectural photography · 建筑摄影
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Describe built spaces through viewpoint and light.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Architectural
+photography.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Architectural
+photography. Show facade and loft.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Architectural
+photography. Show facade and loft. Keep uprights parallel and reveal the
+entrance recess.
+```
+
+**Professional reasoning · Photographer**　A straight elevation can conceal recesses.
+
+<a id="en-x06"></a>
+
+### Extension 06　Documentary portrait · 纪实肖像
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Describe identity through a person and real context.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Documentary portrait.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Documentary portrait.
+Plan a simulated portrait sorting old newspapers.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Documentary portrait.
+Plan a simulated portrait sorting old newspapers. Label it illustrative and
+avoid invented history.
+```
+
+**Professional reasoning · Photographer**　Realistic style cannot verify events.
+
+<a id="en-x07"></a>
+
+### Extension 07　Lifestyle photography · 生活方式摄影
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Show a product or space in ordinary use.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Lifestyle photography.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Lifestyle photography.
+Seat a reader turning a page by the window.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Lifestyle photography.
+Seat a reader turning a page by the window. Keep fingertips and bag placement
+and remove clutter.
+```
+
+**Professional reasoning · Photographer**　Use demonstrates experience better than decoration.
+
+<a id="en-x08"></a>
+
+### Extension 08　Flat lay · 平铺摄影
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Arrange items on a surface and shoot from above.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Flat lay.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Flat lay. Look down at
+a book haul.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Flat lay. Look down at
+a book haul. Align spines and turn a receipt diagonally.
+```
+
+**Professional reasoning · Photographer**　One deviation creates an entry point.
+
+<a id="en-x09"></a>
+
+### Extension 09　Night light trails · 长曝光夜景
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Record paths of moving lights at night.
+
+**Beginner**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Night light trails.
+```
+
+**Intermediate**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Night light trails.
+Show vehicle light trails outside.
+```
+
+**Advanced**
+
+```text
+Plan a photograph for a secondhand bookstore. Focus on Night light trails.
+Show vehicle light trails outside. Keep the sign fixed and run trails below.
+```
+
+**Professional reasoning · Photographer**　A fixed facade establishes movement.
 
 [Media and mark making](02-media.md#english) · [All options](README.md#english) · [Composition and framing](04-composition.md#english)

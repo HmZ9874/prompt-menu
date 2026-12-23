@@ -6,7 +6,7 @@
 
 # 05　镜头
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-05-01) · [全库术语索引](../../../TERMS.md#zh-a05)
+> [本页术语表](#zh-terms) · [扩展术语 · 13 项](#zh-more) · [直接看提示词](#zh-05-01) · [全库术语索引](../../../TERMS.md#zh-a05)
 
 > [**摄影机位与运镜 · 60 个术语**](camera.md#zh)
 
@@ -39,19 +39,25 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 13 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 焦距 | Focal length | 影响给定画幅下的视角，以毫米表示。 |
-| 等效焦距 | Equivalent focal length | 用参照画幅上相同视角的焦距作比较。 |
-| 光圈 | Aperture | 控制通过镜头光束的孔径，也影响景深。 |
-| 定焦镜头 | Prime lens | 只有一个标称焦距的镜头。 |
-| 变焦镜头 | Zoom lens | 焦距可在一定范围内变化。 |
-| 直线投影 | Rectilinear projection | 尽量让空间直线在影像里仍呈直线。 |
-| 变形宽银幕镜头 | Anamorphic lens | 在一个方向压缩影像，显示时再反向展开。 |
-| 桶形畸变 | Barrel distortion | 边缘直线向画面外侧弓起。 |
-| 枕形畸变 | Pincushion distortion | 边缘直线向画面中心弯入。 |
+| [焦距](#zh-x01) | Focal length | 影响给定画幅下的视角，以毫米表示。 |
+| [等效焦距](#zh-x02) | Equivalent focal length | 用参照画幅上相同视角的焦距作比较。 |
+| [光圈](#zh-x03) | Aperture | 控制通过镜头光束的孔径，也影响景深。 |
+| [定焦镜头](#zh-x04) | Prime lens | 只有一个标称焦距的镜头。 |
+| [变焦镜头](#zh-x05) | Zoom lens | 焦距可在一定范围内变化。 |
+| [直线投影](#zh-x06) | Rectilinear projection | 尽量让空间直线在影像里仍呈直线。 |
+| [变形宽银幕镜头](#zh-x07) | Anamorphic lens | 在一个方向压缩影像，显示时再反向展开。 |
+| [桶形畸变](#zh-x08) | Barrel distortion | 边缘直线向画面外侧弓起。 |
+| [枕形畸变](#zh-x09) | Pincushion distortion | 边缘直线向画面中心弯入。 |
+| [最近对焦距离](#zh-x10) | Minimum focus distance | 镜头可清楚对焦的最近物距。 |
+| [视场角](#zh-x11) | Angle of view | 画面收进场景的角度范围。 |
+| [色差](#zh-x12) | Chromatic aberration | 不同波长成像未完全重合形成色边。 |
+| [呼吸效应](#zh-x13) | Focus breathing | 对焦变化时视角也发生变化。 |
+
+延伸阅读 · [Nikon · Focus breathing](https://www.nikonusa.com/p/nikkor-z-35mm-f12-s/20124/overview)
 
 **延伸阅读**　[Canon · Perspective](https://files.canon-europe.com/files/webcontent/rf-lens-world/knowledge/perspective/index.html)
 
@@ -399,6 +405,397 @@
 
 **调整与取舍**　像硬遮罩时放缓过渡。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　焦距 · Focal length
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　影响给定画幅下的视角，以毫米表示。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「焦距」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「焦距」。
+同机位比较28和85毫米。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「焦距」。
+同机位比较28和85毫米。把广角中央裁到同范围，核对窗框遮挡。
+```
+
+**摄影指导为什么这样做**　站位相同时透视关系不因换焦而改变。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　等效焦距 · Equivalent focal length
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用参照画幅上相同视角的焦距作比较。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「等效焦距」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「等效焦距」。
+比较全画幅与1.5倍裁切画幅。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「等效焦距」。
+比较全画幅与1.5倍裁切画幅。同机位分别用45与30毫米，匹配边界。
+```
+
+**摄影指导为什么这样做**　视角相同仍需另查景深。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　光圈 · Aperture
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　控制通过镜头光束的孔径，也影响景深。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「光圈」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「光圈」。
+对比大光圈和小光圈。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「光圈」。
+对比大光圈和小光圈。焦点固定前景路牌，亮度补齐，比较钟面可读性。
+```
+
+**摄影指导为什么这样做**　锁定焦点才好判断景深变化。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　定焦镜头 · Prime lens
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　只有一个标称焦距的镜头。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「定焦镜头」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「定焦镜头」。
+两幅都用50毫米。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「定焦镜头」。
+两幅都用50毫米。从站口走近塔下，记录前景牌与钟面相对大小。
+```
+
+**摄影指导为什么这样做**　走近会改变前后物体比例。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　变焦镜头 · Zoom lens
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　焦距可在一定范围内变化。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变焦镜头」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变焦镜头」。
+固定脚架从24变到70毫米。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变焦镜头」。
+固定脚架从24变到70毫米。中心始终对准钟盘，比较两侧裁掉的建筑。
+```
+
+**摄影指导为什么这样做**　变焦不会让被柱子遮住的窗户出现。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　直线投影 · Rectilinear projection
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　尽量让空间直线在影像里仍呈直线。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「直线投影」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「直线投影」。
+用超广角保持柱子为直线。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「直线投影」。
+用超广角保持柱子为直线。让圆钟分别靠中央和边缘，比较形变。
+```
+
+**摄影指导为什么这样做**　直线保持笔直时边缘物体仍可能拉长。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　变形宽银幕镜头 · Anamorphic lens
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在一个方向压缩影像，显示时再反向展开。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变形宽银幕镜头」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变形宽银幕镜头」。
+普通与变形镜头用同一宽银幕画幅。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「变形宽银幕镜头」。
+普通与变形镜头用同一宽银幕画幅。只在后一幅加入轻微椭圆焦外和横向耀斑。
+```
+
+**摄影指导为什么这样做**　宽画幅本身不能证明镜头类型。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　桶形畸变 · Barrel distortion
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　边缘直线向画面外侧弓起。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「桶形畸变」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「桶形畸变」。
+一幅让边缘直线向外弓。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「桶形畸变」。
+一幅让边缘直线向外弓。保持中心钟面位置，叠方格比较边缘。
+```
+
+**摄影指导为什么这样做**　弯曲与透视汇聚需要不同的校正。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　枕形畸变 · Pincushion distortion
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　边缘直线向画面中心弯入。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「枕形畸变」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「枕形畸变」。
+第二幅边缘向内弯。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「枕形畸变」。
+第二幅边缘向内弯。保持机身水平，检查四边中段内收。
+```
+
+**摄影指导为什么这样做**　统一机身姿态能排除仰拍干扰。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　最近对焦距离 · Minimum focus distance
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　镜头可清楚对焦的最近物距。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「最近对焦距离」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「最近对焦距离」。
+近处车票遮住塔底。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「最近对焦距离」。
+近处车票遮住塔底。先把车票放得过近，再后移至文字清楚。
+```
+
+**摄影指导为什么这样做**　距离不足时单靠放大无法恢复清晰。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　视场角 · Angle of view
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　画面收进场景的角度范围。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「视场角」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「视场角」。
+对比窄视角和宽视角。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「视场角」。
+对比窄视角和宽视角。同一位置标出两幅分别能容纳几扇窗。
+```
+
+**摄影指导为什么这样做**　同场景数量比焦段标签更直观。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　色差 · Chromatic aberration
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　不同波长成像未完全重合形成色边。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「色差」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「色差」。对比逆光塔边。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「色差」。对比逆光塔边。
+只在高反差边缘示意细紫边，另一幅校正。
+```
+
+**摄影指导为什么这样做**　满幅染紫会误示成整体色偏。
+
+<a id="zh-x13"></a>
+
+### 扩展 13　呼吸效应 · Focus breathing
+
+[English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对焦变化时视角也发生变化。
+
+**初阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「呼吸效应」。
+```
+
+**中阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「呼吸效应」。
+从车票对焦到钟楼。
+```
+
+**高阶**
+
+```text
+设计两张车站钟楼的摄影对照图，全画幅为基准。重点表现「呼吸效应」。
+从车票对焦到钟楼。机身固定，让边缘柱子位置轻微变化。
+```
+
+**摄影指导为什么这样做**　边缘参照能区分换焦与单纯虚化。
+
 [构图与画幅](04-composition.md) · [全部选项](README.md) · [摄影机位](06-viewpoint.md)
 
 ---
@@ -411,7 +808,7 @@
 
 # 05　Lens choices
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-05-01) · [All terms](../../../TERMS.md#en-a05)
+> [Glossary](#en-terms) · [13 additional terms](#en-more) · [Jump to prompts](#en-05-01) · [All terms](../../../TERMS.md#en-a05)
 
 > [**Camera placement and movement · 60 terms**](camera.md#english)
 
@@ -444,19 +841,25 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**13 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Focal length | 焦距 | Optical measure in millimeters affecting field of view for a given format. |
-| Equivalent focal length | 等效焦距 | Compare fields of view using a common reference format. |
-| Aperture | 光圈 | Opening controlling the light cone and affecting depth of field. |
-| Prime lens | 定焦镜头 | A lens with a single nominal focal length. |
-| Zoom lens | 变焦镜头 | A lens with adjustable focal length. |
-| Rectilinear projection | 直线投影 | Render straight scene lines as straight image lines. |
-| Anamorphic lens | 变形宽银幕镜头 | Compress the image along one axis for later desqueezing. |
-| Barrel distortion | 桶形畸变 | Straight lines near the edges bow outward. |
-| Pincushion distortion | 枕形畸变 | Straight lines near the edges bend inward. |
+| [Focal length](#en-x01) | 焦距 | Optical measure in millimeters affecting field of view for a given format. |
+| [Equivalent focal length](#en-x02) | 等效焦距 | Compare fields of view using a common reference format. |
+| [Aperture](#en-x03) | 光圈 | Opening controlling the light cone and affecting depth of field. |
+| [Prime lens](#en-x04) | 定焦镜头 | A lens with a single nominal focal length. |
+| [Zoom lens](#en-x05) | 变焦镜头 | A lens with adjustable focal length. |
+| [Rectilinear projection](#en-x06) | 直线投影 | Render straight scene lines as straight image lines. |
+| [Anamorphic lens](#en-x07) | 变形宽银幕镜头 | Compress the image along one axis for later desqueezing. |
+| [Barrel distortion](#en-x08) | 桶形畸变 | Straight lines near the edges bow outward. |
+| [Pincushion distortion](#en-x09) | 枕形畸变 | Straight lines near the edges bend inward. |
+| [Minimum focus distance](#en-x10) | 最近对焦距离 | Nearest distance at which a lens can focus. |
+| [Angle of view](#en-x11) | 视场角 | Angular extent visible in frame. |
+| [Chromatic aberration](#en-x12) | 色差 | Color fringes from imperfect wavelength alignment. |
+| [Focus breathing](#en-x13) | 呼吸效应 | Framing changes when focus shifts. |
+
+Further reading · [Nikon · Focus breathing](https://www.nikonusa.com/p/nikkor-z-35mm-f12-s/20124/overview)
 
 **Further reading**　[Canon · Perspective](https://files.canon-europe.com/files/webcontent/rf-lens-world/knowledge/perspective/index.html)
 
@@ -830,5 +1233,423 @@ along benches. Blur trains progressively on both sides around tiny figures.
 **Why it works**　Plane orientation shapes the band. A focus band along the platform protects action instead of bisecting it.
 
 **Adjust or reconsider**　Ease transitions if masked.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Focal length · 焦距
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Optical measure in millimeters affecting field of view for a given format.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focal length.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focal length. Compare 28 and 85 mm from one spot.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focal length. Compare 28 and 85 mm from one spot. Crop the wide center to
+match and check window overlaps.
+```
+
+**Professional reasoning · Cinematographer**　Perspective stays constant at one viewpoint.
+
+<a id="en-x02"></a>
+
+### Extension 02　Equivalent focal length · 等效焦距
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Compare fields of view using a common reference format.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Equivalent focal length.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Equivalent focal length. Compare full frame and a 1.5× crop format.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Equivalent focal length. Compare full frame and a 1.5× crop format. Use 45 and
+30 mm respectively and match frame edges.
+```
+
+**Professional reasoning · Cinematographer**　Matching field of view leaves depth of field to check.
+
+<a id="en-x03"></a>
+
+### Extension 03　Aperture · 光圈
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Opening controlling the light cone and affecting depth of field.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Aperture.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Aperture. Compare wide and narrow apertures.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Aperture. Compare wide and narrow apertures. Focus on the near sign, match
+brightness and compare clock clarity.
+```
+
+**Professional reasoning · Cinematographer**　Holding focus isolates depth changes.
+
+<a id="en-x04"></a>
+
+### Extension 04　Prime lens · 定焦镜头
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A lens with a single nominal focal length.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Prime lens.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Prime lens. Use 50 mm throughout.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Prime lens. Use 50 mm throughout. Approach the tower and track sign size
+against clock size.
+```
+
+**Professional reasoning · Cinematographer**　Moving alters relative scale.
+
+<a id="en-x05"></a>
+
+### Extension 05　Zoom lens · 变焦镜头
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A lens with adjustable focal length.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Zoom lens.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Zoom lens. Zoom from 24 to 70 mm on a tripod.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Zoom lens. Zoom from 24 to 70 mm on a tripod. Center the clock and compare
+missing buildings at the edges.
+```
+
+**Professional reasoning · Cinematographer**　Zoom cannot uncover a hidden window.
+
+<a id="en-x06"></a>
+
+### Extension 06　Rectilinear projection · 直线投影
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Render straight scene lines as straight image lines.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Rectilinear projection.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Rectilinear projection. Keep posts straight in an ultra-wide view.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Rectilinear projection. Keep posts straight in an ultra-wide view. Compare the
+dial at center and near the edge.
+```
+
+**Professional reasoning · Cinematographer**　Straight lines can coexist with stretched edge shapes.
+
+<a id="en-x07"></a>
+
+### Extension 07　Anamorphic lens · 变形宽银幕镜头
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Compress the image along one axis for later desqueezing.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Anamorphic lens.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Anamorphic lens. Compare spherical and anamorphic looks in one aspect ratio.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Anamorphic lens. Compare spherical and anamorphic looks in one aspect ratio.
+Use subtle oval bokeh and a horizontal flare only in the second.
+```
+
+**Professional reasoning · Cinematographer**　Aspect ratio alone cannot identify the optics.
+
+<a id="en-x08"></a>
+
+### Extension 08　Barrel distortion · 桶形畸变
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Straight lines near the edges bow outward.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Barrel distortion.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Barrel distortion. Bow outer lines outward in one frame.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Barrel distortion. Bow outer lines outward in one frame. Keep the dial
+centered and compare edges against a grid.
+```
+
+**Professional reasoning · Cinematographer**　Curvature and convergence need different corrections.
+
+<a id="en-x09"></a>
+
+### Extension 09　Pincushion distortion · 枕形畸变
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Straight lines near the edges bend inward.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Pincushion distortion.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Pincushion distortion. Bend outer edges inward in the second.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Pincushion distortion. Bend outer edges inward in the second. Level the camera
+and inspect inward bends at edge midpoints.
+```
+
+**Professional reasoning · Cinematographer**　A level rig removes upward tilt as a confound.
+
+<a id="en-x10"></a>
+
+### Extension 10　Minimum focus distance · 最近对焦距离
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Nearest distance at which a lens can focus.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Minimum focus distance.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Minimum focus distance. Place a ticket before the tower.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Minimum focus distance. Place a ticket before the tower. Move the ticket from
+too near to just legible.
+```
+
+**Professional reasoning · Cinematographer**　Magnification cannot fix a subject outside focus range.
+
+<a id="en-x11"></a>
+
+### Extension 11　Angle of view · 视场角
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Angular extent visible in frame.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Angle of view.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Angle of view. Compare narrow and wide fields.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Angle of view. Compare narrow and wide fields. Count visible windows from one
+position.
+```
+
+**Professional reasoning · Cinematographer**　Window counts make coverage tangible.
+
+<a id="en-x12"></a>
+
+### Extension 12　Chromatic aberration · 色差
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Color fringes from imperfect wavelength alignment.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Chromatic aberration.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Chromatic aberration. Compare backlit edges.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Chromatic aberration. Compare backlit edges. Show a thin purple fringe at
+contrast edges and one corrected view.
+```
+
+**Professional reasoning · Cinematographer**　A global purple tint would imply a cast.
+
+<a id="en-x13"></a>
+
+### Extension 13　Focus breathing · 呼吸效应
+
+[简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Framing changes when focus shifts.
+
+**Beginner**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focus breathing.
+```
+
+**Intermediate**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focus breathing. Shift focus from ticket to clock.
+```
+
+**Advanced**
+
+```text
+Plan two clock tower comparison photos using full frame as reference. Focus on
+Focus breathing. Shift focus from ticket to clock. Lock position and let edge
+pillars shift slightly.
+```
+
+**Professional reasoning · Cinematographer**　An edge reference reveals a framing change beyond blur.
 
 [Composition and framing](04-composition.md#english) · [All options](README.md#english) · [Viewpoint and angle](06-viewpoint.md#english)
