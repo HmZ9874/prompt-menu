@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>计划、成果与支出 / Earned value</title><desc>计划60点，完成价值45点，花了50点。进度偏差为负15点，成本偏差为负5点。 Planned 60, earned 45, spent 50. Schedule variance is −15 budget units and cost variance is −5.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">07</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">计划、成果与支出</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Earned value</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="192" y="170" fill="#15334A" font-size="23" font-weight="650" text-anchor="end">计划 · PV</text>
+<rect x="220" y="139" width="600" height="45" rx="6" fill="#15334A"/>
+<text x="841" y="171" fill="#15334A" font-size="25" font-weight="650" text-anchor="start">60</text>
+<text x="192" y="250" fill="#15334A" font-size="23" font-weight="650" text-anchor="end">挣值 · EV</text>
+<rect x="220" y="219" width="450" height="45" rx="6" fill="#087D73"/>
+<text x="691" y="251" fill="#15334A" font-size="25" font-weight="650" text-anchor="start">45</text>
+<text x="192" y="330" fill="#15334A" font-size="23" font-weight="650" text-anchor="end">实际 · AC</text>
+<rect x="220" y="299" width="500" height="45" rx="6" fill="#C04429"/>
+<text x="741" y="331" fill="#15334A" font-size="25" font-weight="650" text-anchor="start">50</text>
+<text x="506" y="392" fill="#15334A" font-size="25" font-weight="650" text-anchor="middle">SV = 45 − 60 = −15   /   CV = 45 − 50 = −5</text>
+</g></svg>

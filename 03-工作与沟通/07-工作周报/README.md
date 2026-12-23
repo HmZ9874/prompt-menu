@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../07-工作周报.md)
 
-# 工作周报 · 32 项分级菜单
+# 工作周报 · 63 项分级菜单
+
+> [**图解与专业术语 · 31 项**](field.md#zh)　[流动与排程](field.md#zh-g1) · [挣值与偏差](field.md#zh-g2) · [责任与风险](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t07)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[团队同步](#zh-11) · [上期比较](#zh-12) · [重复提交](#zh-13) · [员工占座](#zh-14) · [超出预算](#zh-15) · [报价已齐](#zh-16) · [报价延迟](#zh-17)
 
 **交付前检查**　[库存核对](#zh-18) · [阻塞拆分](#zh-19) · [更正周报](#zh-20)
+
+![计划、成果与支出](guide.svg)
+
+计划60点，完成价值45点，花了50点。进度偏差为负15点，成本偏差为负5点。　[进度偏差](field.md#zh-p16)
 
 <a id="zh-terms"></a>
 
@@ -1342,7 +1348,9 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../07-工作周报.md#english)
 
-# Weekly updates · 32 choices at three levels
+# Weekly updates · 63 choices at three levels
+
+> [**Illustrated terms · 31**](field.md#english)　[Flow and scheduling](field.md#en-g1) · [Earned value](field.md#en-g2) · [Ownership and risk](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t07)
 
@@ -1355,6 +1363,10 @@ B 容纳 25 人，费用和实际到场人数未知。
 **Change a constraint**　[Team briefing](#en-11) · [Prior period](#en-12) · [Duplicate submissions](#en-13) · [Staff seating](#en-14) · [Budget overrun](#en-15) · [Quotes available](#en-16) · [Delayed quote](#en-17)
 
 **Check before delivery**　[Inventory](#en-18) · [Blockers](#en-19) · [Correction notice](#en-20)
+
+![Earned value](guide.svg)
+
+Planned 60, earned 45, spent 50. Schedule variance is −15 budget units and cost variance is −5.　[Schedule variance (SV)](field.md#en-p16)
 
 <a id="en-terms"></a>
 
