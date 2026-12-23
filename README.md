@@ -12,25 +12,27 @@
 
 不知道从哪里下手？先看初阶。想让结果更贴合情况？看中阶增加了哪些条件。高阶会把专业人士的选择逐句拆开，解释为什么这样做，以及条件改变后怎么调整。
 
-> [**248 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
+> [**437 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
 
 > [**中英专业术语索引**](TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](01-画图与设计/01-AI绘画/atlas/camera.md#zh)
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
 
+试读　[立体主义](01-画图与设计/01-AI绘画/atlas/01-art.md#zh-x01) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [辛普森悖论](06-编程与数据/18-表格分析/README.md#zh-x07)
+
 ## 按任务找提示词
 
-**648 个分级选项，另附 60 个机位与运镜示例**　绘画有 248 项，其余 20 个场景各有 20 项。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
+**1,137 个分级条目**　绘画有 437 项，其余 20 个场景各有 32 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
 
 | 大分区 | 小分区 |
 | --- | --- |
-| [画图与设计](01-画图与设计/README.md) | [AI 绘画](01-画图与设计/01-AI绘画/README.md) [〔248〕](01-画图与设计/01-AI绘画/atlas/README.md)　·　[活动海报](01-画图与设计/02-活动海报.md) [〔20〕](01-画图与设计/02-活动海报/README.md)　·　[标志设计](01-画图与设计/03-标志设计.md) [〔20〕](01-画图与设计/03-标志设计/README.md) |
-| [写作与视频](02-写作与视频/README.md) | [文章写作](02-写作与视频/04-文章写作.md) [〔20〕](02-写作与视频/04-文章写作/README.md)　·　[小红书笔记](02-写作与视频/05-小红书笔记.md) [〔20〕](02-写作与视频/05-小红书笔记/README.md)　·　[短视频脚本](02-写作与视频/06-短视频脚本.md) [〔20〕](02-写作与视频/06-短视频脚本/README.md) |
-| [工作与沟通](03-工作与沟通/README.md) | [工作周报](03-工作与沟通/07-工作周报.md) [〔20〕](03-工作与沟通/07-工作周报/README.md)　·　[汇报 PPT](03-工作与沟通/08-汇报PPT.md) [〔20〕](03-工作与沟通/08-汇报PPT/README.md)　·　[沟通消息](03-工作与沟通/09-沟通消息.md) [〔20〕](03-工作与沟通/09-沟通消息/README.md) |
-| [学习与研究](04-学习与研究/README.md) | [概念理解](04-学习与研究/10-概念理解.md) [〔20〕](04-学习与研究/10-概念理解/README.md)　·　[技能学习](04-学习与研究/11-技能学习.md) [〔20〕](04-学习与研究/11-技能学习/README.md)　·　[论文阅读](04-学习与研究/12-论文阅读.md) [〔20〕](04-学习与研究/12-论文阅读/README.md) |
-| [生意与产品](05-生意与产品/README.md) | [需求验证](05-生意与产品/13-需求验证.md) [〔20〕](05-生意与产品/13-需求验证/README.md)　·　[顾客访谈](05-生意与产品/14-顾客访谈.md) [〔20〕](05-生意与产品/14-顾客访谈/README.md)　·　[商品文案](05-生意与产品/15-商品文案.md) [〔20〕](05-生意与产品/15-商品文案/README.md) |
-| [编程与数据](06-编程与数据/README.md) | [小工具开发](06-编程与数据/16-小工具开发.md) [〔20〕](06-编程与数据/16-小工具开发/README.md)　·　[报错排查](06-编程与数据/17-报错排查.md) [〔20〕](06-编程与数据/17-报错排查/README.md)　·　[表格分析](06-编程与数据/18-表格分析.md) [〔20〕](06-编程与数据/18-表格分析/README.md) |
-| [日常与选择](07-日常与选择/README.md) | [旅行规划](07-日常与选择/19-旅行规划.md) [〔20〕](07-日常与选择/19-旅行规划/README.md)　·　[选购比较](07-日常与选择/20-选购比较.md) [〔20〕](07-日常与选择/20-选购比较/README.md)　·　[晚餐安排](07-日常与选择/21-晚餐安排.md) [〔20〕](07-日常与选择/21-晚餐安排/README.md) |
+| [画图与设计](01-画图与设计/README.md) | [AI 绘画](01-画图与设计/01-AI绘画/README.md) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md)　·　[活动海报](01-画图与设计/02-活动海报.md) [〔32〕](01-画图与设计/02-活动海报/README.md)　·　[标志设计](01-画图与设计/03-标志设计.md) [〔32〕](01-画图与设计/03-标志设计/README.md) |
+| [写作与视频](02-写作与视频/README.md) | [文章写作](02-写作与视频/04-文章写作.md) [〔32〕](02-写作与视频/04-文章写作/README.md)　·　[小红书笔记](02-写作与视频/05-小红书笔记.md) [〔32〕](02-写作与视频/05-小红书笔记/README.md)　·　[短视频脚本](02-写作与视频/06-短视频脚本.md) [〔32〕](02-写作与视频/06-短视频脚本/README.md) |
+| [工作与沟通](03-工作与沟通/README.md) | [工作周报](03-工作与沟通/07-工作周报.md) [〔32〕](03-工作与沟通/07-工作周报/README.md)　·　[汇报 PPT](03-工作与沟通/08-汇报PPT.md) [〔32〕](03-工作与沟通/08-汇报PPT/README.md)　·　[沟通消息](03-工作与沟通/09-沟通消息.md) [〔32〕](03-工作与沟通/09-沟通消息/README.md) |
+| [学习与研究](04-学习与研究/README.md) | [概念理解](04-学习与研究/10-概念理解.md) [〔32〕](04-学习与研究/10-概念理解/README.md)　·　[技能学习](04-学习与研究/11-技能学习.md) [〔32〕](04-学习与研究/11-技能学习/README.md)　·　[论文阅读](04-学习与研究/12-论文阅读.md) [〔32〕](04-学习与研究/12-论文阅读/README.md) |
+| [生意与产品](05-生意与产品/README.md) | [需求验证](05-生意与产品/13-需求验证.md) [〔32〕](05-生意与产品/13-需求验证/README.md)　·　[顾客访谈](05-生意与产品/14-顾客访谈.md) [〔32〕](05-生意与产品/14-顾客访谈/README.md)　·　[商品文案](05-生意与产品/15-商品文案.md) [〔32〕](05-生意与产品/15-商品文案/README.md) |
+| [编程与数据](06-编程与数据/README.md) | [小工具开发](06-编程与数据/16-小工具开发.md) [〔32〕](06-编程与数据/16-小工具开发/README.md)　·　[报错排查](06-编程与数据/17-报错排查.md) [〔32〕](06-编程与数据/17-报错排查/README.md)　·　[表格分析](06-编程与数据/18-表格分析.md) [〔32〕](06-编程与数据/18-表格分析/README.md) |
+| [日常与选择](07-日常与选择/README.md) | [旅行规划](07-日常与选择/19-旅行规划.md) [〔32〕](07-日常与选择/19-旅行规划/README.md)　·　[选购比较](07-日常与选择/20-选购比较.md) [〔32〕](07-日常与选择/20-选购比较/README.md)　·　[晚餐安排](07-日常与选择/21-晚餐安排.md) [〔32〕](07-日常与选择/21-晚餐安排/README.md) |
 
 ## 选择适合你的写法
 
@@ -101,25 +103,27 @@
 
 Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an English section. The links below open the English text.
 
-> [**248 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
+> [**437 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
 
 > [**Bilingual terminology index**](TERMS.md#english) · [**60 camera terms and examples**](01-画图与设计/01-AI绘画/atlas/camera.md#english)
 >
 > Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
+Try an example　[Cubism](01-画图与设计/01-AI绘画/atlas/01-art.md#en-x01) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Simpson’s paradox](06-编程与数据/18-表格分析/README.md#en-x07)
+
 ## Browse by task
 
-**648 choices at three levels plus 60 camera examples**　Explore 248 illustration options and 20 options for each of the other 20 tasks. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
+**1,137 entries at three levels**　Explore 437 illustration choices, 32 choices for each of 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
 
 | Area | Pick a task |
 | --- | --- |
-| [Art & design](01-画图与设计/README.md#english) | [AI illustration](01-画图与设计/01-AI绘画/README.md#english) [〔248〕](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Event posters](01-画图与设计/02-活动海报.md#english) [〔20〕](01-画图与设计/02-活动海报/README.md#english) · [Logo design](01-画图与设计/03-标志设计.md#english) [〔20〕](01-画图与设计/03-标志设计/README.md#english) |
-| [Writing & video](02-写作与视频/README.md#english) | [Article writing](02-写作与视频/04-文章写作.md#english) [〔20〕](02-写作与视频/04-文章写作/README.md#english) · [Xiaohongshu posts](02-写作与视频/05-小红书笔记.md#english) [〔20〕](02-写作与视频/05-小红书笔记/README.md#english) · [Short video scripts](02-写作与视频/06-短视频脚本.md#english) [〔20〕](02-写作与视频/06-短视频脚本/README.md#english) |
-| [Work & communication](03-工作与沟通/README.md#english) | [Weekly updates](03-工作与沟通/07-工作周报.md#english) [〔20〕](03-工作与沟通/07-工作周报/README.md#english) · [Presentation planning](03-工作与沟通/08-汇报PPT.md#english) [〔20〕](03-工作与沟通/08-汇报PPT/README.md#english) · [Difficult messages](03-工作与沟通/09-沟通消息.md#english) [〔20〕](03-工作与沟通/09-沟通消息/README.md#english) |
-| [Learning & research](04-学习与研究/README.md#english) | [Understanding concepts](04-学习与研究/10-概念理解.md#english) [〔20〕](04-学习与研究/10-概念理解/README.md#english) · [Learning a skill](04-学习与研究/11-技能学习.md#english) [〔20〕](04-学习与研究/11-技能学习/README.md#english) · [Reading papers](04-学习与研究/12-论文阅读.md#english) [〔20〕](04-学习与研究/12-论文阅读/README.md#english) |
-| [Business & product](05-生意与产品/README.md#english) | [Testing demand](05-生意与产品/13-需求验证.md#english) [〔20〕](05-生意与产品/13-需求验证/README.md#english) · [Customer interviews](05-生意与产品/14-顾客访谈.md#english) [〔20〕](05-生意与产品/14-顾客访谈/README.md#english) · [Product copy](05-生意与产品/15-商品文案.md#english) [〔20〕](05-生意与产品/15-商品文案/README.md#english) |
-| [Programming & data](06-编程与数据/README.md#english) | [Building a utility](06-编程与数据/16-小工具开发.md#english) [〔20〕](06-编程与数据/16-小工具开发/README.md#english) · [Debugging](06-编程与数据/17-报错排查.md#english) [〔20〕](06-编程与数据/17-报错排查/README.md#english) · [Table analysis](06-编程与数据/18-表格分析.md#english) [〔20〕](06-编程与数据/18-表格分析/README.md#english) |
-| [Everyday decisions](07-日常与选择/README.md#english) | [Trip planning](07-日常与选择/19-旅行规划.md#english) [〔20〕](07-日常与选择/19-旅行规划/README.md#english) · [Product comparisons](07-日常与选择/20-选购比较.md#english) [〔20〕](07-日常与选择/20-选购比较/README.md#english) · [Dinner planning](07-日常与选择/21-晚餐安排.md#english) [〔20〕](07-日常与选择/21-晚餐安排/README.md#english) |
+| [Art & design](01-画图与设计/README.md#english) | [AI illustration](01-画图与设计/01-AI绘画/README.md#english) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Event posters](01-画图与设计/02-活动海报.md#english) [〔32〕](01-画图与设计/02-活动海报/README.md#english) · [Logo design](01-画图与设计/03-标志设计.md#english) [〔32〕](01-画图与设计/03-标志设计/README.md#english) |
+| [Writing & video](02-写作与视频/README.md#english) | [Article writing](02-写作与视频/04-文章写作.md#english) [〔32〕](02-写作与视频/04-文章写作/README.md#english) · [Xiaohongshu posts](02-写作与视频/05-小红书笔记.md#english) [〔32〕](02-写作与视频/05-小红书笔记/README.md#english) · [Short video scripts](02-写作与视频/06-短视频脚本.md#english) [〔32〕](02-写作与视频/06-短视频脚本/README.md#english) |
+| [Work & communication](03-工作与沟通/README.md#english) | [Weekly updates](03-工作与沟通/07-工作周报.md#english) [〔32〕](03-工作与沟通/07-工作周报/README.md#english) · [Presentation planning](03-工作与沟通/08-汇报PPT.md#english) [〔32〕](03-工作与沟通/08-汇报PPT/README.md#english) · [Difficult messages](03-工作与沟通/09-沟通消息.md#english) [〔32〕](03-工作与沟通/09-沟通消息/README.md#english) |
+| [Learning & research](04-学习与研究/README.md#english) | [Understanding concepts](04-学习与研究/10-概念理解.md#english) [〔32〕](04-学习与研究/10-概念理解/README.md#english) · [Learning a skill](04-学习与研究/11-技能学习.md#english) [〔32〕](04-学习与研究/11-技能学习/README.md#english) · [Reading papers](04-学习与研究/12-论文阅读.md#english) [〔32〕](04-学习与研究/12-论文阅读/README.md#english) |
+| [Business & product](05-生意与产品/README.md#english) | [Testing demand](05-生意与产品/13-需求验证.md#english) [〔32〕](05-生意与产品/13-需求验证/README.md#english) · [Customer interviews](05-生意与产品/14-顾客访谈.md#english) [〔32〕](05-生意与产品/14-顾客访谈/README.md#english) · [Product copy](05-生意与产品/15-商品文案.md#english) [〔32〕](05-生意与产品/15-商品文案/README.md#english) |
+| [Programming & data](06-编程与数据/README.md#english) | [Building a utility](06-编程与数据/16-小工具开发.md#english) [〔32〕](06-编程与数据/16-小工具开发/README.md#english) · [Debugging](06-编程与数据/17-报错排查.md#english) [〔32〕](06-编程与数据/17-报错排查/README.md#english) · [Table analysis](06-编程与数据/18-表格分析.md#english) [〔32〕](06-编程与数据/18-表格分析/README.md#english) |
+| [Everyday decisions](07-日常与选择/README.md#english) | [Trip planning](07-日常与选择/19-旅行规划.md#english) [〔32〕](07-日常与选择/19-旅行规划/README.md#english) · [Product comparisons](07-日常与选择/20-选购比较.md#english) [〔32〕](07-日常与选择/20-选购比较/README.md#english) · [Dinner planning](07-日常与选择/21-晚餐安排.md#english) [〔32〕](07-日常与选择/21-晚餐安排/README.md#english) |
 
 ## Pick a level
 

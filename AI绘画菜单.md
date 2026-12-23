@@ -6,7 +6,7 @@
 
 # AI 绘画菜单 · 同一家咖啡店，怎么画出不同的感觉？
 
-> [**248 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
+> [**437 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
 
 **固定场景**　雨天，街角有一家亮着灯的咖啡店。一个穿黄雨衣的人正在推门。
 
@@ -371,7 +371,7 @@ D 表示你替我选并说明理由。我说“展开”时再列出这一组的
 
 # AI illustration menu
 
-> [**248 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
+> [**437 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
 
 **Shared scene** · A visitor in a yellow raincoat opens the door of a glowing corner café in the rain. Choose the changes you want. Skip the rest. The stars build recipe A.
 
