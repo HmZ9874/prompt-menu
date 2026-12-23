@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../08-汇报PPT.md)
 
-# 汇报PPT · 32 项分级菜单
+# 汇报PPT · 63 项分级菜单
+
+> [**图解与专业术语 · 31 项**](field.md#zh)　[叙事结构](field.md#zh-g1) · [图表选择](field.md#zh-g2) · [版式与放映](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t08)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[改为通报](#zh-11) · [听众知情](#zh-12) · [报名不等于到场](#zh-13) · [座位图标](#zh-14) · [滞留三人](#zh-15) · [被打断一分钟](#zh-16) · [客流未知](#zh-17)
 
 **交付前检查**　[指标命名](#zh-18) · [图表误读](#zh-19) · [口头答辩](#zh-20)
+
+![人数和构成](guide.svg)
+
+甲乙两馆三天的到场总数是70、100、120。百分比图把三天都画到100%，隐藏了总量变化。　[百分比堆叠图](field.md#zh-p12)
 
 <a id="zh-terms"></a>
 
@@ -1345,7 +1351,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../08-汇报PPT.md#english)
 
-# Presentation planning · 32 choices at three levels
+# Presentation planning · 63 choices at three levels
+
+> [**Illustrated terms · 31**](field.md#english)　[Presentation narrative](field.md#en-g1) · [Chart selection](field.md#en-g2) · [Slide delivery](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t08)
 
@@ -1358,6 +1366,10 @@
 **Change a constraint**　[Inform only](#en-11) · [Informed audience](#en-12) · [Registrations versus arrivals](#en-13) · [Seat icons](#en-14) · [Three lingerers](#en-15) · [Interrupted pitch](#en-16) · [Unknown traffic](#en-17)
 
 **Check before delivery**　[Metric naming](#en-18) · [Misleading visual](#en-19) · [Defense](#en-20)
+
+![Counts versus shares](guide.svg)
+
+Daily totals are 70, 100 and 120. Equal-height percentage bars hide the change in volume.　[100% stacked bars](field.md#en-p12)
 
 <a id="en-terms"></a>
 

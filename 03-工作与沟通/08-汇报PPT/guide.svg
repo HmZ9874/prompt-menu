@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>人数和构成 / Counts versus shares</title><desc>甲乙两馆三天的到场总数是70、100、120。百分比图把三天都画到100%，隐藏了总量变化。 Daily totals are 70, 100 and 120. Equal-height percentage bars hide the change in volume.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">08</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">人数和构成</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Counts versus shares</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="257" y="146" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">人数 · Counts</text>
+<line x1="45" y1="368" x2="471" y2="368" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<rect x="70" y="309.6" width="94" height="58.4" rx="0" fill="#087D73"/>
+<text x="117" y="345.8" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 40</text>
+<rect x="70" y="265.8" width="94" height="43.8" rx="0" fill="#15334A"/>
+<text x="117" y="294.7" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 30</text>
+<text x="117" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">一 Mon</text>
+<rect x="210" y="280.4" width="94" height="87.6" rx="0" fill="#087D73"/>
+<text x="257" y="331.2" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 60</text>
+<rect x="210" y="222.0" width="94" height="58.4" rx="0" fill="#15334A"/>
+<text x="257" y="258.2" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 40</text>
+<text x="257" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">二 Tue</text>
+<rect x="350" y="295.0" width="94" height="73.0" rx="0" fill="#087D73"/>
+<text x="397" y="338.5" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 50</text>
+<rect x="350" y="192.8" width="94" height="102.2" rx="0" fill="#15334A"/>
+<text x="397" y="250.9" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 70</text>
+<text x="397" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">三 Wed</text>
+<text x="737" y="146" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">占比 · Share</text>
+<line x1="525" y1="368" x2="951" y2="368" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<rect x="550" y="268.0" width="94" height="100.0" rx="0" fill="#087D73"/>
+<text x="597" y="325.0" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 57%</text>
+<rect x="550" y="193.0" width="94" height="75.0" rx="0" fill="#15334A"/>
+<text x="597" y="237.5" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 43%</text>
+<text x="597" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">一 Mon</text>
+<rect x="690" y="263.0" width="94" height="105.0" rx="0" fill="#087D73"/>
+<text x="737" y="322.5" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 60%</text>
+<rect x="690" y="193.0" width="94" height="70.0" rx="0" fill="#15334A"/>
+<text x="737" y="235.0" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 40%</text>
+<text x="737" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">二 Tue</text>
+<rect x="830" y="295.08333333333337" width="94" height="72.91666666666666" rx="0" fill="#087D73"/>
+<text x="877" y="338.5416666666667" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">A 42%</text>
+<rect x="830" y="193.0" width="94" height="102.08333333333333" rx="0" fill="#15334A"/>
+<text x="877" y="251.04166666666669" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">B 58%</text>
+<text x="877" y="400" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">三 Wed</text>
+</g></svg>
