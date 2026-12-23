@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../15-商品文案.md)
 
-# 商品文案 · 20 项分级菜单
+# 商品文案 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t15)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t15)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 目标人群 | Target segment | 对某项使用任务有共同需求的人群。 | [使用场景](01-使用场景.md#zh) |
-| 公差 | Tolerance | 规格允许尺寸或数值偏移的范围。 | [规格翻译](02-规格翻译.md#zh) |
-| 利益点 | Benefit | 产品特性给使用者带来的具体帮助。 | [首屏标题](03-首屏标题.md#zh) |
-| 购买障碍 | Purchase barrier | 使用户暂缓购买的具体顾虑。 | [详情顺序](04-详情顺序.md#zh) |
-| 参照物 | Scale reference | 通过已知尺寸帮助判断大小的物件。 | [拍摄证据](05-拍摄证据.md#zh) |
-| 常见问题 | Frequently asked questions · FAQ | 高频购买疑问及对应答复。 | [常见问题](06-常见问题.md#zh) |
-| 证据链 | Evidence trail | 从文案主张追溯到资料和具体型号。 | [发布检查](07-发布检查.md#zh) |
+| [目标人群](#zh-x01) | Target segment | 对某项使用任务有共同需求的人群。 | [使用场景](01-使用场景.md#zh) |
+| [公差](#zh-x02) | Tolerance | 规格允许尺寸或数值偏移的范围。 | [规格翻译](02-规格翻译.md#zh) |
+| [利益点](#zh-x03) | Benefit | 产品特性给使用者带来的具体帮助。 | [首屏标题](03-首屏标题.md#zh) |
+| [购买障碍](#zh-x04) | Purchase barrier | 使用户暂缓购买的具体顾虑。 | [详情顺序](04-详情顺序.md#zh) |
+| [参照物](#zh-x05) | Scale reference | 通过已知尺寸帮助判断大小的物件。 | [拍摄证据](05-拍摄证据.md#zh) |
+| [常见问题](#zh-x06) | Frequently asked questions · FAQ | 高频购买疑问及对应答复。 | [常见问题](06-常见问题.md#zh) |
+| [证据链](#zh-x07) | Evidence trail | 从文案主张追溯到资料和具体型号。 | [发布检查](07-发布检查.md#zh) |
+| [最小间隙](#zh-x08) | Minimum clearance | 在给定条件下可保证的最小剩余空间。 | [本页示例](#zh-x08) |
+| [尺寸图](#zh-x09) | Dimension drawing | 用标线说明测量起点和终点的图。 | [本页示例](#zh-x09) |
+| [包装清单](#zh-x10) | Package contents | 买家实际收到的物品列表。 | [本页示例](#zh-x10) |
+| [使用前提](#zh-x11) | Prerequisite for use | 某个使用结论成立所需的条件。 | [本页示例](#zh-x11) |
+| [卖点排序](#zh-x12) | Benefit hierarchy | 按购买决策的重要性排列好处。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t15)
 
@@ -949,6 +954,414 @@
 
 > **示例或检查点**　只写所测组合表现。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　目标人群 · Target segment
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对某项使用任务有共同需求的人群。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写给收纳册子的读者。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写给收纳册子的读者。
+开头告诉读者先量册子的最宽处。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写给收纳册子的读者。
+开头告诉读者先量册子的最宽处。给出可发布文案和核对表，
+分别判断宽度与整体适配，未测高度别承诺。以「目标人群」为重点，
+解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　能自查尺寸的人更容易识别适配风险。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　公差 · Tolerance
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　规格允许尺寸或数值偏移的范围。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。解释内宽波动。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。解释内宽波动。算最窄和最宽内径，
+检查29厘米示例。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。解释内宽波动。算最窄和最宽内径，
+检查29厘米示例。给出可发布文案和核对表，分别判断宽度与整体适配，
+未测高度别承诺。以「公差」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　临界尺寸应按不利边界判断。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　利益点 · Benefit
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　产品特性给使用者带来的具体帮助。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明可量化好处。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明可量化好处。
+把内宽改写成示例册子横向还余多少。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明可量化好处。
+把内宽改写成示例册子横向还余多少。给出可发布文案和核对表，
+分别判断宽度与整体适配，未测高度别承诺。以「利益点」为重点，
+解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　具体余量比宽敞更容易判断。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　购买障碍 · Purchase barrier
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　使用户暂缓购买的具体顾虑。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列购买前顾虑。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列购买前顾虑。区分能放入柜子和能装下册子。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列购买前顾虑。区分能放入柜子和能装下册子。
+给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「购买障碍」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　外宽与内宽回答不同问题。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　参照物 · Scale reference
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　通过已知尺寸帮助判断大小的物件。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。用册子作尺寸参考。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。用册子作尺寸参考。在图注中标真宽，
+别用常见大小代替。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。用册子作尺寸参考。在图注中标真宽，
+别用常见大小代替。给出可发布文案和核对表，分别判断宽度与整体适配，
+未测高度别承诺。以「参照物」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　照片透视会改变目测比例。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　常见问题 · Frequently asked questions · FAQ
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　高频购买疑问及对应答复。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写两个问答。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写两个问答。回答29厘米与30厘米能否横放，
+列剩余未知。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。写两个问答。回答29厘米与30厘米能否横放，
+列剩余未知。给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「常见问题」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　边界例能揭示标称值带来的误判。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　证据链 · Evidence trail
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从文案主张追溯到资料和具体型号。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。给主张配来源。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。给主张配来源。分开规格表、示例图和计算结果。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。给主张配来源。分开规格表、示例图和计算结果。
+给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「证据链」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　一个样品无法代表所有批次。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　最小间隙 · Minimum clearance
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在给定条件下可保证的最小剩余空间。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。算示例剩余宽度。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。算示例剩余宽度。用最小内宽减册宽，
+区分总余量和居中单边值。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。算示例剩余宽度。用最小内宽减册宽，
+区分总余量和居中单边值。给出可发布文案和核对表，分别判断宽度与整体适配，
+未测高度别承诺。以「最小间隙」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　总空隙不能当每侧空隙。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　尺寸图 · Dimension drawing
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用标线说明测量起点和终点的图。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。规划尺寸示意图。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。规划尺寸示意图。分别用箭头指到内壁和外壁，
+标单位。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。规划尺寸示意图。分别用箭头指到内壁和外壁，
+标单位。给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「尺寸图」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　相近数值很容易被读反。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　包装清单 · Package contents
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　买家实际收到的物品列表。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列需核实的随箱物。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列需核实的随箱物。把展示册子标为待确认，
+未证实不写赠品。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。列需核实的随箱物。把展示册子标为待确认，
+未证实不写赠品。给出可发布文案和核对表，分别判断宽度与整体适配，
+未测高度别承诺。以「包装清单」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　陈列道具可能被误认成随附品。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　使用前提 · Prerequisite for use
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　某个使用结论成立所需的条件。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明横放条件。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明横放条件。列开口、深度和高度待测项目。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。说明横放条件。列开口、深度和高度待测项目。
+给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「使用前提」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　盒身最宽处可能不同于入口。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　卖点排序 · Benefit hierarchy
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按购买决策的重要性排列好处。
+
+**初阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。选首屏信息。
+```
+
+**中阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。选首屏信息。先列内外宽和公差，再放效果图。
+```
+
+**高阶**
+
+```text
+写收纳盒详情。内宽30厘米，制造公差正负0.3厘米，外宽32厘米，
+图示摆了一本宽29厘米的册子。选首屏信息。先列内外宽和公差，再放效果图。
+给出可发布文案和核对表，分别判断宽度与整体适配，未测高度别承诺。
+以「卖点排序」为重点，解释一处判断及其依据。
+```
+
+**商品编辑为什么这样做**　硬性尺寸能让不匹配的买家尽早判断。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../15-商品文案.md)
 
 ---
@@ -959,9 +1372,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../15-商品文案.md#english)
 
-# Product copy · 20 choices at three levels
+# Product copy · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t15)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t15)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1004,17 +1417,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Target segment | 目标人群 | People sharing a need in a usage context. | [Use cases](01-使用场景.md#english) |
-| Tolerance | 公差 | Allowed variation in a specification. | [Capacity in practice](02-规格翻译.md#english) |
-| Benefit | 利益点 | Practical gain from a product feature. | [Lead headline](03-首屏标题.md#english) |
-| Purchase barrier | 购买障碍 | A concern that delays purchase. | [Detail page order](04-详情顺序.md#english) |
-| Scale reference | 参照物 | A known object indicating physical size. | [Photo evidence](05-拍摄证据.md#english) |
-| Frequently asked questions · FAQ | 常见问题 | Common buyer questions and their answers. | [Buyer questions](06-常见问题.md#english) |
-| Evidence trail | 证据链 | Trace a claim to records for the exact model. | [Publication check](07-发布检查.md#english) |
+| [Target segment](#en-x01) | 目标人群 | People sharing a need in a usage context. | [Use cases](01-使用场景.md#english) |
+| [Tolerance](#en-x02) | 公差 | Allowed variation in a specification. | [Capacity in practice](02-规格翻译.md#english) |
+| [Benefit](#en-x03) | 利益点 | Practical gain from a product feature. | [Lead headline](03-首屏标题.md#english) |
+| [Purchase barrier](#en-x04) | 购买障碍 | A concern that delays purchase. | [Detail page order](04-详情顺序.md#english) |
+| [Scale reference](#en-x05) | 参照物 | A known object indicating physical size. | [Photo evidence](05-拍摄证据.md#english) |
+| [Frequently asked questions · FAQ](#en-x06) | 常见问题 | Common buyer questions and their answers. | [Buyer questions](06-常见问题.md#english) |
+| [Evidence trail](#en-x07) | 证据链 | Trace a claim to records for the exact model. | [Publication check](07-发布检查.md#english) |
+| [Minimum clearance](#en-x08) | 最小间隙 | Smallest remaining gap under stated assumptions. | [Worked example](#en-x08) |
+| [Dimension drawing](#en-x09) | 尺寸图 | A drawing indicating measurement endpoints. | [Worked example](#en-x09) |
+| [Package contents](#en-x10) | 包装清单 | Items included in the purchase. | [Worked example](#en-x10) |
+| [Prerequisite for use](#en-x11) | 使用前提 | Conditions required for a usage claim. | [Worked example](#en-x11) |
+| [Benefit hierarchy](#en-x12) | 卖点排序 | Ordering benefits by importance to the buyer. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t15)
 
@@ -1984,5 +2402,459 @@ Identify the line to withhold if the packaging and listing disagree.
 **Professional reasoning · Product editor**　One test cannot cover every ink. Support and listing must agree.
 
 > **Example or check**　Claim only the tested combination.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Target segment · 目标人群
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　People sharing a need in a usage context.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write for booklet owners.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write for booklet owners. Open by asking for the widest booklet measurement.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write for booklet owners. Open by asking for the widest booklet measurement.
+Deliver publishable copy and a checklist. Separate width from overall fit and
+avoid untested height promises. Explain one decision about Target segment and
+the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　A self-check exposes fit risks.
+
+<a id="en-x02"></a>
+
+### Extension 02　Tolerance · 公差
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Allowed variation in a specification.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Explain variation in width.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Explain variation in width. Compute both internal width limits and test the 29
+cm example.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Explain variation in width. Compute both internal width limits and test the 29
+cm example. Deliver publishable copy and a checklist. Separate width from
+overall fit and avoid untested height promises. Explain one decision about
+Tolerance and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Borderline fit depends on the adverse limit.
+
+<a id="en-x03"></a>
+
+### Extension 03　Benefit · 利益点
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Practical gain from a product feature.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Describe a measurable benefit.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Describe a measurable benefit. Express width as spare space beside the sample
+booklet.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Describe a measurable benefit. Express width as spare space beside the sample
+booklet. Deliver publishable copy and a checklist. Separate width from overall
+fit and avoid untested height promises. Explain one decision about Benefit and
+the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Specific clearance makes roominess assessable.
+
+<a id="en-x04"></a>
+
+### Extension 04　Purchase barrier · 购买障碍
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A concern that delays purchase.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List purchase concerns.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List purchase concerns. Distinguish shelf fit from booklet fit.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List purchase concerns. Distinguish shelf fit from booklet fit. Deliver
+publishable copy and a checklist. Separate width from overall fit and avoid
+untested height promises. Explain one decision about Purchase barrier and the
+evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Outer and inner dimensions answer different questions.
+
+<a id="en-x05"></a>
+
+### Extension 05　Scale reference · 参照物
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A known object indicating physical size.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Use the booklet as a size reference.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Use the booklet as a size reference. Label its measured width instead of
+assuming a standard size.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Use the booklet as a size reference. Label its measured width instead of
+assuming a standard size. Deliver publishable copy and a checklist. Separate
+width from overall fit and avoid untested height promises. Explain one
+decision about Scale reference and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Perspective changes apparent proportions.
+
+<a id="en-x06"></a>
+
+### Extension 06　Frequently asked questions · FAQ · 常见问题
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Common buyer questions and their answers.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write two FAQs.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write two FAQs. Assess 29 cm and 30 cm widths and list unknowns.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Write two FAQs. Assess 29 cm and 30 cm widths and list unknowns. Deliver
+publishable copy and a checklist. Separate width from overall fit and avoid
+untested height promises. Explain one decision about Frequently asked
+questions · FAQ and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Edge cases reveal misleading nominal fits.
+
+<a id="en-x07"></a>
+
+### Extension 07　Evidence trail · 证据链
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Trace a claim to records for the exact model.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Trace claims to evidence.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Trace claims to evidence. Separate the spec sheet, example image and derived
+values.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Trace claims to evidence. Separate the spec sheet, example image and derived
+values. Deliver publishable copy and a checklist. Separate width from overall
+fit and avoid untested height promises. Explain one decision about Evidence
+trail and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　A single sample cannot represent all batches.
+
+<a id="en-x08"></a>
+
+### Extension 08　Minimum clearance · 最小间隙
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Smallest remaining gap under stated assumptions.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Calculate spare width.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Calculate spare width. Subtract booklet width from minimum inside width and
+halve only if centered.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Calculate spare width. Subtract booklet width from minimum inside width and
+halve only if centered. Deliver publishable copy and a checklist. Separate
+width from overall fit and avoid untested height promises. Explain one
+decision about Minimum clearance and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Total clearance cannot be assigned to each side.
+
+<a id="en-x09"></a>
+
+### Extension 09　Dimension drawing · 尺寸图
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A drawing indicating measurement endpoints.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Plan a dimension drawing.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Plan a dimension drawing. Point arrows to inner and outer surfaces and label
+units.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Plan a dimension drawing. Point arrows to inner and outer surfaces and label
+units. Deliver publishable copy and a checklist. Separate width from overall
+fit and avoid untested height promises. Explain one decision about Dimension
+drawing and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Similar numbers are easy to swap.
+
+<a id="en-x10"></a>
+
+### Extension 10　Package contents · 包装清单
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Items included in the purchase.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List contents to verify.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List contents to verify. Flag booklet inclusion as unknown and avoid a
+free-gift claim.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+List contents to verify. Flag booklet inclusion as unknown and avoid a
+free-gift claim. Deliver publishable copy and a checklist. Separate width from
+overall fit and avoid untested height promises. Explain one decision about
+Package contents and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Props can be mistaken for included items.
+
+<a id="en-x11"></a>
+
+### Extension 11　Prerequisite for use · 使用前提
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Conditions required for a usage claim.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+State horizontal fit conditions.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+State horizontal fit conditions. List opening, depth and height checks.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+State horizontal fit conditions. List opening, depth and height checks.
+Deliver publishable copy and a checklist. Separate width from overall fit and
+avoid untested height promises. Explain one decision about Prerequisite for
+use and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　The opening can be narrower than the interior.
+
+<a id="en-x12"></a>
+
+### Extension 12　Benefit hierarchy · 卖点排序
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ordering benefits by importance to the buyer.
+
+**Beginner**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Select first-screen facts.
+```
+
+**Intermediate**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Select first-screen facts. Lead with widths and tolerance before lifestyle
+images.
+```
+
+**Advanced**
+
+```text
+Write copy for a storage box. Inside width 30 cm with a manufacturing
+tolerance of ±0.3 cm. Outside width 32 cm. Photo shows a 29 cm wide booklet.
+Select first-screen facts. Lead with widths and tolerance before lifestyle
+images. Deliver publishable copy and a checklist. Separate width from overall
+fit and avoid untested height promises. Explain one decision about Benefit
+hierarchy and the evidence behind it.
+```
+
+**Professional reasoning · Product copywriter**　Hard dimensions help unsuitable buyers opt out early.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../15-商品文案.md#english)
