@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../12-论文阅读.md)
 
-# 论文阅读 · 32 项分级菜单
+# 论文阅读 · 71 项分级菜单
+
+> [**图解与专业术语 · 39 项**](field.md#zh)　[设计与偏差](field.md#zh-g1) · [统计推断](field.md#zh-g2) · [证据综合](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t12)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[扩大人群](#zh-11) · [改为随机](#zh-12) · [题目重合](#zh-13) · [补充标准差](#zh-14) · [基线相同](#zh-15) · [补到方法段](#zh-16) · [教师决策](#zh-17)
 
 **交付前检查**　[对齐指标](#zh-18) · [证据冲突](#zh-19) · [综述措辞](#zh-20)
+
+![区间跨过了什么](guide.svg)
+
+估计值3分，区间0.4到5.6分。区间排除了零，但跨过假设的5分实用门槛。　[置信区间](README.md#zh-x04)
 
 <a id="zh-terms"></a>
 
@@ -1376,7 +1382,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../12-论文阅读.md#english)
 
-# Reading papers · 32 choices at three levels
+# Reading papers · 71 choices at three levels
+
+> [**Illustrated terms · 39**](field.md#english)　[Design and bias](field.md#en-g1) · [Statistical inference](field.md#en-g2) · [Evidence synthesis](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t12)
 
@@ -1389,6 +1397,10 @@
 **Change a constraint**　[Wider population](#en-11) · [Random assignment](#en-12) · [Identical items](#en-13) · [Standard deviations](#en-14) · [Equal starting means](#en-15) · [Full methods](#en-16) · [Teacher decision](#en-17)
 
 **Check before delivery**　[Align endpoints](#en-18) · [Apparent conflict](#en-19) · [Synthesis](#en-20)
+
+![Reading an interval](guide.svg)
+
+The estimate is 3 points, with an interval of 0.4 to 5.6. It excludes zero but crosses a proposed five-point target.　[Confidence interval](README.md#en-x04)
 
 <a id="en-terms"></a>
 

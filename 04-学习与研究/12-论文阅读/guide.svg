@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>区间跨过了什么 / Reading an interval</title><desc>估计值3分，区间0.4到5.6分。区间排除了零，但跨过假设的5分实用门槛。 The estimate is 3 points, with an interval of 0.4 to 5.6. It excludes zero but crosses a proposed five-point target.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">12</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">区间跨过了什么</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Reading an interval</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="53" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">-1</text>
+<line x1="53" y1="300" x2="53" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="164" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">0</text>
+<line x1="164" y1="300" x2="164" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="275" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">1</text>
+<line x1="275" y1="300" x2="275" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="386" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">2</text>
+<line x1="386" y1="300" x2="386" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="497" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">3</text>
+<line x1="497" y1="300" x2="497" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="608" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">4</text>
+<line x1="608" y1="300" x2="608" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="719" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">5</text>
+<line x1="719" y1="300" x2="719" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="830" y="356" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">6</text>
+<line x1="830" y1="300" x2="830" y2="320" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="53" y1="300" x2="830" y2="300" stroke="#52687A" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="164" y1="176" x2="164" y2="300" stroke="#15334A" stroke-width="3" stroke-dasharray="7 4" stroke-linecap="butt"/>
+<line x1="719" y1="176" x2="719" y2="300" stroke="#C04429" stroke-width="3" stroke-dasharray="7 4" stroke-linecap="butt"/>
+<text x="164" y="152" fill="#15334A" font-size="20" font-weight="650" text-anchor="middle">零 · Null</text>
+<text x="719" y="152" fill="#C04429" font-size="20" font-weight="650" text-anchor="middle">门槛 · Target</text>
+<line x1="208.4" y1="226" x2="785.5999999999999" y2="226" stroke="#087D73" stroke-width="9" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="208.4" y1="207" x2="208.4" y2="245" stroke="#087D73" stroke-width="5" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="208.4" y="278" fill="#087D73" font-size="22" font-weight="650" text-anchor="middle">0.4</text>
+<line x1="785.5999999999999" y1="207" x2="785.5999999999999" y2="245" stroke="#087D73" stroke-width="5" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="785.5999999999999" y="278" fill="#087D73" font-size="22" font-weight="650" text-anchor="middle">5.6</text>
+<circle cx="497" cy="226" r="16" fill="#15334A"/>
+<text x="497" y="187" fill="#15334A" font-size="22" font-weight="650" text-anchor="middle">估计 · Estimate  3</text>
+<text x="481" y="404" fill="#15334A" font-size="24" font-weight="650" text-anchor="middle">95% CI   [ 0.4, 5.6 ]</text>
+</g></svg>
