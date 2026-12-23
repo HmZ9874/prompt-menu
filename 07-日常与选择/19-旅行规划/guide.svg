@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>五分钟如何变成半小时 / A five-minute delay</title><desc>9时到站走12分钟可赶上9时15分的车。晚到5分钟会错过，改乘9时45分，假设无提前截载。 Arrival at 9 plus a 12-minute walk makes 9.15. Arriving five minutes late means taking 9.45, assuming no early cutoff.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">19</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">五分钟如何变成半小时</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">A five-minute delay</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="211" y1="165" x2="211" y2="383" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="211" y="141" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">09:00</text>
+<line x1="436" y1="165" x2="436" y2="383" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="436" y="141" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">09:15</text>
+<line x1="661" y1="165" x2="661" y2="383" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="661" y="141" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">09:30</text>
+<line x1="886" y1="165" x2="886" y2="383" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="886" y="141" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">09:45</text>
+<text x="104" y="210" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">准点</text>
+<text x="104" y="238" fill="#15334A" font-size="18" font-weight="500" text-anchor="middle">On time</text>
+<rect x="211" y="197" width="180" height="39" rx="6" fill="#087D73"/>
+<text x="301" y="223" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">步行 12 min</text>
+<line x1="391" y1="216" x2="436" y2="216" stroke="#C04429" stroke-width="4" stroke-dasharray="7 5" stroke-linecap="butt"/>
+<circle cx="436" cy="216" r="10" fill="#C04429"/>
+<text x="431" y="266" fill="#C04429" font-size="19" font-weight="650" text-anchor="middle">上车 · Board</text>
+<text x="104" y="326" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">晚五分</text>
+<text x="104" y="354" fill="#15334A" font-size="18" font-weight="500" text-anchor="middle">5 min late</text>
+<rect x="286" y="313" width="180" height="39" rx="6" fill="#087D73"/>
+<text x="376" y="339" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="middle">步行 12 min</text>
+<line x1="466" y1="332" x2="886" y2="332" stroke="#C04429" stroke-width="4" stroke-dasharray="7 5" stroke-linecap="butt"/>
+<circle cx="886" cy="332" r="10" fill="#C04429"/>
+<text x="881" y="382" fill="#C04429" font-size="19" font-weight="650" text-anchor="middle">上车 · Board</text>
+</g></svg>

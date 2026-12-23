@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../19-旅行规划.md)
 
-# 旅行规划 · 32 项分级菜单
+# 旅行规划 · 62 项分级菜单
+
+> [**图解与专业术语 · 30 项**](field.md#zh)　[交通衔接](field.md#zh-g1) · [路线与节奏](field.md#zh-g2) · [预订与预算](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t19)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[提前离队](#zh-11) · [施工绕行](#zh-12) · [排队二十分钟](#zh-13) · [多走两百米](#zh-14) · [进度减半](#zh-15) · [雨天拍照](#zh-16) · [回程延长](#zh-17)
 
 **交付前检查**　[窗口估算](#zh-18) · [延误压力](#zh-19) · [错过预案](#zh-20)
+
+![五分钟如何变成半小时](guide.svg)
+
+9时到站走12分钟可赶上9时15分的车。晚到5分钟会错过，改乘9时45分，假设无提前截载。　[误接](field.md#zh-p08)
 
 <a id="zh-terms"></a>
 
@@ -1404,7 +1410,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../19-旅行规划.md#english)
 
-# Trip planning · 32 choices at three levels
+# Trip planning · 62 choices at three levels
+
+> [**Illustrated terms · 30**](field.md#english)　[Connections](field.md#en-g1) · [Routing and pacing](field.md#en-g2) · [Bookings and budget](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t19)
 
@@ -1417,6 +1425,10 @@
 **Change a constraint**　[Early departure](#en-11) · [Detour](#en-12) · [Queue delay](#en-13) · [Extra distance](#en-14) · [Half pace](#en-15) · [Rainy photo stop](#en-16) · [Longer return](#en-17)
 
 **Check before delivery**　[Time window](#en-18) · [Delay test](#en-19) · [Missed connection](#en-20)
+
+![A five-minute delay](guide.svg)
+
+Arrival at 9 plus a 12-minute walk makes 9.15. Arriving five minutes late means taking 9.45, assuming no early cutoff.　[Missed connection](field.md#en-p08)
 
 <a id="en-terms"></a>
 
