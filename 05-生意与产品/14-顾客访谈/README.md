@@ -6,6 +6,8 @@
 
 # 顾客访谈 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t14)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[看了就走](#zh-01) · [问价后沉默](#zh-02) · [试用未续](#zh-03)
@@ -15,6 +17,53 @@
 **换条件再试**　[只有成功者](#zh-11) · [拒绝记录](#zh-12) · [记忆空白](#zh-13) · [体验顺利](#zh-14) · [临时有事](#zh-15) · [录音不全](#zh-16) · [看法相反](#zh-17)
 
 **交付前检查**　[归类](#zh-18) · [行动建议](#zh-19) · [研究摘要](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [行为回溯](#zh-01) | Retrospective probing | 请受访者按顺序还原上一次实际行为。 | 看了就走 |
+| [价格感知](#zh-02) | Price perception | 受访者如何理解价格以及用什么作比较。 | 问价后沉默 |
+| [流失访谈](#zh-03) | Churn interview | 了解使用后没有继续的具体经过。 | 试用未续 |
+| [筛选题](#zh-04) | Screener question | 确认受访者是否具有目标经历。 | 样本条件 |
+| [知情同意](#zh-05) | Informed consent | 在了解目的和记录方式后自愿选择参加。 | 自愿邀请 |
+| [记忆线索](#zh-06) | Recall cue | 借助当时的场景帮助回忆。 | 时间锚点 |
+| [诱导性问题](#zh-07) | Leading question | 问题措辞暗示了某个期待答案。 | 去诱导 |
+| [跳题逻辑](#zh-08) | Skip logic | 根据已有回答决定下一题是否适用。 | 分支追问 |
+| [定性编码](#zh-09) | Qualitative coding | 给材料片段加标签并保留出处。 | 证据编码 |
+| [反例分析](#zh-10) | Negative case analysis | 检查不符合初步解释的个案。 | 反例分析 |
+| [幸存者偏差](#zh-11) | Survivorship bias | 只观察留下或成功的人而漏掉退出者。 | 只有成功者 |
+| [退出权](#zh-12) | Right to withdraw | 参与者可以决定停止参与。 | 拒绝记录 |
+| [回忆偏差](#zh-13) | Recall bias | 回忆可能系统性偏离实际经历。 | 记忆空白 |
+| [中性追问](#zh-14) | Neutral probe | 邀请补充细节而不替受访者下判断。 | 体验顺利 |
+| [复合问题](#zh-15) | Double-barreled question | 把两个可以分别回答的问题混成一道。 | 临时有事 |
+| [转录缺口](#zh-16) | Transcript gap | 缺失或听不清、无法可靠转写的片段。 | 录音不全 |
+| [异议案例](#zh-17) | Deviant case | 与当前概括不一致的观察。 | 看法相反 |
+| [亲和图](#zh-18) | Affinity diagram | 按意义接近程度归并访谈材料。 | 归类 |
+| [可执行建议](#zh-19) | Actionable recommendation | 指明要改变的环节和复核方法。 | 行动建议 |
+| [研究发现](#zh-20) | Research finding | 由具体观察支持且限定范围的判断。 | 研究摘要 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 目的抽样 | Purposive sampling | 按研究问题有意选择相关经历者。 | [筛选对象](01-筛选对象.md#zh) |
+| 参与者说明 | Participant information | 交代访谈目的、参与方式和退出选择。 | [访谈邀请](02-访谈邀请.md#zh) |
+| 关键事件法 | Critical incident technique | 围绕影响结果的具体事件还原经过。 | [回放经过](03-回放经过.md#zh) |
+| 社会赞许偏差 | Social desirability bias | 人们可能倾向给出显得得体的答案。 | [中性提问](04-中性提问.md#zh) |
+| 追问 | Probe | 根据前一个回答继续查明细节。 | [分支追问](05-分支追问.md#zh) |
+| 逐字稿 | Verbatim transcript | 按实际说出的内容记录访谈。 | [记录与编码](06-记录与编码.md#zh) |
+| 主题分析 | Thematic analysis | 从多份材料中识别反复出现的意义模式。 | [综合发现](07-综合发现.md#zh) |
+
+**延伸阅读**　[BCcampus · Qualitative interviews](https://pressbooks.bccampus.ca/jibcresearchmethods/chapter/10-3-conducting-qualitative-interviews/)
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t14)
 
 ## 先看一处修改
 
@@ -43,6 +92,8 @@
 ### 01　看了就走
 
 [English](#en-01) · [本页目录](#zh) · [问价后沉默](#zh-02)
+
+**行为回溯 · Retrospective probing**　请受访者按顺序还原上一次实际行为。　[术语表](#zh-terms)
 
 **适合**　询问浏览后的下一步。
 
@@ -79,6 +130,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [试用未续](#zh-03)
 
+**价格感知 · Price perception**　受访者如何理解价格以及用什么作比较。　[术语表](#zh-terms)
+
 **适合**　了解收到报价后的选择。
 
 **初阶**
@@ -113,6 +166,8 @@
 ### 03　试用未续
 
 [English](#en-03) · [本页目录](#zh) · [看了就走](#zh-01)
+
+**流失访谈 · Churn interview**　了解使用后没有继续的具体经过。　[术语表](#zh-terms)
 
 **适合**　回放第一次试用。
 
@@ -153,6 +208,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [筛选对象](01-筛选对象.md) · [只有成功者](#zh-11)
 
+**筛选题 · Screener question**　确认受访者是否具有目标经历。　[术语表](#zh-terms)
+
 **适合**　写招募筛选题。
 
 **初阶**
@@ -187,6 +244,8 @@
 ### 05　自愿邀请
 
 [English](#en-05) · [本页目录](#zh) · [访谈邀请](02-访谈邀请.md) · [拒绝记录](#zh-12)
+
+**知情同意 · Informed consent**　在了解目的和记录方式后自愿选择参加。　[术语表](#zh-terms)
 
 **适合**　写邀请消息。
 
@@ -223,6 +282,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [回放经过](03-回放经过.md) · [记忆空白](#zh-13)
 
+**记忆线索 · Recall cue**　借助当时的场景帮助回忆。　[术语表](#zh-terms)
+
 **适合**　还原最后一次查看通知。
 
 **初阶**
@@ -257,6 +318,8 @@
 ### 07　去诱导
 
 [English](#en-07) · [本页目录](#zh) · [中性提问](04-中性提问.md) · [体验顺利](#zh-14)
+
+**诱导性问题 · Leading question**　问题措辞暗示了某个期待答案。　[术语表](#zh-terms)
 
 **适合**　改写是不是提醒太晚。
 
@@ -293,6 +356,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [分支追问](05-分支追问.md) · [临时有事](#zh-15)
 
+**跳题逻辑 · Skip logic**　根据已有回答决定下一题是否适用。　[术语表](#zh-terms)
+
 **适合**　做两条追问路径。
 
 **初阶**
@@ -328,6 +393,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [记录与编码](06-记录与编码.md) · [录音不全](#zh-16)
 
+**定性编码 · Qualitative coding**　给材料片段加标签并保留出处。　[术语表](#zh-terms)
+
 **适合**　编码一句我好像忘了。
 
 **初阶**
@@ -362,6 +429,8 @@
 ### 10　反例分析
 
 [English](#en-10) · [本页目录](#zh) · [综合发现](07-综合发现.md) · [看法相反](#zh-17)
+
+**反例分析 · Negative case analysis**　检查不符合初步解释的个案。　[术语表](#zh-terms)
 
 **适合**　处理一个按时取书的对照访谈。
 
@@ -401,6 +470,8 @@
 ### 11　只有成功者
 
 [English](#en-11) · [本页目录](#zh) · [筛选对象](01-筛选对象.md) · [样本条件](#zh-04)
+
+**幸存者偏差 · Survivorship bias**　只观察留下或成功的人而漏掉退出者。　[术语表](#zh-terms)
 
 **变化**　若只找到成功报名者，哪些结论不能推到未报名者？
 
@@ -450,6 +521,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [访谈邀请](02-访谈邀请.md) · [自愿邀请](#zh-05)
 
+**退出权 · Right to withdraw**　参与者可以决定停止参与。　[术语表](#zh-terms)
+
 **变化**　如果对方连笔记也不愿意留，怎样礼貌结束？不再继续提问。
 
 **初阶**
@@ -497,6 +570,8 @@
 ### 13　记忆空白
 
 [English](#en-13) · [本页目录](#zh) · [回放经过](03-回放经过.md) · [时间锚点](#zh-06)
+
+**回忆偏差 · Recall bias**　回忆可能系统性偏离实际经历。　[术语表](#zh-terms)
 
 **变化**　如果对方只说忘了，怎样允许记忆留白？
 
@@ -546,6 +621,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [中性提问](04-中性提问.md) · [去诱导](#zh-07)
 
+**中性追问 · Neutral probe**　邀请补充细节而不替受访者下判断。　[术语表](#zh-terms)
+
 **变化**　若对方说过程很顺，怎么继续了解没报名的经过？
 
 **初阶**
@@ -593,6 +670,8 @@
 ### 15　临时有事
 
 [English](#en-15) · [本页目录](#zh) · [分支追问](05-分支追问.md) · [分支追问](#zh-08)
+
+**复合问题 · Double-barreled question**　把两个可以分别回答的问题混成一道。　[术语表](#zh-terms)
 
 **变化**　对方说临时有事，如何核实是否还遇到页面问题？
 
@@ -642,6 +721,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [记录与编码](06-记录与编码.md) · [证据编码](#zh-09)
 
+**转录缺口 · Transcript gap**　缺失或听不清、无法可靠转写的片段。　[术语表](#zh-terms)
+
 **变化**　若录音只留下片段，缺失的上下文如何标注？
 
 **初阶**
@@ -689,6 +770,8 @@
 ### 17　看法相反
 
 [English](#en-17) · [本页目录](#zh) · [综合发现](07-综合发现.md) · [反例分析](#zh-10)
+
+**异议案例 · Deviant case**　与当前概括不一致的观察。　[术语表](#zh-terms)
 
 **变化**　若另有人认为规则很清楚，哪条结论需要缩小范围？
 
@@ -742,6 +825,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [行动建议](#zh-19)
 
+**亲和图 · Affinity diagram**　按意义接近程度归并访谈材料。　[术语表](#zh-terms)
+
 **适合**　按流程分组。
 
 **初阶**
@@ -777,6 +862,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [研究摘要](#zh-20)
 
+**可执行建议 · Actionable recommendation**　指明要改变的环节和复核方法。　[术语表](#zh-terms)
+
 **适合**　提一项低成本改动。
 
 **初阶**
@@ -811,6 +898,8 @@
 ### 20　研究摘要
 
 [English](#en-20) · [本页目录](#zh) · [归类](#zh-18)
+
+**研究发现 · Research finding**　由具体观察支持且限定范围的判断。　[术语表](#zh-terms)
 
 **适合**　写三句话摘要。
 
@@ -853,6 +942,8 @@
 
 # Customer interviews · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t14)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Viewed only](#en-01) · [After a quote](#en-02) · [No return](#en-03)
@@ -862,6 +953,53 @@
 **Change a constraint**　[Successful users only](#en-11) · [Declining notes](#en-12) · [Recall gap](#en-13) · [Smooth experience](#en-14) · [Interruption](#en-15) · [Partial audio](#en-16) · [Dissenting view](#en-17)
 
 **Check before delivery**　[Cluster](#en-18) · [Recommendation](#en-19) · [Readout](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Retrospective probing](#en-01) | 行为回溯 | Ask someone to reconstruct their most recent actions. | Viewed only |
+| [Price perception](#en-02) | 价格感知 | How someone interprets a price against references. | After a quote |
+| [Churn interview](#en-03) | 流失访谈 | Explore the circumstances of discontinued use. | No return |
+| [Screener question](#en-04) | 筛选题 | Check whether a participant has the target experience. | Eligibility |
+| [Informed consent](#en-05) | 知情同意 | Choose freely after understanding purpose and recording plans. | Consent |
+| [Recall cue](#en-06) | 记忆线索 | Use context to support recollection. | Timeline |
+| [Leading question](#en-07) | 诱导性问题 | Wording that suggests a preferred answer. | Neutral wording |
+| [Skip logic](#en-08) | 跳题逻辑 | Use earlier answers to select relevant questions. | Branching |
+| [Qualitative coding](#en-09) | 定性编码 | Label excerpts while keeping their source. | Coding |
+| [Negative case analysis](#en-10) | 反例分析 | Examine cases that contradict an emerging explanation. | Negative cases |
+| [Survivorship bias](#en-11) | 幸存者偏差 | Observing successes while missing those who left. | Successful users only |
+| [Right to withdraw](#en-12) | 退出权 | Participants may choose to stop taking part. | Declining notes |
+| [Recall bias](#en-13) | 回忆偏差 | Recollection may differ systematically from actual events. | Recall gap |
+| [Neutral probe](#en-14) | 中性追问 | Invite detail without imposing an interpretation. | Smooth experience |
+| [Double-barreled question](#en-15) | 复合问题 | Two independently answerable questions combined into one. | Interruption |
+| [Transcript gap](#en-16) | 转录缺口 | Missing or inaudible material that cannot be transcribed reliably. | Partial audio |
+| [Deviant case](#en-17) | 异议案例 | An observation inconsistent with the current generalization. | Dissenting view |
+| [Affinity diagram](#en-18) | 亲和图 | Cluster interview notes by shared meaning. | Cluster |
+| [Actionable recommendation](#en-19) | 可执行建议 | Specify what to change and how to check it. | Recommendation |
+| [Research finding](#en-20) | 研究发现 | A bounded claim supported by observations. | Readout |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Purposive sampling | 目的抽样 | Deliberately select people with relevant experience. | [Participant screening](01-筛选对象.md#english) |
+| Participant information | 参与者说明 | Explain purpose, participation and withdrawal. | [Invitation](02-访谈邀请.md#english) |
+| Critical incident technique | 关键事件法 | Reconstruct a specific incident affecting an outcome. | [Reconstructing events](03-回放经过.md#english) |
+| Social desirability bias | 社会赞许偏差 | Respondents may favor socially acceptable answers. | [Neutral wording](04-中性提问.md#english) |
+| Probe | 追问 | Follow up on a previous answer for detail. | [Branching follow-ups](05-分支追问.md#english) |
+| Verbatim transcript | 逐字稿 | Record an interview in the words actually spoken. | [Interview notes](06-记录与编码.md#english) |
+| Thematic analysis | 主题分析 | Identify recurring patterns of meaning across accounts. | [Synthesis](07-综合发现.md#english) |
+
+**Further reading**　[BCcampus · Qualitative interviews](https://pressbooks.bccampus.ca/jibcresearchmethods/chapter/10-3-conducting-qualitative-interviews/)
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t14)
 
 ## One edit that matters
 
@@ -890,6 +1028,8 @@
 ### 01　Viewed only
 
 [简体中文](#zh-01) · [Contents](#english) · [After a quote](#en-02)
+
+**Retrospective probing · 行为回溯**　Ask someone to reconstruct their most recent actions.　[Glossary](#en-terms)
 
 **Use for**　Ask what followed a page view.
 
@@ -931,6 +1071,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 
 [简体中文](#zh-02) · [Contents](#english) · [No return](#en-03)
 
+**Price perception · 价格感知**　How someone interprets a price against references.　[Glossary](#en-terms)
+
 **Use for**　Explore actions after a quote.
 
 **Beginner**
@@ -968,6 +1110,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 ### 03　No return
 
 [简体中文](#zh-03) · [Contents](#english) · [Viewed only](#en-01)
+
+**Churn interview · 流失访谈**　Explore the circumstances of discontinued use.　[Glossary](#en-terms)
 
 **Use for**　Reconstruct first use.
 
@@ -1011,6 +1155,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 
 [简体中文](#zh-04) · [Contents](#english) · [Participant screening](01-筛选对象.md#english) · [Successful users only](#en-11)
 
+**Screener question · 筛选题**　Check whether a participant has the target experience.　[Glossary](#en-terms)
+
 **Use for**　Write a screening question.
 
 **Beginner**
@@ -1049,6 +1195,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 [简体中文](#zh-05) · [Contents](#english) · [Invitation](02-访谈邀请.md#english) · [Declining notes](#en-12)
 
+**Informed consent · 知情同意**　Choose freely after understanding purpose and recording plans.　[Glossary](#en-terms)
+
 **Use for**　Draft the invitation.
 
 **Beginner**
@@ -1086,6 +1234,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 ### 06　Timeline
 
 [简体中文](#zh-06) · [Contents](#english) · [Reconstructing events](03-回放经过.md#english) · [Recall gap](#en-13)
+
+**Recall cue · 记忆线索**　Use context to support recollection.　[Glossary](#en-terms)
 
 **Use for**　Rebuild the last notification check.
 
@@ -1127,6 +1277,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 [简体中文](#zh-07) · [Contents](#english) · [Neutral wording](04-中性提问.md#english) · [Smooth experience](#en-14)
 
+**Leading question · 诱导性问题**　Wording that suggests a preferred answer.　[Glossary](#en-terms)
+
 **Use for**　Rewrite Was the reminder too late.
 
 **Beginner**
@@ -1164,6 +1316,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 ### 08　Branching
 
 [简体中文](#zh-08) · [Contents](#english) · [Branching follow-ups](05-分支追问.md#english) · [Interruption](#en-15)
+
+**Skip logic · 跳题逻辑**　Use earlier answers to select relevant questions.　[Glossary](#en-terms)
 
 **Use for**　Create two probe paths.
 
@@ -1205,6 +1359,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 [简体中文](#zh-09) · [Contents](#english) · [Interview notes](06-记录与编码.md#english) · [Partial audio](#en-16)
 
+**Qualitative coding · 定性编码**　Label excerpts while keeping their source.　[Glossary](#en-terms)
+
 **Use for**　Code I think I forgot.
 
 **Beginner**
@@ -1242,6 +1398,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 ### 10　Negative cases
 
 [简体中文](#zh-10) · [Contents](#english) · [Synthesis](07-综合发现.md#english) · [Dissenting view](#en-17)
+
+**Negative case analysis · 反例分析**　Examine cases that contradict an emerging explanation.　[Glossary](#en-terms)
 
 **Use for**　Use an on-time comparison interview.
 
@@ -1286,6 +1444,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Successful users only
 
 [简体中文](#zh-11) · [Contents](#english) · [Participant screening](01-筛选对象.md#english) · [Eligibility](#en-04)
+
+**Survivorship bias · 幸存者偏差**　Observing successes while missing those who left.　[Glossary](#en-terms)
 
 **Change**　What can you infer from successful applicants alone?
 
@@ -1339,6 +1499,8 @@ Describe their experience. You can't assume nonparticipants understood the rules
 ### 12　Declining notes
 
 [简体中文](#zh-12) · [Contents](#english) · [Invitation](02-访谈邀请.md#english) · [Consent](#en-05)
+
+**Right to withdraw · 退出权**　Participants may choose to stop taking part.　[Glossary](#en-terms)
 
 **Change**　If the participant declines even notes, how do I end politely? Do not ask further questions.
 
@@ -1397,6 +1559,8 @@ Thank them and end politely. Respect their preference and don't use the exchange
 
 [简体中文](#zh-13) · [Contents](#english) · [Reconstructing events](03-回放经过.md#english) · [Timeline](#en-06)
 
+**Recall bias · 回忆偏差**　Recollection may differ systematically from actual events.　[Glossary](#en-terms)
+
 **Change**　What if they can't remember?
 
 **Beginner**
@@ -1453,6 +1617,8 @@ Invite them to start wherever they recall something or skip the question. Leave 
 
 [简体中文](#zh-14) · [Contents](#english) · [Neutral wording](04-中性提问.md#english) · [Neutral wording](#en-07)
 
+**Neutral probe · 中性追问**　Invite detail without imposing an interpretation.　[Glossary](#en-terms)
+
 **Change**　What if everything went smoothly?
 
 **Beginner**
@@ -1505,6 +1671,8 @@ Ask what happened after reading the description. A smooth process can still end 
 ### 15　Interruption
 
 [简体中文](#zh-15) · [Contents](#english) · [Branching follow-ups](05-分支追问.md#english) · [Branching](#en-08)
+
+**Double-barreled question · 复合问题**　Two independently answerable questions combined into one.　[Glossary](#en-terms)
 
 **Change**　They mention an interruption. How can you check for other obstacles?
 
@@ -1565,6 +1733,8 @@ Ask how far they had got before it happened. Avoid implying a technical problem.
 
 [简体中文](#zh-16) · [Contents](#english) · [Interview notes](06-记录与编码.md#english) · [Coding](#en-09)
 
+**Transcript gap · 转录缺口**　Missing or inaudible material that cannot be transcribed reliably.　[Glossary](#en-terms)
+
 **Change**　How do you handle a partial recording?
 
 **Beginner**
@@ -1617,6 +1787,8 @@ Mark missing context. Quote only the available portion and flag unclear referenc
 ### 17　Dissenting view
 
 [简体中文](#zh-17) · [Contents](#english) · [Synthesis](07-综合发现.md#english) · [Negative cases](#en-10)
+
+**Deviant case · 异议案例**　An observation inconsistent with the current generalization.　[Glossary](#en-terms)
 
 **Change**　Someone else found the rules clear. What changes?
 
@@ -1678,6 +1850,8 @@ Narrow the claim to specific participants and check whether they saw the same ve
 
 [简体中文](#zh-18) · [Contents](#english) · [Recommendation](#en-19)
 
+**Affinity diagram · 亲和图**　Cluster interview notes by shared meaning.　[Glossary](#en-terms)
+
 **Use for**　Group by stage.
 
 **Beginner**
@@ -1717,6 +1891,8 @@ next.
 
 [简体中文](#zh-19) · [Contents](#english) · [Readout](#en-20)
 
+**Actionable recommendation · 可执行建议**　Specify what to change and how to check it.　[Glossary](#en-terms)
+
 **Use for**　Propose one small change.
 
 **Beginner**
@@ -1755,6 +1931,8 @@ next.
 ### 20　Readout
 
 [简体中文](#zh-20) · [Contents](#english) · [Cluster](#en-18)
+
+**Research finding · 研究发现**　A bounded claim supported by observations.　[Glossary](#en-terms)
 
 **Use for**　Summarize in three sentences.
 
