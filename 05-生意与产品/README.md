@@ -6,6 +6,8 @@
 
 # 生意与产品
 
+> **按细节选提示词**　[需求验证 · 20 项](13-需求验证/README.md) · [顾客访谈 · 20 项](14-顾客访谈/README.md) · [商品文案 · 20 项](15-商品文案/README.md)
+
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
 | [需求验证](13-需求验证.md) | 看看一个点子有没有人要 | 没人遇到这个麻烦、现有办法已经够用、有人喜欢却不肯付钱 |
@@ -31,6 +33,8 @@
 [Prompt Menu](../README.md#english)
 
 # Business & product
+
+> **Browse individual choices**　[Testing demand · 20](13-需求验证/README.md#english) · [Customer interviews · 20](14-顾客访谈/README.md#english) · [Product copy · 20](15-商品文案/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
