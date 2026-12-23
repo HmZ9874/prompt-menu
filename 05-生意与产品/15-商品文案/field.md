@@ -91,6 +91,8 @@
 
 **通俗解释**　款式的一种具体组合。
 
+![商品变体示意图，款式的一种具体组合](figures/15-33.png)
+
 **初阶**
 
 ```text
@@ -123,6 +125,8 @@
 
 **通俗解释**　同系列变体的共同标识。
 
+![商品组标识示意图，同系列变体的共同标识](figures/15-34.png)
+
 **初阶**
 
 ```text
@@ -154,6 +158,8 @@
 [English](#en-p03) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　识别贸易项目的标准号码。
+
+![全球贸易项目代码示意图，识别贸易项目的标准号码](figures/15-35.png)
 
 **初阶**
 
@@ -188,6 +194,8 @@
 
 **通俗解释**　制造方指定的型号编码。
 
+![制造商零件号示意图，制造方指定的型号编码](figures/15-36.png)
+
 **初阶**
 
 ```text
@@ -219,6 +227,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　由大到小的类目体系。
+
+![商品分类示意图，由大到小的类目体系](figures/15-37.png)
 
 **初阶**
 
@@ -252,6 +262,8 @@
 
 **通俗解释**　某个字段的实际内容。
 
+![属性值示意图，某个字段的实际内容](figures/15-38.png)
+
 **初阶**
 
 ```text
@@ -283,6 +295,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　材料及所占比例。
+
+![材质成分示意图，材料及所占比例](figures/15-39.png)
 
 **初阶**
 
@@ -316,6 +330,8 @@
 
 **通俗解释**　不含包装的重量。
 
+![净重示意图，不含包装的重量](figures/15-40.png)
+
 **初阶**
 
 ```text
@@ -347,6 +363,8 @@
 [English](#en-p09) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　含包装的重量。
+
+![毛重示意图，含包装的重量](figures/15-41.png)
 
 **初阶**
 
@@ -380,6 +398,8 @@
 
 **通俗解释**　单次最少购买数量。
 
+![起订量示意图，单次最少购买数量](figures/15-42.png)
+
 **初阶**
 
 ```text
@@ -412,6 +432,8 @@
 
 **通俗解释**　当前是否可购买。
 
+![供货状态示意图，当前是否可购买](figures/15-43.png)
+
 **初阶**
 
 ```text
@@ -443,6 +465,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　从配置到优势再到用户收益。
+
+![特征、优势、利益示意图，从配置到优势再到用户收益](figures/15-44.png)
 
 **初阶**
 
@@ -477,6 +501,8 @@
 
 **通俗解释**　按四步组织说服。
 
+![注意兴趣欲望行动示意图，按四步组织说服](figures/15-45.png)
+
 **初阶**
 
 ```text
@@ -510,6 +536,8 @@
 
 **通俗解释**　依次呈现问题、影响和办法。
 
+![问题放大解决示意图，依次呈现问题、影响和办法](figures/15-46.png)
+
 **初阶**
 
 ```text
@@ -541,6 +569,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　与同类有证据区别的主张。
+
+![独特卖点示意图，与同类有证据区别的主张](figures/15-47.png)
 
 **初阶**
 
@@ -574,6 +604,8 @@
 
 **通俗解释**　从属性延伸到更高层需要。
 
+![利益阶梯示意图，从属性延伸到更高层需要](figures/15-48.png)
+
 **初阶**
 
 ```text
@@ -605,6 +637,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用可观察细节替代空话。
+
+![具体化示意图，用可观察细节替代空话](figures/15-49.png)
 
 **初阶**
 
@@ -638,6 +672,8 @@
 
 **通俗解释**　按钮和提示处的短句。
 
+![微文案示意图，按钮和提示处的短句](figures/15-50.png)
+
 **初阶**
 
 ```text
@@ -669,6 +705,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　正面回应购买疑问。
+
+![异议化解示意图，正面回应购买疑问](figures/15-51.png)
 
 **初阶**
 
@@ -702,6 +740,8 @@
 
 **通俗解释**　借真实他人经历建立信任。
 
+![社会认同示意图，借真实他人经历建立信任](figures/15-52.png)
+
 **初阶**
 
 ```text
@@ -733,6 +773,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　限制主张的条件说明。
+
+![限定声明示意图，限制主张的条件说明](figures/15-53.png)
 
 **初阶**
 
@@ -766,6 +808,8 @@
 
 **通俗解释**　不同商品组成一个报价。
 
+![组合装示意图，不同商品组成一个报价](figures/15-54.png)
+
 **初阶**
 
 ```text
@@ -797,6 +841,8 @@
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　同款按多件出售。
+
+![多件装示意图，同款按多件出售](figures/15-55.png)
 
 **初阶**
 
@@ -830,6 +876,8 @@
 
 **通俗解释**　折算每件金额。
 
+![单位价格示意图，折算每件金额](figures/15-56.png)
+
 **初阶**
 
 ```text
@@ -861,6 +909,8 @@
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　结算所用的数量单位。
+
+![计价单位示意图，结算所用的数量单位](figures/15-57.png)
 
 **初阶**
 
@@ -894,6 +944,8 @@
 
 **通俗解释**　额外选择的部件。
 
+![可选配件示意图，额外选择的部件](figures/15-58.png)
+
 **初阶**
 
 ```text
@@ -925,6 +977,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　商品首张展示图。
+
+![主图示意图，商品首张展示图](figures/15-59.png)
 
 **初阶**
 
@@ -958,6 +1012,8 @@
 
 **通俗解释**　演示实际使用方式。
 
+![场景图示意图，演示实际使用方式](figures/15-60.png)
+
 **初阶**
 
 ```text
@@ -990,6 +1046,8 @@
 
 **通俗解释**　局部展示结构。
 
+![细节图示意图，局部展示结构](figures/15-61.png)
+
 **初阶**
 
 ```text
@@ -1021,6 +1079,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　接单到约定交付节点的时间。
+
+![履约时效示意图，接单到约定交付节点的时间](figures/15-62.png)
 
 **初阶**
 
@@ -1143,6 +1203,8 @@ Further reading　[Google · Variant groups](https://support.google.com/merchant
 
 **Plain meaning**　One combination of options.
 
+![Product variant — One combination of options](figures/15-33.png)
+
 **Beginner**
 
 ```text
@@ -1176,6 +1238,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Identifier shared by variants.
+
+![Item group ID — Identifier shared by variants](figures/15-34.png)
 
 **Beginner**
 
@@ -1211,6 +1275,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 
 **Plain meaning**　Standard trade item identifier.
 
+![GTIN — Standard trade item identifier](figures/15-35.png)
+
 **Beginner**
 
 ```text
@@ -1244,6 +1310,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Manufacturer part number.
+
+![MPN — Manufacturer part number](figures/15-36.png)
 
 **Beginner**
 
@@ -1279,6 +1347,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 
 **Plain meaning**　Product category hierarchy.
 
+![Product taxonomy — Product category hierarchy](figures/15-37.png)
+
 **Beginner**
 
 ```text
@@ -1312,6 +1382,8 @@ choice of “Product taxonomy” and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Content of a product field.
+
+![Attribute value — Content of a product field](figures/15-38.png)
 
 **Beginner**
 
@@ -1347,6 +1419,8 @@ choice of “Attribute value” and show where this rule could fail.
 
 **Plain meaning**　Materials and proportions.
 
+![Material composition — Materials and proportions](figures/15-39.png)
+
 **Beginner**
 
 ```text
@@ -1380,6 +1454,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Weight excluding packaging.
+
+![Net weight — Weight excluding packaging](figures/15-40.png)
 
 **Beginner**
 
@@ -1415,6 +1491,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 
 **Plain meaning**　Weight including packaging.
 
+![Gross weight — Weight including packaging](figures/15-41.png)
+
 **Beginner**
 
 ```text
@@ -1448,6 +1526,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Smallest order quantity.
+
+![Minimum order quantity — Smallest order quantity](figures/15-42.png)
 
 **Beginner**
 
@@ -1484,6 +1564,8 @@ choice of “Minimum order quantity” and show where this rule could fail.
 
 **Plain meaning**　Current purchase availability.
 
+![Availability — Current purchase availability](figures/15-43.png)
+
 **Beginner**
 
 ```text
@@ -1517,6 +1599,8 @@ unknown fields without inventing IDs or availability. Explain the choice of
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Feature, advantage and benefit.
+
+![FAB — Feature, advantage and benefit](figures/15-44.png)
 
 **Beginner**
 
@@ -1552,6 +1636,8 @@ the choice of “FAB” and show where this rule could fail.
 
 **Plain meaning**　Attention, interest, desire and action.
 
+![AIDA — Attention, interest, desire and action](figures/15-45.png)
+
 **Beginner**
 
 ```text
@@ -1585,6 +1671,8 @@ the choice of “AIDA” and show where this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Problem, agitation and solution.
+
+![PAS — Problem, agitation and solution](figures/15-46.png)
 
 **Beginner**
 
@@ -1620,6 +1708,8 @@ choice of “PAS” and show where this rule could fail.
 
 **Plain meaning**　Substantiated differentiating proposition.
 
+![USP — Substantiated differentiating proposition](figures/15-47.png)
+
 **Beginner**
 
 ```text
@@ -1653,6 +1743,8 @@ the choice of “USP” and show where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　From features to underlying needs.
+
+![Benefit ladder — From features to underlying needs](figures/15-48.png)
 
 **Beginner**
 
@@ -1688,6 +1780,8 @@ the choice of “Benefit ladder” and show where this rule could fail.
 
 **Plain meaning**　Replacing vague claims with detail.
 
+![Specificity — Replacing vague claims with detail](figures/15-49.png)
+
 **Beginner**
 
 ```text
@@ -1721,6 +1815,8 @@ choice of “Specificity” and show where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Short interface text.
+
+![Microcopy — Short interface text](figures/15-50.png)
 
 **Beginner**
 
@@ -1756,6 +1852,8 @@ choice of “Microcopy” and show where this rule could fail.
 
 **Plain meaning**　Addressing buyer concerns.
 
+![Objection handling — Addressing buyer concerns](figures/15-51.png)
+
 **Beginner**
 
 ```text
@@ -1789,6 +1887,8 @@ choice of “Objection handling” and show where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Trust from real user experience.
+
+![Social proof — Trust from real user experience](figures/15-52.png)
 
 **Beginner**
 
@@ -1824,6 +1924,8 @@ the choice of “Social proof” and show where this rule could fail.
 
 **Plain meaning**　Condition limiting a claim.
 
+![Qualification — Condition limiting a claim](figures/15-53.png)
+
 **Beginner**
 
 ```text
@@ -1857,6 +1959,8 @@ the choice of “Qualification” and show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Different products sold together.
+
+![Bundle — Different products sold together](figures/15-54.png)
 
 **Beginner**
 
@@ -1892,6 +1996,8 @@ where this rule could fail.
 
 **Plain meaning**　Repeated units in one pack.
 
+![Multipack — Repeated units in one pack](figures/15-55.png)
+
 **Beginner**
 
 ```text
@@ -1925,6 +2031,8 @@ this rule could fail.
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Price per item.
+
+![Unit price — Price per item](figures/15-56.png)
 
 **Beginner**
 
@@ -1960,6 +2068,8 @@ where this rule could fail.
 
 **Plain meaning**　Unit used at checkout.
 
+![Pricing unit — Unit used at checkout](figures/15-57.png)
+
 **Beginner**
 
 ```text
@@ -1993,6 +2103,8 @@ and show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Separately selected component.
+
+![Optional accessory — Separately selected component](figures/15-58.png)
 
 **Beginner**
 
@@ -2028,6 +2140,8 @@ accessory” and show where this rule could fail.
 
 **Plain meaning**　First product view.
 
+![Hero image — First product view](figures/15-59.png)
+
 **Beginner**
 
 ```text
@@ -2061,6 +2175,8 @@ where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Product in context.
+
+![Lifestyle image — Product in context](figures/15-60.png)
 
 **Beginner**
 
@@ -2096,6 +2212,8 @@ show where this rule could fail.
 
 **Plain meaning**　Close-up of construction.
 
+![Detail image — Close-up of construction](figures/15-61.png)
+
 **Beginner**
 
 ```text
@@ -2129,6 +2247,8 @@ show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Order-to-milestone duration.
+
+![Fulfillment time — Order-to-milestone duration](figures/15-62.png)
 
 **Beginner**
 

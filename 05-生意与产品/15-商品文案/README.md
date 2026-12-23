@@ -104,6 +104,8 @@
 
 **适配性 · Fit**　产品尺寸和结构能否满足实际任务。　[术语表](#zh-terms)
 
+![适配性示意图，产品尺寸和结构能否满足实际任务](figures/15-01.png)
+
 **适合**　回复带20厘米直尺的买家。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **差异化 · Differentiation**　说明同类选项在使用上的具体差别。　[术语表](#zh-terms)
 
+![差异化示意图，说明同类选项在使用上的具体差别](figures/15-02.png)
+
 **适合**　给单层和有隔层的选择建议。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [是否适合](#zh-01)
 
 **使用说明 · Usage instructions**　按操作顺序说明如何正确使用。　[术语表](#zh-terms)
+
+![使用说明示意图，按操作顺序说明如何正确使用](figures/15-03.png)
 
 **适合**　写拉链使用说明。
 
@@ -219,6 +225,8 @@
 
 **使用场景 · Use case**　交代谁在什么条件下要完成什么。　[术语表](#zh-terms)
 
+![使用场景示意图，交代谁在什么条件下要完成什么](figures/15-04.png)
+
 **适合**　给小书桌写一句定位。
 
 **初阶**
@@ -258,6 +266,8 @@
 [English](#en-05) · [本页目录](#zh) · [规格翻译](02-规格翻译.md) · [建议装量](#zh-12)
 
 **净尺寸 · Clear dimension**　扣除框架、板材等占用后能使用的空间。　[术语表](#zh-terms)
+
+![净尺寸示意图，扣除框架、板材等占用后能使用的空间](figures/15-05.png)
 
 **适合**　解释高18与净高12。
 
@@ -299,6 +309,8 @@
 
 **品类词 · Product category keyword**　让人直接认出商品类别的词语。　[术语表](#zh-terms)
 
+![品类词示意图，让人直接认出商品类别的词语](figures/15-06.png)
+
 **适合**　写三条短标题。
 
 **初阶**
@@ -338,6 +350,8 @@
 [English](#en-07) · [本页目录](#zh) · [详情顺序](04-详情顺序.md) · [热饮用途](#zh-14)
 
 **信息架构 · Information architecture**　按用户需要组织页面信息顺序和层级。　[术语表](#zh-terms)
+
+![信息架构示意图，按用户需要组织页面信息顺序和层级](figures/15-07.png)
 
 **适合**　排四屏信息。
 
@@ -379,6 +393,8 @@
 
 **视差误差 · Parallax error**　观察角度偏斜使刻度与目标看似错位。　[术语表](#zh-terms)
 
+![视差误差示意图，观察角度偏斜使刻度与目标看似错位](figures/15-08.png)
+
 **适合**　写量尺拍摄单。
 
 **初阶**
@@ -419,6 +435,8 @@
 
 **规格限制 · Specification limit**　现有证据能够支持的适用范围。　[术语表](#zh-terms)
 
+![规格限制示意图，现有证据能够支持的适用范围](figures/15-09.png)
+
 **适合**　回答能放重型打印机吗？
 
 **初阶**
@@ -458,6 +476,8 @@
 [English](#en-10) · [本页目录](#zh) · [发布检查](07-发布检查.md) · [一周销量](#zh-17)
 
 **主张佐证 · Claim substantiation**　为每项宣传说法匹配可核实证据。　[术语表](#zh-terms)
+
+![主张佐证示意图，为每项宣传说法匹配可核实证据](figures/15-10.png)
 
 **适合**　检查实木超强承重。
 
@@ -502,6 +522,8 @@
 [English](#en-11) · [本页目录](#zh) · [使用场景](01-使用场景.md) · [场景锚定](#zh-04)
 
 **测量误差 · Measurement error**　测得值与参照值之间的差。　[术语表](#zh-terms)
+
+![测量误差示意图，测得值与参照值之间的差](figures/15-11.png)
 
 **变化**　把读者换成需要严格配比的烘焙新手，哪些词应撤掉？
 
@@ -553,6 +575,8 @@
 
 **标称容量 · Nominal capacity**　产品标示的容量，实际建议装量需另核。　[术语表](#zh-terms)
 
+![标称容量示意图，产品标示的容量，实际建议装量需另核](figures/15-12.png)
+
 **变化**　若实测建议装量已知，应该放在规格表的哪一行？
 
 **初阶**
@@ -602,6 +626,8 @@
 [English](#en-13) · [本页目录](#zh) · [首屏标题](03-首屏标题.md) · [搜索标题](#zh-06)
 
 **描述性标题 · Descriptive title**　只看标题便能知道商品种类和关键规格。　[术语表](#zh-terms)
+
+![描述性标题示意图，只看标题便能知道商品种类和关键规格](figures/15-13.png)
 
 **变化**　若买家只能看到标题，能认出是什么商品吗？
 
@@ -653,6 +679,8 @@
 
 **使用限制 · Use limitations**　需在读者选择前明确的适用边界。　[术语表](#zh-terms)
 
+![使用限制示意图，需在读者选择前明确的适用边界](figures/15-14.png)
+
 **变化**　如果买家主要想装热饮，哪个问题应提到第一屏？
 
 **初阶**
@@ -702,6 +730,8 @@
 [English](#en-15) · [本页目录](#zh) · [拍摄证据](05-拍摄证据.md) · [实拍证据](#zh-08)
 
 **正对取景 · Straight-on view**　正对被测平面取景，减少斜看造成的变形。　[术语表](#zh-terms)
+
+![正对取景示意图，正对被测平面取景，减少斜看造成的变形](figures/15-15.png)
 
 **变化**　换成俯拍，哪些尺寸和读数更难判断？
 
@@ -753,6 +783,8 @@
 
 **型号核对 · Model identification**　确认资料对应确切型号和版本。　[术语表](#zh-terms)
 
+![型号核对示意图，确认资料对应确切型号和版本](figures/15-16.png)
+
 **变化**　拿到厂商文件后，先核对什么才能更新问答？
 
 **初阶**
@@ -802,6 +834,8 @@
 [English](#en-17) · [本页目录](#zh) · [发布检查](07-发布检查.md) · [夸张词排查](#zh-10)
 
 **统计范围 · Reporting scope**　限定数字对应的门店、时间与商品。　[术语表](#zh-terms)
+
+![统计范围示意图，限定数字对应的门店、时间与商品](figures/15-17.png)
 
 **变化**　如果只有一周店内销量，可以支持多大范围的销量描述？
 
@@ -857,6 +891,8 @@
 
 **计量单位换算 · Unit conversion**　明确张、面、页等单位的换算条件。　[术语表](#zh-terms)
 
+![计量单位换算示意图，明确张、面、页等单位的换算条件](figures/15-18.png)
+
 **适合**　解释张和页。
 
 **初阶**
@@ -894,6 +930,8 @@
 
 **库存单位 · Stock keeping unit · SKU**　用于区分颜色、规格等可售变体的标识。　[术语表](#zh-terms)
 
+![库存单位示意图，用于区分颜色、规格等可售变体的标识](figures/15-19.png)
+
 **适合**　设计两个规格名。
 
 **初阶**
@@ -930,6 +968,8 @@
 [English](#en-20) · [本页目录](#zh) · [单位校验](#zh-18)
 
 **测试条件 · Test conditions**　记录测试材料、方法和观察时间。　[术语表](#zh-terms)
+
+![测试条件示意图，记录测试材料、方法和观察时间](figures/15-20.png)
 
 **适合**　设计钢笔试写记录。
 
@@ -970,6 +1010,8 @@
 
 **通俗解释**　对某项使用任务有共同需求的人群。
 
+![目标人群示意图，对某项使用任务有共同需求的人群](figures/15-21.png)
+
 **初阶**
 
 ```text
@@ -1005,6 +1047,8 @@
 
 **通俗解释**　规格允许尺寸或数值偏移的范围。
 
+![公差示意图，规格允许尺寸或数值偏移的范围](figures/15-22.png)
+
 **初阶**
 
 ```text
@@ -1038,6 +1082,8 @@
 [English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　产品特性给使用者带来的具体帮助。
+
+![利益点示意图，产品特性给使用者带来的具体帮助](figures/15-23.png)
 
 **初阶**
 
@@ -1074,6 +1120,8 @@
 
 **通俗解释**　使用户暂缓购买的具体顾虑。
 
+![购买障碍示意图，使用户暂缓购买的具体顾虑](figures/15-24.png)
+
 **初阶**
 
 ```text
@@ -1106,6 +1154,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　通过已知尺寸帮助判断大小的物件。
+
+![参照物示意图，通过已知尺寸帮助判断大小的物件](figures/15-25.png)
 
 **初阶**
 
@@ -1141,6 +1191,8 @@
 
 **通俗解释**　高频购买疑问及对应答复。
 
+![常见问题示意图，高频购买疑问及对应答复](figures/15-26.png)
+
 **初阶**
 
 ```text
@@ -1175,6 +1227,8 @@
 
 **通俗解释**　从文案主张追溯到资料和具体型号。
 
+![证据链示意图，从文案主张追溯到资料和具体型号](figures/15-27.png)
+
 **初阶**
 
 ```text
@@ -1207,6 +1261,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在给定条件下可保证的最小剩余空间。
+
+![最小间隙示意图，在给定条件下可保证的最小剩余空间](figures/15-28.png)
 
 **初阶**
 
@@ -1242,6 +1298,8 @@
 
 **通俗解释**　用标线说明测量起点和终点的图。
 
+![尺寸图示意图，用标线说明测量起点和终点的图](figures/15-29.png)
+
 **初阶**
 
 ```text
@@ -1275,6 +1333,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　买家实际收到的物品列表。
+
+![包装清单示意图，买家实际收到的物品列表](figures/15-30.png)
 
 **初阶**
 
@@ -1310,6 +1370,8 @@
 
 **通俗解释**　某个使用结论成立所需的条件。
 
+![使用前提示意图，某个使用结论成立所需的条件](figures/15-31.png)
+
 **初阶**
 
 ```text
@@ -1342,6 +1404,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　按购买决策的重要性排列好处。
+
+![卖点排序示意图，按购买决策的重要性排列好处](figures/15-32.png)
 
 **初阶**
 
@@ -1478,6 +1542,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Fit · 适配性**　Whether dimensions and construction suit the task.　[Glossary](#en-terms)
 
+![Fit — Whether dimensions and construction suit the task](figures/15-01.png)
+
 **Use for**　Answer a buyer with a 20 cm ruler.
 
 **Beginner**
@@ -1521,6 +1587,8 @@ fit photo.
 
 **Differentiation · 差异化**　Identify concrete differences between similar offers.　[Glossary](#en-terms)
 
+![Differentiation — Identify concrete differences between similar offers](figures/15-02.png)
+
 **Use for**　Compare single and divided layouts.
 
 **Beginner**
@@ -1563,6 +1631,8 @@ fit photo.
 [简体中文](#zh-03) · [Contents](#english) · [Fit](#en-01)
 
 **Usage instructions · 使用说明**　Describe correct use in action order.　[Glossary](#en-terms)
+
+![Usage instructions — Describe correct use in action order](figures/15-03.png)
 
 **Use for**　Explain zipper use.
 
@@ -1609,6 +1679,8 @@ fit photo.
 
 **Use case · 使用场景**　Identify the user, conditions and task.　[Glossary](#en-terms)
 
+![Use case — Identify the user, conditions and task](figures/15-04.png)
+
 **Use for**　Position for a small desk.
 
 **Beginner**
@@ -1650,6 +1722,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 [简体中文](#zh-05) · [Contents](#english) · [Capacity in practice](02-规格翻译.md#english) · [Suggested fill](#en-12)
 
 **Clear dimension · 净尺寸**　Usable space after structural parts are excluded.　[Glossary](#en-terms)
+
+![Clear dimension — Usable space after structural parts are excluded](figures/15-05.png)
 
 **Use for**　Distinguish height from clearance.
 
@@ -1693,6 +1767,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 **Product category keyword · 品类词**　A term naming the type of product.　[Glossary](#en-terms)
 
+![Product category keyword — A term naming the type of product](figures/15-06.png)
+
 **Use for**　Write three short titles.
 
 **Beginner**
@@ -1732,6 +1808,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 [简体中文](#zh-07) · [Contents](#english) · [Detail page order](04-详情顺序.md#english) · [Hot drink question](#en-14)
 
 **Information architecture · 信息架构**　Arrange content hierarchy around user needs.　[Glossary](#en-terms)
+
+![Information architecture — Arrange content hierarchy around user needs](figures/15-07.png)
 
 **Use for**　Order four screens.
 
@@ -1773,6 +1851,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 **Parallax error · 视差误差**　An angled view misaligns a measured edge and scale.　[Glossary](#en-terms)
 
+![Parallax error — An angled view misaligns a measured edge and scale](figures/15-08.png)
+
 **Use for**　Plan ruler photography.
 
 **Beginner**
@@ -1813,6 +1893,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 **Specification limit · 规格限制**　The supported range of a documented specification.　[Glossary](#en-terms)
 
+![Specification limit — The supported range of a documented specification](figures/15-09.png)
+
 **Use for**　Answer a heavy printer question.
 
 **Beginner**
@@ -1852,6 +1934,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 [简体中文](#zh-10) · [Contents](#english) · [Publication check](07-发布检查.md#english) · [One week of sales](#en-17)
 
 **Claim substantiation · 主张佐证**　Match each marketing claim to verifiable evidence.　[Glossary](#en-terms)
+
+![Claim substantiation — Match each marketing claim to verifiable evidence](figures/15-10.png)
 
 **Use for**　Audit solid wood and heavy duty.
 
@@ -1896,6 +1980,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Use cases](01-使用场景.md#english) · [Use setting](#en-04)
 
 **Measurement error · 测量误差**　Difference between a measured and reference value.　[Glossary](#en-terms)
+
+![Measurement error — Difference between a measured and reference value](figures/15-11.png)
 
 **Change**　What would you cut for precise baking?
 
@@ -1955,6 +2041,8 @@ Remove claims of precision or professional calibration. Describe the visible lev
 
 **Nominal capacity · 标称容量**　Labeled capacity. Verify working volume separately.　[Glossary](#en-terms)
 
+![Nominal capacity — Labeled capacity. Verify working volume separately](figures/15-12.png)
+
 **Change**　Where should tested usable capacity go?
 
 **Beginner**
@@ -2013,6 +2101,8 @@ Give a separate line alongside rated capacity with measurement conditions and so
 
 **Descriptive title · 描述性标题**　Identify product type and essential specifications in the title.　[Glossary](#en-terms)
 
+![Descriptive title — Identify product type and essential specifications in the title](figures/15-13.png)
+
 **Change**　Can readers identify the product from the title alone?
 
 **Beginner**
@@ -2070,6 +2160,8 @@ If not, add the category “clear graduated drinking glass.”
 
 **Use limitations · 使用限制**　Constraints readers should know before choosing.　[Glossary](#en-terms)
 
+![Use limitations — Constraints readers should know before choosing](figures/15-14.png)
+
 **Change**　What if most buyers want hot drinks?
 
 **Beginner**
@@ -2124,6 +2216,8 @@ Put the unverified temperature rating beside the lead benefit. Don't recommend i
 [简体中文](#zh-15) · [Contents](#english) · [Photo evidence](05-拍摄证据.md#english) · [Photo proof](#en-08)
 
 **Straight-on view · 正对取景**　Face the measured plane directly to reduce perspective distortion.　[Glossary](#en-terms)
+
+![Straight-on view — Face the measured plane directly to reduce perspective distortion](figures/15-15.png)
 
 **Change**　What does an overhead view obscure?
 
@@ -2183,6 +2277,8 @@ It shows the opening but obscures height and side markings. Add a level view.
 
 **Model identification · 型号核对**　Match documentation to an exact model and revision.　[Glossary](#en-terms)
 
+![Model identification — Match documentation to an exact model and revision](figures/15-16.png)
+
 **Change**　What comes first when a supplier sends a document?
 
 **Beginner**
@@ -2240,6 +2336,8 @@ Match model, size and version, then inspect the conditions behind the specific s
 [简体中文](#zh-17) · [Contents](#english) · [Publication check](07-发布检查.md#english) · [Claim audit](#en-10)
 
 **Reporting scope · 统计范围**　Limit reported numbers to specified stores, dates and products.　[Glossary](#en-terms)
+
+![Reporting scope — Limit reported numbers to specified stores, dates and products](figures/15-17.png)
 
 **Change**　What can one week's store sales support?
 
@@ -2303,6 +2401,8 @@ Report the store, dates, model and counting unit. Wider rankings need wider evid
 
 **Unit conversion · 计量单位换算**　Specify when sheets, sides and pages can be converted.　[Glossary](#en-terms)
 
+![Unit conversion — Specify when sheets, sides and pages can be converted](figures/15-18.png)
+
 **Use for**　Explain sheets and pages.
 
 **Beginner**
@@ -2343,6 +2443,8 @@ Identify the line to withhold if the packaging and listing disagree.
 
 **Stock keeping unit · SKU · 库存单位**　An identifier distinguishing stocked product variants.　[Glossary](#en-terms)
 
+![Stock keeping unit · SKU — An identifier distinguishing stocked product variants](figures/15-19.png)
+
 **Use for**　Name two variants.
 
 **Beginner**
@@ -2382,6 +2484,8 @@ Identify the line to withhold if the packaging and listing disagree.
 [简体中文](#zh-20) · [Contents](#english) · [Unit audit](#en-18)
 
 **Test conditions · 测试条件**　Document materials, procedure and observation time.　[Glossary](#en-terms)
+
+![Test conditions — Document materials, procedure and observation time](figures/15-20.png)
 
 **Use for**　Plan a fountain pen trial.
 
@@ -2425,6 +2529,8 @@ Identify the line to withhold if the packaging and listing disagree.
 
 **Plain meaning**　People sharing a need in a usage context.
 
+![Target segment — People sharing a need in a usage context](figures/15-21.png)
+
 **Beginner**
 
 ```text
@@ -2461,6 +2567,8 @@ the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Allowed variation in a specification.
+
+![Tolerance — Allowed variation in a specification](figures/15-22.png)
 
 **Beginner**
 
@@ -2500,6 +2608,8 @@ Tolerance and the evidence behind it.
 
 **Plain meaning**　Practical gain from a product feature.
 
+![Benefit — Practical gain from a product feature](figures/15-23.png)
+
 **Beginner**
 
 ```text
@@ -2538,6 +2648,8 @@ the evidence behind it.
 
 **Plain meaning**　A concern that delays purchase.
 
+![Purchase barrier — A concern that delays purchase](figures/15-24.png)
+
 **Beginner**
 
 ```text
@@ -2574,6 +2686,8 @@ evidence behind it.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A known object indicating physical size.
+
+![Scale reference — A known object indicating physical size](figures/15-25.png)
 
 **Beginner**
 
@@ -2613,6 +2727,8 @@ decision about Scale reference and the evidence behind it.
 
 **Plain meaning**　Common buyer questions and their answers.
 
+![Frequently asked questions · FAQ — Common buyer questions and their answers](figures/15-26.png)
+
 **Beginner**
 
 ```text
@@ -2649,6 +2765,8 @@ questions · FAQ and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Trace a claim to records for the exact model.
+
+![Evidence trail — Trace a claim to records for the exact model](figures/15-27.png)
 
 **Beginner**
 
@@ -2688,6 +2806,8 @@ trail and the evidence behind it.
 
 **Plain meaning**　Smallest remaining gap under stated assumptions.
 
+![Minimum clearance — Smallest remaining gap under stated assumptions](figures/15-28.png)
+
 **Beginner**
 
 ```text
@@ -2725,6 +2845,8 @@ decision about Minimum clearance and the evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A drawing indicating measurement endpoints.
+
+![Dimension drawing — A drawing indicating measurement endpoints](figures/15-29.png)
 
 **Beginner**
 
@@ -2764,6 +2886,8 @@ drawing and the evidence behind it.
 
 **Plain meaning**　Items included in the purchase.
 
+![Package contents — Items included in the purchase](figures/15-30.png)
+
 **Beginner**
 
 ```text
@@ -2802,6 +2926,8 @@ Package contents and the evidence behind it.
 
 **Plain meaning**　Conditions required for a usage claim.
 
+![Prerequisite for use — Conditions required for a usage claim](figures/15-31.png)
+
 **Beginner**
 
 ```text
@@ -2838,6 +2964,8 @@ use and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Ordering benefits by importance to the buyer.
+
+![Benefit hierarchy — Ordering benefits by importance to the buyer](figures/15-32.png)
 
 **Beginner**
 
