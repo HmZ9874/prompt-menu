@@ -6,6 +6,20 @@
 
 # 做一份汇报 PPT
 
+> [**20 项分级详解**](08-汇报PPT/README.md)　[通报进度](08-汇报PPT/README.md#zh-01) · [比较方案](08-汇报PPT/README.md#zh-02) · [申请资源](08-汇报PPT/README.md#zh-03)
+
+| 专题课 | 新案例 | 变式与参考答案 |
+| --- | --- | --- |
+| [决策目标](08-汇报PPT/01-决策目标.md) | [决策句](08-汇报PPT/README.md#zh-04) | [改为通报](08-汇报PPT/README.md#zh-11) |
+| [论证顺序](08-汇报PPT/02-论证顺序.md) | [证据链](08-汇报PPT/README.md#zh-05) | [听众知情](08-汇报PPT/README.md#zh-12) |
+| [结论式标题](08-汇报PPT/03-结论式标题.md) | [结论标题](08-汇报PPT/README.md#zh-06) | [报名不等于到场](08-汇报PPT/README.md#zh-13) |
+| [图表选择](08-汇报PPT/04-图表选择.md) | [图形选择](08-汇报PPT/README.md#zh-07) | [座位图标](08-汇报PPT/README.md#zh-14) |
+| [方案与反例](08-汇报PPT/05-方案与反例.md) | [反例页](08-汇报PPT/README.md#zh-08) | [滞留三人](08-汇报PPT/README.md#zh-15) |
+| [讲稿与控时](08-汇报PPT/06-讲稿与控时.md) | [控时](08-汇报PPT/README.md#zh-09) | [被打断一分钟](08-汇报PPT/README.md#zh-16) |
+| [答疑与附录](08-汇报PPT/07-答疑与附录.md) | [附录导航](08-汇报PPT/README.md#zh-10) | [客流未知](08-汇报PPT/README.md#zh-17) |
+
+**交付前检查**　[指标命名](08-汇报PPT/README.md#zh-18) · [图表误读](08-汇报PPT/README.md#zh-19) · [口头答辩](08-汇报PPT/README.md#zh-20)
+
 **先选听众散会时要做什么**　知道进度 ｜ 选定方案 ｜ 批准资源
 
 **练习情境**　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，预计活动来 18 人。先按每人一座估算。
@@ -102,6 +116,20 @@
 [Prompt Menu](../README.md#english) · [Work & communication](README.md#english) · Presentation planning
 
 # Plan a decision-ready presentation
+
+> [**20 choices at three levels**](08-汇报PPT/README.md#english)　[Inform](08-汇报PPT/README.md#en-01) · [Choose](08-汇报PPT/README.md#en-02) · [Approve](08-汇报PPT/README.md#en-03)
+
+| Lesson | New case | Variation with answer |
+| --- | --- | --- |
+| [Decision first](08-汇报PPT/01-决策目标.md#english) | [Decision sentence](08-汇报PPT/README.md#en-04) | [Inform only](08-汇报PPT/README.md#en-11) |
+| [Argument order](08-汇报PPT/02-论证顺序.md#english) | [Argument chain](08-汇报PPT/README.md#en-05) | [Informed audience](08-汇报PPT/README.md#en-12) |
+| [Takeaway titles](08-汇报PPT/03-结论式标题.md#english) | [Takeaway title](08-汇报PPT/README.md#en-06) | [Registrations versus arrivals](08-汇报PPT/README.md#en-13) |
+| [Chart choice](08-汇报PPT/04-图表选择.md#english) | [Visual encoding](08-汇报PPT/README.md#en-07) | [Seat icons](08-汇报PPT/README.md#en-14) |
+| [Stress-testing a plan](08-汇报PPT/05-方案与反例.md#english) | [Counterexample](08-汇报PPT/README.md#en-08) | [Three lingerers](08-汇报PPT/README.md#en-15) |
+| [Timing the talk](08-汇报PPT/06-讲稿与控时.md#english) | [Timing](08-汇报PPT/README.md#en-09) | [Interrupted pitch](08-汇报PPT/README.md#en-16) |
+| [Questions and evidence](08-汇报PPT/07-答疑与附录.md#english) | [Appendix](08-汇报PPT/README.md#en-10) | [Unknown traffic](08-汇报PPT/README.md#en-17) |
+
+**Before delivery**　[Metric naming](08-汇报PPT/README.md#en-18) · [Misleading visual](08-汇报PPT/README.md#en-19) · [Defense](08-汇报PPT/README.md#en-20)
 
 **Choose a starting point** · Update • select a plan • approve resources
 

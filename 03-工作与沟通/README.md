@@ -6,6 +6,8 @@
 
 # 工作与沟通
 
+> **按细节选提示词**　[工作周报 · 20 项](07-工作周报/README.md) · [汇报PPT · 20 项](08-汇报PPT/README.md) · [沟通消息 · 20 项](09-沟通消息/README.md)
+
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
 | [工作周报](07-工作周报.md) | 把流水账变成周报 | 进度是否正常、结果有什么变化、哪里需要拍板 |
@@ -31,6 +33,8 @@
 [Prompt Menu](../README.md#english)
 
 # Work & communication
+
+> **Browse individual choices**　[Weekly updates · 20](07-工作周报/README.md#english) · [Presentation planning · 20](08-汇报PPT/README.md#english) · [Difficult messages · 20](09-沟通消息/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
