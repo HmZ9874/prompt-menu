@@ -6,6 +6,8 @@
 
 # 工作周报 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t07)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[进度同步](#zh-01) · [结果变化](#zh-02) · [需要拍板](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[团队同步](#zh-11) · [上期比较](#zh-12) · [重复提交](#zh-13) · [员工占座](#zh-14) · [超出预算](#zh-15) · [报价已齐](#zh-16) · [报价延迟](#zh-17)
 
 **交付前检查**　[库存核对](#zh-18) · [阻塞拆分](#zh-19) · [更正周报](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [交接记录](#zh-01) | Handoff note | 说明已完成、剩余和下一步责任。 | 进度同步 |
+| [环比](#zh-02) | Period-over-period change | 与紧邻的上一可比周期比较。 | 结果变化 |
+| [决策请求](#zh-03) | Decision request | 明确需要谁决定哪件事。 | 需要拍板 |
+| [结论先行](#zh-04) | Bottom line up front · BLUF | 开头先交代读者需要判断的重点。 | 首句定位 |
+| [完成定义](#zh-05) | Definition of done | 判断工作达到完成状态的共同条件。 | 成果定义 |
+| [完成率](#zh-06) | Completion rate | 满足指定完成条件的数量占总量的比例。 | 比例口径 |
+| [预警阈值](#zh-07) | Warning threshold | 达到某条件就启动提醒或升级。 | 预警时点 |
+| [应急方案](#zh-08) | Contingency plan | 主方案受阻时可执行的替代安排。 | 备选范围 |
+| [授权范围](#zh-09) | Scope of authority | 获准执行的行动边界。 | 决策请求 |
+| [可追溯性](#zh-10) | Traceability | 从状态记录找回原交付和回执。 | 闭环记录 |
+| [状态更新](#zh-11) | Status update | 让团队共享同一时点的进展。 | 团队同步 |
+| [基期](#zh-12) | Base period | 计算变化时用作参照的时间段。 | 上期比较 |
+| [去重](#zh-13) | Deduplication | 依据明确标识合并重复记录。 | 重复提交 |
+| [可用容量](#zh-14) | Available capacity | 总容量扣除已占或预留的部分。 | 员工占座 |
+| [预算约束](#zh-15) | Budget constraint | 方案必须满足的可用金额上限。 | 超出预算 |
+| [方案评估](#zh-16) | Options appraisal | 按统一条件衡量各个可执行方案。 | 报价已齐 |
+| [外部依赖](#zh-17) | External dependency | 任务进展取决于团队外部的输入。 | 报价延迟 |
+| [互斥分类](#zh-18) | Mutually exclusive categories | 同一时点每项至多进入一类。 | 库存核对 |
+| [阻塞项](#zh-19) | Blocker | 使任务当前无法继续的障碍。 | 阻塞拆分 |
+| [变更记录](#zh-20) | Change log | 保留原状态、新状态和变更影响。 | 更正周报 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 利益相关方 | Stakeholder | 受项目影响或影响项目的人。 | [读者与首句](01-读者与首句.md#zh) |
+| 交付物 | Deliverable | 可以提交和检查的具体成果。 | [动作变成果](02-动作变成果.md#zh) |
+| 分子 | Numerator | 比率中被计入的目标数量。 | [数字口径](03-数字口径.md#zh) |
+| 风险敞口 | Risk exposure | 尚未解决的风险可能造成的影响。 | [风险预警](04-风险预警.md#zh) |
+| 机会成本 | Opportunity cost | 做出选择时放弃的最佳替代价值。 | [方案比较](05-方案比较.md#zh) |
+| 决策人 | Decision maker | 有权批准具体行动的人。 | [请求支持](06-请求支持.md#zh) |
+| 行动项 | Action item | 有责任人和跟进点的下一步任务。 | [下周跟进](07-下周跟进.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t07)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　进度同步
 
 [English](#en-01) · [本页目录](#zh) · [结果变化](#zh-02)
+
+**交接记录 · Handoff note**　说明已完成、剩余和下一步责任。　[术语表](#zh-terms)
 
 **适合**　写交班摘要。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [需要拍板](#zh-03)
 
+**环比 · Period-over-period change**　与紧邻的上一可比周期比较。　[术语表](#zh-terms)
+
 **适合**　概括关单量变化。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　需要拍板
 
 [English](#en-03) · [本页目录](#zh) · [进度同步](#zh-01)
+
+**决策请求 · Decision request**　明确需要谁决定哪件事。　[术语表](#zh-terms)
 
 **适合**　写一句资源请求。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [读者与首句](01-读者与首句.md) · [团队同步](#zh-11)
 
+**结论先行 · Bottom line up front · BLUF**　开头先交代读者需要判断的重点。　[术语表](#zh-terms)
+
 **适合**　给馆长写第一句。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　成果定义
 
 [English](#en-05) · [本页目录](#zh) · [动作变成果](02-动作变成果.md) · [上期比较](#zh-12)
+
+**完成定义 · Definition of done**　判断工作达到完成状态的共同条件。　[术语表](#zh-terms)
 
 **适合**　改写已完成十块。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [数字口径](03-数字口径.md) · [重复提交](#zh-13)
 
+**完成率 · Completion rate**　满足指定完成条件的数量占总量的比例。　[术语表](#zh-terms)
+
 **适合**　说明十比十二代表什么？
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　预警时点
 
 [English](#en-07) · [本页目录](#zh) · [风险预警](04-风险预警.md) · [员工占座](#zh-14)
+
+**预警阈值 · Warning threshold**　达到某条件就启动提醒或升级。　[术语表](#zh-terms)
 
 **适合**　写授权预警。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [方案比较](05-方案比较.md) · [超出预算](#zh-15)
 
+**应急方案 · Contingency plan**　主方案受阻时可执行的替代安排。　[术语表](#zh-terms)
+
 **适合**　比较先印十块与整批等候。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [请求支持](06-请求支持.md) · [报价已齐](#zh-16)
 
+**授权范围 · Scope of authority**　获准执行的行动边界。　[术语表](#zh-terms)
+
 **适合**　向负责人申请一项决定。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　闭环记录
 
 [English](#en-10) · [本页目录](#zh) · [下周跟进](07-下周跟进.md) · [报价延迟](#zh-17)
+
+**可追溯性 · Traceability**　从状态记录找回原交付和回执。　[术语表](#zh-terms)
 
 **适合**　建下周追踪表。
 
@@ -401,6 +468,8 @@
 ### 11　团队同步
 
 [English](#en-11) · [本页目录](#zh) · [读者与首句](01-读者与首句.md) · [首句定位](#zh-04)
+
+**状态更新 · Status update**　让团队共享同一时点的进展。　[术语表](#zh-terms)
 
 **变化**　如果只向团队同步消息，还要请谁拍板吗？
 
@@ -450,6 +519,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [English](#en-12) · [本页目录](#zh) · [动作变成果](02-动作变成果.md) · [成果定义](#zh-05)
 
+**基期 · Base period**　计算变化时用作参照的时间段。　[术语表](#zh-terms)
+
 **变化**　若补充上周报名 12 份，能说转化率提高了吗？
 
 **初阶**
@@ -497,6 +568,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 ### 13　重复提交
 
 [English](#en-13) · [本页目录](#zh) · [数字口径](03-数字口径.md) · [比例口径](#zh-06)
+
+**去重 · Deduplication**　依据明确标识合并重复记录。　[术语表](#zh-terms)
 
 **变化**　若其中两份是重复提交，容量判断怎么变？
 
@@ -546,6 +619,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [English](#en-14) · [本页目录](#zh) · [风险预警](04-风险预警.md) · [预警时点](#zh-07)
 
+**可用容量 · Available capacity**　总容量扣除已占或预留的部分。　[术语表](#zh-terms)
+
 **变化**　若须预留两个工作人员座位，临界点移到哪？
 
 **初阶**
@@ -593,6 +668,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 ### 15　超出预算
 
 [English](#en-15) · [本页目录](#zh) · [方案比较](05-方案比较.md) · [备选范围](#zh-08)
+
+**预算约束 · Budget constraint**　方案必须满足的可用金额上限。　[术语表](#zh-terms)
 
 **变化**　若 B 超出预算，哪条假设可调整？
 
@@ -642,6 +719,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [English](#en-16) · [本页目录](#zh) · [请求支持](06-请求支持.md) · [决策请求](#zh-09)
 
+**方案评估 · Options appraisal**　按统一条件衡量各个可执行方案。　[术语表](#zh-terms)
+
 **变化**　若报价已齐，怎样把问题改成最终决策？
 
 **初阶**
@@ -689,6 +768,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 ### 17　报价延迟
 
 [English](#en-17) · [本页目录](#zh) · [下周跟进](07-下周跟进.md) · [闭环记录](#zh-10)
+
+**外部依赖 · External dependency**　任务进展取决于团队外部的输入。　[术语表](#zh-terms)
 
 **变化**　若一处迟迟不报价，先汇报什么信息？
 
@@ -742,6 +823,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [English](#en-18) · [本页目录](#zh) · [阻塞拆分](#zh-19)
 
+**互斥分类 · Mutually exclusive categories**　同一时点每项至多进入一类。　[术语表](#zh-terms)
+
 **适合**　检查状态是否加总。
 
 **初阶**
@@ -777,6 +860,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [English](#en-19) · [本页目录](#zh) · [更正周报](#zh-20)
 
+**阻塞项 · Blocker**　使任务当前无法继续的障碍。　[术语表](#zh-terms)
+
 **适合**　区分待修与待审。
 
 **初阶**
@@ -811,6 +896,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 ### 20　更正周报
 
 [English](#en-20) · [本页目录](#zh) · [库存核对](#zh-18)
+
+**变更记录 · Change log**　保留原状态、新状态和变更影响。　[术语表](#zh-terms)
 
 **适合**　更正全站已上线的误报。
 
@@ -853,6 +940,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 # Weekly updates · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t07)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Progress](#en-01) · [Results](#en-02) · [Decision](#en-03)
@@ -862,6 +951,51 @@ B 容纳 25 人，费用和实际到场人数未知。
 **Change a constraint**　[Team briefing](#en-11) · [Prior period](#en-12) · [Duplicate submissions](#en-13) · [Staff seating](#en-14) · [Budget overrun](#en-15) · [Quotes available](#en-16) · [Delayed quote](#en-17)
 
 **Check before delivery**　[Inventory](#en-18) · [Blockers](#en-19) · [Correction notice](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Handoff note](#en-01) | 交接记录 | Record completed work, open items and ownership. | Progress |
+| [Period-over-period change](#en-02) | 环比 | Compare with the immediately preceding comparable period. | Results |
+| [Decision request](#en-03) | 决策请求 | Name the decision and its owner. | Decision |
+| [Bottom line up front · BLUF](#en-04) | 结论先行 | Lead with the point requiring attention. | Lead line |
+| [Definition of done](#en-05) | 完成定义 | Shared criteria for declaring work complete. | Deliverable |
+| [Completion rate](#en-06) | 完成率 | Fraction meeting the stated completion criteria. | Percentage base |
+| [Warning threshold](#en-07) | 预警阈值 | A condition triggering notification or escalation. | Escalation trigger |
+| [Contingency plan](#en-08) | 应急方案 | A fallback if the main plan is blocked. | Scope alternative |
+| [Scope of authority](#en-09) | 授权范围 | Limits of the actions approved. | Decision ask |
+| [Traceability](#en-10) | 可追溯性 | Follow a status back to delivery and receipt. | Follow-through |
+| [Status update](#en-11) | 状态更新 | Share a snapshot of current progress. | Team briefing |
+| [Base period](#en-12) | 基期 | The period used as the comparison reference. | Prior period |
+| [Deduplication](#en-13) | 去重 | Resolve duplicate records using a defined key. | Duplicate submissions |
+| [Available capacity](#en-14) | 可用容量 | Total capacity less occupied or reserved units. | Staff seating |
+| [Budget constraint](#en-15) | 预算约束 | A spending ceiling that a plan must meet. | Budget overrun |
+| [Options appraisal](#en-16) | 方案评估 | Assess feasible alternatives against consistent criteria. | Quotes available |
+| [External dependency](#en-17) | 外部依赖 | Progress depends on input outside the team. | Delayed quote |
+| [Mutually exclusive categories](#en-18) | 互斥分类 | Each item belongs to at most one category at a time. | Inventory |
+| [Blocker](#en-19) | 阻塞项 | An obstacle preventing further progress. | Blockers |
+| [Change log](#en-20) | 变更记录 | Track previous state, current state and impact. | Correction notice |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Stakeholder | 利益相关方 | Someone affected by or influencing a project. | [Audience and opening](01-读者与首句.md#english) |
+| Deliverable | 交付物 | A tangible output ready for review. | [Results and activities](02-动作变成果.md#english) |
+| Numerator | 分子 | Target count in a ratio. | [Counting units](03-数字口径.md#english) |
+| Risk exposure | 风险敞口 | Potential impact of an outstanding risk. | [Risk thresholds](04-风险预警.md#english) |
+| Opportunity cost | 机会成本 | Value of the best forgone alternative. | [Option comparison](05-方案比较.md#english) |
+| Decision maker | 决策人 | Person authorized to approve an action. | [Requesting support](06-请求支持.md#english) |
+| Action item | 行动项 | Next task with an owner and follow-up point. | [Next week's work](07-下周跟进.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t07)
 
 ## One edit that matters
 
@@ -890,6 +1024,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 ### 01　Progress
 
 [简体中文](#zh-01) · [Contents](#english) · [Results](#en-02)
+
+**Handoff note · 交接记录**　Record completed work, open items and ownership.　[Glossary](#en-terms)
 
 **Use for**　Write a shift handoff.
 
@@ -932,6 +1068,8 @@ use it.
 
 [简体中文](#zh-02) · [Contents](#english) · [Decision](#en-03)
 
+**Period-over-period change · 环比**　Compare with the immediately preceding comparable period.　[Glossary](#en-terms)
+
 **Use for**　Summarize closure change.
 
 **Beginner**
@@ -972,6 +1110,8 @@ use it.
 ### 03　Decision
 
 [简体中文](#zh-03) · [Contents](#english) · [Progress](#en-01)
+
+**Decision request · 决策请求**　Name the decision and its owner.　[Glossary](#en-terms)
 
 **Use for**　Draft one resource request.
 
@@ -1018,6 +1158,8 @@ use it.
 
 [简体中文](#zh-04) · [Contents](#english) · [Audience and opening](01-读者与首句.md#english) · [Team briefing](#en-11)
 
+**Bottom line up front · BLUF · 结论先行**　Lead with the point requiring attention.　[Glossary](#en-terms)
+
 **Use for**　Open for the director.
 
 **Beginner**
@@ -1056,6 +1198,8 @@ must wait.
 ### 05　Deliverable
 
 [简体中文](#zh-05) · [Contents](#english) · [Results and activities](02-动作变成果.md#english) · [Prior period](#en-12)
+
+**Definition of done · 完成定义**　Shared criteria for declaring work complete.　[Glossary](#en-terms)
 
 **Use for**　Rewrite “ten panels finished”.
 
@@ -1096,6 +1240,8 @@ must wait.
 
 [简体中文](#zh-06) · [Contents](#english) · [Counting units](03-数字口径.md#english) · [Duplicate submissions](#en-13)
 
+**Completion rate · 完成率**　Fraction meeting the stated completion criteria.　[Glossary](#en-terms)
+
 **Use for**　Explain ten out of twelve.
 
 **Beginner**
@@ -1134,6 +1280,8 @@ must wait.
 ### 07　Escalation trigger
 
 [简体中文](#zh-07) · [Contents](#english) · [Risk thresholds](04-风险预警.md#english) · [Staff seating](#en-14)
+
+**Warning threshold · 预警阈值**　A condition triggering notification or escalation.　[Glossary](#en-terms)
 
 **Use for**　Draft a permissions alert.
 
@@ -1176,6 +1324,8 @@ must wait.
 
 [简体中文](#zh-08) · [Contents](#english) · [Option comparison](05-方案比较.md#english) · [Budget overrun](#en-15)
 
+**Contingency plan · 应急方案**　A fallback if the main plan is blocked.　[Glossary](#en-terms)
+
 **Use for**　Compare partial printing with waiting.
 
 **Beginner**
@@ -1217,6 +1367,8 @@ must wait.
 
 [简体中文](#zh-09) · [Contents](#english) · [Requesting support](06-请求支持.md#english) · [Quotes available](#en-16)
 
+**Scope of authority · 授权范围**　Limits of the actions approved.　[Glossary](#en-terms)
+
 **Use for**　Request one decision.
 
 **Beginner**
@@ -1255,6 +1407,8 @@ must wait.
 ### 10　Follow-through
 
 [简体中文](#zh-10) · [Contents](#english) · [Next week's work](07-下周跟进.md#english) · [Delayed quote](#en-17)
+
+**Traceability · 可追溯性**　Follow a status back to delivery and receipt.　[Glossary](#en-terms)
 
 **Use for**　Make a follow-up log.
 
@@ -1298,6 +1452,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Team briefing
 
 [简体中文](#zh-11) · [Contents](#english) · [Audience and opening](01-读者与首句.md#english) · [Lead line](#en-04)
+
+**Status update · 状态更新**　Share a snapshot of current progress.　[Glossary](#en-terms)
 
 **Change**　Who needs to decide in a status-only update?
 
@@ -1352,6 +1508,8 @@ Say who will decide and what information is pending. Save the request for that p
 
 [简体中文](#zh-12) · [Contents](#english) · [Results and activities](02-动作变成果.md#english) · [Deliverable](#en-05)
 
+**Base period · 基期**　The period used as the comparison reference.　[Glossary](#en-terms)
+
 **Change**　What if last week had 12 submissions?
 
 **Beginner**
@@ -1405,6 +1563,8 @@ With comparable counts, submissions rose 50%. Conversion still requires visitor 
 
 [简体中文](#zh-13) · [Contents](#english) · [Counting units](03-数字口径.md#english) · [Percentage base](#en-06)
 
+**Deduplication · 去重**　Resolve duplicate records using a defined key.　[Glossary](#en-terms)
+
 **Change**　What if two are duplicates?
 
 **Beginner**
@@ -1455,6 +1615,8 @@ Removing two redundant entries leaves 16. If all attend, A lacks one seat and B 
 
 [简体中文](#zh-14) · [Contents](#english) · [Risk thresholds](04-风险预警.md#english) · [Escalation trigger](#en-07)
 
+**Available capacity · 可用容量**　Total capacity less occupied or reserved units.　[Glossary](#en-terms)
+
 **Change**　What if two seats are reserved for staff?
 
 **Beginner**
@@ -1504,6 +1666,8 @@ If staff count toward capacity, A has 13 participant seats. Act on the 14th.
 ### 15　Budget overrun
 
 [简体中文](#zh-15) · [Contents](#english) · [Option comparison](05-方案比较.md#english) · [Scope alternative](#en-08)
+
+**Budget constraint · 预算约束**　A spending ceiling that a plan must meet.　[Glossary](#en-terms)
 
 **Change**　What if B costs too much?
 
@@ -1558,6 +1722,8 @@ Check if staggered attendance or a different venue is possible. Don't assume no-
 
 [简体中文](#zh-16) · [Contents](#english) · [Requesting support](06-请求支持.md#english) · [Decision ask](#en-09)
 
+**Options appraisal · 方案评估**　Assess feasible alternatives against consistent criteria.　[Glossary](#en-terms)
+
 **Change**　What if quotes are already in?
 
 **Beginner**
@@ -1607,6 +1773,8 @@ Present the prices, time slots and capacity. Specify which option needs approval
 ### 17　Delayed quote
 
 [简体中文](#zh-17) · [Contents](#english) · [Next week's work](07-下周跟进.md#english) · [Follow-through](#en-10)
+
+**External dependency · 外部依赖**　Progress depends on input outside the team.　[Glossary](#en-terms)
 
 **Change**　What if one venue doesn't reply?
 
@@ -1665,6 +1833,8 @@ Report the other quote, impact of the missing one and next follow-up. Silence do
 
 [简体中文](#zh-18) · [Contents](#english) · [Blockers](#en-19)
 
+**Mutually exclusive categories · 互斥分类**　Each item belongs to at most one category at a time.　[Glossary](#en-terms)
+
 **Use for**　Check the page totals.
 
 **Beginner**
@@ -1703,6 +1873,8 @@ Show one move from revision to live and reconcile the three counts.
 
 [简体中文](#zh-19) · [Contents](#english) · [Correction notice](#en-20)
 
+**Blocker · 阻塞项**　An obstacle preventing further progress.　[Glossary](#en-terms)
+
 **Use for**　Separate rework and review.
 
 **Beginner**
@@ -1740,6 +1912,8 @@ Show one move from revision to live and reconcile the three counts.
 ### 20　Correction notice
 
 [简体中文](#zh-20) · [Contents](#english) · [Inventory](#en-18)
+
+**Change log · 变更记录**　Track previous state, current state and impact.　[Glossary](#en-terms)
 
 **Use for**　Correct a full launch claim.
 
