@@ -6,6 +6,8 @@
 
 # 概念理解 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t10)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[白话入门](#zh-01) · [概念辨别](#zh-02) · [实际应用](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[打乱顺序](#zh-11) · [整体平移](#zh-12) · [同值反例](#zh-13) · [连续替换](#zh-14) · [两个观测](#zh-15) · [超时人数](#zh-16) · [六笔订单](#zh-17)
 
 **交付前检查**　[正向变化](#zh-18) · [反向变化](#zh-19) · [全程核对](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [连续折扣](#zh-01) | Successive discounts | 每次折扣都作用于上一步的价格。 | 白话入门 |
+| [等效折扣](#zh-02) | Equivalent discount | 一次应用就能得到相同终价的折扣。 | 概念辨别 |
+| [差额](#zh-03) | Shortfall | 所需金额超过可用金额的部分。 | 实际应用 |
+| [均分模型](#zh-04) | Equal sharing model | 把总量平均分配给每个成员来理解均值。 | 直觉模型 |
+| [加权算术平均数](#zh-05) | Weighted arithmetic mean | 各数值乘权重求和再除以总权重。 | 逐步计算 |
+| [等权平均](#zh-06) | Unweighted mean | 每个参加平均的单位权重相同。 | 两种平均 |
+| [敏感性分析](#zh-07) | Sensitivity analysis | 改变一个输入看结果会变化多少。 | 极端测试 |
+| [空集](#zh-08) | Empty set | 没有任何成员的集合，通常不定义其算术平均数。 | 零人数 |
+| [范围检验](#zh-09) | Range check | 用合法上下界排除不可能的结果。 | 错误诊断 |
+| [知识迁移](#zh-10) | Transfer of learning | 把已学规则用到不同题材的问题中。 | 迁移练习 |
+| [置换不变性](#zh-11) | Permutation invariance | 重排同一批数据不会改变指定统计量。 | 打乱顺序 |
+| [平移等变性](#zh-12) | Translation equivariance | 每个数加同一常数，均值也加该常数。 | 整体平移 |
+| [反例法](#zh-13) | Disproof by counterexample | 用一个不符合断言的例子推翻普遍判断。 | 同值反例 |
+| [顺序统计量](#zh-14) | Order statistic | 数据从小到大排列后指定位置的值。 | 连续替换 |
+| [偶数样本中位数](#zh-15) | Even-sample median | 通常取排序后中央两个数的平均。 | 两个观测 |
+| [超阈值计数](#zh-16) | Exceedance count | 统计严格超过给定界限的观测数量。 | 超时人数 |
+| [中间秩次](#zh-17) | Central ranks | 偶数个数排序后中间的两个位置。 | 六笔订单 |
+| [增长率](#zh-18) | Growth rate | 增加量除以非零基期值。 | 正向变化 |
+| [降幅](#zh-19) | Percentage decrease | 减少量占原正数值的百分比。 | 反向变化 |
+| [累计变化率](#zh-20) | Cumulative change | 各期变化倍率相乘后减一。 | 全程核对 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 算术平均数 | Arithmetic mean | 全部数值的和除以非零个数。 | [白话定义](01-白话定义.md#zh) |
+| 总和 | Sum | 把全部观察值相加的结果。 | [动手计算](02-动手计算.md#zh) |
+| 中位数 | Median | 排序后的中间值，偶数项通常取中间两项均值。 | [概念对比](03-概念对比.md#zh) |
+| 离群值 | Outlier | 与大多数观测相距很远的值。 | [极端值](04-极端值.md#zh) |
+| 样本量 | Sample size | 进入分析的观察个数。 | [边界情况](05-边界情况.md#zh) |
+| 分位数 | Quantile | 对应指定累计比例的数据位置或取值。 | [选择指标](06-选择指标.md#zh) |
+| 众数 | Mode | 出现频次最高的值，可能不止一个。 | [迁移检验](07-迁移检验.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t10)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　白话入门
 
 [English](#en-01) · [本页目录](#zh) · [概念辨别](#zh-02)
+
+**连续折扣 · Successive discounts**　每次折扣都作用于上一步的价格。　[术语表](#zh-terms)
 
 **适合**　用购物小票解释。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [实际应用](#zh-03)
 
+**等效折扣 · Equivalent discount**　一次应用就能得到相同终价的折扣。　[术语表](#zh-terms)
+
 **适合**　和直接七折比较。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　实际应用
 
 [English](#en-03) · [本页目录](#zh) · [白话入门](#zh-01)
+
+**差额 · Shortfall**　所需金额超过可用金额的部分。　[术语表](#zh-terms)
 
 **适合**　判断71元能否买到。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [白话定义](01-白话定义.md) · [打乱顺序](#zh-11)
 
+**均分模型 · Equal sharing model**　把总量平均分配给每个成员来理解均值。　[术语表](#zh-terms)
+
 **适合**　用十个座位解释。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　逐步计算
 
 [English](#en-05) · [本页目录](#zh) · [动手计算](02-动手计算.md) · [整体平移](#zh-12)
+
+**加权算术平均数 · Weighted arithmetic mean**　各数值乘权重求和再除以总权重。　[术语表](#zh-terms)
 
 **适合**　求合并均分。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [概念对比](03-概念对比.md) · [同值反例](#zh-13)
 
+**等权平均 · Unweighted mean**　每个参加平均的单位权重相同。　[术语表](#zh-terms)
+
 **适合**　比较74与80。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　极端测试
 
 [English](#en-07) · [本页目录](#zh) · [极端值](04-极端值.md) · [连续替换](#zh-14)
+
+**敏感性分析 · Sensitivity analysis**　改变一个输入看结果会变化多少。　[术语表](#zh-terms)
 
 **适合**　把乙组改为98人。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [边界情况](05-边界情况.md) · [两个观测](#zh-15)
 
+**空集 · Empty set**　没有任何成员的集合，通常不定义其算术平均数。　[术语表](#zh-terms)
+
 **适合**　讨论乙组没有人时怎么办。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [选择指标](06-选择指标.md) · [超时人数](#zh-16)
 
+**范围检验 · Range check**　用合法上下界排除不可能的结果。　[术语表](#zh-terms)
+
 **适合**　找出把160除10的错误。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　迁移练习
 
 [English](#en-10) · [本页目录](#zh) · [迁移检验](07-迁移检验.md) · [六笔订单](#zh-17)
+
+**知识迁移 · Transfer of learning**　把已学规则用到不同题材的问题中。　[术语表](#zh-terms)
 
 **适合**　换成两批包裹的均重题。
 
@@ -401,6 +468,8 @@
 ### 11　打乱顺序
 
 [English](#en-11) · [本页目录](#zh) · [白话定义](01-白话定义.md) · [直觉模型](#zh-04)
+
+**置换不变性 · Permutation invariance**　重排同一批数据不会改变指定统计量。　[术语表](#zh-terms)
 
 **变化**　让等 28 分钟的人最先到，结论变吗？
 
@@ -447,6 +516,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [动手计算](02-动手计算.md) · [逐步计算](#zh-05)
 
+**平移等变性 · Translation equivariance**　每个数加同一常数，均值也加该常数。　[术语表](#zh-terms)
+
 **变化**　把所有人的时间都加一分钟，平均数怎么动？
 
 **初阶**
@@ -491,6 +562,8 @@
 ### 13　同值反例
 
 [English](#en-13) · [本页目录](#zh) · [概念对比](03-概念对比.md) · [两种平均](#zh-06)
+
+**反例法 · Disproof by counterexample**　用一个不符合断言的例子推翻普遍判断。　[术语表](#zh-terms)
 
 **变化**　如果每个人都等 3 分钟，两个结果相同意味着定义相同吗？
 
@@ -537,6 +610,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [极端值](04-极端值.md) · [极端测试](#zh-07)
 
+**顺序统计量 · Order statistic**　数据从小到大排列后指定位置的值。　[术语表](#zh-terms)
+
 **变化**　把 28 改成 1，再把其中一个 3 改成 9。分别排序，观察中位数。
 
 **初阶**
@@ -581,6 +656,8 @@
 ### 15　两个观测
 
 [English](#en-15) · [本页目录](#zh) · [边界情况](05-边界情况.md) · [零人数](#zh-08)
+
+**偶数样本中位数 · Even-sample median**　通常取排序后中央两个数的平均。　[术语表](#zh-terms)
 
 **变化**　只保留 2 和 28，两种算法各得到什么？
 
@@ -627,6 +704,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [选择指标](06-选择指标.md) · [错误诊断](#zh-09)
 
+**超阈值计数 · Exceedance count**　统计严格超过给定界限的观测数量。　[术语表](#zh-terms)
+
 **变化**　目标改为检查是否有人超过十分钟，直接统计什么？
 
 **初阶**
@@ -671,6 +750,8 @@
 ### 17　六笔订单
 
 [English](#en-17) · [本页目录](#zh) · [迁移检验](07-迁移检验.md) · [迁移练习](#zh-10)
+
+**中间秩次 · Central ranks**　偶数个数排序后中间的两个位置。　[术语表](#zh-terms)
 
 **变化**　出一道六笔订单的题，观察哪一步需要新增操作。
 
@@ -721,6 +802,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [反向变化](#zh-19)
 
+**增长率 · Growth rate**　增加量除以非零基期值。　[术语表](#zh-terms)
+
 **适合**　解释增加多少。
 
 **初阶**
@@ -756,6 +839,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [全程核对](#zh-20)
 
+**降幅 · Percentage decrease**　减少量占原正数值的百分比。　[术语表](#zh-terms)
+
 **适合**　算回落幅度。
 
 **初阶**
@@ -790,6 +875,8 @@
 ### 20　全程核对
 
 [English](#en-20) · [本页目录](#zh) · [正向变化](#zh-18)
+
+**累计变化率 · Cumulative change**　各期变化倍率相乘后减一。　[术语表](#zh-terms)
 
 **适合**　解释为何回到原点。
 
@@ -832,6 +919,8 @@
 
 # Understanding concepts · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t10)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Plain language](#en-01) · [Distinguish](#en-02) · [Apply](#en-03)
@@ -841,6 +930,51 @@
 **Change a constraint**　[Reordered data](#en-11) · [Equal shift](#en-12) · [Equal values](#en-13) · [Successive edits](#en-14) · [Two observations](#en-15) · [Threshold count](#en-16) · [Six orders](#en-17)
 
 **Check before delivery**　[Forward rate](#en-18) · [Reverse rate](#en-19) · [Round trip](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Successive discounts](#en-01) | 连续折扣 | Each discount applies to the previous price. | Plain language |
+| [Equivalent discount](#en-02) | 等效折扣 | A single discount yielding the same final price. | Distinguish |
+| [Shortfall](#en-03) | 差额 | Amount by which cost exceeds available funds. | Apply |
+| [Equal sharing model](#en-04) | 均分模型 | Represent a mean by sharing the total equally. | Intuition |
+| [Weighted arithmetic mean](#en-05) | 加权算术平均数 | Divide the sum of weighted values by total weight. | Arithmetic |
+| [Unweighted mean](#en-06) | 等权平均 | Give each unit in the calculation equal weight. | Two averages |
+| [Sensitivity analysis](#en-07) | 敏感性分析 | Vary one input to measure changes in output. | Stress test |
+| [Empty set](#en-08) | 空集 | A set with no members has no ordinary arithmetic mean. | Empty group |
+| [Range check](#en-09) | 范围检验 | Reject results outside permissible bounds. | Error diagnosis |
+| [Transfer of learning](#en-10) | 知识迁移 | Apply a learned rule in a new context. | Transfer |
+| [Permutation invariance](#en-11) | 置换不变性 | Reordering observations leaves the statistic unchanged. | Reordered data |
+| [Translation equivariance](#en-12) | 平移等变性 | Adding a constant to all values shifts the mean equally. | Equal shift |
+| [Disproof by counterexample](#en-13) | 反例法 | A single exception disproves a universal claim. | Equal values |
+| [Order statistic](#en-14) | 顺序统计量 | Value at a given rank after sorting. | Successive edits |
+| [Even-sample median](#en-15) | 偶数样本中位数 | Conventionally the average of the middle pair. | Two observations |
+| [Exceedance count](#en-16) | 超阈值计数 | Count observations strictly above a specified bound. | Threshold count |
+| [Central ranks](#en-17) | 中间秩次 | The two central positions in an even-sized ordered sample. | Six orders |
+| [Growth rate](#en-18) | 增长率 | Increase divided by a nonzero starting value. | Forward rate |
+| [Percentage decrease](#en-19) | 降幅 | Reduction as a fraction of a positive starting value. | Reverse rate |
+| [Cumulative change](#en-20) | 累计变化率 | Multiply successive growth factors and subtract one. | Round trip |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Arithmetic mean | 算术平均数 | Sum divided by a positive count. | [Plain definitions](01-白话定义.md#english) |
+| Sum | 总和 | Result of adding all observations. | [Calculating the mean](02-动手计算.md#english) |
+| Median | 中位数 | Center of ordered data, averaging the middle pair for even counts. | [Choosing words carefully](03-概念对比.md#english) |
+| Outlier | 离群值 | An observation unusually far from most others. | [Extreme values](04-极端值.md#english) |
+| Sample size | 样本量 | Number of observations analyzed. | [Even samples](05-边界情况.md#english) |
+| Quantile | 分位数 | Value corresponding to a specified cumulative proportion. | [Picking a measure](06-选择指标.md#english) |
+| Mode | 众数 | A most frequent value, possibly tied. | [Transfer test](07-迁移检验.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t10)
 
 ## One edit that matters
 
@@ -869,6 +1003,8 @@
 ### 01　Plain language
 
 [简体中文](#zh-01) · [Contents](#english) · [Distinguish](#en-02)
+
+**Successive discounts · 连续折扣**　Each discount applies to the previous price.　[Glossary](#en-terms)
 
 **Use for**　Explain with a receipt.
 
@@ -908,6 +1044,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 
 [简体中文](#zh-02) · [Contents](#english) · [Apply](#en-03)
 
+**Equivalent discount · 等效折扣**　A single discount yielding the same final price.　[Glossary](#en-terms)
+
 **Use for**　Compare with 30 percent off.
 
 **Beginner**
@@ -945,6 +1083,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 ### 03　Apply
 
 [简体中文](#zh-03) · [Contents](#english) · [Plain language](#en-01)
+
+**Shortfall · 差额**　Amount by which cost exceeds available funds.　[Glossary](#en-terms)
 
 **Use for**　Check a budget of 71.
 
@@ -988,6 +1128,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 
 [简体中文](#zh-04) · [Contents](#english) · [Plain definitions](01-白话定义.md#english) · [Reordered data](#en-11)
 
+**Equal sharing model · 均分模型**　Represent a mean by sharing the total equally.　[Glossary](#en-terms)
+
 **Use for**　Explain with ten seats.
 
 **Beginner**
@@ -1025,6 +1167,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 ### 05　Arithmetic
 
 [简体中文](#zh-05) · [Contents](#english) · [Calculating the mean](02-动手计算.md#english) · [Equal shift](#en-12)
+
+**Weighted arithmetic mean · 加权算术平均数**　Divide the sum of weighted values by total weight.　[Glossary](#en-terms)
 
 **Use for**　Find pooled mean.
 
@@ -1064,6 +1208,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 [简体中文](#zh-06) · [Contents](#english) · [Choosing words carefully](03-概念对比.md#english) · [Equal values](#en-13)
 
+**Unweighted mean · 等权平均**　Give each unit in the calculation equal weight.　[Glossary](#en-terms)
+
 **Use for**　Compare 74 and 80.
 
 **Beginner**
@@ -1102,6 +1248,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 [简体中文](#zh-07) · [Contents](#english) · [Extreme values](04-极端值.md#english) · [Successive edits](#en-14)
 
+**Sensitivity analysis · 敏感性分析**　Vary one input to measure changes in output.　[Glossary](#en-terms)
+
 **Use for**　Change the second group to 98.
 
 **Beginner**
@@ -1139,6 +1287,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 ### 08　Empty group
 
 [简体中文](#zh-08) · [Contents](#english) · [Even samples](05-边界情况.md#english) · [Two observations](#en-15)
+
+**Empty set · 空集**　A set with no members has no ordinary arithmetic mean.　[Glossary](#en-terms)
 
 **Use for**　Consider an empty second group.
 
@@ -1180,6 +1330,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 [简体中文](#zh-09) · [Contents](#english) · [Picking a measure](06-选择指标.md#english) · [Threshold count](#en-16)
 
+**Range check · 范围检验**　Reject results outside permissible bounds.　[Glossary](#en-terms)
+
 **Use for**　Diagnose dividing 160 by ten.
 
 **Beginner**
@@ -1217,6 +1369,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 ### 10　Transfer
 
 [简体中文](#zh-10) · [Contents](#english) · [Transfer test](07-迁移检验.md#english) · [Six orders](#en-17)
+
+**Transfer of learning · 知识迁移**　Apply a learned rule in a new context.　[Glossary](#en-terms)
 
 **Use for**　Transfer to parcel weights.
 
@@ -1261,6 +1415,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Reordered data
 
 [简体中文](#zh-11) · [Contents](#english) · [Plain definitions](01-白话定义.md#english) · [Intuition](#en-04)
+
+**Permutation invariance · 置换不变性**　Reordering observations leaves the statistic unchanged.　[Glossary](#en-terms)
 
 **Change**　Move the longest wait to the start of the queue. What changes?
 
@@ -1311,6 +1467,8 @@ Sorting still yields 2, 3, 3, 4, 28. The median stays at 3.
 ### 12　Equal shift
 
 [简体中文](#zh-12) · [Contents](#english) · [Calculating the mean](02-动手计算.md#english) · [Arithmetic](#en-05)
+
+**Translation equivariance · 平移等变性**　Adding a constant to all values shifts the mean equally.　[Glossary](#en-terms)
 
 **Change**　Add one minute to each wait. What happens?
 
@@ -1365,6 +1523,8 @@ The total increases by five. The mean rises by one to 9.
 
 [简体中文](#zh-13) · [Contents](#english) · [Choosing words carefully](03-概念对比.md#english) · [Two averages](#en-06)
 
+**Disproof by counterexample · 反例法**　A single exception disproves a universal claim.　[Glossary](#en-terms)
+
 **Change**　What if everyone waits three minutes? Are the definitions identical?
 
 **Beginner**
@@ -1418,6 +1578,8 @@ Both give 3 in this case. The original data show how they can differ.
 
 [简体中文](#zh-14) · [Contents](#english) · [Extreme values](04-极端值.md#english) · [Stress test](#en-07)
 
+**Order statistic · 顺序统计量**　Value at a given rank after sorting.　[Glossary](#en-terms)
+
 **Change**　Replace 28 with 1, then change one 3 to 9. Re-sort each time.
 
 **Beginner**
@@ -1468,6 +1630,8 @@ Both new medians remain 3. To see a change, replace 5 with 0 in 1, 2, 3, 4, 5. T
 
 [简体中文](#zh-15) · [Contents](#english) · [Even samples](05-边界情况.md#english) · [Empty group](#en-08)
 
+**Even-sample median · 偶数样本中位数**　Conventionally the average of the middle pair.　[Glossary](#en-terms)
+
 **Change**　Keep only 2 and 28. What do both methods give?
 
 **Beginner**
@@ -1517,6 +1681,8 @@ Both give 15 minutes because the two middle observations are the entire sample.
 ### 16　Threshold count
 
 [简体中文](#zh-16) · [Contents](#english) · [Picking a measure](06-选择指标.md#english) · [Error diagnosis](#en-09)
+
+**Exceedance count · 超阈值计数**　Count observations strictly above a specified bound.　[Glossary](#en-terms)
 
 **Change**　What if the question is whether anyone exceeded ten minutes?
 
@@ -1570,6 +1736,8 @@ Count directly. One of five exceeded ten minutes. The longest wait was 28.
 ### 17　Six orders
 
 [简体中文](#zh-17) · [Contents](#english) · [Transfer test](07-迁移检验.md#english) · [Transfer](#en-10)
+
+**Central ranks · 中间秩次**　The two central positions in an even-sized ordered sample.　[Glossary](#en-terms)
 
 **Change**　Try six deliveries. What extra step appears?
 
@@ -1625,6 +1793,8 @@ For 9, 2, 7, 1, 6, 4, the two middle values after sorting are 4 and 6. Average t
 
 [简体中文](#zh-18) · [Contents](#english) · [Reverse rate](#en-19)
 
+**Growth rate · 增长率**　Increase divided by a nonzero starting value.　[Glossary](#en-terms)
+
 **Use for**　Explain the gain.
 
 **Beginner**
@@ -1660,6 +1830,8 @@ If the rates are added, trace the error back to the actual headcounts.
 
 [简体中文](#zh-19) · [Contents](#english) · [Round trip](#en-20)
 
+**Percentage decrease · 降幅**　Reduction as a fraction of a positive starting value.　[Glossary](#en-terms)
+
 **Use for**　Calculate the drop.
 
 **Beginner**
@@ -1694,6 +1866,8 @@ If the rates are added, trace the error back to the actual headcounts.
 ### 20　Round trip
 
 [简体中文](#zh-20) · [Contents](#english) · [Forward rate](#en-18)
+
+**Cumulative change · 累计变化率**　Multiply successive growth factors and subtract one.　[Glossary](#en-terms)
 
 **Use for**　Explain the return.
 
