@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../06-短视频脚本.md)
 
-# 短视频脚本 · 32 项分级菜单
+# 短视频脚本 · 68 项分级菜单
+
+> [**图解与专业术语 · 36 项**](field.md#zh)　[叙事节奏](field.md#zh-g1) · [连续性与剪接](field.md#zh-g2) · [声画与交付](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t06)
 
@@ -21,6 +23,10 @@
 **换条件再试**　[单手叙事](#zh-11) · [压到十二秒](#zh-12) · [固定顶拍](#zh-13) · [反打方向](#zh-14) · [口播晚到](#zh-15) · [无配乐识别](#zh-16) · [十分钟拍摄](#zh-17)
 
 **交付前检查**　[循环衔接](#zh-18) · [静音验收](#zh-19) · [横竖改版](#zh-20)
+
+![声音先到，还是后走](guide.svg)
+
+竖虚线是画面切点。上图先听见下一镜，下图先看见下一镜。　[声音先入](field.md#zh-p25)
 
 <a id="zh-terms"></a>
 
@@ -1344,7 +1350,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../06-短视频脚本.md#english)
 
-# Short video scripts · 32 choices at three levels
+# Short video scripts · 68 choices at three levels
+
+> [**Illustrated terms · 36**](field.md#english)　[Story beats](field.md#en-g1) · [Continuity and cuts](field.md#en-g2) · [Sound and delivery](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t06)
 
@@ -1361,6 +1369,10 @@
 **Change a constraint**　[One visible hand](#en-11) · [Twelve-second cut](#en-12) · [Locked overhead](#en-13) · [Reverse angle](#en-14) · [Late narration](#en-15) · [Without music](#en-16) · [Ten-minute shoot](#en-17)
 
 **Check before delivery**　[Loop cut](#en-18) · [Silent check](#en-19) · [Reframe](#en-20)
+
+![Split edits](guide.svg)
+
+The dashed line marks the picture cut. Hear the next scene early above and the prior scene late below.　[J-cut](field.md#en-p25)
 
 <a id="en-terms"></a>
 

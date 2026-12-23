@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>声音先到，还是后走 / Split edits</title><desc>竖虚线是画面切点。上图先听见下一镜，下图先看见下一镜。 The dashed line marks the picture cut. Hear the next scene early above and the prior scene late below.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">06</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">声音先到，还是后走</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Split edits</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="123" y="175" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">声音先入</text>
+<text x="123" y="203" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">J-cut</text>
+<text x="305" y="158" fill="#52687A" font-size="19" font-weight="650" text-anchor="end">画面 · V</text>
+<rect x="328" y="127" width="247" height="44" rx="6" fill="#15334A"/>
+<rect x="578" y="127" width="347" height="44" rx="6" fill="#087D73"/>
+<text x="358" y="157" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">1</text>
+<text x="889" y="157" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">2</text>
+<text x="305" y="213" fill="#52687A" font-size="19" font-weight="650" text-anchor="end">声音 · A</text>
+<rect x="328" y="182" width="118" height="44" rx="6" fill="#15334A"/>
+<rect x="449" y="182" width="476" height="44" rx="6" fill="#087D73"/>
+<text x="358" y="212" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">1</text>
+<text x="889" y="212" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">2</text>
+<line x1="576" y1="115" x2="576" y2="241" stroke="#C04429" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="butt"/>
+<text x="123" y="331" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">声音延续</text>
+<text x="123" y="359" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">L-cut</text>
+<text x="305" y="314" fill="#52687A" font-size="19" font-weight="650" text-anchor="end">画面 · V</text>
+<rect x="328" y="283" width="247" height="44" rx="6" fill="#15334A"/>
+<rect x="578" y="283" width="347" height="44" rx="6" fill="#087D73"/>
+<text x="358" y="313" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">1</text>
+<text x="889" y="313" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">2</text>
+<text x="305" y="369" fill="#52687A" font-size="19" font-weight="650" text-anchor="end">声音 · A</text>
+<rect x="328" y="338" width="376" height="44" rx="6" fill="#15334A"/>
+<rect x="707" y="338" width="218" height="44" rx="6" fill="#087D73"/>
+<text x="358" y="368" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">1</text>
+<text x="889" y="368" fill="#FFFFFF" font-size="21" font-weight="650" text-anchor="middle">2</text>
+<line x1="576" y1="271" x2="576" y2="397" stroke="#C04429" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="butt"/>
+</g></svg>
