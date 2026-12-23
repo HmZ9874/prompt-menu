@@ -10,6 +10,8 @@
 
 从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
 
+**[60 个领域工作室 · 862 道双语练习](workbook/STUDIOS.md)**　·　[73 篇研究导读](workbook/STUDIO-RESEARCH.md)　·　[试读 SQL 课](workbook/studio-06.md#t06-09)　·　[课堂评议](workbook/STUDIOS.md#review)
+
 [设计学工作室 · 8 所院校课程分析](01-画图与设计/design-studio.md)　·　[15 讲双语图解](01-画图与设计/design-labs.md)　·　[43 篇研究导读](01-画图与设计/design-research.md)　·　[评图与答辩](01-画图与设计/design-review.md)
 
 [**标志设计 · 130 项图解**](01-画图与设计/03-标志设计/README.md)　[从一份书店委托开始](01-画图与设计/03-标志设计/studio.md#start) · [按 10 组专业细节选词](01-画图与设计/03-标志设计/studio.md#menu) · [离线组合提示词](workbook/reader.html)（下载并解压仓库后打开，点“标志设计”）
@@ -124,6 +126,8 @@
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
 Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
+
+**[60 field studios · 862 bilingual labs](workbook/STUDIOS.md)**　·　[73 research notes](workbook/STUDIO-RESEARCH.md)　·　[Try the SQL lab](workbook/studio-06.md#t06-09)　·　[Critique](workbook/STUDIOS.md#review)
 
 [Design studio · 8 curricula](01-画图与设计/design-studio.md)　·　[15 illustrated labs](01-画图与设计/design-labs.md)　·　[43 annotated readings](01-画图与设计/design-research.md)　·　[Critique and defence](01-画图与设计/design-review.md)
 
