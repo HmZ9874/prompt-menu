@@ -101,6 +101,8 @@
 
 **通俗解释**　以角色目标说明需求。
 
+![用户故事示意图，以角色目标说明需求](figures/16-33.png)
+
 **初阶**
 
 ```text
@@ -132,6 +134,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　只示意功能布局的草图。
+
+![线框图示意图，只示意功能布局的草图](figures/16-34.png)
 
 **初阶**
 
@@ -165,6 +169,8 @@
 
 **通俗解释**　可模拟操作的界面。
 
+![交互原型示意图，可模拟操作的界面](figures/16-35.png)
+
 **初阶**
 
 ```text
@@ -196,6 +202,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　功能能否被找到。
+
+![可发现性示意图，功能能否被找到](figures/16-36.png)
 
 **初阶**
 
@@ -229,6 +237,8 @@
 
 **通俗解释**　决定操作后键盘落点。
 
+![焦点管理示意图，决定操作后键盘落点](figures/16-37.png)
+
 **初阶**
 
 ```text
@@ -260,6 +270,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　显示键盘当前所在。
+
+![焦点指示器示意图，显示键盘当前所在](figures/16-38.png)
 
 **初阶**
 
@@ -293,6 +305,8 @@
 
 **通俗解释**　辅助技术识别控件的名称。
 
+![可访问名称示意图，辅助技术识别控件的名称](figures/16-39.png)
+
 **初阶**
 
 ```text
@@ -324,6 +338,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　辅助技术可获知更新的区域。
+
+![动态播报区示意图，辅助技术可获知更新的区域](figures/16-40.png)
 
 **初阶**
 
@@ -357,6 +373,8 @@
 
 **通俗解释**　在字段附近显示问题。
 
+![内联校验示意图，在字段附近显示问题](figures/16-41.png)
+
 **初阶**
 
 ```text
@@ -388,6 +406,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　确认写入前先改界面。
+
+![乐观更新示意图，确认写入前先改界面](figures/16-42.png)
 
 **初阶**
 
@@ -421,6 +441,8 @@
 
 **通俗解释**　等输入暂停再执行。
 
+![防抖示意图，等输入暂停再执行](figures/16-43.png)
+
 **初阶**
 
 ```text
@@ -453,6 +475,8 @@
 
 **通俗解释**　限制单位时间调用频率。
 
+![节流示意图，限制单位时间调用频率](figures/16-44.png)
+
 **初阶**
 
 ```text
@@ -484,6 +508,8 @@
 [English](#en-p13) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　字段及关系的约定。
+
+![数据模型示意图，字段及关系的约定](figures/16-45.png)
 
 **初阶**
 
@@ -518,6 +544,8 @@
 
 **通俗解释**　区分对象的稳定编号。
 
+![唯一标识符示意图，区分对象的稳定编号](figures/16-46.png)
+
 **初阶**
 
 ```text
@@ -550,6 +578,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按顺序存放的集合。
+
+![数组示意图，按顺序存放的集合](figures/16-47.png)
 
 **初阶**
 
@@ -584,6 +614,8 @@
 
 **通俗解释**　把相关属性组合在一起。
 
+![对象示意图，把相关属性组合在一起](figures/16-48.png)
+
 **初阶**
 
 ```text
@@ -616,6 +648,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用键查找值的结构。
+
+![映射表示意图，用键查找值的结构](figures/16-49.png)
 
 **初阶**
 
@@ -650,6 +684,8 @@
 
 **通俗解释**　不重复值的容器。
 
+![集合示意图，不重复值的容器](figures/16-50.png)
+
 **初阶**
 
 ```text
@@ -682,6 +718,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　返回新值保留旧值。
+
+![不可变更新示意图，返回新值保留旧值](figures/16-51.png)
 
 **初阶**
 
@@ -717,6 +755,8 @@
 
 **通俗解释**　从现有数据算出的值。
 
+![派生状态示意图，从现有数据算出的值](figures/16-52.png)
+
 **初阶**
 
 ```text
@@ -749,6 +789,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　把数据转成可保存形式。
+
+![序列化示意图，把数据转成可保存形式](figures/16-53.png)
 
 **初阶**
 
@@ -784,6 +826,8 @@
 
 **通俗解释**　从保存形式还原数据。
 
+![反序列化示意图，从保存形式还原数据](figures/16-54.png)
+
 **初阶**
 
 ```text
@@ -816,6 +860,8 @@
 [English](#en-p23) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　事件由目标沿祖先传播。
+
+![事件冒泡示意图，事件由目标沿祖先传播](figures/16-55.png)
 
 **初阶**
 
@@ -851,6 +897,8 @@
 
 **通俗解释**　父级统一处理后代事件。
 
+![事件委托示意图，父级统一处理后代事件](figures/16-56.png)
+
 **初阶**
 
 ```text
@@ -884,6 +932,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　函数保留对外部词法环境的访问。
+
+![闭包示意图，函数保留对外部词法环境的访问](figures/16-57.png)
 
 **初阶**
 
@@ -919,6 +969,8 @@
 
 **通俗解释**　页面节点组成的树。
 
+![文档对象模型示意图，页面节点组成的树](figures/16-58.png)
+
 **初阶**
 
 ```text
@@ -953,6 +1005,8 @@
 
 **通俗解释**　结果稍后到达的工作。
 
+![异步任务示意图，结果稍后到达的工作](figures/16-59.png)
+
 **初阶**
 
 ```text
@@ -985,6 +1039,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　表示未来成功或失败的对象。
+
+![异步结果对象示意图，表示未来成功或失败的对象](figures/16-60.png)
 
 **初阶**
 
@@ -1019,6 +1075,8 @@
 
 **通俗解释**　顺序书写异步流程。
 
+![异步等待示意图，顺序书写异步流程](figures/16-61.png)
+
 **初阶**
 
 ```text
@@ -1051,6 +1109,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　结果依赖非确定顺序。
+
+![竞态条件示意图，结果依赖非确定顺序](figures/16-62.png)
 
 **初阶**
 
@@ -1085,6 +1145,8 @@
 
 **通俗解释**　给每次请求递增编号。
 
+![请求序号示意图，给每次请求递增编号](figures/16-63.png)
+
 **初阶**
 
 ```text
@@ -1117,6 +1179,8 @@
 [English](#en-p32) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　允许的状态及转换。
+
+![状态机示意图，允许的状态及转换](figures/16-64.png)
 
 **初阶**
 
@@ -1151,6 +1215,8 @@
 
 **通俗解释**　错误沿调用关系传递。
 
+![异常传播示意图，错误沿调用关系传递](figures/16-65.png)
+
 **初阶**
 
 ```text
@@ -1183,6 +1249,8 @@
 [English](#en-p34) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　独立验证小模块。
+
+![单元测试示意图，独立验证小模块](figures/16-66.png)
 
 **初阶**
 
@@ -1217,6 +1285,8 @@
 
 **通俗解释**　验证多个部件协作。
 
+![集成测试示意图，验证多个部件协作](figures/16-67.png)
+
 **初阶**
 
 ```text
@@ -1249,6 +1319,8 @@
 [English](#en-p36) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　从用户操作到最终结果。
+
+![端到端测试示意图，从用户操作到最终结果](figures/16-68.png)
 
 **初阶**
 
@@ -1283,6 +1355,8 @@
 
 **通俗解释**　在测试中代替真实依赖。
 
+![测试替身示意图，在测试中代替真实依赖](figures/16-69.png)
+
 **初阶**
 
 ```text
@@ -1315,6 +1389,8 @@
 [English](#en-p38) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　由外部提供依赖。
+
+![依赖注入示意图，由外部提供依赖](figures/16-70.png)
 
 **初阶**
 
@@ -1349,6 +1425,8 @@
 
 **通俗解释**　保持行为改内部结构。
 
+![重构示意图，保持行为改内部结构](figures/16-71.png)
+
 **初阶**
 
 ```text
@@ -1381,6 +1459,8 @@
 [English](#en-p40) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　输入变大时内存需求的趋势。
+
+![空间复杂度示意图，输入变大时内存需求的趋势](figures/16-72.png)
 
 **初阶**
 
@@ -1514,6 +1594,8 @@ Further reading　[MDN · Events](https://developer.mozilla.org/en-US/docs/Web/A
 
 **Plain meaning**　Goal from a user's perspective.
 
+![User story — Goal from a user's perspective](figures/16-33.png)
+
 **Beginner**
 
 ```text
@@ -1547,6 +1629,8 @@ story” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Structural layout sketch.
+
+![Wireframe — Structural layout sketch](figures/16-34.png)
 
 **Beginner**
 
@@ -1582,6 +1666,8 @@ keyboard outcomes and one failure recovery. Explain the choice of
 
 **Plain meaning**　Working interaction model.
 
+![Interactive prototype — Working interaction model](figures/16-35.png)
+
 **Beginner**
 
 ```text
@@ -1615,6 +1701,8 @@ keyboard outcomes and one failure recovery. Explain the choice of
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Ease of finding a control.
+
+![Discoverability — Ease of finding a control](figures/16-36.png)
 
 **Beginner**
 
@@ -1650,6 +1738,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Controlling keyboard focus.
 
+![Focus management — Controlling keyboard focus](figures/16-37.png)
+
 **Beginner**
 
 ```text
@@ -1683,6 +1773,8 @@ management” and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Visible keyboard position.
+
+![Focus indicator — Visible keyboard position](figures/16-38.png)
 
 **Beginner**
 
@@ -1718,6 +1810,8 @@ indicator” and show where this rule could fail.
 
 **Plain meaning**　Control name for assistive tools.
 
+![Accessible name — Control name for assistive tools](figures/16-39.png)
+
 **Beginner**
 
 ```text
@@ -1751,6 +1845,8 @@ and keyboard outcomes and one failure recovery. Explain the choice of
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Region announcing updates.
+
+![ARIA live region — Region announcing updates](figures/16-40.png)
 
 **Beginner**
 
@@ -1786,6 +1882,8 @@ mouse and keyboard outcomes and one failure recovery. Explain the choice of
 
 **Plain meaning**　Feedback beside a field.
 
+![Inline validation — Feedback beside a field](figures/16-41.png)
+
 **Beginner**
 
 ```text
@@ -1819,6 +1917,8 @@ mouse and keyboard outcomes and one failure recovery. Explain the choice of
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Updating UI before confirmation.
+
+![Optimistic update — Updating UI before confirmation](figures/16-42.png)
 
 **Beginner**
 
@@ -1854,6 +1954,8 @@ mouse and keyboard outcomes and one failure recovery. Explain the choice of
 
 **Plain meaning**　Run after activity pauses.
 
+![Debounce — Run after activity pauses](figures/16-43.png)
+
 **Beginner**
 
 ```text
@@ -1887,6 +1989,8 @@ and show where this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Limit invocation rate.
+
+![Throttle — Limit invocation rate](figures/16-44.png)
 
 **Beginner**
 
@@ -1922,6 +2026,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Field and relationship design.
 
+![Data model — Field and relationship design](figures/16-45.png)
+
 **Beginner**
 
 ```text
@@ -1955,6 +2061,8 @@ this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Stable item identity.
+
+![Unique identifier — Stable item identity](figures/16-46.png)
 
 **Beginner**
 
@@ -1990,6 +2098,8 @@ where this rule could fail.
 
 **Plain meaning**　Ordered collection.
 
+![Array — Ordered collection](figures/16-47.png)
+
 **Beginner**
 
 ```text
@@ -2023,6 +2133,8 @@ where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Named fields grouped together.
+
+![Object — Named fields grouped together](figures/16-48.png)
 
 **Beginner**
 
@@ -2058,6 +2170,8 @@ where this rule could fail.
 
 **Plain meaning**　Keyed collection.
 
+![Map — Keyed collection](figures/16-49.png)
+
 **Beginner**
 
 ```text
@@ -2091,6 +2205,8 @@ rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Container of distinct values.
+
+![Set — Container of distinct values](figures/16-50.png)
 
 **Beginner**
 
@@ -2126,6 +2242,8 @@ rule could fail.
 
 **Plain meaning**　Returning a new state.
 
+![Immutable update — Returning a new state](figures/16-51.png)
+
 **Beginner**
 
 ```text
@@ -2159,6 +2277,8 @@ where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Value computed from source data.
+
+![Derived state — Value computed from source data](figures/16-52.png)
 
 **Beginner**
 
@@ -2194,6 +2314,8 @@ show where this rule could fail.
 
 **Plain meaning**　Encoding data for storage.
 
+![Serialization — Encoding data for storage](figures/16-53.png)
+
 **Beginner**
 
 ```text
@@ -2227,6 +2349,8 @@ show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Rebuilding saved data.
+
+![Deserialization — Rebuilding saved data](figures/16-54.png)
 
 **Beginner**
 
@@ -2262,6 +2386,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Event travels up ancestors.
 
+![Event bubbling — Event travels up ancestors](figures/16-55.png)
+
 **Beginner**
 
 ```text
@@ -2295,6 +2421,8 @@ where this rule could fail.
 [中文](#zh-p24) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Ancestor handles descendant events.
+
+![Event delegation — Ancestor handles descendant events](figures/16-56.png)
 
 **Beginner**
 
@@ -2330,6 +2458,8 @@ delegation” and show where this rule could fail.
 
 **Plain meaning**　Function retaining lexical scope.
 
+![Closure — Function retaining lexical scope](figures/16-57.png)
+
 **Beginner**
 
 ```text
@@ -2363,6 +2493,8 @@ this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Tree of page nodes.
+
+![DOM — Tree of page nodes](figures/16-58.png)
 
 **Beginner**
 
@@ -2398,6 +2530,8 @@ this rule could fail.
 
 **Plain meaning**　Work completing later.
 
+![Async task — Work completing later](figures/16-59.png)
+
 **Beginner**
 
 ```text
@@ -2431,6 +2565,8 @@ choice of “Async task” and show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Object representing eventual outcome.
+
+![Promise — Object representing eventual outcome](figures/16-60.png)
 
 **Beginner**
 
@@ -2466,6 +2602,8 @@ choice of “Promise” and show where this rule could fail.
 
 **Plain meaning**　Sequential syntax for asynchronous work.
 
+![Async/await — Sequential syntax for asynchronous work](figures/16-61.png)
+
 **Beginner**
 
 ```text
@@ -2499,6 +2637,8 @@ choice of “Async/await” and show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Outcome depends on timing.
+
+![Race condition — Outcome depends on timing](figures/16-62.png)
 
 **Beginner**
 
@@ -2534,6 +2674,8 @@ tests including failure and stale-read prevention. Explain the choice of
 
 **Plain meaning**　Monotonic operation ID.
 
+![Request sequence number — Monotonic operation ID](figures/16-63.png)
+
 **Beginner**
 
 ```text
@@ -2567,6 +2709,8 @@ tests including failure and stale-read prevention. Explain the choice of
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Allowed states and transitions.
+
+![State machine — Allowed states and transitions](figures/16-64.png)
 
 **Beginner**
 
@@ -2602,6 +2746,8 @@ choice of “State machine” and show where this rule could fail.
 
 **Plain meaning**　Errors travel through calls.
 
+![Error propagation — Errors travel through calls](figures/16-65.png)
+
 **Beginner**
 
 ```text
@@ -2635,6 +2781,8 @@ choice of “Error propagation” and show where this rule could fail.
 [中文](#zh-p34) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Test of one component.
+
+![Unit test — Test of one component](figures/16-66.png)
 
 **Beginner**
 
@@ -2670,6 +2818,8 @@ choice of “Unit test” and show where this rule could fail.
 
 **Plain meaning**　Check component interaction.
 
+![Integration test — Check component interaction](figures/16-67.png)
+
 **Beginner**
 
 ```text
@@ -2703,6 +2853,8 @@ choice of “Integration test” and show where this rule could fail.
 [中文](#zh-p36) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Full user journey test.
+
+![End-to-end test — Full user journey test](figures/16-68.png)
 
 **Beginner**
 
@@ -2738,6 +2890,8 @@ choice of “End-to-end test” and show where this rule could fail.
 
 **Plain meaning**　Substitute for a dependency.
 
+![Test double — Substitute for a dependency](figures/16-69.png)
+
 **Beginner**
 
 ```text
@@ -2771,6 +2925,8 @@ choice of “Test double” and show where this rule could fail.
 [中文](#zh-p38) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Dependencies supplied externally.
+
+![Dependency injection — Dependencies supplied externally](figures/16-70.png)
 
 **Beginner**
 
@@ -2806,6 +2962,8 @@ tests including failure and stale-read prevention. Explain the choice of
 
 **Plain meaning**　Restructure without behavior change.
 
+![Refactoring — Restructure without behavior change](figures/16-71.png)
+
 **Beginner**
 
 ```text
@@ -2839,6 +2997,8 @@ choice of “Refactoring” and show where this rule could fail.
 [中文](#zh-p40) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　How memory scales with input.
+
+![Space complexity — How memory scales with input](figures/16-72.png)
 
 **Beginner**
 

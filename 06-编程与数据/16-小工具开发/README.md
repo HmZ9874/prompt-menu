@@ -104,6 +104,8 @@
 
 **表单重置 · Form reset**　明确提交后哪些值恢复初始状态。　[术语表](#zh-terms)
 
+![表单重置示意图，明确提交后哪些值恢复初始状态](figures/16-01.png)
+
 **适合**　减少重复输入书名。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **输入规范化 · Input normalization**　按约定把等价输入整理成一致形式。　[术语表](#zh-terms)
 
+![输入规范化示意图，按约定把等价输入整理成一致形式](figures/16-02.png)
+
 **适合**　按书名整理记录。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [重复录入](#zh-01)
 
 **类型转换 · Type conversion**　在计算前把输入文本转为所需数值类型。　[术语表](#zh-terms)
+
+![类型转换示意图，在计算前把输入文本转为所需数值类型](figures/16-03.png)
 
 **适合**　自动算每日总分钟。
 
@@ -219,6 +225,8 @@
 
 **纵向切片 · Vertical slice**　打通一项从输入到输出的完整小功能。　[术语表](#zh-terms)
 
+![纵向切片示意图，打通一项从输入到输出的完整小功能](figures/16-04.png)
+
 **适合**　写最小功能清单。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [输入规则](02-输入规则.md) · [姓名含逗号](#zh-12)
 
 **换行符 · Line ending**　用于标记一行结束的字符，如 LF 或 CRLF。　[术语表](#zh-terms)
+
+![换行符示意图，用于标记一行结束的字符，如 LF 或 CRLF](figures/16-05.png)
 
 **适合**　处理不同系统的换行。
 
@@ -293,6 +303,8 @@
 
 **过期状态 · Stale state**　显示的结果仍对应上一次输入。　[术语表](#zh-terms)
 
+![过期状态示意图，显示的结果仍对应上一次输入](figures/16-06.png)
+
 **适合**　避免名单改了仍见旧组。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [数据处理](04-数据处理.md) · [三位编号](#zh-14)
 
 **轮询分配 · Round-robin assignment**　按固定顺序循环把项目分给各组。　[术语表](#zh-terms)
+
+![轮询分配示意图，按固定顺序循环把项目分给各组](figures/16-07.png)
 
 **适合**　写循环分配函数。
 
@@ -367,6 +381,8 @@
 
 **数据最小化 · Data minimization**　仅处理完成任务确实需要的数据。　[术语表](#zh-terms)
 
+![数据最小化示意图，仅处理完成任务确实需要的数据](figures/16-08.png)
+
 **适合**　说明姓名留在哪里。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **可撤销操作 · Undoable action**　允许用户恢复到改动前的状态。　[术语表](#zh-terms)
 
+![可撤销操作示意图，允许用户恢复到改动前的状态](figures/16-09.png)
+
 **适合**　处理空名单与误清空。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [撤销后重贴](#zh-17)
 
 **验收测试 · Acceptance testing**　按事先定义的用户需求检验交付结果。　[术语表](#zh-terms)
+
+![验收测试示意图，按事先定义的用户需求检验交付结果](figures/16-10.png)
 
 **适合**　列三组验收用例。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [最小功能](01-最小功能.md) · [功能切片](#zh-04)
 
 **范围裁剪 · Scope reduction**　删掉不影响目标的功能。　[术语表](#zh-terms)
+
+![范围裁剪示意图，删掉不影响目标的功能](figures/16-11.png)
 
 **变化**　若只要人数，哪些操作可以删去？
 
@@ -532,6 +554,8 @@
 
 **分隔符 · Delimiter**　标出相邻字段或记录边界的字符。　[术语表](#zh-terms)
 
+![分隔符示意图，标出相邻字段或记录边界的字符](figures/16-12.png)
+
 **变化**　如果名字里允许逗号，还能按逗号拆分吗？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [界面状态](03-界面状态.md) · [状态过期](#zh-06)
 
 **响应式更新 · Reactive update**　输入变动后自动刷新依赖它的结果。　[术语表](#zh-terms)
+
+![响应式更新示意图，输入变动后自动刷新依赖它的结果](figures/16-13.png)
 
 **变化**　若改成输入时自动更新，还需要哪个状态？
 
@@ -632,6 +658,8 @@
 
 **前导零填充 · Zero padding**　在数字左侧补零达到最小显示宽度。　[术语表](#zh-terms)
 
+![前导零填充示意图，在数字左侧补零达到最小显示宽度](figures/16-14.png)
+
 **变化**　要把编号改成三位数，哪些测试结果不应变？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [数据边界](05-数据边界.md) · [数据最小化](#zh-08)
 
 **本地持久化 · Local persistence**　让数据留在设备上并跨页面刷新保存。　[术语表](#zh-terms)
+
+![本地持久化示意图，让数据留在设备上并跨页面刷新保存](figures/16-15.png)
 
 **变化**　若需要刷新后恢复，必须重新说明哪项存储约定？
 
@@ -732,6 +762,8 @@
 
 **降级方案 · Graceful degradation**　主要功能不可用时保留基本操作。　[术语表](#zh-terms)
 
+![降级方案示意图，主要功能不可用时保留基本操作](figures/16-16.png)
+
 **变化**　若结果框也不能选中，该怎样提供备用路径？
 
 **初阶**
@@ -781,6 +813,8 @@
 [English](#en-17) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [交付测试](#zh-10)
 
 **状态一致性 · State consistency**　输入、显示结果和复制内容对应同一版本。　[术语表](#zh-terms)
+
+![状态一致性示意图，输入、显示结果和复制内容对应同一版本](figures/16-17.png)
 
 **变化**　撤销后再粘贴新名单，旧的结果还能被复制吗？
 
@@ -836,6 +870,8 @@
 
 **边界值分析 · Boundary value analysis**　在规则切换点及其两侧选取测试输入。　[术语表](#zh-terms)
 
+![边界值分析示意图，在规则切换点及其两侧选取测试输入](figures/16-18.png)
+
 **适合**　写换算函数。
 
 **初阶**
@@ -873,6 +909,8 @@
 
 **空值校验 · Missing input validation**　区分未填写、纯空白和合法零值。　[术语表](#zh-terms)
 
+![空值校验示意图，区分未填写、纯空白和合法零值](figures/16-19.png)
+
 **适合**　区分空白与零。
 
 **初阶**
@@ -909,6 +947,8 @@
 [English](#en-20) · [本页目录](#zh) · [整数边界](#zh-18)
 
 **无障碍访问 · Accessibility**　让不同能力和交互方式的用户都能完成任务。　[术语表](#zh-terms)
+
+![无障碍访问示意图，让不同能力和交互方式的用户都能完成任务](figures/16-20.png)
 
 **适合**　设计键盘操作。
 
@@ -949,6 +989,8 @@
 
 **通俗解释**　足以验证关键使用假设的最小可用版本。
 
+![最小可行产品示意图，足以验证关键使用假设的最小可用版本](figures/16-21.png)
+
 **初阶**
 
 ```text
@@ -983,6 +1025,8 @@
 
 **通俗解释**　包括空格、制表符和换行等字符。
 
+![空白字符示意图，包括空格、制表符和换行等字符](figures/16-22.png)
+
 **初阶**
 
 ```text
@@ -1015,6 +1059,8 @@
 [English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　没有可展示数据时的界面。
+
+![空状态示意图，没有可展示数据时的界面](figures/16-23.png)
 
 **初阶**
 
@@ -1049,6 +1095,8 @@
 
 **通俗解释**　整数相除后余下的部分。
 
+![取余示意图，整数相除后余下的部分](figures/16-24.png)
+
 **初阶**
 
 ```text
@@ -1081,6 +1129,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　只在当前运行环境中保留的数据。
+
+![内存状态示意图，只在当前运行环境中保留的数据](figures/16-25.png)
 
 **初阶**
 
@@ -1115,6 +1165,8 @@
 
 **通俗解释**　允许查看内容但限制直接修改的控件。
 
+![只读控件示意图，允许查看内容但限制直接修改的控件](figures/16-26.png)
+
 **初阶**
 
 ```text
@@ -1147,6 +1199,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　一组前提、操作、输入和预期结果。
+
+![测试用例示意图，一组前提、操作、输入和预期结果](figures/16-27.png)
 
 **初阶**
 
@@ -1181,6 +1235,8 @@
 
 **通俗解释**　同样输入得到相同结果且不改动外部状态的函数。
 
+![纯函数示意图，同样输入得到相同结果且不改动外部状态的函数](figures/16-28.png)
+
 **初阶**
 
 ```text
@@ -1213,6 +1269,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　相同操作重复执行后状态与执行一次一致。
+
+![幂等性示意图，相同操作重复执行后状态与执行一次一致](figures/16-29.png)
 
 **初阶**
 
@@ -1247,6 +1305,8 @@
 
 **通俗解释**　由点击等事件触发相应处理。
 
+![事件驱动示意图，由点击等事件触发相应处理](figures/16-30.png)
+
 **初阶**
 
 ```text
@@ -1280,6 +1340,8 @@
 
 **通俗解释**　选择能表达内容角色的网页元素。
 
+![语义化标记示意图，选择能表达内容角色的网页元素](figures/16-31.png)
+
 **初阶**
 
 ```text
@@ -1312,6 +1374,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　输入规模增加时计算工作量的变化趋势。
+
+![时间复杂度示意图，输入规模增加时计算工作量的变化趋势](figures/16-32.png)
 
 **初阶**
 
@@ -1449,6 +1513,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Form reset · 表单重置**　Determine which fields return to defaults after submission.　[Glossary](#en-terms)
 
+![Form reset — Determine which fields return to defaults after submission](figures/16-01.png)
+
 **Use for**　Avoid retyping the title.
 
 **Beginner**
@@ -1493,6 +1559,8 @@ minutes belong to which book.
 
 **Input normalization · 输入规范化**　Convert equivalent inputs into a consistent representation.　[Glossary](#en-terms)
 
+![Input normalization — Convert equivalent inputs into a consistent representation](figures/16-02.png)
+
 **Use for**　Group entries by title.
 
 **Beginner**
@@ -1534,6 +1602,8 @@ minutes belong to which book.
 [简体中文](#zh-03) · [Contents](#english) · [Repeated entry](#en-01)
 
 **Type conversion · 类型转换**　Convert input strings to numeric values before calculation.　[Glossary](#en-terms)
+
+![Type conversion — Convert input strings to numeric values before calculation](figures/16-03.png)
 
 **Use for**　Total daily minutes.
 
@@ -1583,6 +1653,8 @@ minutes belong to which book.
 
 **Vertical slice · 纵向切片**　Implement one thin end-to-end feature.　[Glossary](#en-terms)
 
+![Vertical slice — Implement one thin end-to-end feature](figures/16-04.png)
+
 **Use for**　Scope a working slice.
 
 **Beginner**
@@ -1625,6 +1697,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 **Line ending · 换行符**　Characters marking a line boundary, such as LF or CRLF.　[Glossary](#en-terms)
 
+![Line ending — Characters marking a line boundary, such as LF or CRLF](figures/16-05.png)
+
 **Use for**　Handle mixed line endings.
 
 **Beginner**
@@ -1664,6 +1738,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 [简体中文](#zh-06) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Live update](#en-13)
 
 **Stale state · 过期状态**　Displayed output still corresponds to earlier input.　[Glossary](#en-terms)
+
+![Stale state — Displayed output still corresponds to earlier input](figures/16-06.png)
 
 **Use for**　Prevent stale groups after edits.
 
@@ -1705,6 +1781,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 **Round-robin assignment · 轮询分配**　Assign items to groups in repeating order.　[Glossary](#en-terms)
 
+![Round-robin assignment — Assign items to groups in repeating order](figures/16-07.png)
+
 **Use for**　Write alternating assignment.
 
 **Beginner**
@@ -1745,6 +1823,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 
 **Data minimization · 数据最小化**　Handle only data needed for the task.　[Glossary](#en-terms)
 
+![Data minimization — Handle only data needed for the task](figures/16-08.png)
+
 **Use for**　Explain where names remain.
 
 **Beginner**
@@ -1784,6 +1864,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 [简体中文](#zh-09) · [Contents](#english) · [Copy recovery](06-错误与恢复.md#english) · [Unselectable output](#en-16)
 
 **Undoable action · 可撤销操作**　Allow restoration of the prior state.　[Glossary](#en-terms)
+
+![Undoable action — Allow restoration of the prior state](figures/16-09.png)
 
 **Use for**　Handle empty input and accidental clear.
 
@@ -1826,6 +1908,8 @@ Trace four lines containing A, blank, B, A. Verify where both A entries land.
 [简体中文](#zh-10) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Paste after undo](#en-17)
 
 **Acceptance testing · 验收测试**　Check delivered behavior against agreed needs.　[Glossary](#en-terms)
+
+![Acceptance testing — Check delivered behavior against agreed needs](figures/16-10.png)
 
 **Use for**　Draft three acceptance cases.
 
@@ -1872,6 +1956,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Minimum feature set](01-最小功能.md#english) · [Vertical slice](#en-04)
 
 **Scope reduction · 范围裁剪**　Remove features unnecessary for the goal.　[Glossary](#en-terms)
+
+![Scope reduction — Remove features unnecessary for the goal](figures/16-11.png)
 
 **Change**　What if only the count matters?
 
@@ -1930,6 +2016,8 @@ Drop formatted numbering and copying the full list. Keep blank handling, duplica
 
 **Delimiter · 分隔符**　A character marking field or record boundaries.　[Glossary](#en-terms)
 
+![Delimiter — A character marking field or record boundaries](figures/16-12.png)
+
 **Change**　Should commas start new names?
 
 **Beginner**
@@ -1984,6 +2072,8 @@ No. One line defines one name. Commas can be part of it.
 [简体中文](#zh-13) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Stale output](#en-06)
 
 **Reactive update · 响应式更新**　Refresh dependent output when the input changes.　[Glossary](#en-terms)
+
+![Reactive update — Refresh dependent output when the input changes](figures/16-13.png)
 
 **Change**　What changes with live updates?
 
@@ -2040,6 +2130,8 @@ The waiting state can disappear. Empty, copy success and copy failure states rem
 
 **Zero padding · 前导零填充**　Add leading zeros to reach a minimum display width.　[Glossary](#en-terms)
 
+![Zero padding — Add leading zeros to reach a minimum display width](figures/16-14.png)
+
 **Change**　What should survive a move to three-digit numbers?
 
 **Beginner**
@@ -2094,6 +2186,8 @@ Order, count, duplicates and internal spaces. Update only the expected numbering
 [简体中文](#zh-15) · [Contents](#english) · [Data boundaries](05-数据边界.md#english) · [Data scope](#en-08)
 
 **Local persistence · 本地持久化**　Store data on the device across page reloads.　[Glossary](#en-terms)
+
+![Local persistence — Store data on the device across page reloads](figures/16-15.png)
 
 **Change**　What if refreshing must restore the list?
 
@@ -2155,6 +2249,8 @@ Specify storage location, retention period, access and deletion behavior.
 
 **Graceful degradation · 降级方案**　Keep a basic workflow when a preferred feature fails.　[Glossary](#en-terms)
 
+![Graceful degradation — Keep a basic workflow when a preferred feature fails](figures/16-16.png)
+
 **Change**　What if the result isn't selectable?
 
 **Beginner**
@@ -2209,6 +2305,8 @@ Provide a selectable read-only text area and select-all action. Preserve the inp
 [简体中文](#zh-17) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Acceptance](#en-10)
 
 **State consistency · 状态一致性**　Input, display and copied output match one version.　[Glossary](#en-terms)
+
+![State consistency — Input, display and copied output match one version](figures/16-17.png)
 
 **Change**　After undo and a new paste, can you copy the old result?
 
@@ -2272,6 +2370,8 @@ Only the current result should be eligible. Mark any older result stale and disa
 
 **Boundary value analysis · 边界值分析**　Test at a transition and on either side.　[Glossary](#en-terms)
 
+![Boundary value analysis — Test at a transition and on either side](figures/16-18.png)
+
 **Use for**　Write the conversion.
 
 **Beginner**
@@ -2312,6 +2412,8 @@ a prior result.
 [简体中文](#zh-19) · [Contents](#english) · [Accessibility](#en-20)
 
 **Missing input validation · 空值校验**　Distinguish missing input, whitespace and valid zero.　[Glossary](#en-terms)
+
+![Missing input validation — Distinguish missing input, whitespace and valid zero](figures/16-19.png)
 
 **Use for**　Distinguish blank from zero.
 
@@ -2356,6 +2458,8 @@ a prior result.
 
 **Accessibility · 无障碍访问**　Support people with different abilities and input methods.　[Glossary](#en-terms)
 
+![Accessibility — Support people with different abilities and input methods](figures/16-20.png)
+
 **Use for**　Design keyboard use.
 
 **Beginner**
@@ -2399,6 +2503,8 @@ a prior result.
 
 **Plain meaning**　Smallest usable version that tests an important assumption.
 
+![Minimum viable product · MVP — Smallest usable version that tests an important assumption](figures/16-21.png)
+
 **Beginner**
 
 ```text
@@ -2434,6 +2540,8 @@ viable product · MVP and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Characters such as spaces, tabs and line breaks.
+
+![Whitespace — Characters such as spaces, tabs and line breaks](figures/16-22.png)
 
 **Beginner**
 
@@ -2471,6 +2579,8 @@ it.
 
 **Plain meaning**　Interface shown when no data is available.
 
+![Empty state — Interface shown when no data is available](figures/16-23.png)
+
 **Beginner**
 
 ```text
@@ -2506,6 +2616,8 @@ behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Amount left after integer division.
+
+![Remainder — Amount left after integer division](figures/16-24.png)
 
 **Beginner**
 
@@ -2543,6 +2655,8 @@ evidence behind it.
 
 **Plain meaning**　Data retained in the current running instance.
 
+![In-memory state — Data retained in the current running instance](figures/16-25.png)
+
 **Beginner**
 
 ```text
@@ -2578,6 +2692,8 @@ and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A control that displays content without direct editing.
+
+![Read-only control — A control that displays content without direct editing](figures/16-26.png)
 
 **Beginner**
 
@@ -2615,6 +2731,8 @@ evidence behind it.
 
 **Plain meaning**　A set of conditions, actions, inputs and expected results.
 
+![Test case — A set of conditions, actions, inputs and expected results](figures/16-27.png)
+
 **Beginner**
 
 ```text
@@ -2650,6 +2768,8 @@ case and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A function with deterministic output and no side effects.
+
+![Pure function — A function with deterministic output and no side effects](figures/16-28.png)
 
 **Beginner**
 
@@ -2687,6 +2807,8 @@ the evidence behind it.
 
 **Plain meaning**　Repeating an operation leaves the same state as applying it once.
 
+![Idempotence — Repeating an operation leaves the same state as applying it once](figures/16-29.png)
+
 **Beginner**
 
 ```text
@@ -2722,6 +2844,8 @@ the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Handling work in response to events such as clicks.
+
+![Event-driven design — Handling work in response to events such as clicks](figures/16-30.png)
 
 **Beginner**
 
@@ -2759,6 +2883,8 @@ Event-driven design and the evidence behind it.
 
 **Plain meaning**　Using elements that convey the role of content.
 
+![Semantic HTML — Using elements that convey the role of content](figures/16-31.png)
+
 **Beginner**
 
 ```text
@@ -2794,6 +2920,8 @@ evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　How computation grows with input size.
+
+![Time complexity — How computation grows with input size](figures/16-32.png)
 
 **Beginner**
 
