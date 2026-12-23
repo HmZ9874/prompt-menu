@@ -1,0 +1,1774 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../13-需求验证.md)
+
+# 需求验证 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[问题存在](#zh-01) · [替代够用](#zh-02) · [付费意愿](#zh-03)
+
+**拆开做一遍**　[人群筛选](#zh-04) · [替代路径](#zh-05) · [风险排序](#zh-06) · [模拟流程](#zh-07) · [漏斗拆分](#zh-08) · [决策阈值](#zh-09) · [失败学习](#zh-10)
+
+**换条件再试**　[读书群抽样](#zh-11) · [只送不取](#zh-12) · [匹配充足](#zh-13) · [志愿者一小时](#zh-14) · [按对统计](#zh-15) · [全是新面孔](#zh-16) · [已读未回](#zh-17)
+
+**交付前检查**　[分母选择](#zh-18) · [样本偏差](#zh-19) · [投入边界](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 十人点赞，可以开发。 | 先记有几人登记、收到匹配、确认和赴约。 | 每个节点要求的投入不同，流失位置决定下一步。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [目标人群](01-目标人群.md) | [人群筛选](#zh-04) | [读书群抽样](#zh-11) |
+| [现有替代](02-现有替代.md) | [替代路径](#zh-05) | [只送不取](#zh-12) |
+| [关键假设](03-关键假设.md) | [风险排序](#zh-06) | [匹配充足](#zh-13) |
+| [最小实验](04-最小实验.md) | [模拟流程](#zh-07) | [志愿者一小时](#zh-14) |
+| [行为指标](05-行为指标.md) | [漏斗拆分](#zh-08) | [按对统计](#zh-15) |
+| [判断规则](06-判断规则.md) | [决策阈值](#zh-09) | [全是新面孔](#zh-16) |
+| [失败复盘](07-失败复盘.md) | [失败学习](#zh-10) | [已读未回](#zh-17) |
+
+## 从用途开始
+
+> **共享摄影棚想法**　手边只有一间空房和五个体验时段，没有付费数据。
+
+<a id="zh-01"></a>
+
+### 01　问题存在
+
+[English](#en-01) · [本页目录](#zh) · [替代够用](#zh-02)
+
+**适合**　找出谁常缺拍摄空间。
+
+**初阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+找出谁常缺拍摄空间。
+```
+
+**中阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+找出谁常缺拍摄空间。问最近一次放弃拍摄的经过，记录没有发生的回答。
+```
+
+**高阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+找出谁常缺拍摄空间。问最近一次放弃拍摄的经过，记录没有发生的回答。
+写一条能让我们放弃假设的观察。
+若五个体验时段全被预约，分别写能支持和仍不能支持的决定。
+```
+
+**产品经理为什么这样做**　真实损失比抽象兴趣具体。只找支持证据会漏掉替代解释。
+
+> **示例或检查点**　上次因场地放弃是什么时候？
+
+<a id="zh-02"></a>
+
+### 02　替代够用
+
+[English](#en-02) · [本页目录](#zh) · [付费意愿](#zh-03)
+
+**适合**　比较家里与借棚。
+
+**初阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+比较家里与借棚。
+```
+
+**中阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+比较家里与借棚。把搬运、布置和时间约束算入切换代价。
+```
+
+**高阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+比较家里与借棚。把搬运、布置和时间约束算入切换代价。
+写一条能让我们放弃假设的观察。
+若五个体验时段全被预约，分别写能支持和仍不能支持的决定。
+```
+
+**产品经理为什么这样做**　新方案要抵过额外麻烦。只找支持证据会漏掉替代解释。
+
+> **示例或检查点**　桌面小物可能在家更快。
+
+<a id="zh-03"></a>
+
+### 03　付费意愿
+
+[English](#en-03) · [本页目录](#zh) · [问题存在](#zh-01)
+
+**适合**　设计标价意向测试。
+
+**初阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+设计标价意向测试。
+```
+
+**中阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+设计标价意向测试。展示假设价格并注明无交易，区分询问与付款。
+```
+
+**高阶**
+
+```text
+共享摄影棚想法。手边只有一间空房和五个体验时段，没有付费数据。
+设计标价意向测试。展示假设价格并注明无交易，区分询问与付款。
+写一条能让我们放弃假设的观察。
+若五个体验时段全被预约，分别写能支持和仍不能支持的决定。
+```
+
+**产品经理为什么这样做**　点击不会产生真实付款成本。只找支持证据会漏掉替代解释。
+
+> **示例或检查点**　只能报告标价后的咨询。
+
+## 拆开做一遍
+
+> **自行车临时代存**　周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+
+<a id="zh-04"></a>
+
+### 04　人群筛选
+
+[English](#en-04) · [本页目录](#zh) · [目标人群](01-目标人群.md) · [读书群抽样](#zh-11)
+
+**适合**　找三类可能使用者。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+找三类可能使用者。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+找三类可能使用者。按上次停车时长筛选，并记录招募地点偏差。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+找三类可能使用者。按上次停车时长筛选，并记录招募地点偏差。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　只问车友会忽略临时访客。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　补访第一次来的人。
+
+<a id="zh-05"></a>
+
+### 05　替代路径
+
+[English](#en-05) · [本页目录](#zh) · [现有替代](02-现有替代.md) · [只送不取](#zh-12)
+
+**适合**　画出停车原流程。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+画出停车原流程。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+画出停车原流程。比较绕行时间与步行回程，不只计价格。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+画出停车原流程。比较绕行时间与步行回程，不只计价格。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　用户支付的还有时间。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　免费但多走十分钟也有代价。
+
+<a id="zh-06"></a>
+
+### 06　风险排序
+
+[English](#en-06) · [本页目录](#zh) · [关键假设](03-关键假设.md) · [匹配充足](#zh-13)
+
+**适合**　列最先要验证的问题。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+列最先要验证的问题。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+列最先要验证的问题。区分找不到入口、时段不合和不愿留信息。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+列最先要验证的问题。区分找不到入口、时段不合和不愿留信息。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　同一放弃行为有多种原因。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　先看是否看到预约入口。
+
+<a id="zh-07"></a>
+
+### 07　模拟流程
+
+[English](#en-07) · [本页目录](#zh) · [最小实验](04-最小实验.md) · [志愿者一小时](#zh-14)
+
+**适合**　设计纸面预约。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+设计纸面预约。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+设计纸面预约。用匿名编号模拟第七次请求，明确不产生订单。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+设计纸面预约。用匿名编号模拟第七次请求，明确不产生订单。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　满额时也要验证反馈。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　第七人看到模拟已满。
+
+<a id="zh-08"></a>
+
+### 08　漏斗拆分
+
+[English](#en-08) · [本页目录](#zh) · [行为指标](05-行为指标.md) · [按对统计](#zh-15)
+
+**适合**　定义试验分母。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+定义试验分母。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+定义试验分母。按看到、开始、有效完成分层，区分满额退出。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+定义试验分母。按看到、开始、有效完成分层，区分满额退出。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　无空位者没有同等完成机会。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　满额另列，别算主动拒绝。
+
+<a id="zh-09"></a>
+
+### 09　决策阈值
+
+[English](#en-09) · [本页目录](#zh) · [判断规则](06-判断规则.md) · [全是新面孔](#zh-16)
+
+**适合**　拟定下次再测条件。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+拟定下次再测条件。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+拟定下次再测条件。把数量门槛写成试验假设，加小样本保留项。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+拟定下次再测条件。把数量门槛写成试验假设，加小样本保留项。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　门槛只服务下一次投入。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　不足六次有效尝试可先延长观察。
+
+<a id="zh-10"></a>
+
+### 10　失败学习
+
+[English](#en-10) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [已读未回](#zh-17)
+
+**适合**　分析零完成。
+
+**初阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+分析零完成。
+```
+
+**中阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+分析零完成。分别列入口无人看与有人看没人填的下一步。
+```
+
+**高阶**
+
+```text
+自行车临时代存。周末试半天，6个车位，一个值班人，只测试预约流程，不接收实车。
+分析零完成。分别列入口无人看与有人看没人填的下一步。
+给观察表和继续条件，声明模拟边界。
+模拟六个车位全满后的请求，说明哪些记录不能算作主动放弃。
+```
+
+**产品经理为什么这样做**　两者需要完全不同的修改。预约流程通过不能证明履约能力。
+
+> **示例或检查点**　无人看先换展示位置。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　读书群抽样
+
+[English](#en-11) · [本页目录](#zh) · [目标人群](01-目标人群.md) · [人群筛选](#zh-04)
+
+**变化**　只从读书群招人，会低估哪种阻力？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　“最近搬家且处理过一箱书”可核实，“热爱阅读”难判断当下需求。
+按以下新条件处理　只从读书群招人，会低估哪种阻力？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　“最近搬家且处理过一箱书”可核实，“热爱阅读”难判断当下需求。
+按以下新条件处理　只从读书群招人，会低估哪种阻力？
+指出未覆盖的人群，给一个群外招募渠道和对照问题。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　“最近搬家且处理过一箱书”可核实，“热爱阅读”难判断当下需求。
+按以下新条件处理　只从读书群招人，会低估哪种阻力？
+指出未覆盖的人群，给一个群外招募渠道和对照问题。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　读书群已经筛掉一些怕麻烦或不熟悉交换的人。群外招募才有机会看见登记前的阻力。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+读书群成员熟悉书目且愿意讨论，可能低估普通住户整理书单、拍照和主动联系陌生人的难度。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　只送不取
+
+[English](#en-12) · [本页目录](#zh) · [现有替代](02-现有替代.md) · [替代路径](#zh-05)
+
+**变化**　把“换一本”改成“只送不取”，验证的需求还一样吗？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　急着腾空间的人可能宁可捐赠，也不愿再带回一本书。
+按以下新条件处理　把“换一本”改成“只送不取”，验证的需求还一样吗？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　急着腾空间的人可能宁可捐赠，也不愿再带回一本书。
+按以下新条件处理　把“换一本”改成“只送不取”，验证的需求还一样吗？
+比较参与者成本、收益和成功事件的变化。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　急着腾空间的人可能宁可捐赠，也不愿再带回一本书。
+按以下新条件处理　把“换一本”改成“只送不取”，验证的需求还一样吗？
+比较参与者成本、收益和成功事件的变化。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　赠送取消了寻找回报物的步骤。两种活动若共用完成率，无法判断哪一种需求得到了验证。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+已经变成闲置物品处理或赠送需求。若要比较，分开记录参与原因与后续行为。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　匹配充足
+
+[English](#en-13) · [本页目录](#zh) · [关键假设](03-关键假设.md) · [风险排序](#zh-06)
+
+**变化**　若匹配已充足，下一次应该测什么？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　有 20 人留书名但无人接受配对，需先看书目匹配情况。
+按以下新条件处理　若匹配已充足，下一次应该测什么？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　有 20 人留书名但无人接受配对，需先看书目匹配情况。
+按以下新条件处理　若匹配已充足，下一次应该测什么？
+把未确认、拒绝、确认未到拆开，写各自观察方法。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　有 20 人留书名但无人接受配对，需先看书目匹配情况。
+按以下新条件处理　若匹配已充足，下一次应该测什么？
+把未确认、拒绝、确认未到拆开，写各自观察方法。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　配对数量充足后，瓶颈可能移到确认或到场。继续加书目未必多完成一次交换。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+测配对后的承诺能否兑现。分别数接受邀约、准时到场、完成交接的人数。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　志愿者一小时
+
+[English](#en-14) · [本页目录](#zh) · [最小实验](04-最小实验.md) · [模拟流程](#zh-07)
+
+**变化**　志愿者只能工作一小时，先缩减哪个环节？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　按志愿者实际可处理的配对数限量招募，超额单列候补。
+按以下新条件处理　志愿者只能工作一小时，先缩减哪个环节？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　按志愿者实际可处理的配对数限量招募，超额单列候补。
+按以下新条件处理　志愿者只能工作一小时，先缩减哪个环节？
+按每次处理时长给容量公式，保留数据清理时间。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　按志愿者实际可处理的配对数限量招募，超额单列候补。
+按以下新条件处理　志愿者只能工作一小时，先缩减哪个环节？
+按每次处理时长给容量公式，保留数据清理时间。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　一小时内若只做登记，最关键的交接仍未验证。减少名额才能留出完成全程和整理记录的时间。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+限制可接收的书目数量或只做一个时段，保留从登记到交接的完整过程，记录没接到的人。例如留10分钟整理，假设每单全程用8分钟，一小时最多走完6单。时间是试算值。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　按对统计
+
+[English](#en-15) · [本页目录](#zh) · [行为指标](05-行为指标.md) · [漏斗拆分](#zh-08)
+
+**变化**　若改按交换对数统计，双方只有一人到场怎么记？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　10 人登记、6 人接受、4 人赴约，整体到场占 4/10，
+接受后到场占 4/6。
+按以下新条件处理　若改按交换对数统计，双方只有一人到场怎么记？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　10 人登记、6 人接受、4 人赴约，整体到场占 4/10，
+接受后到场占 4/6。
+按以下新条件处理　若改按交换对数统计，双方只有一人到场怎么记？
+区分个体到场与整对履约，给单方到场的算例。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　10 人登记、6 人接受、4 人赴约，整体到场占 4/10，
+接受后到场占 4/6。
+按以下新条件处理　若改按交换对数统计，双方只有一人到场怎么记？
+区分个体到场与整对履约，给单方到场的算例。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　一对交换需要双方都到。记录单方履约能保留参与意愿的证据，又不把它算作交换成功。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+一人到场算一人履约，不算一对完成。分别记参与者到场率与配对完成率。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　全是新面孔
+
+[English](#en-16) · [本页目录](#zh) · [判断规则](06-判断规则.md) · [决策阈值](#zh-09)
+
+**变化**　若第二次全是新面孔，原先的判断要改哪一条？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　即使首次顺利完成三对交换，也可先复办一次观察复参与，再讨论开发。
+按以下新条件处理　若第二次全是新面孔，原先的判断要改哪一条？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　即使首次顺利完成三对交换，也可先复办一次观察复参与，再讨论开发。
+按以下新条件处理　若第二次全是新面孔，原先的判断要改哪一条？
+撤回留存推断，定义哪些旧用户有机会再次参加。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　即使首次顺利完成三对交换，也可先复办一次观察复参与，再讨论开发。
+按以下新条件处理　若第二次全是新面孔，原先的判断要改哪一条？
+撤回留存推断，定义哪些旧用户有机会再次参加。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　新人多说明还有人进来。旧人没有再换的机会时，缺席无法区分暂时无需求和体验不佳。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+暂时不能说首次体验带来了持续使用。先核实第二次是否邀请了老用户、他们是否已有新书想换。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　已读未回
+
+[English](#en-17) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [失败学习](#zh-10)
+
+**变化**　若确认已送达但无人回复，下一步能问哪句中性问题？
+
+**初阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　先看邀约是否送达，未送达时先别推断用户不愿赴约。
+按以下新条件处理　若确认已送达但无人回复，下一步能问哪句中性问题？
+```
+
+**中阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　先看邀约是否送达，未送达时先别推断用户不愿赴约。
+按以下新条件处理　若确认已送达但无人回复，下一步能问哪句中性问题？
+给一条不预设原因的追问，允许不回复并设停止点。
+```
+
+**高阶**
+
+```text
+原任务　我想做社区旧书交换服务。只有一个周末、一张登记表和一位志愿者，
+想先决定要不要开发小程序。
+参考片段　先看邀约是否送达，未送达时先别推断用户不愿赴约。
+按以下新条件处理　若确认已送达但无人回复，下一步能问哪句中性问题？
+给一条不预设原因的追问，允许不回复并设停止点。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+写一条会推翻当前解释的观察，并限定试验后能批准的最小投入。
+```
+
+**产品经理的判断依据**　送达只核实渠道通了。追问一次实际经过比追问为何拒绝更中性，也保留沉默的选择。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+试问“你上次看到换书消息后，接着做了什么？”先听当时的经过，再判断是时机、需求还是其他原因。
+
+</details>
+
+## 交付前检查
+
+> **早餐预订试验**　两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+
+<a id="zh-18"></a>
+
+### 18　分母选择
+
+[English](#en-18) · [本页目录](#zh) · [样本偏差](#zh-19)
+
+**适合**　计算选时率。
+
+**初阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+计算选时率。
+```
+
+**中阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+计算选时率。按全体看过和点开的两种基数解释。
+```
+
+**高阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+计算选时率。按全体看过和点开的两种基数解释。
+用模拟行为命名所有指标。
+说明如果下轮只改一个条件，要分辨哪两种解释，用什么结果判断。
+```
+
+**产品经理为什么这样做**　一个看全程，一个看步骤。避免把试用误写成销售。
+
+> **示例或检查点**　3/30与3/9。
+
+<a id="zh-19"></a>
+
+### 19　样本偏差
+
+[English](#en-19) · [本页目录](#zh) · [投入边界](#zh-20)
+
+**适合**　列缺失人群。
+
+**初阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+列缺失人群。
+```
+
+**中阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+列缺失人群。说明两个工作日不能回答哪些周末问题。
+```
+
+**高阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+列缺失人群。说明两个工作日不能回答哪些周末问题。
+用模拟行为命名所有指标。
+说明如果下轮只改一个条件，要分辨哪两种解释，用什么结果判断。
+```
+
+**产品经理为什么这样做**　场景改变会改变需求。避免把试用误写成销售。
+
+> **示例或检查点**　下轮单列周末。
+
+<a id="zh-20"></a>
+
+### 20　投入边界
+
+[English](#en-20) · [本页目录](#zh) · [分母选择](#zh-18)
+
+**适合**　给下一步建议。
+
+**初阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+给下一步建议。
+```
+
+**中阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+给下一步建议。对照继续手测和开发系统的证据要求。
+```
+
+**高阶**
+
+```text
+早餐预订试验。两个工作日的模拟菜单，30人看到，9人点开，3人选择时段，无付款。
+给下一步建议。对照继续手测和开发系统的证据要求。
+用模拟行为命名所有指标。
+说明如果下轮只改一个条件，要分辨哪两种解释，用什么结果判断。
+```
+
+**产品经理为什么这样做**　三个时段选择无法证明复购。避免把试用误写成销售。
+
+> **示例或检查点**　先复测实际重复意向。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../13-需求验证.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../13-需求验证.md#english)
+
+# Testing demand · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Problem prevalence](#en-01) · [Adequate alternative](#en-02) · [Willingness to pay](#en-03)
+
+**Work through one case**　[Recruitment](#en-04) · [Alternative journey](#en-05) · [Assumption ranking](#en-06) · [Concierge prototype](#en-07) · [Funnel](#en-08) · [Decision threshold](#en-09) · [Learn from failure](#en-10)
+
+**Change a constraint**　[Reading group sample](#en-11) · [Giveaway](#en-12) · [Abundant matches](#en-13) · [One-hour capacity](#en-14) · [Pair unit](#en-15) · [All newcomers](#en-16) · [Delivered, no reply](#en-17)
+
+**Check before delivery**　[Denominator](#en-18) · [Sample bias](#en-19) · [Investment limit](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| Ten likes justify building. | Count registrations, matches, confirmations and arrivals. | Each step costs effort and the drop-off locates the next test. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Target audience](01-目标人群.md#english) | [Recruitment](#en-04) | [Reading group sample](#en-11) |
+| [Existing alternatives](02-现有替代.md#english) | [Alternative journey](#en-05) | [Giveaway](#en-12) |
+| [Critical assumptions](03-关键假设.md#english) | [Assumption ranking](#en-06) | [Abundant matches](#en-13) |
+| [Smallest useful test](04-最小实验.md#english) | [Concierge prototype](#en-07) | [One-hour capacity](#en-14) |
+| [Behavioral measures](05-行为指标.md#english) | [Funnel](#en-08) | [Pair unit](#en-15) |
+| [Decision rules](06-判断规则.md#english) | [Decision threshold](#en-09) | [All newcomers](#en-16) |
+| [Diagnosing failure](07-失败复盘.md#english) | [Learn from failure](#en-10) | [Delivered, no reply](#en-17) |
+
+## Start with your goal
+
+> **Shared photo studio idea**　One room and five trial slots. No payment history.
+
+<a id="en-01"></a>
+
+### 01　Problem prevalence
+
+[简体中文](#zh-01) · [Contents](#english) · [Adequate alternative](#en-02)
+
+**Use for**　Identify frequent space problems.
+
+**Beginner**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Identify frequent space problems.
+```
+
+**Intermediate**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Identify frequent space problems. Ask about the last canceled shoot and accept
+none.
+```
+
+**Advanced**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Identify frequent space problems. Ask about the last canceled shoot and accept
+none.
+Define an observation that could overturn the assumption.
+If all five slots are booked, state one decision supported and one still
+unsupported.
+```
+
+**Professional reasoning · Product manager**　Actual loss is more concrete than interest. Confirming evidence can hide alternatives.
+
+> **Example or check**　When did a location last stop a shoot?
+
+<a id="en-02"></a>
+
+### 02　Adequate alternative
+
+[简体中文](#zh-02) · [Contents](#english) · [Willingness to pay](#en-03)
+
+**Use for**　Compare home and studio.
+
+**Beginner**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Compare home and studio.
+```
+
+**Intermediate**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Compare home and studio. Include travel, setup and time in switching cost.
+```
+
+**Advanced**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Compare home and studio. Include travel, setup and time in switching cost.
+Define an observation that could overturn the assumption.
+If all five slots are booked, state one decision supported and one still
+unsupported.
+```
+
+**Professional reasoning · Product manager**　Value must offset switching effort. Confirming evidence can hide alternatives.
+
+> **Example or check**　Small tabletop items may be faster at home.
+
+<a id="en-03"></a>
+
+### 03　Willingness to pay
+
+[简体中文](#zh-03) · [Contents](#english) · [Problem prevalence](#en-01)
+
+**Use for**　Plan a priced interest test.
+
+**Beginner**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Plan a priced interest test.
+```
+
+**Intermediate**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Plan a priced interest test. Show a hypothetical price with no transaction.
+Separate inquiries from sales.
+```
+
+**Advanced**
+
+```text
+Shared photo studio idea. One room and five trial slots. No payment history.
+Plan a priced interest test. Show a hypothetical price with no transaction.
+Separate inquiries from sales.
+Define an observation that could overturn the assumption.
+If all five slots are booked, state one decision supported and one still
+unsupported.
+```
+
+**Professional reasoning · Product manager**　Clicks lack payment cost. Confirming evidence can hide alternatives.
+
+> **Example or check**　Report inquiries after price exposure only.
+
+## Work through one case
+
+> **Bike storage trial**　Half-day weekend test, six spaces, one host. Simulate reservations only, no actual bikes.
+
+<a id="en-04"></a>
+
+### 04　Recruitment
+
+[简体中文](#zh-04) · [Contents](#english) · [Target audience](01-目标人群.md#english) · [Reading group sample](#en-11)
+
+**Use for**　Recruit three potential groups.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Recruit three potential groups.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Recruit three potential groups. Screen by last parking duration and note location
+bias.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Recruit three potential groups. Screen by last parking duration and note location
+bias.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Cycling groups may miss occasional visitors. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Include first-time visitors.
+
+<a id="en-05"></a>
+
+### 05　Alternative journey
+
+[简体中文](#zh-05) · [Contents](#english) · [Existing alternatives](02-现有替代.md#english) · [Giveaway](#en-12)
+
+**Use for**　Map existing parking.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Map existing parking.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Map existing parking. Compare detour and return walk alongside price.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Map existing parking. Compare detour and return walk alongside price.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Time is part of the cost. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Free parking may add a ten-minute walk.
+
+<a id="en-06"></a>
+
+### 06　Assumption ranking
+
+[简体中文](#zh-06) · [Contents](#english) · [Critical assumptions](03-关键假设.md#english) · [Abundant matches](#en-13)
+
+**Use for**　Rank early assumptions.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Rank early assumptions.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Rank early assumptions. Separate discoverability, scheduling and disclosure.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Rank early assumptions. Separate discoverability, scheduling and disclosure.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Abandonment has multiple causes. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Check exposure before intent.
+
+<a id="en-07"></a>
+
+### 07　Concierge prototype
+
+[简体中文](#zh-07) · [Contents](#english) · [Smallest useful test](04-最小实验.md#english) · [One-hour capacity](#en-14)
+
+**Use for**　Prototype a paper reservation.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Prototype a paper reservation.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Prototype a paper reservation. Simulate a seventh request by anonymous ID without
+creating orders.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Prototype a paper reservation. Simulate a seventh request by anonymous ID without
+creating orders.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Capacity messaging matters at the limit. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Seventh sees a simulated full notice.
+
+<a id="en-08"></a>
+
+### 08　Funnel
+
+[简体中文](#zh-08) · [Contents](#english) · [Behavioral measures](05-行为指标.md#english) · [Pair unit](#en-15)
+
+**Use for**　Define trial denominators.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Define trial denominators.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Define trial denominators. Track exposed, started and completed. Separate capacity
+exits.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Define trial denominators. Track exposed, started and completed. Separate capacity
+exits.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Full slots remove completion opportunity. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Separate full capacity from refusal.
+
+<a id="en-09"></a>
+
+### 09　Decision threshold
+
+[简体中文](#zh-09) · [Contents](#english) · [Decision rules](06-判断规则.md#english) · [All newcomers](#en-16)
+
+**Use for**　Draft retest criteria.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Draft retest criteria.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Draft retest criteria. Label count thresholds as provisional and handle sparse
+data.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Draft retest criteria. Label count thresholds as provisional and handle sparse
+data.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　Thresholds guide the next investment only. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Consider more observation below six valid attempts.
+
+<a id="en-10"></a>
+
+### 10　Learn from failure
+
+[简体中文](#zh-10) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Delivered, no reply](#en-17)
+
+**Use for**　Investigate zero completions.
+
+**Beginner**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Investigate zero completions.
+```
+
+**Intermediate**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Investigate zero completions. Separate no exposure from no starts after exposure.
+```
+
+**Advanced**
+
+```text
+Bike storage trial. Half-day weekend test, six spaces, one host. Simulate
+reservations only, no actual bikes.
+Investigate zero completions. Separate no exposure from no starts after exposure.
+Give an observation sheet and continuation rule with simulation limits.
+Audit requests after all six spaces fill. Mark cases that cannot be called
+voluntary dropouts.
+```
+
+**Professional reasoning · Product manager**　The fixes target different stages. Reservation tests cannot prove fulfillment.
+
+> **Example or check**　Move the sign if unseen.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Reading group sample
+
+[简体中文](#zh-11) · [Contents](#english) · [Target audience](01-目标人群.md#english) · [Recruitment](#en-04)
+
+**Change**　What might recruiting only book-club members hide?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — “Recently moved and sorted a box of books” is easier to verify than
+“loves reading.”
+Apply this change — What might recruiting only book-club members hide?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — “Recently moved and sorted a box of books” is easier to verify than
+“loves reading.”
+Apply this change — What might recruiting only book-club members hide?
+Name excluded groups and give one alternative channel and comparison question.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — “Recently moved and sorted a box of books” is easier to verify than
+“loves reading.”
+Apply this change — What might recruiting only book-club members hide?
+Name excluded groups and give one alternative channel and comparison question.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　A reading group filters out some people unfamiliar with swapping. Recruiting elsewhere reveals barriers before registration.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Others may find listing, photographing or contacting strangers harder.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Giveaway
+
+[简体中文](#zh-12) · [Contents](#english) · [Existing alternatives](02-现有替代.md#english) · [Alternative journey](#en-05)
+
+**Change**　Would donation test the same need?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Someone clearing space quickly may prefer donation to bringing home
+another book.
+Apply this change — Would donation test the same need?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Someone clearing space quickly may prefer donation to bringing home
+another book.
+Apply this change — Would donation test the same need?
+Compare participant cost, value and success event.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Someone clearing space quickly may prefer donation to bringing home
+another book.
+Apply this change — Would donation test the same need?
+Compare participant cost, value and success event.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　Donating removes the search for a return item. Pooling the two completion rates obscures which need was tested.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+It tests disposal or gifting. Record motives and outcomes separately.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Abundant matches
+
+[简体中文](#zh-13) · [Contents](#english) · [Critical assumptions](03-关键假设.md#english) · [Assumption ranking](#en-06)
+
+**Change**　What if good matches are plentiful?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — If 20 people list books but no one accepts a match, examine the
+matches first.
+Apply this change — What if good matches are plentiful?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — If 20 people list books but no one accepts a match, examine the
+matches first.
+Apply this change — What if good matches are plentiful?
+Split unconfirmed, declined and no-show outcomes with observation methods.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — If 20 people list books but no one accepts a match, examine the
+matches first.
+Apply this change — What if good matches are plentiful?
+Split unconfirmed, declined and no-show outcomes with observation methods.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　Once matches are abundant, confirmation or attendance may be limiting. Extra listings may deliver no additional swaps.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Track acceptance, attendance and completed handoffs separately.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　One-hour capacity
+
+[简体中文](#zh-14) · [Contents](#english) · [Smallest useful test](04-最小实验.md#english) · [Concierge prototype](#en-07)
+
+**Change**　What if the volunteer has one hour?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Cap the pilot at the number of matches the volunteer can handle. Track
+the waiting list separately.
+Apply this change — What if the volunteer has one hour?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Cap the pilot at the number of matches the volunteer can handle. Track
+the waiting list separately.
+Apply this change — What if the volunteer has one hour?
+Model capacity by time per case with time for record cleanup.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Cap the pilot at the number of matches the volunteer can handle. Track
+the waiting list separately.
+Apply this change — What if the volunteer has one hour?
+Model capacity by time per case with time for record cleanup.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　An hour spent only on registration leaves handoff untested. Limit places to preserve a full trial and time for records.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Shrink the list or number of sessions. Preserve the complete path to exchange. For example, reserve 10 minutes for notes. At an assumed eight minutes per full exchange, at most six fit in an hour.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Pair unit
+
+[简体中文](#zh-15) · [Contents](#english) · [Behavioral measures](05-行为指标.md#english) · [Funnel](#en-08)
+
+**Change**　What if only one partner shows up?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Ten list, six accept, four arrive. Overall turnout is 4/10 and turnout
+after acceptance is 4/6.
+Apply this change — What if only one partner shows up?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Ten list, six accept, four arrive. Overall turnout is 4/10 and turnout
+after acceptance is 4/6.
+Apply this change — What if only one partner shows up?
+Distinguish individual attendance from completed pairs with a one-sided example.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Ten list, six accept, four arrive. Overall turnout is 4/10 and turnout
+after acceptance is 4/6.
+Apply this change — What if only one partner shows up?
+Distinguish individual attendance from completed pairs with a one-sided example.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　A swap requires both parties. Tracking one-sided attendance preserves evidence of commitment without counting a completed exchange.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Record one attendee and zero completed pairs. Keep both measures.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　All newcomers
+
+[简体中文](#zh-16) · [Contents](#english) · [Decision rules](06-判断规则.md#english) · [Decision threshold](#en-09)
+
+**Change**　What if everyone at event two is new?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Three completed swaps might justify a second event before any software
+investment.
+Apply this change — What if everyone at event two is new?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Three completed swaps might justify a second event before any software
+investment.
+Apply this change — What if everyone at event two is new?
+Withdraw retention claims and define who could return.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Three completed swaps might justify a second event before any software
+investment.
+Apply this change — What if everyone at event two is new?
+Withdraw retention claims and define who could return.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　Newcomers indicate acquisition. Without another opportunity to swap, absence cannot distinguish no current need from a poor experience.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Check whether past attendees were invited and had more books before drawing retention conclusions.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Delivered, no reply
+
+[简体中文](#zh-17) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Learn from failure](#en-10)
+
+**Change**　The invitation arrived but went unanswered. What can you ask?
+
+**Beginner**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Check whether invitations arrived before inferring unwillingness.
+Apply this change — The invitation arrived but went unanswered. What can you ask?
+```
+
+**Intermediate**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Check whether invitations arrived before inferring unwillingness.
+Apply this change — The invitation arrived but went unanswered. What can you ask?
+Offer a neutral optional follow-up with a stopping rule.
+```
+
+**Advanced**
+
+```text
+Original task — I have one weekend, one volunteer and a form to test a
+neighborhood book exchange. I'm deciding whether to build an app.
+Reference — Check whether invitations arrived before inferring unwillingness.
+Apply this change — The invitation arrived but went unanswered. What can you ask?
+Offer a neutral optional follow-up with a stopping rule.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Name a falsifying observation and bound the smallest commitment after testing.
+```
+
+**Professional reasoning · Product manager**　Delivery verifies the channel. Asking once about the sequence leaves room for silence and avoids presuming rejection.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+“What happened after you saw the exchange message?” Listen for timing and unmet needs.
+
+</details>
+
+## Check before delivery
+
+> **Breakfast preorder test**　Mock menu over two weekdays. 30 viewers, nine opens, three time picks. No payment.
+
+<a id="en-18"></a>
+
+### 18　Denominator
+
+[简体中文](#zh-18) · [Contents](#english) · [Sample bias](#en-19)
+
+**Use for**　Calculate time-pick share.
+
+**Beginner**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Calculate time-pick share.
+```
+
+**Intermediate**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Calculate time-pick share. Interpret both viewer and opener bases.
+```
+
+**Advanced**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Calculate time-pick share. Interpret both viewer and opener bases.
+Label every metric as simulated behavior.
+Change one condition next round and specify the outcome that separates two
+explanations.
+```
+
+**Professional reasoning · Product manager**　One measures journey, one a step. Simulation can be mistaken for sales.
+
+> **Example or check**　3/30 versus 3/9.
+
+<a id="en-19"></a>
+
+### 19　Sample bias
+
+[简体中文](#zh-19) · [Contents](#english) · [Investment limit](#en-20)
+
+**Use for**　List missing groups.
+
+**Beginner**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+List missing groups.
+```
+
+**Intermediate**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+List missing groups. Identify weekend questions two weekdays cannot answer.
+```
+
+**Advanced**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+List missing groups. Identify weekend questions two weekdays cannot answer.
+Label every metric as simulated behavior.
+Change one condition next round and specify the outcome that separates two
+explanations.
+```
+
+**Professional reasoning · Product manager**　Context changes demand. Simulation can be mistaken for sales.
+
+> **Example or check**　Separate weekends next round.
+
+<a id="en-20"></a>
+
+### 20　Investment limit
+
+[简体中文](#zh-20) · [Contents](#english) · [Denominator](#en-18)
+
+**Use for**　Recommend a next step.
+
+**Beginner**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Recommend a next step.
+```
+
+**Intermediate**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Recommend a next step. Compare evidence for manual testing versus building.
+```
+
+**Advanced**
+
+```text
+Breakfast preorder test. Mock menu over two weekdays. 30 viewers, nine opens,
+three time picks. No payment.
+Recommend a next step. Compare evidence for manual testing versus building.
+Label every metric as simulated behavior.
+Change one condition next round and specify the outcome that separates two
+explanations.
+```
+
+**Professional reasoning · Product manager**　Three picks cannot prove repeat use. Simulation can be mistaken for sales.
+
+> **Example or check**　Check repeated interest first.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../13-需求验证.md#english)
