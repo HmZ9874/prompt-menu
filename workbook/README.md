@@ -2,6 +2,8 @@
 
 # 841 个任务 · 841 practical tasks
 
+**[61–90 项目工作室 · 30 个完整项目](PROJECTS.md)**　·　[网站搭建](project-61.md)　·　[15 种网页风格](project-61.md#s06)　·　[549 个小分区与 2,088 张图解卡](PROJECTS.md)　·　[课程与论文](PROJECT-RESEARCH.md)
+
 ### [60 个领域工作室 · 862 道双语练习](STUDIOS.md)　/　[73 篇研究导读](STUDIO-RESEARCH.md)
 
 ### [从论文到高阶提示词 · 60 道推演](EVIDENCE.md#cases)
@@ -13,6 +15,8 @@
 新手可以从初阶开始。把中阶方括号内的文字换成自己的材料，高阶再看专业人士如何核对条件、处理例外。练习数字均为虚构示例。
 
 <a id="english"></a>
+
+**[Project studios 61–90 · 30 projects](PROJECTS.md)**　·　[Build a website](project-61.md)　·　[15 web styles](project-61.md#s06)　·　[549 units and 2,088 illustrated cards](PROJECTS.md)　·　[Courses and research](PROJECT-RESEARCH.md)
 
 ### [60 field studios · 862 bilingual labs](STUDIOS.md)　/　[73 annotated readings](STUDIO-RESEARCH.md)
 

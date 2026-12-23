@@ -4,6 +4,8 @@
 
 [提示词菜单 · Home](../README.md)　/　[任务目录 · Tasks](README.md)　/　[73 篇研究导读 · Readings](STUDIO-RESEARCH.md)　/　[评议记录 · Review](#review)
 
+**[继续学习 · 61–90 项目工作室 / Project studios](PROJECTS.md)**　·　[网站搭建 / Build a website](project-61.md)　·　[论文与课程 / Research and courses](PROJECT-RESEARCH.md)
+
 **同一笔订单，为什么三种算法算出三个金额？** 两笔订单各 120 元，一笔有三条明细，另一笔有两条。关联后直接加总得到 600 元，按金额去重只剩 120 元。以订单号为单位才能保留两笔真实交易，共 240 元。[去 SQL 课检查这五行数据](studio-06.md#t06-09)。
 
 **Why three totals for the same orders?** Two orders of 120 each have three and two lines. A raw sum of the joined rows gives 600. A distinct-value sum gives 120. Counting each order key once preserves both sales for 240. [Audit the five rows](studio-06.md#t06-09).
