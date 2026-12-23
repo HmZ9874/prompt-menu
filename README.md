@@ -18,13 +18,13 @@
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
 
-[**看图选术语 · 20 个场景**](GUIDE.md) · [推杯分镜](02-写作与视频/06-短视频脚本/field.md#zh-board) · [Excel 函数](06-编程与数据/18-表格分析/field.md#zh-g1)
+[**看图选术语 · 其余 20 个场景的 1,367 张图**](GUIDE.md) · [推杯分镜](02-写作与视频/06-短视频脚本/field.md#zh-board) · [Excel 函数](06-编程与数据/18-表格分析/field.md#zh-g1)
 
 试读　[立体主义](01-画图与设计/01-AI绘画/atlas/01-art.md#zh-x01) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [辛普森悖论](06-编程与数据/18-表格分析/README.md#zh-x07)
 
 ## 按任务找提示词
 
-**1,864 个分级条目**　绘画有 437 项，其余 20 个场景共 1,367 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
+**1,864 个分级条目，逐词配图**　绘画有 437 项，其余 20 个场景共 1,367 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
 
 | 大分区 | 小分区 |
 | --- | --- |
@@ -111,13 +111,13 @@ Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an Engli
 >
 > Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
-[**Visual guide · 20 tasks**](GUIDE.md) · [Storyboard](02-写作与视频/06-短视频脚本/field.md#en-board) · [Excel functions](06-编程与数据/18-表格分析/field.md#en-g1)
+[**Visual guide · 1,367 images across 20 tasks**](GUIDE.md) · [Storyboard](02-写作与视频/06-短视频脚本/field.md#en-board) · [Excel functions](06-编程与数据/18-表格分析/field.md#en-g1)
 
 Try an example　[Cubism](01-画图与设计/01-AI绘画/atlas/01-art.md#en-x01) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Simpson’s paradox](06-编程与数据/18-表格分析/README.md#en-x07)
 
 ## Browse by task
 
-**1,864 entries at three levels**　Explore 437 illustration choices, 1,367 choices across 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
+**1,864 illustrated entries at three levels**　Explore 437 illustration choices, 1,367 choices across 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
 
 | Area | Pick a task |
 | --- | --- |

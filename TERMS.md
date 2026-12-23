@@ -6,9 +6,9 @@
 
 用浏览器的页面查找搜索中文名、英文名或缩写。点词看解释和三档写法。每组末尾的扩展术语也能直接点开。
 
-覆盖 20 个绘画模块、20 个其他场景。绘画 437 项，其他场景 1,367 项，另有机位与运镜 60 例，共 1,864 个分级条目。不同领域的同名词可能重复。个别词是工作中的描述性说法，译名也会随行业变化。
+覆盖 20 个绘画模块、20 个其他场景。绘画 437 项，其他场景 1,367 项，另有机位与运镜 60 例，共 1,864 个分级条目，逐词配图。不同领域的同名词可能重复。个别词是工作中的描述性说法，译名也会随行业变化。
 
-> [**图解目录 · 20 个场景**](GUIDE.md)
+> [**图解目录 · 20 个场景，1,367 张图**](GUIDE.md)
 
 > [**先看摄影机位与运镜**](01-画图与设计/01-AI绘画/atlas/camera.md#zh)
 >
@@ -580,7 +580,7 @@ Use Find in Page for names or abbreviations. Select a term for its meaning and t
 
 Browse 20 illustration chapters and 20 other tasks. There are 1,864 entries with three prompt levels each, including 437 illustration choices, 1,367 task choices and 60 camera examples. Names recur across fields. Practical descriptions and translations may vary by community.
 
-> [**Visual guide · 20 tasks**](GUIDE.md)
+> [**Visual guide · 1,367 images across 20 tasks**](GUIDE.md)
 
 > [**Explore camera placement and movement**](01-画图与设计/01-AI绘画/atlas/camera.md#english)
 >
