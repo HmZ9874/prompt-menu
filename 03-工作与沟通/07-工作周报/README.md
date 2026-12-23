@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../07-工作周报.md)
 
-# 工作周报 · 20 项分级菜单
+# 工作周报 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t07)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t07)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 利益相关方 | Stakeholder | 受项目影响或影响项目的人。 | [读者与首句](01-读者与首句.md#zh) |
-| 交付物 | Deliverable | 可以提交和检查的具体成果。 | [动作变成果](02-动作变成果.md#zh) |
-| 分子 | Numerator | 比率中被计入的目标数量。 | [数字口径](03-数字口径.md#zh) |
-| 风险敞口 | Risk exposure | 尚未解决的风险可能造成的影响。 | [风险预警](04-风险预警.md#zh) |
-| 机会成本 | Opportunity cost | 做出选择时放弃的最佳替代价值。 | [方案比较](05-方案比较.md#zh) |
-| 决策人 | Decision maker | 有权批准具体行动的人。 | [请求支持](06-请求支持.md#zh) |
-| 行动项 | Action item | 有责任人和跟进点的下一步任务。 | [下周跟进](07-下周跟进.md#zh) |
+| [利益相关方](#zh-x01) | Stakeholder | 受项目影响或影响项目的人。 | [读者与首句](01-读者与首句.md#zh) |
+| [交付物](#zh-x02) | Deliverable | 可以提交和检查的具体成果。 | [动作变成果](02-动作变成果.md#zh) |
+| [分子](#zh-x03) | Numerator | 比率中被计入的目标数量。 | [数字口径](03-数字口径.md#zh) |
+| [风险敞口](#zh-x04) | Risk exposure | 尚未解决的风险可能造成的影响。 | [风险预警](04-风险预警.md#zh) |
+| [机会成本](#zh-x05) | Opportunity cost | 做出选择时放弃的最佳替代价值。 | [方案比较](05-方案比较.md#zh) |
+| [决策人](#zh-x06) | Decision maker | 有权批准具体行动的人。 | [请求支持](06-请求支持.md#zh) |
+| [行动项](#zh-x07) | Action item | 有责任人和跟进点的下一步任务。 | [下周跟进](07-下周跟进.md#zh) |
+| [在制品](#zh-x08) | Work in progress | 已经开始但尚未完成的工作。 | [本页示例](#zh-x08) |
+| [瓶颈](#zh-x09) | Bottleneck | 限制整体产出的环节。 | [本页示例](#zh-x09) |
+| [里程碑](#zh-x10) | Milestone | 用来判断阶段结果是否达成的重要节点。 | [本页示例](#zh-x10) |
+| [剩余工作量](#zh-x11) | Remaining work | 达到完成标准之前还要做的工作。 | [本页示例](#zh-x11) |
+| [升级机制](#zh-x12) | Escalation path | 问题超过当前权限时交给谁处理。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t07)
 
@@ -928,6 +933,405 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 > **示例或检查点**　尚有三篇未上线。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　利益相关方 · Stakeholder
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　受项目影响或影响项目的人。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。列出受影响的人。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。列出受影响的人。分别写组长和审阅人需要知道的变化。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。列出受影响的人。分别写组长和审阅人需要知道的变化。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「利益相关方」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　不同角色能采取的动作不同。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　交付物 · Deliverable
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　可以提交和检查的具体成果。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。明确交付对象。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。明确交付对象。把已验收页面与待审清单分列。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。明确交付对象。把已验收页面与待审清单分列。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「交付物」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　提交和验收之间还有质量检查。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　分子 · Numerator
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　比率中被计入的目标数量。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。解释进度数字。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。解释进度数字。以通过页为分子，计算通过页占计划比例。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。解释进度数字。以通过页为分子，计算通过页占计划比例。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「分子」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　把排队页也计入会高估完成度。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　风险敞口 · Risk exposure
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　尚未解决的风险可能造成的影响。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。估算可能延期的页数。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。估算可能延期的页数。在每页占一名额且一次通过时算缺口，
+再列返工影响。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。估算可能延期的页数。在每页占一名额且一次通过时算缺口，
+再列返工影响。写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「风险敞口」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　容量缺口是风险下界，不能当实际延期量。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　机会成本 · Opportunity cost
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　做出选择时放弃的最佳替代价值。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出调名额的代价。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出调名额的代价。列出被挤占任务需要确认的信息，别猜任务名。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出调名额的代价。列出被挤占任务需要确认的信息，别猜任务名。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「机会成本」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　腾出的时间会占用其他工作的机会。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　决策人 · Decision maker
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　有权批准具体行动的人。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写清谁能调资源。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写清谁能调资源。向组长提出调两个名额的明确请求。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写清谁能调资源。向组长提出调两个名额的明确请求。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「决策人」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　把请求发给无权决定者会增加等待。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　行动项 · Action item
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　有责任人和跟进点的下一步任务。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写一条待办。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写一条待办。给组长写动作、建议时限和确认凭据。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写一条待办。给组长写动作、建议时限和确认凭据。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「行动项」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　明确凭据才能区分处理中和已办妥。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　在制品 · Work in progress
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　已经开始但尚未完成的工作。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。统计待验收工作。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。统计待验收工作。以验收为终点，列出六页所在阶段。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。统计待验收工作。以验收为终点，列出六页所在阶段。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「在制品」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　排队的成果仍占用交付周期。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　瓶颈 · Bottleneck
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　限制整体产出的环节。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。找出受限环节。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。找出受限环节。对照待审页与审阅位，说明再写两页是否有用。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。找出受限环节。对照待审页与审阅位，说明再写两页是否有用。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「瓶颈」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　增加上游产量会加长已有队列。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　里程碑 · Milestone
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用来判断阶段结果是否达成的重要节点。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。定义周五节点。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。定义周五节点。用通过页数作标准，给出未达成的报告写法。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。定义周五节点。用通过页数作标准，给出未达成的报告写法。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「里程碑」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　节点以可检验结果为准才便于协调。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　剩余工作量 · Remaining work
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　达到完成标准之前还要做的工作。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。算剩余量。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。算剩余量。分别报告待审页数和未知返工工时。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。算剩余量。分别报告待审页数和未知返工工时。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「剩余工作量」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　页数相同也可能耗时不同。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　升级机制 · Escalation path
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　问题超过当前权限时交给谁处理。
+
+**初阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出升级路径。
+```
+
+**中阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出升级路径。设定何时提醒组长，未获批时列出降范围选项。
+```
+
+**高阶**
+
+```text
+周报。计划验收20页，已通过14页，余6页等审，周五前仅剩4个审阅名额，
+组长可调2个。写出升级路径。设定何时提醒组长，未获批时列出降范围选项。
+写成可转发的一段和一条跟进记录，分清已通过、可安排和待批准。
+以「升级机制」为重点，解释一处判断及其依据。
+```
+
+**项目负责人为什么这样做**　提前设触发点能留下调整时间。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../07-工作周报.md)
 
 ---
@@ -938,9 +1342,9 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../07-工作周报.md#english)
 
-# Weekly updates · 20 choices at three levels
+# Weekly updates · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t07)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t07)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1387,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Stakeholder | 利益相关方 | Someone affected by or influencing a project. | [Audience and opening](01-读者与首句.md#english) |
-| Deliverable | 交付物 | A tangible output ready for review. | [Results and activities](02-动作变成果.md#english) |
-| Numerator | 分子 | Target count in a ratio. | [Counting units](03-数字口径.md#english) |
-| Risk exposure | 风险敞口 | Potential impact of an outstanding risk. | [Risk thresholds](04-风险预警.md#english) |
-| Opportunity cost | 机会成本 | Value of the best forgone alternative. | [Option comparison](05-方案比较.md#english) |
-| Decision maker | 决策人 | Person authorized to approve an action. | [Requesting support](06-请求支持.md#english) |
-| Action item | 行动项 | Next task with an owner and follow-up point. | [Next week's work](07-下周跟进.md#english) |
+| [Stakeholder](#en-x01) | 利益相关方 | Someone affected by or influencing a project. | [Audience and opening](01-读者与首句.md#english) |
+| [Deliverable](#en-x02) | 交付物 | A tangible output ready for review. | [Results and activities](02-动作变成果.md#english) |
+| [Numerator](#en-x03) | 分子 | Target count in a ratio. | [Counting units](03-数字口径.md#english) |
+| [Risk exposure](#en-x04) | 风险敞口 | Potential impact of an outstanding risk. | [Risk thresholds](04-风险预警.md#english) |
+| [Opportunity cost](#en-x05) | 机会成本 | Value of the best forgone alternative. | [Option comparison](05-方案比较.md#english) |
+| [Decision maker](#en-x06) | 决策人 | Person authorized to approve an action. | [Requesting support](06-请求支持.md#english) |
+| [Action item](#en-x07) | 行动项 | Next task with an owner and follow-up point. | [Next week's work](07-下周跟进.md#english) |
+| [Work in progress](#en-x08) | 在制品 | Work started but unfinished. | [Worked example](#en-x08) |
+| [Bottleneck](#en-x09) | 瓶颈 | The stage limiting overall throughput. | [Worked example](#en-x09) |
+| [Milestone](#en-x10) | 里程碑 | A checkpoint tied to a project outcome. | [Worked example](#en-x10) |
+| [Remaining work](#en-x11) | 剩余工作量 | Work still needed to meet the finish criteria. | [Worked example](#en-x11) |
+| [Escalation path](#en-x12) | 升级机制 | How unresolved issues reach someone with authority. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t07)
 
@@ -1948,5 +2357,430 @@ Show one move from revision to live and reconcile the three counts.
 **Professional reasoning · Project lead**　Corrections inform dependent schedules. Language versions can slip independently.
 
 > **Example or check**　Three pages remain unpublished.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Stakeholder · 利益相关方
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Someone affected by or influencing a project.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify affected people.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify affected people. Separate
+the lead’s information from reviewers’ needs.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify affected people. Separate
+the lead’s information from reviewers’ needs. Produce a forwardable paragraph
+and a follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Stakeholder and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Different roles can act on different information.
+
+<a id="en-x02"></a>
+
+### Extension 02　Deliverable · 交付物
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A tangible output ready for review.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify the output.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify the output. List accepted
+pages separately from the review queue.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Identify the output. List accepted
+pages separately from the review queue. Produce a forwardable paragraph and a
+follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Deliverable and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Acceptance involves a check after submission.
+
+<a id="en-x03"></a>
+
+### Extension 03　Numerator · 分子
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Target count in a ratio.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Explain the progress count.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Explain the progress count. Divide
+passed pages by planned pages.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Explain the progress count. Divide
+passed pages by planned pages. Produce a forwardable paragraph and a follow-up
+entry distinguishing passed, schedulable and pending approval. Explain one
+decision about Numerator and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Counting queued pages overstates progress.
+
+<a id="en-x04"></a>
+
+### Extension 04　Risk exposure · 风险敞口
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Potential impact of an outstanding risk.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Estimate pages at risk.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Estimate pages at risk. Assume one
+slot per page and first-pass success, then discuss rework.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Estimate pages at risk. Assume one
+slot per page and first-pass success, then discuss rework. Produce a
+forwardable paragraph and a follow-up entry distinguishing passed, schedulable
+and pending approval. Explain one decision about Risk exposure and the
+evidence behind it.
+```
+
+**Professional reasoning · Project lead**　A capacity gap is a lower bound under stated assumptions.
+
+<a id="en-x05"></a>
+
+### Extension 05　Opportunity cost · 机会成本
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Value of the best forgone alternative.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Describe the cost of moving slots.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Describe the cost of moving slots.
+List unknowns about displaced work without naming imaginary tasks.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Describe the cost of moving slots.
+List unknowns about displaced work without naming imaginary tasks. Produce a
+forwardable paragraph and a follow-up entry distinguishing passed, schedulable
+and pending approval. Explain one decision about Opportunity cost and the
+evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Freed capacity displaces other work.
+
+<a id="en-x06"></a>
+
+### Extension 06　Decision maker · 决策人
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Person authorized to approve an action.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Name the resource decision maker.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Name the resource decision maker. Ask
+the lead to move two slots explicitly.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Name the resource decision maker. Ask
+the lead to move two slots explicitly. Produce a forwardable paragraph and a
+follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Decision maker and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Routing to someone without authority adds delay.
+
+<a id="en-x07"></a>
+
+### Extension 07　Action item · 行动项
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Next task with an owner and follow-up point.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Draft an action.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Draft an action. Give the lead an
+action, proposed deadline and confirmation record.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Draft an action. Give the lead an
+action, proposed deadline and confirmation record. Produce a forwardable
+paragraph and a follow-up entry distinguishing passed, schedulable and pending
+approval. Explain one decision about Action item and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Evidence separates activity from closure.
+
+<a id="en-x08"></a>
+
+### Extension 08　Work in progress · 在制品
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Work started but unfinished.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Count unfinished work.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Count unfinished work. Use acceptance
+as the endpoint and place the six pages.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Count unfinished work. Use acceptance
+as the endpoint and place the six pages. Produce a forwardable paragraph and a
+follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Work in progress and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Queued work still consumes delivery time.
+
+<a id="en-x09"></a>
+
+### Extension 09　Bottleneck · 瓶颈
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The stage limiting overall throughput.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Find the constraint.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Find the constraint. Compare the
+queue with slots and assess writing two more pages.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Find the constraint. Compare the
+queue with slots and assess writing two more pages. Produce a forwardable
+paragraph and a follow-up entry distinguishing passed, schedulable and pending
+approval. Explain one decision about Bottleneck and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　More upstream output can lengthen a queue.
+
+<a id="en-x10"></a>
+
+### Extension 10　Milestone · 里程碑
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A checkpoint tied to a project outcome.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Define Friday’s checkpoint.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Define Friday’s checkpoint. Use
+accepted pages and draft wording for a miss.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Define Friday’s checkpoint. Use
+accepted pages and draft wording for a miss. Produce a forwardable paragraph
+and a follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Milestone and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　An observable outcome aligns expectations.
+
+<a id="en-x11"></a>
+
+### Extension 11　Remaining work · 剩余工作量
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Work still needed to meet the finish criteria.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Compute remaining work.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Compute remaining work. Report queued
+pages separately from unknown rework hours.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Compute remaining work. Report queued
+pages separately from unknown rework hours. Produce a forwardable paragraph
+and a follow-up entry distinguishing passed, schedulable and pending approval.
+Explain one decision about Remaining work and the evidence behind it.
+```
+
+**Professional reasoning · Project lead**　Equal page counts can require different effort.
+
+<a id="en-x12"></a>
+
+### Extension 12　Escalation path · 升级机制
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How unresolved issues reach someone with authority.
+
+**Beginner**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Outline an escalation.
+```
+
+**Intermediate**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Outline an escalation. Propose a
+trigger to alert the lead and a scope option if declined.
+```
+
+**Advanced**
+
+```text
+Weekly report. Of 20 planned pages, 14 passed and 6 await review. Four slots
+remain by Friday. The lead can move two. Outline an escalation. Propose a
+trigger to alert the lead and a scope option if declined. Produce a
+forwardable paragraph and a follow-up entry distinguishing passed, schedulable
+and pending approval. Explain one decision about Escalation path and the
+evidence behind it.
+```
+
+**Professional reasoning · Project lead**　An early trigger preserves time to adapt.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../07-工作周报.md#english)
