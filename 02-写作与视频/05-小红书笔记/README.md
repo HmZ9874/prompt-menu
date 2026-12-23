@@ -1,0 +1,1788 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../05-小红书笔记.md)
+
+# 小红书笔记 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[步骤收藏](#zh-01) · [横向比较](#zh-02) · [避坑提醒](#zh-03)
+
+**拆开做一遍**　[长尾问题](#zh-04) · [标题兑现](#zh-05) · [封面可读性](#zh-06) · [首屏答疑](#zh-07) · [轮播脚本](#zh-08) · [身份披露](#zh-09) · [评论引导](#zh-10)
+
+**换条件再试**　[已报名读者](#zh-11) · [规则更新](#zh-12) · [书脊抢字](#zh-13) · [结伴参加](#zh-14) · [素材仅一张](#zh-15) · [容量已知](#zh-16) · [评论与确认](#zh-17)
+
+**交付前检查**　[前后对照](#zh-18) · [经验边界](#zh-19) · [更新记录](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 亲测必去，全城都在参加。 | 第一次来换书会，带哪一本？松枝咖啡招募中。 | 没有往届体验时，用活动身份和真实问题建立可信度。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [搜索意图](01-搜索意图.md) | [长尾问题](#zh-04) | [已报名读者](#zh-11) |
+| [标题承诺](02-标题承诺.md) | [标题兑现](#zh-05) | [规则更新](#zh-12) |
+| [封面短句](03-封面短句.md) | [封面可读性](#zh-06) | [书脊抢字](#zh-13) |
+| [开头两行](04-开头两行.md) | [首屏答疑](#zh-07) | [结伴参加](#zh-14) |
+| [图文分工](05-图文分工.md) | [轮播脚本](#zh-08) | [素材仅一张](#zh-15) |
+| [真实体验](06-真实体验.md) | [身份披露](#zh-09) | [容量已知](#zh-16) |
+| [结尾互动](07-结尾互动.md) | [评论引导](#zh-10) | [评论与确认](#zh-17) |
+
+## 从用途开始
+
+> **共享自习室笔记**　安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+
+<a id="zh-01"></a>
+
+### 01　步骤收藏
+
+[English](#en-01) · [本页目录](#zh) · [横向比较](#zh-02)
+
+**适合**　写进门三步卡。
+
+**初阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写进门三步卡。
+```
+
+**中阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写进门三步卡。把需要说话与否放在找座位前。
+```
+
+**高阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写进门三步卡。把需要说话与否放在找座位前。
+以场地方身份写，标出尚不能答的问题。
+用一位想打视频电话的读者试读，区分允许讨论和明确允许通话。
+```
+
+**内容编辑为什么这样做**　选错区会造成二次搬动。发布方身份决定哪些经历可陈述。
+
+> **示例或检查点**　先看是否要一起讨论。
+
+<a id="zh-02"></a>
+
+### 02　横向比较
+
+[English](#en-02) · [本页目录](#zh) · [避坑提醒](#zh-03)
+
+**适合**　对比两个区。
+
+**初阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+对比两个区。
+```
+
+**中阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+对比两个区。同一行只比一项，不把容量写成余位。
+```
+
+**高阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+对比两个区。同一行只比一项，不把容量写成余位。
+以场地方身份写，标出尚不能答的问题。
+用一位想打视频电话的读者试读，区分允许讨论和明确允许通话。
+```
+
+**内容编辑为什么这样做**　座位数不会说明实时空位。发布方身份决定哪些经历可陈述。
+
+> **示例或检查点**　讨论区共8座，余位未知。
+
+<a id="zh-03"></a>
+
+### 03　避坑提醒
+
+[English](#en-03) · [本页目录](#zh) · [步骤收藏](#zh-01)
+
+**适合**　写两条到场误区。
+
+**初阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写两条到场误区。
+```
+
+**中阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写两条到场误区。分别给误解、后果、替代做法。
+```
+
+**高阶**
+
+```text
+共享自习室笔记。安静区20座不能通话，讨论区8座可交谈，预约方式待核。
+写两条到场误区。分别给误解、后果、替代做法。
+以场地方身份写，标出尚不能答的问题。
+用一位想打视频电话的读者试读，区分允许讨论和明确允许通话。
+```
+
+**内容编辑为什么这样做**　读者需要补救办法。发布方身份决定哪些经历可陈述。
+
+> **示例或检查点**　要开会先确认能否通话。
+
+## 拆开做一遍
+
+> **陶艺体验招募**　周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+
+<a id="zh-04"></a>
+
+### 04　长尾问题
+
+[English](#en-04) · [本页目录](#zh) · [搜索意图](01-搜索意图.md) · [已报名读者](#zh-11)
+
+**适合**　用新手会搜的问题开篇。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+用新手会搜的问题开篇。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+用新手会搜的问题开篇。分别试时长和取件问题，按已知答案完整度选。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+用新手会搜的问题开篇。分别试时长和取件问题，按已知答案完整度选。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　问题越具体越需兑现。制作结束不代表能带成品走。
+
+> **示例或检查点**　90分钟能把杯子带走吗？
+
+<a id="zh-05"></a>
+
+### 05　标题兑现
+
+[English](#en-05) · [本页目录](#zh) · [标题承诺](02-标题承诺.md) · [规则更新](#zh-12)
+
+**适合**　检查当天做完当天拿。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+检查当天做完当天拿。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+检查当天做完当天拿。保留制作时间，撤掉交付保证，给替代标题。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+检查当天做完当天拿。保留制作时间，撤掉交付保证，给替代标题。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　两个时间节点不可混用。制作结束不代表能带成品走。
+
+> **示例或检查点**　90分钟手捏杯，烧好另取。
+
+<a id="zh-06"></a>
+
+### 06　封面可读性
+
+[English](#en-06) · [本页目录](#zh) · [封面短句](03-封面短句.md) · [书脊抢字](#zh-13)
+
+**适合**　给材料照片配六字内短句。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+给材料照片配六字内短句。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+给材料照片配六字内短句。用陶泥旁的空面排字，缩小检查杯字。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+给材料照片配六字内短句。用陶泥旁的空面排字，缩小检查杯字。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　材料照本身不说明成品。制作结束不代表能带成品走。
+
+> **示例或检查点**　手捏一只杯。
+
+<a id="zh-07"></a>
+
+### 07　首屏答疑
+
+[English](#en-07) · [本页目录](#zh) · [开头两行](04-开头两行.md) · [结伴参加](#zh-14)
+
+**适合**　写前两行说明。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+写前两行说明。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+写前两行说明。首行说做什么，次行指出哪一步另约。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+写前两行说明。首行说做什么，次行指出哪一步另约。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　用户可能不展开全文。制作结束不代表能带成品走。
+
+> **示例或检查点**　周六捏杯，烧好再来取。
+
+<a id="zh-08"></a>
+
+### 08　轮播脚本
+
+[English](#en-08) · [本页目录](#zh) · [图文分工](05-图文分工.md) · [素材仅一张](#zh-15)
+
+**适合**　规划三张卡片。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+规划三张卡片。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+规划三张卡片。材料照只用一次，余下两张标为流程和取件文字卡。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+规划三张卡片。材料照只用一次，余下两张标为流程和取件文字卡。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　文字卡避免伪装实拍。制作结束不代表能带成品走。
+
+> **示例或检查点**　泥料照片、时间条、取件须知。
+
+<a id="zh-09"></a>
+
+### 09　身份披露
+
+[English](#en-09) · [本页目录](#zh) · [真实体验](06-真实体验.md) · [容量已知](#zh-16)
+
+**适合**　把伪体验改成主办方招募。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+把伪体验改成主办方招募。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+把伪体验改成主办方招募。逐句替换我上次、太好玩等体验词，保留可证事实。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+把伪体验改成主办方招募。逐句替换我上次、太好玩等体验词，保留可证事实。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　招募没有体验者背书。制作结束不代表能带成品走。
+
+> **示例或检查点**　我们这次准备了手捏杯练习。
+
+<a id="zh-10"></a>
+
+### 10　评论引导
+
+[English](#en-10) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论与确认](#zh-17)
+
+**适合**　问读者最需要哪类信息。
+
+**初阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+问读者最需要哪类信息。
+```
+
+**中阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+问读者最需要哪类信息。给时间和取件两个选项，不把投票当报名。
+```
+
+**高阶**
+
+```text
+陶艺体验招募。周六15点做手捏杯，90分钟，作品烧制后另取，取件日未定，只有材料照。
+问读者最需要哪类信息。给时间和取件两个选项，不把投票当报名。
+区分报名信息、制作过程和取件承诺。
+模拟读者只看首图就来取成品，给能消除误会的最短一句。
+```
+
+**内容编辑为什么这样做**　轻量互动门槛低于到场。制作结束不代表能带成品走。
+
+> **示例或检查点**　想先了解制作还是取件？
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　已报名读者
+
+[English](#en-11) · [本页目录](#zh) · [搜索意图](01-搜索意图.md) · [长尾问题](#zh-04)
+
+**变化**　换成已报名的读者，他们会搜什么？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“旧书怎么换”比“周末去哪玩”更容易用现有规则回答。
+按以下新条件处理　换成已报名的读者，他们会搜什么？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“旧书怎么换”比“周末去哪玩”更容易用现有规则回答。
+按以下新条件处理　换成已报名的读者，他们会搜什么？
+按到场前的紧迫程度排列三个搜索词，标出不能回答的一个。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“旧书怎么换”比“周末去哪玩”更容易用现有规则回答。
+按以下新条件处理　换成已报名的读者，他们会搜什么？
+按到场前的紧迫程度排列三个搜索词，标出不能回答的一个。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　报名成功后，问题会从值不值得去转成怎样准备。搜索词应覆盖数量、路线和入场步骤。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+他们更关心去哪报到、要带几本、能否临时取消。挑已有规则能回答的一条先写。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　规则更新
+
+[English](#en-12) · [本页目录](#zh) · [标题承诺](02-标题承诺.md) · [标题兑现](#zh-05)
+
+**变化**　如果规则改为最多三本，哪些标题要改？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“换书要带几本？”承接“带一本就能参与一本换一本的活动”。
+按以下新条件处理　如果规则改为最多三本，哪些标题要改？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“换书要带几本？”承接“带一本就能参与一本换一本的活动”。
+按以下新条件处理　如果规则改为最多三本，哪些标题要改？
+区分最多带三本和保证换到三本，检查标题和正文是否一致。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“换书要带几本？”承接“带一本就能参与一本换一本的活动”。
+按以下新条件处理　如果规则改为最多三本，哪些标题要改？
+区分最多带三本和保证换到三本，检查标题和正文是否一致。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　“最多三本”给出上限，却没规定必须带三本。替换所有暗示固定数量的封面和标题。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+改掉暗示只能带一本的标题。“最多三本”也不等于“必须带三本”，最低要求需再确认。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　书脊抢字
+
+[English](#en-13) · [本页目录](#zh) · [封面短句](03-封面短句.md) · [封面可读性](#zh-06)
+
+**变化**　若照片中书脊已有大字，文字放哪里？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　大字“旧书交换”，下行“周六带一本来”。
+按以下新条件处理　若照片中书脊已有大字，文字放哪里？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　大字“旧书交换”，下行“周六带一本来”。
+按以下新条件处理　若照片中书脊已有大字，文字放哪里？
+给书脊与新增文字各划区域，模拟缩小后哪行先读到。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　大字“旧书交换”，下行“周六带一本来”。
+按以下新条件处理　若照片中书脊已有大字，文字放哪里？
+给书脊与新增文字各划区域，模拟缩小后哪行先读到。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　书脊大字本身会被当成标题。把说明移到空面，先缩成预览尺寸再判断能否区分。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+把字移到空桌面或另加纯色区。缩到列表大小检查文字和书名有没有互相争夺注意力。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　结伴参加
+
+[English](#en-14) · [本页目录](#zh) · [开头两行](04-开头两行.md) · [首屏答疑](#zh-07)
+
+**变化**　改给熟人结伴参加，开场还需要破冰吗？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“不知道说什么？试试问对方，哪一页让你舍不得合上书？”。
+按以下新条件处理　改给熟人结伴参加，开场还需要破冰吗？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“不知道说什么？试试问对方，哪一页让你舍不得合上书？”。
+按以下新条件处理　改给熟人结伴参加，开场还需要破冰吗？
+保留原首句作对照，指出新的首屏问题及所需证据。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“不知道说什么？试试问对方，哪一页让你舍不得合上书？”。
+按以下新条件处理　改给熟人结伴参加，开场还需要破冰吗？
+保留原首句作对照，指出新的首屏问题及所需证据。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　熟人已有共同背景，首屏位置更适合交代碰面地点和各自带什么。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可以把开场换成“你们各想换哪本书”。结伴者更在意能一起做什么。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　素材仅一张
+
+[English](#en-15) · [本页目录](#zh) · [图文分工](05-图文分工.md) · [轮播脚本](#zh-08)
+
+**变化**　只有一张真实店门照，哪两步改用文字？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　两本书交接标“规则示意”，不能配“上次现场超热闹”。
+按以下新条件处理　只有一张真实店门照，哪两步改用文字？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　两本书交接标“规则示意”，不能配“上次现场超热闹”。
+按以下新条件处理　只有一张真实店门照，哪两步改用文字？
+限定实拍只能证明门面，列剩下两张文字卡标题。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　两本书交接标“规则示意”，不能配“上次现场超热闹”。
+按以下新条件处理　只有一张真实店门照，哪两步改用文字？
+限定实拍只能证明门面，列剩下两张文字卡标题。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　门店照能帮人认路，却无法证明流程怎样运作。用文字卡标明步骤，读者才不会当成现场记录。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+店门照负责认路，用两行文字交代出发前带书和现场一本换一本，别拿店门照证明现场情况。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　容量已知
+
+[English](#en-16) · [本页目录](#zh) · [真实体验](06-真实体验.md) · [身份披露](#zh-09)
+
+**变化**　拿到报名上限后，哪句话可以从疑问改成陈述？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“随到随参加”改为“是否需要预约，待主办方确认”。
+按以下新条件处理　拿到报名上限后，哪句话可以从疑问改成陈述？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“随到随参加”改为“是否需要预约，待主办方确认”。
+按以下新条件处理　拿到报名上限后，哪句话可以从疑问改成陈述？
+不给具体数时用待填位置，区分人数上限与剩余名额。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“随到随参加”改为“是否需要预约，待主办方确认”。
+按以下新条件处理　拿到报名上限后，哪句话可以从疑问改成陈述？
+不给具体数时用待填位置，区分人数上限与剩余名额。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　人数上限和实时余位需要不同证据。拿到上限后仍不能宣称还有几个名额。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+确认名额后可直接回答“限多少人”。是否要预约、是否还有余位仍需要各自核实。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　评论与确认
+
+[English](#en-17) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论引导](#zh-10)
+
+**变化**　若目标是估算人数，需要增加哪一步确认？
+
+**初阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“你会带哪本书来？”可以收集偏好，评论不能当报名名单。
+按以下新条件处理　若目标是估算人数，需要增加哪一步确认？
+```
+
+**中阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“你会带哪本书来？”可以收集偏好，评论不能当报名名单。
+按以下新条件处理　若目标是估算人数，需要增加哪一步确认？
+分别设计互动问题和正式确认步骤，给去重办法。
+```
+
+**高阶**
+
+```text
+原任务　为松枝咖啡的旧书交换会写小红书招募笔记。周六下午两点，带一本换一本。
+没有往届照片或反馈。
+参考片段　“你会带哪本书来？”可以收集偏好，评论不能当报名名单。
+按以下新条件处理　若目标是估算人数，需要增加哪一步确认？
+分别设计互动问题和正式确认步骤，给去重办法。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+逐条对应标题承诺与正文证据，删掉缺少来源的体验词。
+```
+
+**内容编辑的判断依据**　一条留言可能代表多人，也可能只是询问。估人数要有独立确认和去重规则。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+另设明确的报名或确认步骤，说明由谁统计、如何去重。问书名的评论只能表明兴趣。
+
+</details>
+
+## 交付前检查
+
+> **旧衣改造图记**　同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+
+<a id="zh-18"></a>
+
+### 18　前后对照
+
+[English](#en-18) · [本页目录](#zh) · [经验边界](#zh-19)
+
+**适合**　排两张图的先后。
+
+**初阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+排两张图的先后。
+```
+
+**中阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+排两张图的先后。保留同一纽扣或口袋作识别点，标出裁切要求。
+```
+
+**高阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+排两张图的先后。保留同一纽扣或口袋作识别点，标出裁切要求。
+给发布稿与需要重拍的画面清单。
+标出照片能直接证明的变化，另列需要补拍或核实时长才能写的内容。
+```
+
+**内容编辑为什么这样做**　共同特征说明物件关系。缺失的步骤不能当成实拍教程。
+
+> **示例或检查点**　若找不到同一特征就配说明。
+
+<a id="zh-19"></a>
+
+### 19　经验边界
+
+[English](#en-19) · [本页目录](#zh) · [更新记录](#zh-20)
+
+**适合**　检查五分钟搞定的说法。
+
+**初阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+检查五分钟搞定的说法。
+```
+
+**中阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+检查五分钟搞定的说法。把时间、难度和成品三个结论拆开核查。
+```
+
+**高阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+检查五分钟搞定的说法。把时间、难度和成品三个结论拆开核查。
+给发布稿与需要重拍的画面清单。
+标出照片能直接证明的变化，另列需要补拍或核实时长才能写的内容。
+```
+
+**内容编辑为什么这样做**　成品照不能证明过程轻松。缺失的步骤不能当成实拍教程。
+
+> **示例或检查点**　删耗时，只展示前后变化。
+
+<a id="zh-20"></a>
+
+### 20　更新记录
+
+[English](#en-20) · [本页目录](#zh) · [前后对照](#zh-18)
+
+**适合**　拟补拍后的更新说明。
+
+**初阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+拟补拍后的更新说明。
+```
+
+**中阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+拟补拍后的更新说明。标明补拍日期、模拟步骤和原照片范围。
+```
+
+**高阶**
+
+```text
+旧衣改造图记。同一件衬衫改为布袋，只有前后两张照片，耗时未记录。
+拟补拍后的更新说明。标明补拍日期、模拟步骤和原照片范围。
+给发布稿与需要重拍的画面清单。
+标出照片能直接证明的变化，另列需要补拍或核实时长才能写的内容。
+```
+
+**内容编辑为什么这样做**　补演和原始记录证据不同。缺失的步骤不能当成实拍教程。
+
+> **示例或检查点**　步骤为重新示范。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../05-小红书笔记.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../05-小红书笔记.md#english)
+
+# Xiaohongshu posts · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Save a checklist](#en-01) · [Compare options](#en-02) · [Avoid mistakes](#en-03)
+
+**Work through one case**　[Specific query](#en-04) · [Title payoff](#en-05) · [Cover legibility](#en-06) · [First screen](#en-07) · [Carousel storyboard](#en-08) · [Disclosure](#en-09) · [Comment prompt](#en-10)
+
+**Change a constraint**　[Registered readers](#en-11) · [Rule change](#en-12) · [Competing type](#en-13) · [Coming together](#en-14) · [One available photo](#en-15) · [Confirmed cap](#en-16) · [Comments versus confirmation](#en-17)
+
+**Check before delivery**　[Before and after](#en-18) · [Experience limits](#en-19) · [Update log](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| Tried it, everyone is going. | First book swap? What to bring to Pine Branch Café. | Without testimonials, use a real question and the organizer role. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Search intent](01-搜索意图.md#english) | [Specific query](#en-04) | [Registered readers](#en-11) |
+| [Headline promises](02-标题承诺.md#english) | [Title payoff](#en-05) | [Rule change](#en-12) |
+| [Cover copy](03-封面短句.md#english) | [Cover legibility](#en-06) | [Competing type](#en-13) |
+| [First two lines](04-开头两行.md#english) | [First screen](#en-07) | [Coming together](#en-14) |
+| [Image sequence](05-图文分工.md#english) | [Carousel storyboard](#en-08) | [One available photo](#en-15) |
+| [Credibility](06-真实体验.md#english) | [Disclosure](#en-09) | [Confirmed cap](#en-16) |
+| [Closing interaction](07-结尾互动.md#english) | [Comment prompt](#en-10) | [Comments versus confirmation](#en-17) |
+
+## Start with your goal
+
+> **Study room post**　Quiet zone seats 20 without calls. Discussion zone seats eight. Booking unknown.
+
+<a id="en-01"></a>
+
+### 01　Save a checklist
+
+[简体中文](#zh-01) · [Contents](#english) · [Compare options](#en-02)
+
+**Use for**　Write a three-step arrival card.
+
+**Beginner**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Write a three-step arrival card.
+```
+
+**Intermediate**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Write a three-step arrival card. Decide speech needs before looking for seats.
+```
+
+**Advanced**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Write a three-step arrival card. Decide speech needs before looking for seats.
+Write as the venue and flag outstanding questions.
+Read as a video caller. Distinguish discussion permission from explicit permission
+for calls.
+```
+
+**Professional reasoning · Social editor**　Wrong zoning causes a second move. The publisher role limits firsthand claims.
+
+> **Example or check**　First decide if you need discussion.
+
+<a id="en-02"></a>
+
+### 02　Compare options
+
+[简体中文](#zh-02) · [Contents](#english) · [Avoid mistakes](#en-03)
+
+**Use for**　Compare the zones.
+
+**Beginner**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Compare the zones.
+```
+
+**Intermediate**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Compare the zones. Match attributes and separate capacity from availability.
+```
+
+**Advanced**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+Compare the zones. Match attributes and separate capacity from availability.
+Write as the venue and flag outstanding questions.
+Read as a video caller. Distinguish discussion permission from explicit permission
+for calls.
+```
+
+**Professional reasoning · Social editor**　Capacity cannot show live vacancies. The publisher role limits firsthand claims.
+
+> **Example or check**　Eight seats in total, availability unknown.
+
+<a id="en-03"></a>
+
+### 03　Avoid mistakes
+
+[简体中文](#zh-03) · [Contents](#english) · [Save a checklist](#en-01)
+
+**Use for**　List two arrival mistakes.
+
+**Beginner**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+List two arrival mistakes.
+```
+
+**Intermediate**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+List two arrival mistakes. Give misconception, consequence and alternative.
+```
+
+**Advanced**
+
+```text
+Study room post. Quiet zone seats 20 without calls. Discussion zone seats eight.
+Booking unknown.
+List two arrival mistakes. Give misconception, consequence and alternative.
+Write as the venue and flag outstanding questions.
+Read as a video caller. Distinguish discussion permission from explicit permission
+for calls.
+```
+
+**Professional reasoning · Social editor**　Readers need a recovery path. The publisher role limits firsthand claims.
+
+> **Example or check**　Confirm call rules before meetings.
+
+## Work through one case
+
+> **Pottery workshop post**　Saturday 3 pm, 90 minutes to shape a cup. Pickup after firing, date unknown. Only material photos.
+
+<a id="en-04"></a>
+
+### 04　Specific query
+
+[简体中文](#zh-04) · [Contents](#english) · [Search intent](01-搜索意图.md#english) · [Registered readers](#en-11)
+
+**Use for**　Open with a beginner search question.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Open with a beginner search question.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Open with a beginner search question. Try duration and collection. Favor the
+better supported answer.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Open with a beginner search question. Try duration and collection. Favor the
+better supported answer.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Specific questions need precise answers. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Can I take it home after 90 minutes.
+
+<a id="en-05"></a>
+
+### 05　Title payoff
+
+[简体中文](#zh-05) · [Contents](#english) · [Headline promises](02-标题承诺.md#english) · [Rule change](#en-12)
+
+**Use for**　Check a same-day pickup headline.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Check a same-day pickup headline.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Check a same-day pickup headline. Keep class length and remove delivery promises.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Check a same-day pickup headline. Keep class length and remove delivery promises.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　The two milestones differ. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Shape in 90 minutes, collect after firing.
+
+<a id="en-06"></a>
+
+### 06　Cover legibility
+
+[简体中文](#zh-06) · [Contents](#english) · [Cover copy](03-封面短句.md#english) · [Competing type](#en-13)
+
+**Use for**　Give the materials photo a short caption.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Give the materials photo a short caption.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Give the materials photo a short caption. Place copy beside clay. Test the word
+cup at small size.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Give the materials photo a short caption. Place copy beside clay. Test the word
+cup at small size.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Clay alone does not identify the project. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Shape a cup.
+
+<a id="en-07"></a>
+
+### 07　First screen
+
+[简体中文](#zh-07) · [Contents](#english) · [First two lines](04-开头两行.md#english) · [Coming together](#en-14)
+
+**Use for**　Write two opening lines.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Write two opening lines.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Write two opening lines. State activity first and deferred step second.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Write two opening lines. State activity first and deferred step second.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Readers may skip expansion. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Shape Saturday, collect later.
+
+<a id="en-08"></a>
+
+### 08　Carousel storyboard
+
+[简体中文](#zh-08) · [Contents](#english) · [Image sequence](05-图文分工.md#english) · [One available photo](#en-15)
+
+**Use for**　Plan three cards.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Plan three cards.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Plan three cards. Use the photo once. Make process and pickup text cards.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Plan three cards. Use the photo once. Make process and pickup text cards.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Text cards avoid staging fake evidence. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Clay photo, timeline, pickup notes.
+
+<a id="en-09"></a>
+
+### 09　Disclosure
+
+[简体中文](#zh-09) · [Contents](#english) · [Credibility](06-真实体验.md#english) · [Confirmed cap](#en-16)
+
+**Use for**　Replace a fake review with organizer copy.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Replace a fake review with organizer copy.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Replace a fake review with organizer copy. Remove past visits and invented
+delight. Keep facts.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Replace a fake review with organizer copy. Remove past visits and invented
+delight. Keep facts.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Recruitment provides no participant testimony. Finishing class does not mean taking home a cup.
+
+> **Example or check**　We are hosting a cup workshop.
+
+<a id="en-10"></a>
+
+### 10　Comment prompt
+
+[简体中文](#zh-10) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comments versus confirmation](#en-17)
+
+**Use for**　Ask which details matter most.
+
+**Beginner**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Ask which details matter most.
+```
+
+**Intermediate**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Ask which details matter most. Offer schedule and collection choices without
+counting votes as signups.
+```
+
+**Advanced**
+
+```text
+Pottery workshop post. Saturday 3 pm, 90 minutes to shape a cup. Pickup after
+firing, date unknown. Only material photos.
+Ask which details matter most. Offer schedule and collection choices without
+counting votes as signups.
+Separate signup facts, making and collection.
+Write the shortest correction for someone who expects same-day pickup after seeing
+only the cover.
+```
+
+**Professional reasoning · Social editor**　Voting costs less than attending. Finishing class does not mean taking home a cup.
+
+> **Example or check**　Making or pickup details first.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Registered readers
+
+[简体中文](#zh-11) · [Contents](#english) · [Search intent](01-搜索意图.md#english) · [Specific query](#en-04)
+
+**Change**　What might confirmed attendees search for?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How does a book swap work?” is easier to answer than “What's the best
+weekend event?”
+Apply this change — What might confirmed attendees search for?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How does a book swap work?” is easier to answer than “What's the best
+weekend event?”
+Apply this change — What might confirmed attendees search for?
+Rank three searches by urgency and flag one unanswered question.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How does a book swap work?” is easier to answer than “What's the best
+weekend event?”
+Apply this change — What might confirmed attendees search for?
+Rank three searches by urgency and flag one unanswered question.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　After registration, the search shifts from value to preparation. Cover quantity, directions and entry.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Check-in point, book count and cancellation process. Start with a verified answer.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Rule change
+
+[简体中文](#zh-12) · [Contents](#english) · [Headline promises](02-标题承诺.md#english) · [Title payoff](#en-05)
+
+**Change**　What if the maximum becomes three?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How many books do I bring?” leads to “One used book for a one-for-one
+swap.”
+Apply this change — What if the maximum becomes three?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How many books do I bring?” leads to “One used book for a one-for-one
+swap.”
+Apply this change — What if the maximum becomes three?
+Separate a three-book cap from a guaranteed exchange and reconcile title and body.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “How many books do I bring?” leads to “One used book for a one-for-one
+swap.”
+Apply this change — What if the maximum becomes three?
+Separate a three-book cap from a guaranteed exchange and reconcile title and body.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　“Up to three” sets a ceiling. Check the cover and headline for wording that makes all three sound compulsory.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Revise any title saying only one is allowed. A maximum doesn't establish a minimum.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Competing type
+
+[简体中文](#zh-13) · [Contents](#english) · [Cover copy](03-封面短句.md#english) · [Cover legibility](#en-06)
+
+**Change**　What if the book spines already carry large lettering?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Large “Book swap,” smaller “Bring one this Saturday.”
+Apply this change — What if the book spines already carry large lettering?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Large “Book swap,” smaller “Bring one this Saturday.”
+Apply this change — What if the book spines already carry large lettering?
+Zone spine and overlay text. Predict reading order at thumbnail size.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Large “Book swap,” smaller “Bring one this Saturday.”
+Apply this change — What if the book spines already carry large lettering?
+Zone spine and overlay text. Predict reading order at thumbnail size.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　Spine lettering can read as the headline. Move the caption to open space and compare at preview size.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Move the words onto open tabletop or a solid patch, then preview at feed size.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Coming together
+
+[简体中文](#zh-14) · [Contents](#english) · [First two lines](04-开头两行.md#english) · [First screen](#en-07)
+
+**Change**　What if friends come together?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “Stuck for words? Ask which page made them want to keep reading.”
+Apply this change — What if friends come together?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “Stuck for words? Ask which page made them want to keep reading.”
+Apply this change — What if friends come together?
+Keep the original lead for comparison and identify the new question and evidence.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “Stuck for words? Ask which page made them want to keep reading.”
+Apply this change — What if friends come together?
+Keep the original lead for comparison and identify the new question and evidence.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　Friends already share context. Use the opening for where to meet and what each person should bring.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Try “Which books will you trade?” They may care more about shared activities.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　One available photo
+
+[简体中文](#zh-15) · [Contents](#english) · [Image sequence](05-图文分工.md#english) · [Carousel storyboard](#en-08)
+
+**Change**　What if you only have a photo of the entrance?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Label two books changing hands “How the swap works,” not “Last year's
+crowd.”
+Apply this change — What if you only have a photo of the entrance?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Label two books changing hands “How the swap works,” not “Last year's
+crowd.”
+Apply this change — What if you only have a photo of the entrance?
+Limit photographic claims to the entrance and title two text cards.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Label two books changing hands “How the swap works,” not “Last year's
+crowd.”
+Apply this change — What if you only have a photo of the entrance?
+Limit photographic claims to the entrance and title two text cards.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　A storefront helps with directions but cannot document the process. Label instruction cards clearly so readers recognize guidance.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Use it for wayfinding. Explain bringing and trading a book in text.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Confirmed cap
+
+[简体中文](#zh-16) · [Contents](#english) · [Credibility](06-真实体验.md#english) · [Disclosure](#en-09)
+
+**Change**　What can you say once capacity is confirmed?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Replace “Drop in anytime” with “Booking requirements still to be
+confirmed.”
+Apply this change — What can you say once capacity is confirmed?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Replace “Drop in anytime” with “Booking requirements still to be
+confirmed.”
+Apply this change — What can you say once capacity is confirmed?
+Use a placeholder for an absent figure and distinguish capacity from vacancies.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — Replace “Drop in anytime” with “Booking requirements still to be
+confirmed.”
+Apply this change — What can you say once capacity is confirmed?
+Use a placeholder for an absent figure and distinguish capacity from vacancies.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　Capacity and live availability need different evidence. A confirmed cap cannot establish remaining places.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+State the limit. Check availability and reservation requirements separately.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Comments versus confirmation
+
+[简体中文](#zh-17) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comment prompt](#en-10)
+
+**Change**　What would let us estimate attendance?
+
+**Beginner**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “What book would you bring?” collects preferences, not a guest list.
+Apply this change — What would let us estimate attendance?
+```
+
+**Intermediate**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “What book would you bring?” collects preferences, not a guest list.
+Apply this change — What would let us estimate attendance?
+Design separate interaction and confirmation steps with deduplication.
+```
+
+**Advanced**
+
+```text
+Original task — Recruit attendees on Xiaohongshu for Pine Branch Café's book swap
+this Saturday at 2 pm. Bring one, take one. There are no past reviews or event
+photos.
+Reference — “What book would you bring?” collects preferences, not a guest list.
+Apply this change — What would let us estimate attendance?
+Design separate interaction and confirmation steps with deduplication.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Map promises to evidence and cut unsupported experience claims.
+```
+
+**Professional reasoning · Social editor**　A comment can cover several people or just a question. Attendance estimates need confirmation and a rule for duplicates.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Add explicit confirmation, decide who records it and remove duplicate responses.
+
+</details>
+
+## Check before delivery
+
+> **Upcycling carousel**　One shirt became a bag. Only before and after photos. Time unlogged.
+
+<a id="en-18"></a>
+
+### 18　Before and after
+
+[简体中文](#zh-18) · [Contents](#english) · [Experience limits](#en-19)
+
+**Use for**　Sequence two photos.
+
+**Beginner**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Sequence two photos.
+```
+
+**Intermediate**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Sequence two photos. Retain a shared button or pocket when cropping.
+```
+
+**Advanced**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Sequence two photos. Retain a shared button or pocket when cropping.
+Supply copy and a reshoot list.
+List visible changes separately from claims requiring new shots or timing records.
+```
+
+**Professional reasoning · Social editor**　Shared details connect the objects. Unseen steps cannot be presented as documented.
+
+> **Example or check**　Caption the link if no feature survives.
+
+<a id="en-19"></a>
+
+### 19　Experience limits
+
+[简体中文](#zh-19) · [Contents](#english) · [Update log](#en-20)
+
+**Use for**　Review a five-minute claim.
+
+**Beginner**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Review a five-minute claim.
+```
+
+**Intermediate**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Review a five-minute claim. Audit duration, difficulty and outcome separately.
+```
+
+**Advanced**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Review a five-minute claim. Audit duration, difficulty and outcome separately.
+Supply copy and a reshoot list.
+List visible changes separately from claims requiring new shots or timing records.
+```
+
+**Professional reasoning · Social editor**　Results do not prove ease. Unseen steps cannot be presented as documented.
+
+> **Example or check**　Drop timing and show the change.
+
+<a id="en-20"></a>
+
+### 20　Update log
+
+[简体中文](#zh-20) · [Contents](#english) · [Before and after](#en-18)
+
+**Use for**　Draft a reshoot notice.
+
+**Beginner**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Draft a reshoot notice.
+```
+
+**Intermediate**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Draft a reshoot notice. Label re-creation date, staged steps and original images.
+```
+
+**Advanced**
+
+```text
+Upcycling carousel. One shirt became a bag. Only before and after photos. Time
+unlogged.
+Draft a reshoot notice. Label re-creation date, staged steps and original images.
+Supply copy and a reshoot list.
+List visible changes separately from claims requiring new shots or timing records.
+```
+
+**Professional reasoning · Social editor**　Reenactment differs from original evidence. Unseen steps cannot be presented as documented.
+
+> **Example or check**　Steps demonstrated later.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../05-小红书笔记.md#english)
