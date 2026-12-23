@@ -6,6 +6,8 @@
 
 # 汇报PPT · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t08)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[通报进度](#zh-01) · [比较方案](#zh-02) · [申请资源](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[改为通报](#zh-11) · [听众知情](#zh-12) · [报名不等于到场](#zh-13) · [座位图标](#zh-14) · [滞留三人](#zh-15) · [被打断一分钟](#zh-16) · [客流未知](#zh-17)
 
 **交付前检查**　[指标命名](#zh-18) · [图表误读](#zh-19) · [口头答辩](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [现状汇报](#zh-01) | Status briefing | 交代当前事实、变化和未决事项。 | 通报进度 |
+| [方案比较矩阵](#zh-02) | Decision matrix | 让候选方案按同一组标准逐项比较。 | 比较方案 |
+| [资源申请](#zh-03) | Resource request | 说明需要的投入、期限和批准范围。 | 申请资源 |
+| [决策点](#zh-04) | Decision point | 需要听众做出明确选择的环节。 | 决策句 |
+| [论证链](#zh-05) | Chain of reasoning | 从证据逐步推向结论的逻辑顺序。 | 证据链 |
+| [结论式标题](#zh-06) | Action title | 用一句完整判断概括本页要点。 | 结论标题 |
+| [图形编码](#zh-07) | Visual encoding | 把数量或类别映射到长度、位置或形状。 | 图形选择 |
+| [反例](#zh-08) | Counterexample | 足以推翻过强断言的一种情形。 | 反例页 |
+| [时间分配](#zh-09) | Time budget | 给内容、讨论和请求预留时长。 | 控时 |
+| [备用页](#zh-10) | Backup slides | 供追问时再调出的证据页。 | 附录导航 |
+| [告知型演示](#zh-11) | Informative presentation | 以建立共同理解为目标的演示。 | 改为通报 |
+| [听众分析](#zh-12) | Audience analysis | 判断哪些背景已知、哪些争议尚存。 | 听众知情 |
+| [情景假设](#zh-13) | Scenario assumption | 计算只在指定条件成立时有效。 | 报名不等于到场 |
+| [象形图](#zh-14) | Pictogram chart | 每个图标代表固定数量单位。 | 座位图标 |
+| [容量余量](#zh-15) | Spare capacity | 可用上限减去实际占用。 | 滞留三人 |
+| [回扣主旨](#zh-16) | Bridging | 回答插问后把话题接回核心决定。 | 被打断一分钟 |
+| [不确定性披露](#zh-17) | Uncertainty disclosure | 明确哪些结论还缺少证据。 | 客流未知 |
+| [计量单位](#zh-18) | Unit of measure | 数字究竟在数人、件还是次数。 | 指标命名 |
+| [漏斗图](#zh-19) | Funnel chart | 展示同一批对象逐阶段留下多少。 | 图表误读 |
+| [对照条件](#zh-20) | Comparison condition | 为解释结果提供可比较的参照情境。 | 口头答辩 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 决策摘要 | Executive summary | 让决策者快速看清结论和请求的短文。 | [决策目标](01-决策目标.md#zh) |
+| 金字塔结构 | Pyramid structure | 用下层证据分组支撑上层结论。 | [论证顺序](02-论证顺序.md#zh) |
+| 论断与证据 | Assertion–evidence | 以可验证的判断配支持它的图表。 | [结论式标题](03-结论式标题.md#zh) |
+| 小多图 | Small multiples | 同尺度并列多张同类图表。 | [图表选择](04-图表选择.md#zh) |
+| 敏感性分析 | Sensitivity analysis | 检验关键假设变化会不会改变结论。 | [方案与反例](05-方案与反例.md#zh) |
+| 讲者备注 | Speaker notes | 仅供讲者提醒内容和节奏的文字。 | [讲稿与控时](06-讲稿与控时.md#zh) |
+| 附录 | Appendix | 正文之外供复核的详细材料。 | [答疑与附录](07-答疑与附录.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t08)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　通报进度
 
 [English](#en-01) · [本页目录](#zh) · [比较方案](#zh-02)
+
+**现状汇报 · Status briefing**　交代当前事实、变化和未决事项。　[术语表](#zh-terms)
 
 **适合**　做一页试点概况。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [申请资源](#zh-03)
 
+**方案比较矩阵 · Decision matrix**　让候选方案按同一组标准逐项比较。　[术语表](#zh-terms)
+
 **适合**　比较保留一晚与两晚。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　申请资源
 
 [English](#en-03) · [本页目录](#zh) · [通报进度](#zh-01)
+
+**资源申请 · Resource request**　说明需要的投入、期限和批准范围。　[术语表](#zh-terms)
 
 **适合**　申请再试一周。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [决策目标](01-决策目标.md) · [改为通报](#zh-11)
 
+**决策点 · Decision point**　需要听众做出明确选择的环节。　[术语表](#zh-terms)
+
 **适合**　写主持人开场。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　证据链
 
 [English](#en-05) · [本页目录](#zh) · [论证顺序](02-论证顺序.md) · [听众知情](#zh-12)
+
+**论证链 · Chain of reasoning**　从证据逐步推向结论的逻辑顺序。　[术语表](#zh-terms)
 
 **适合**　排三页论证。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [结论式标题](03-结论式标题.md) · [报名不等于到场](#zh-13)
 
+**结论式标题 · Action title**　用一句完整判断概括本页要点。　[术语表](#zh-terms)
+
 **适合**　改写容量分析。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　图形选择
 
 [English](#en-07) · [本页目录](#zh) · [图表选择](04-图表选择.md) · [座位图标](#zh-14)
+
+**图形编码 · Visual encoding**　把数量或类别映射到长度、位置或形状。　[术语表](#zh-terms)
 
 **适合**　画座位示意说明。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [方案与反例](05-方案与反例.md) · [滞留三人](#zh-15)
 
+**反例 · Counterexample**　足以推翻过强断言的一种情形。　[术语表](#zh-terms)
+
 **适合**　写不用加班次的情形。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [讲稿与控时](06-讲稿与控时.md) · [被打断一分钟](#zh-16)
 
+**时间分配 · Time budget**　给内容、讨论和请求预留时长。　[术语表](#zh-terms)
+
 **适合**　设计90秒口头汇报。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　附录导航
 
 [English](#en-10) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [客流未知](#zh-17)
+
+**备用页 · Backup slides**　供追问时再调出的证据页。　[术语表](#zh-terms)
 
 **适合**　准备费用追问。
 
@@ -401,6 +468,8 @@
 ### 11　改为通报
 
 [English](#en-11) · [本页目录](#zh) · [决策目标](01-决策目标.md) · [决策句](#zh-04)
+
+**告知型演示 · Informative presentation**　以建立共同理解为目标的演示。　[术语表](#zh-terms)
 
 **变化**　若只做情况通报，首句该去掉哪个动词？
 
@@ -450,6 +519,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [论证顺序](02-论证顺序.md) · [证据链](#zh-05)
 
+**听众分析 · Audience analysis**　判断哪些背景已知、哪些争议尚存。　[术语表](#zh-terms)
+
 **变化**　店主已知道缺口时，可以压缩哪两页？
 
 **初阶**
@@ -497,6 +568,8 @@
 ### 13　报名不等于到场
 
 [English](#en-13) · [本页目录](#zh) · [结论式标题](03-结论式标题.md) · [结论标题](#zh-06)
+
+**情景假设 · Scenario assumption**　计算只在指定条件成立时有效。　[术语表](#zh-terms)
 
 **变化**　若 18 人只是报名数，标题需增加什么限定？
 
@@ -546,6 +619,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [图表选择](04-图表选择.md) · [图形选择](#zh-07)
 
+**象形图 · Pictogram chart**　每个图标代表固定数量单位。　[术语表](#zh-terms)
+
 **变化**　改用座位小图标，每枚代表几座最容易核对？
 
 **初阶**
@@ -593,6 +668,8 @@
 ### 15　滞留三人
 
 [English](#en-15) · [本页目录](#zh) · [方案与反例](05-方案与反例.md) · [反例页](#zh-08)
+
+**容量余量 · Spare capacity**　可用上限减去实际占用。　[术语表](#zh-terms)
 
 **变化**　若只滞留三人，仍有多少缓冲？
 
@@ -642,6 +719,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [讲稿与控时](06-讲稿与控时.md) · [控时](#zh-09)
 
+**回扣主旨 · Bridging**　回答插问后把话题接回核心决定。　[术语表](#zh-terms)
+
 **变化**　若店主中途追问一分钟，哪一句必须回来补讲？
 
 **初阶**
@@ -689,6 +768,8 @@
 ### 17　客流未知
 
 [English](#en-17) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [附录导航](#zh-10)
+
+**不确定性披露 · Uncertainty disclosure**　明确哪些结论还缺少证据。　[术语表](#zh-terms)
 
 **变化**　若没有历史客流数据，哪句保证必须撤掉？
 
@@ -742,6 +823,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [图表误读](#zh-19)
 
+**计量单位 · Unit of measure**　数字究竟在数人、件还是次数。　[术语表](#zh-terms)
+
 **适合**　给两个数字命名。
 
 **初阶**
@@ -777,6 +860,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [口头答辩](#zh-20)
 
+**漏斗图 · Funnel chart**　展示同一批对象逐阶段留下多少。　[术语表](#zh-terms)
+
 **适合**　检查漏斗图能否用。
 
 **初阶**
@@ -811,6 +896,8 @@
 ### 20　口头答辩
 
 [English](#en-20) · [本页目录](#zh) · [指标命名](#zh-18)
+
+**对照条件 · Comparison condition**　为解释结果提供可比较的参照情境。　[术语表](#zh-terms)
 
 **适合**　回应销量是否由试吃带动。
 
@@ -853,6 +940,8 @@
 
 # Presentation planning · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t08)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Inform](#en-01) · [Choose](#en-02) · [Approve](#en-03)
@@ -862,6 +951,51 @@
 **Change a constraint**　[Inform only](#en-11) · [Informed audience](#en-12) · [Registrations versus arrivals](#en-13) · [Seat icons](#en-14) · [Three lingerers](#en-15) · [Interrupted pitch](#en-16) · [Unknown traffic](#en-17)
 
 **Check before delivery**　[Metric naming](#en-18) · [Misleading visual](#en-19) · [Defense](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Status briefing](#en-01) | 现状汇报 | Summarize facts, changes and outstanding issues. | Inform |
+| [Decision matrix](#en-02) | 方案比较矩阵 | Evaluate alternatives against a common set of criteria. | Choose |
+| [Resource request](#en-03) | 资源申请 | State the required inputs, duration and approval scope. | Approve |
+| [Decision point](#en-04) | 决策点 | A specific choice the audience must make. | Decision sentence |
+| [Chain of reasoning](#en-05) | 论证链 | Logical steps connecting evidence to a conclusion. | Argument chain |
+| [Action title](#en-06) | 结论式标题 | State the slide's takeaway as a claim. | Takeaway title |
+| [Visual encoding](#en-07) | 图形编码 | Map data to length, position or shape. | Visual encoding |
+| [Counterexample](#en-08) | 反例 | A case that disproves an overbroad claim. | Counterexample |
+| [Time budget](#en-09) | 时间分配 | Allocate time for content, discussion and requests. | Timing |
+| [Backup slides](#en-10) | 备用页 | Evidence slides held for audience questions. | Appendix |
+| [Informative presentation](#en-11) | 告知型演示 | A presentation aimed at shared understanding. | Inform only |
+| [Audience analysis](#en-12) | 听众分析 | Identify shared knowledge and unresolved questions. | Informed audience |
+| [Scenario assumption](#en-13) | 情景假设 | A condition under which a calculation applies. | Registrations versus arrivals |
+| [Pictogram chart](#en-14) | 象形图 | Each symbol represents a fixed number of units. | Seat icons |
+| [Spare capacity](#en-15) | 容量余量 | Capacity limit less actual occupancy. | Three lingerers |
+| [Bridging](#en-16) | 回扣主旨 | Connect a response back to the main decision. | Interrupted pitch |
+| [Uncertainty disclosure](#en-17) | 不确定性披露 | Specify what evidence is still missing. | Unknown traffic |
+| [Unit of measure](#en-18) | 计量单位 | What a number counts, such as people, items or visits. | Metric naming |
+| [Funnel chart](#en-19) | 漏斗图 | Show how many members of one cohort reach each stage. | Misleading visual |
+| [Comparison condition](#en-20) | 对照条件 | A comparable reference for interpreting an outcome. | Defense |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Executive summary | 决策摘要 | Brief summary of findings and requested action. | [Decision first](01-决策目标.md#english) |
+| Pyramid structure | 金字塔结构 | Group evidence beneath a main conclusion. | [Argument order](02-论证顺序.md#english) |
+| Assertion–evidence | 论断与证据 | Pair a testable claim with supporting visuals. | [Takeaway titles](03-结论式标题.md#english) |
+| Small multiples | 小多图 | Repeat comparable charts on a common scale. | [Chart choice](04-图表选择.md#english) |
+| Sensitivity analysis | 敏感性分析 | Test whether changed assumptions alter the decision. | [Stress-testing a plan](05-方案与反例.md#english) |
+| Speaker notes | 讲者备注 | Private presentation cues for content and timing. | [Timing the talk](06-讲稿与控时.md#english) |
+| Appendix | 附录 | Detailed material for verification outside the main talk. | [Questions and evidence](07-答疑与附录.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t08)
 
 ## One edit that matters
 
@@ -890,6 +1024,8 @@
 ### 01　Inform
 
 [简体中文](#zh-01) · [Contents](#english) · [Choose](#en-02)
+
+**Status briefing · 现状汇报**　Summarize facts, changes and outstanding issues.　[Glossary](#en-terms)
 
 **Use for**　Summarize the trial.
 
@@ -929,6 +1065,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 
 [简体中文](#zh-02) · [Contents](#english) · [Approve](#en-03)
 
+**Decision matrix · 方案比较矩阵**　Evaluate alternatives against a common set of criteria.　[Glossary](#en-terms)
+
 **Use for**　Compare keeping one night or two.
 
 **Beginner**
@@ -966,6 +1104,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 ### 03　Approve
 
 [简体中文](#zh-03) · [Contents](#english) · [Inform](#en-01)
+
+**Resource request · 资源申请**　State the required inputs, duration and approval scope.　[Glossary](#en-terms)
 
 **Use for**　Request another trial week.
 
@@ -1011,6 +1151,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 
 [简体中文](#zh-04) · [Contents](#english) · [Decision first](01-决策目标.md#english) · [Inform only](#en-11)
 
+**Decision point · 决策点**　A specific choice the audience must make.　[Glossary](#en-terms)
+
 **Use for**　Open the meeting.
 
 **Beginner**
@@ -1049,6 +1191,8 @@ pending costs.
 ### 05　Argument chain
 
 [简体中文](#zh-05) · [Contents](#english) · [Argument order](02-论证顺序.md#english) · [Informed audience](#en-12)
+
+**Chain of reasoning · 论证链**　Logical steps connecting evidence to a conclusion.　[Glossary](#en-terms)
 
 **Use for**　Sequence three slides.
 
@@ -1091,6 +1235,8 @@ pending costs.
 
 [简体中文](#zh-06) · [Contents](#english) · [Takeaway titles](03-结论式标题.md#english) · [Registrations versus arrivals](#en-13)
 
+**Action title · 结论式标题**　State the slide's takeaway as a claim.　[Glossary](#en-terms)
+
 **Use for**　Replace Capacity analysis.
 
 **Beginner**
@@ -1132,6 +1278,8 @@ pending costs.
 
 [简体中文](#zh-07) · [Contents](#english) · [Chart choice](04-图表选择.md#english) · [Seat icons](#en-14)
 
+**Visual encoding · 图形编码**　Map data to length, position or shape.　[Glossary](#en-terms)
+
 **Use for**　Specify a seat visual.
 
 **Beginner**
@@ -1170,6 +1318,8 @@ pending costs.
 ### 08　Counterexample
 
 [简体中文](#zh-08) · [Contents](#english) · [Stress-testing a plan](05-方案与反例.md#english) · [Three lingerers](#en-15)
+
+**Counterexample · 反例**　A case that disproves an overbroad claim.　[Glossary](#en-terms)
 
 **Use for**　Find a case needing no extra class.
 
@@ -1210,6 +1360,8 @@ pending costs.
 
 [简体中文](#zh-09) · [Contents](#english) · [Timing the talk](06-讲稿与控时.md#english) · [Interrupted pitch](#en-16)
 
+**Time budget · 时间分配**　Allocate time for content, discussion and requests.　[Glossary](#en-terms)
+
 **Use for**　Plan a 90-second pitch.
 
 **Beginner**
@@ -1248,6 +1400,8 @@ pending costs.
 ### 10　Appendix
 
 [简体中文](#zh-10) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Unknown traffic](#en-17)
+
+**Backup slides · 备用页**　Evidence slides held for audience questions.　[Glossary](#en-terms)
 
 **Use for**　Prepare for a fee question.
 
@@ -1293,6 +1447,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Inform only
 
 [简体中文](#zh-11) · [Contents](#english) · [Decision first](01-决策目标.md#english) · [Decision sentence](#en-04)
+
+**Informative presentation · 告知型演示**　A presentation aimed at shared understanding.　[Glossary](#en-terms)
 
 **Change**　What if you're just providing an update?
 
@@ -1343,6 +1499,8 @@ Drop “approve” and “authorize.” Say what is planned and what is still un
 
 [简体中文](#zh-12) · [Contents](#english) · [Argument order](02-论证顺序.md#english) · [Argument chain](#en-05)
 
+**Audience analysis · 听众分析**　Identify shared knowledge and unresolved questions.　[Glossary](#en-terms)
+
 **Change**　The owner knows the shortfall. What can you merge?
 
 **Beginner**
@@ -1392,6 +1550,8 @@ Combine the constraint and calculation, then use the extra time for trade-offs.
 
 [简体中文](#zh-13) · [Contents](#english) · [Takeaway titles](03-结论式标题.md#english) · [Takeaway title](#en-06)
 
+**Scenario assumption · 情景假设**　A condition under which a calculation applies.　[Glossary](#en-terms)
+
 **Change**　What if 18 is only the number registered?
 
 **Beginner**
@@ -1440,6 +1600,8 @@ Specify “If all 18 registrants attend at once.” Actual occupancy may differ.
 ### 14　Seat icons
 
 [简体中文](#zh-14) · [Contents](#english) · [Chart choice](04-图表选择.md#english) · [Visual encoding](#en-07)
+
+**Pictogram chart · 象形图**　Each symbol represents a fixed number of units.　[Glossary](#en-terms)
 
 **Change**　How many seats should a chair icon represent?
 
@@ -1493,6 +1655,8 @@ One icon per seat is practical for 30. Label reservations and event seats.
 
 [简体中文](#zh-15) · [Contents](#english) · [Stress-testing a plan](05-方案与反例.md#english) · [Counterexample](#en-08)
 
+**Spare capacity · 容量余量**　Capacity limit less actual occupancy.　[Glossary](#en-terms)
+
 **Change**　What if only three linger?
 
 **Beginner**
@@ -1545,6 +1709,8 @@ Nine plus three fills all 12 seats. There is no buffer.
 
 [简体中文](#zh-16) · [Contents](#english) · [Timing the talk](06-讲稿与控时.md#english) · [Timing](#en-09)
 
+**Bridging · 回扣主旨**　Connect a response back to the main decision.　[Glossary](#en-terms)
+
 **Change**　What must you return to after a minute of questions?
 
 **Beginner**
@@ -1593,6 +1759,8 @@ Restate the request to pilot two groups and manage entry by actual vacancies.
 ### 17　Unknown traffic
 
 [简体中文](#zh-17) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Appendix](#en-10)
+
+**Uncertainty disclosure · 不确定性披露**　Specify what evidence is still missing.　[Glossary](#en-terms)
 
 **Change**　What assurance should you drop without footfall data?
 
@@ -1650,6 +1818,8 @@ Replace “No impact on regulars” with the reservation policy and what you'll 
 
 [简体中文](#zh-18) · [Contents](#english) · [Misleading visual](#en-19)
 
+**Unit of measure · 计量单位**　What a number counts, such as people, items or visits.　[Glossary](#en-terms)
+
 **Use for**　Name both measures.
 
 **Beginner**
@@ -1685,6 +1855,8 @@ Specify the record needed to count purchasers separately from boxes.
 
 [简体中文](#zh-19) · [Contents](#english) · [Defense](#en-20)
 
+**Funnel chart · 漏斗图**　Show how many members of one cohort reach each stage.　[Glossary](#en-terms)
+
 **Use for**　Review a funnel chart.
 
 **Beginner**
@@ -1719,6 +1891,8 @@ Specify the record needed to count purchasers separately from boxes.
 ### 20　Defense
 
 [简体中文](#zh-20) · [Contents](#english) · [Metric naming](#en-18)
+
+**Comparison condition · 对照条件**　A comparable reference for interpreting an outcome.　[Glossary](#en-terms)
 
 **Use for**　Answer whether samples drove sales.
 
