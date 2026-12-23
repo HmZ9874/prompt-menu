@@ -1,5 +1,7 @@
 <a id="zh"></a>
 
+[下一步 · 从品牌定位到验证与改版](studio.md#menu)
+
 [English](#english) · [标志设计](README.md#zh) · [TERMS](../../TERMS.md#zh-t03) · [图解 · Visual guide](../../GUIDE.md#f03)
 
 # 标志设计 · 图解与专业术语 (31)
@@ -90,7 +92,7 @@
 
 **通俗解释**　以缩写为主体。
 
-![首字母标示意图，以缩写为主体](figures/03-33.png)
+![首字母标 · 完整店名 → 提取首字母](figures/03-33.png)
 
 **初阶**
 
@@ -111,10 +113,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。把RB排成两字。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「首字母标」，再给出一个做法需要改变的条件。
+遮住全名分别读 R 和 B。若被连读成一个符号，先加开两字距离，再决定是否需要同时显示全名。
 ```
 
-**品牌设计师为什么这样做**　短名适配窄面。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　缩写省空间，初访者却未必知道它指哪一家。 [核对本组案例](#zh-check1)
 
 <a id="zh-p02"></a>
 
@@ -124,7 +126,7 @@
 
 **通俗解释**　字母交织成一体。
 
-![花押字示意图，字母交织成一体](figures/03-34.png)
+![花押字 · 两根主干 → 反向 R 与 B 共用红笔](figures/03-34.png)
 
 **初阶**
 
@@ -145,10 +147,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。共用RB竖笔。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「花押字」，再给出一个做法需要改变的条件。
+比较正向双字母与反向 R 共竖笔两稿，标出 B 两个内孔。若只认出 B，拆开中间的连接再试。
 ```
 
-**品牌设计师为什么这样做**　共笔压缩面积。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　共笔减少重复，但镜像可能打断熟悉的字母方向。 [核对本组案例](#zh-check1)
 
 <a id="zh-p03"></a>
 
@@ -158,7 +160,7 @@
 
 **通俗解释**　可辨物件的图形。
 
-![象形标示意图，可辨物件的图形](figures/03-35.png)
+![象形标 · 书页与书脊 → 提炼可辨外形](figures/03-35.png)
 
 **初阶**
 
@@ -179,10 +181,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。画打开的书。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「象形标」，再给出一个做法需要改变的条件。
+只让陌生人描述物体。先去掉页纹，再抹平书脊凹口，看从哪一步开始像屋顶。
 ```
 
-**品牌设计师为什么这样做**　实物提示品类。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　逐步删减能找出书形成立的最低条件。 [核对本组案例](#zh-check1)
 
 <a id="zh-p04"></a>
 
@@ -192,7 +194,7 @@
 
 **通俗解释**　非写实几何符号。
 
-![抽象标示意图，非写实几何符号](figures/03-36.png)
+![抽象标 · 河道曲线 → 两条曲线暗示水流](figures/03-36.png)
 
 **初阶**
 
@@ -213,10 +215,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。弧线暗示河弯。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「抽象标」，再给出一个做法需要改变的条件。
+固定曲线两端，只改转弯次数。若一条波线像网络信号，试并列第二道岸线，再核对单色表现。
 ```
 
-**品牌设计师为什么这样做**　避开常见书本轮廓。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　抽象图形的含义依赖邻近线索与使用背景。 [核对本组案例](#zh-check1)
 
 <a id="zh-p05"></a>
 
@@ -226,7 +228,7 @@
 
 **通俗解释**　图文嵌在边框中。
 
-![徽章标示意图，图文嵌在边框中](figures/03-37.png)
+![徽章标 · 图文收进圆框 → 缩小检查环排字](figures/03-37.png)
 
 **初阶**
 
@@ -247,10 +249,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。围圆排书店名。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「徽章标」，再给出一个做法需要改变的条件。
+沿圆弧排 RIVER BEND，检查最窄字距和底部朝向。保留一份去环文字的小版并说明切换依据。
 ```
 
-**品牌设计师为什么这样做**　封闭构形适合印章。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　弧线会使相邻字母内外侧的空白不均，小字通常先失去可读性。 [核对本组案例](#zh-check1)
 
 <a id="zh-p06"></a>
 
@@ -260,7 +262,7 @@
 
 **通俗解释**　角色代表品牌。
 
-![吉祥物标示意图，角色代表品牌](figures/03-38.png)
+![吉祥物标 · 水鸟 → 加入读书动作](figures/03-38.png)
 
 **初阶**
 
@@ -281,10 +283,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。用读书的水鸟。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「吉祥物标」，再给出一个做法需要改变的条件。
+先遮书，再遮鸟喙，分别记下角色与动作还能否读出。去掉羽纹时保留决定视线的眼睛。
 ```
 
-**品牌设计师为什么这样做**　动作帮助记忆。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　角色是谁和它在做什么各有识别点。 [核对本组案例](#zh-check1)
 
 <a id="zh-p07"></a>
 
@@ -294,7 +296,7 @@
 
 **通俗解释**　固定规则下变化的标志。
 
-![动态标志示意图，固定规则下变化的标志](figures/03-39.png)
+![动态标志 · 春 · 固定河弯 → 夏 · 改圆点色 → 秋 · 形不变](figures/03-39.png)
 
 **初阶**
 
@@ -315,10 +317,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。换季节保留河弯。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「动态标志」，再给出一个做法需要改变的条件。
+把三季版本去色后重叠，标出不动的河弯和可变区域。若活动仍需区分，请加一个不靠颜色的季节线索。
 ```
 
-**品牌设计师为什么这样做**　共同特征维持辨认。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　系列一致性与季节区分是两道验收题。 [核对本组案例](#zh-check1)
 
 <a id="zh-p08"></a>
 
@@ -328,7 +330,7 @@
 
 **通俗解释**　延展主标的图案。
 
-![辅助图形示意图，延展主标的图案](figures/03-40.png)
+![辅助图形 · 提取河纹 → 包装重复单元](figures/03-40.png)
 
 **初阶**
 
@@ -349,10 +351,10 @@
 ```text
 为虚构书店「河岸 River Bend」设计招牌。河纹做包装底纹。
 比较街对面与书脊烫印效果，标出必须保留的形。
-结合本例解释为什么这样用「辅助图形」，再给出一个做法需要改变的条件。
+把重复河纹铺到包书纸四边，模拟折角与局部裁切。标明与主标最近处需留出的空区。
 ```
 
-**品牌设计师为什么这样做**　小面积也能联系品牌。 [核对本组案例](#zh-check1)
+**品牌设计师为什么这样做**　包装折起后，局部重复线条可能像另一个主标。 [核对本组案例](#zh-check1)
 
 <a id="zh-p09"></a>
 
@@ -362,7 +364,7 @@
 
 **通俗解释**　路径定位节点。
 
-![锚点示意图，路径定位节点](figures/03-41.png)
+![锚点 · 曲线顶点 → 端点](figures/03-41.png)
 
 **初阶**
 
@@ -383,9 +385,10 @@
 把河岸书店的RB与河弯转成矢量图。在极值处设点。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「锚点」，
 再给出一个做法需要改变的条件。
+保留两个端点，在弧顶补一个控制位置，再对照不补点的曲线。标注加点后有无平斑。
 ```
 
-**品牌设计师为什么这样做**　减少曲线起伏。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　节点位置决定哪里好改，数量增加未必更平滑。 [核对本组案例](#zh-check2)
 
 <a id="zh-p10"></a>
 
@@ -395,7 +398,7 @@
 
 **通俗解释**　决定曲线走势的手柄。
 
-![控制柄示意图，决定曲线走势的手柄](figures/03-42.png)
+![控制柄 · 长柄 → 右柄缩短](figures/03-42.png)
 
 **初阶**
 
@@ -416,9 +419,10 @@
 把河岸书店的RB与河弯转成矢量图。缩短弯内侧手柄。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「控制柄」，
 再给出一个做法需要改变的条件。
+固定右端点及柄的方向，只改柄长。叠比拱顶偏移和转弯开始的位置。
 ```
 
-**品牌设计师为什么这样做**　防止弯道鼓包。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　同时改方向和长度就难定位鼓包来源。 [核对本组案例](#zh-check2)
 
 <a id="zh-p11"></a>
 
@@ -428,7 +432,7 @@
 
 **通俗解释**　两侧切向连续的点。
 
-![平滑点示意图，两侧切向连续的点](figures/03-43.png)
+![平滑点 · 连续转弯 → 两柄同线](figures/03-43.png)
 
 **初阶**
 
@@ -449,9 +453,10 @@
 把河岸书店的RB与河弯转成矢量图。顺接河流弯道。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「平滑点」，
 再给出一个做法需要改变的条件。
+放大中间接点，延长两侧控制柄的方向线，再看缩回原尺寸有无突然拐弯。
 ```
 
-**品牌设计师为什么这样做**　消除意外折角。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　同线柄有助于切向连续，仍要检查曲率是否自然。 [核对本组案例](#zh-check2)
 
 <a id="zh-p12"></a>
 
@@ -461,7 +466,7 @@
 
 **通俗解释**　可独立改变两侧方向的节点。
 
-![角点示意图，可独立改变两侧方向的节点](figures/03-44.png)
+![角点 · 书角转折 → 改为连续弧](figures/03-44.png)
 
 **初阶**
 
@@ -482,9 +487,10 @@
 把河岸书店的RB与河弯转成矢量图。保留书页尖端。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「角点」，
 再给出一个做法需要改变的条件。
+用同一对端点比较尖页角与圆弧。指出哪一个转折承担书页翻折的含义。
 ```
 
-**品牌设计师为什么这样做**　尖角提示纸张折叠。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　自动平滑可能把有意义的尖角一并抹去。 [核对本组案例](#zh-check2)
 
 <a id="zh-p13"></a>
 
@@ -494,7 +500,7 @@
 
 **通俗解释**　首尾未接合的轮廓。
 
-![开放路径示意图，首尾未接合的轮廓](figures/03-45.png)
+![开放路径 · 两个端点 → 仍有缺口](figures/03-45.png)
 
 **初阶**
 
@@ -515,9 +521,10 @@
 把河岸书店的RB与河弯转成矢量图。检查河线端部。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「开放路径」，
 再给出一个做法需要改变的条件。
+给两端临时加不同颜色的标志，关闭填充再找未接合处，记录哪些开口本来就要保留。
 ```
 
-**品牌设计师为什么这样做**　端点影响描边表现。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　填充预览可能掩盖路径实际没有闭合。 [核对本组案例](#zh-check2)
 
 <a id="zh-p14"></a>
 
@@ -527,7 +534,7 @@
 
 **通俗解释**　首尾相接的轮廓。
 
-![闭合路径示意图，首尾相接的轮廓](figures/03-46.png)
+![闭合路径 · 末端接回起点 → 封闭外形](figures/03-46.png)
 
 **初阶**
 
@@ -548,9 +555,10 @@
 把河岸书店的RB与河弯转成矢量图。闭合书页外框。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「闭合路径」，
 再给出一个做法需要改变的条件。
+核对起点和终点是否真正连接。比较只重叠与执行闭合后的节点，再验证轮廓填充。
 ```
 
-**品牌设计师为什么这样做**　便于稳定填色。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　坐标重合与共享节点在编辑时表现不同。 [核对本组案例](#zh-check2)
 
 <a id="zh-p15"></a>
 
@@ -560,7 +568,7 @@
 
 **通俗解释**　多个子路径共定填充区。
 
-![复合路径示意图，多个子路径共定填充区](figures/03-47.png)
+![复合路径 · 两孔透出绿底 → 换底色复查](figures/03-47.png)
 
 **初阶**
 
@@ -581,9 +589,10 @@
 把河岸书店的RB与河弯转成矢量图。保留B的两个孔。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「复合路径」，
 再给出一个做法需要改变的条件。
+将 B 放到两种有色底与一张条纹底上，检查内孔是否透出真实背景。
 ```
 
-**品牌设计师为什么这样做**　白色覆盖会挡住底图。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　白色补丁在白底上会伪装成透明孔。 [核对本组案例](#zh-check2)
 
 <a id="zh-p16"></a>
 
@@ -593,7 +602,7 @@
 
 **通俗解释**　线宽相对路径的位置。
 
-![描边对齐示意图，线宽相对路径的位置](figures/03-48.png)
+![描边对齐 · 红路径 · 内侧 → 居中 → 外侧](figures/03-48.png)
 
 **初阶**
 
@@ -614,9 +623,10 @@
 把河岸书店的RB与河弯转成矢量图。对比内外描边。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「描边对齐」，
 再给出一个做法需要改变的条件。
+锁定路径半径 10 与描边宽 4。按内侧、居中、外侧写出外半径并核实所用工具是否支持。
 ```
 
-**品牌设计师为什么这样做**　外轮廓尺寸会变。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　理想圆对应外半径 10、12、14。路径不动也会改变占地。 [核对本组案例](#zh-check2)
 
 <a id="zh-p17"></a>
 
@@ -626,7 +636,7 @@
 
 **通俗解释**　开放线条的收尾方式。
 
-![端帽示意图，开放线条的收尾方式](figures/03-49.png)
+![端帽 · 平头 → 圆头 → 方头](figures/03-49.png)
 
 **初阶**
 
@@ -647,9 +657,10 @@
 把河岸书店的RB与河弯转成矢量图。试平头与圆头。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「端帽」，
 再给出一个做法需要改变的条件。
+给两条线同样的路径长度和线宽。测量墨迹超过端点的距离，再决定如何让可见长度相同。
 ```
 
-**品牌设计师为什么这样做**　圆头延长视觉长度。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　平头止于端点，圆头和方头沿直线方向各端多伸半个线宽。 [核对本组案例](#zh-check2)
 
 <a id="zh-p18"></a>
 
@@ -659,7 +670,7 @@
 
 **通俗解释**　延长两边直到相交。
 
-![斜接示意图，延长两边直到相交](figures/03-50.png)
+![斜接 · 斜接延伸 → 削平尖端](figures/03-50.png)
 
 **初阶**
 
@@ -680,9 +691,10 @@
 把河岸书店的RB与河弯转成矢量图。限制R腿尖角。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「斜接」，
 再给出一个做法需要改变的条件。
+固定笔宽逐次收窄夹角，记录尖端何时被截平。用一版显式斜角和自动切换的版本比对。
 ```
 
-**品牌设计师为什么这样做**　锐角产生长刺。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　夹角变小会让尖端伸出更远，导出时容易碰到画板边界。 [核对本组案例](#zh-check2)
 
 <a id="zh-p19"></a>
 
@@ -692,7 +704,7 @@
 
 **通俗解释**　把线宽改为实形。
 
-![扩展描边示意图，把线宽改为实形](figures/03-51.png)
+![扩展描边 · 控制中线 → 控制外轮廓](figures/03-51.png)
 
 **初阶**
 
@@ -713,9 +725,10 @@
 把河岸书店的RB与河弯转成矢量图。另存轮廓版。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「扩展描边」，
 再给出一个做法需要改变的条件。
+保留中心线稿，复制后扩展。叠对两稿的端帽和转角，查重叠区有无多余的小片。
 ```
 
-**品牌设计师为什么这样做**　避免缩放时线宽失配。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　轮廓便于交付，中心线更方便继续统一调整线宽。 [核对本组案例](#zh-check2)
 
 <a id="zh-p20"></a>
 
@@ -725,7 +738,7 @@
 
 **通俗解释**　笔画末端附加的小脚。
 
-![衬线示意图，笔画末端附加的小脚](figures/03-52.png)
+![衬线 · 无衬线 → 端部加字脚](figures/03-52.png)
 
 **初阶**
 
@@ -746,9 +759,10 @@
 把河岸书店的RB与河弯转成矢量图。测试细小字脚。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「衬线」，
 再给出一个做法需要改变的条件。
+在同一字高下给竖笔加两档字脚，缩印后记录哪一档开始和邻字粘连。
 ```
 
-**品牌设计师为什么这样做**　细节在缩小时会丢失。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　字脚占用两侧空白，修改后需要连同字距复查。 [核对本组案例](#zh-check2)
 
 <a id="zh-p21"></a>
 
@@ -758,7 +772,7 @@
 
 **通俗解释**　字腔通往外部的缺口。
 
-![字腔开口示意图，字腔通往外部的缺口](figures/03-53.png)
+![字腔开口 · e 的开口偏窄 → 扩大出口](figures/03-53.png)
 
 **初阶**
 
@@ -779,9 +793,10 @@
 把河岸书店的RB与河弯转成矢量图。扩大e的开口。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「字腔开口」，
 再给出一个做法需要改变的条件。
+固定 e 的横笔和外框，只抬高或下移下端收笔。指出最窄的通道，并检查像不像封闭的 o。
 ```
 
-**品牌设计师为什么这样做**　小尺寸易封口。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　开口决定字内与外界的白空间能否连通。 [核对本组案例](#zh-check2)
 
 <a id="zh-p22"></a>
 
@@ -791,7 +806,7 @@
 
 **通俗解释**　最粗和最细笔画差异。
 
-![粗细对比示意图，最粗和最细笔画差异](figures/03-54.png)
+![粗细对比 · 细横与粗竖 → 加强上下细笔](figures/03-54.png)
 
 **初阶**
 
@@ -812,9 +827,10 @@
 把河岸书店的RB与河弯转成矢量图。加固最细横笔。
 给放大轮廓与小尺寸栅格检查各一项。结合本例解释为什么这样用「粗细对比」，
 再给出一个做法需要改变的条件。
+按同一外轮廓测试两档细横。若最细处印断，先从内部加厚，再对照字腔有没有明显变小。
 ```
 
-**品牌设计师为什么这样做**　过细处烫印会断。 [核对本组案例](#zh-check2)
+**品牌设计师为什么这样做**　加固细笔会挤占内白，外框和内部都要看。 [核对本组案例](#zh-check2)
 
 <a id="zh-p23"></a>
 
@@ -824,7 +840,7 @@
 
 **通俗解释**　图文左右并置。
 
-![横式组合示意图，图文左右并置](figures/03-55.png)
+![横式组合 · 横招 · 英文 → 横招 · 中文](figures/03-55.png)
 
 **初阶**
 
@@ -845,9 +861,10 @@
 河岸书店要店招、帆布袋和头像三种应用。核对狭长招牌。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「横式组合」，
 再给出一个做法需要改变的条件。
+在同一净宽内替换中英文店名。分别记录图标宽、文字高度和图文间隔，禁止只把长名字压扁。
 ```
 
-**品牌设计师为什么这样做**　横向空间更充足。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　横招限制的是总宽，最长名称往往先出问题。 [核对本组案例](#zh-check3)
 
 <a id="zh-p24"></a>
 
@@ -857,7 +874,7 @@
 
 **通俗解释**　图文上下排列。
 
-![竖式组合示意图，图文上下排列](figures/03-56.png)
+![竖式组合 · 图上字下 → 中文版本](figures/03-56.png)
 
 **初阶**
 
@@ -878,9 +895,10 @@
 河岸书店要店招、帆布袋和头像三种应用。压缩头像总宽。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「竖式组合」，
 再给出一个做法需要改变的条件。
+将图和名称上下组合后套入圆裁。检查文字两端和顶部图形，超界时比较缩字与撤字。
 ```
 
-**品牌设计师为什么这样做**　方框内可放大图形。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　正方形中有空余，不代表圆形裁切后四角还能用。 [核对本组案例](#zh-check3)
 
 <a id="zh-p25"></a>
 
@@ -890,7 +908,7 @@
 
 **通俗解释**　主识别色。
 
-![品牌标准色示意图，主识别色](figures/03-57.png)
+![品牌标准色 · 屏幕参考值 → 印样待核对](figures/03-57.png)
 
 **初阶**
 
@@ -911,9 +929,10 @@
 河岸书店要店招、帆布袋和头像三种应用。索取确认色样。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「品牌标准色」，
 再给出一个做法需要改变的条件。
+分列屏幕参考值、材料、供应商样号和批准日期。缺实样就注明待打样，不直接推算唯一油墨配方。
 ```
 
-**品牌设计师为什么这样做**　屏幕截图会偏色。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　数值便于传递，批准样本才交代具体材料上的目标。 [核对本组案例](#zh-check3)
 
 <a id="zh-p26"></a>
 
@@ -923,7 +942,7 @@
 
 **通俗解释**　强化明暗区别的版本。
 
-![反差版示意图，强化明暗区别的版本](figures/03-58.png)
+![反差版 · 深底原色 → 换浅色提高明暗差](figures/03-58.png)
 
 **初阶**
 
@@ -944,9 +963,10 @@
 河岸书店要店招、帆布袋和头像三种应用。检查深色帆布。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「反差版」，
 再给出一个做法需要改变的条件。
+分别在明暗帆布上看外形和书脊细缝。标出底色吞掉哪处细节，再试局部扩大。
 ```
 
-**品牌设计师为什么这样做**　布纹会吞掉弱边缘。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　纤维与明暗都会影响边界，单纯换色未必够用。 [核对本组案例](#zh-check3)
 
 <a id="zh-p27"></a>
 
@@ -956,7 +976,7 @@
 
 **通俗解释**　转印箔层形成图案。
 
-![烫箔示意图，转印箔层形成图案](figures/03-59.png)
+![烫箔 · 印刷图形 → 金色为烫箔区示意](figures/03-59.png)
 
 **初阶**
 
@@ -977,9 +997,10 @@
 河岸书店要店招、帆布袋和头像三种应用。分离烫印层。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「烫箔」，
 再给出一个做法需要改变的条件。
+把烫箔区单独导出，叠回印刷层复核边界。注明供应商需确认的最小线宽、空隙和对位方式。
 ```
 
-**品牌设计师为什么这样做**　制版要独立轮廓。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　金色渐变只表现外观，不能告诉制版方箔落在哪里。 [核对本组案例](#zh-check3)
 
 <a id="zh-p28"></a>
 
@@ -989,7 +1010,7 @@
 
 **通俗解释**　压出低于表面的形状。
 
-![压凹示意图，压出低于表面的形状](figures/03-60.png)
+![压凹 · 压凹区域 → 下凹截面 · 夸张示意](figures/03-60.png)
 
 **初阶**
 
@@ -1010,9 +1031,10 @@
 河岸书店要店招、帆布袋和头像三种应用。比较厚纸凹纹。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「压凹」，
 再给出一个做法需要改变的条件。
+标出压下区域与观看面。列出实样应从正面、背面、斜光三处检查的问题。
 ```
 
-**品牌设计师为什么这样做**　靠阴影呈现轮廓。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　正面清楚的凹纹也可能在背面留下干扰印迹。 [核对本组案例](#zh-check3)
 
 <a id="zh-p29"></a>
 
@@ -1022,7 +1044,7 @@
 
 **通俗解释**　把图形编排为针迹。
 
-![刺绣数字化示意图，把图形编排为针迹](figures/03-61.png)
+![刺绣数字化 · 先检查字母空间 → 局部针向示意 · 非机绣文件](figures/03-61.png)
 
 **初阶**
 
@@ -1043,9 +1065,10 @@
 河岸书店要店招、帆布袋和头像三种应用。测试布袋小字。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「刺绣数字化」，
 再给出一个做法需要改变的条件。
+标出 RB 的小孔、最细竖笔和换针方向，向制版师索取同布试绣。不得把方向图当机器针迹文件。
 ```
 
-**品牌设计师为什么这样做**　针线有实体宽度。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　线材、底布和拉力共同影响边缘，矢量路径没有提供全部针迹信息。 [核对本组案例](#zh-check3)
 
 <a id="zh-p30"></a>
 
@@ -1055,7 +1078,7 @@
 
 **通俗解释**　派生各尺寸的基准图。
 
-![图标母版示意图，派生各尺寸的基准图](figures/03-62.png)
+![图标母版 · 母版与圆裁线 → 圆裁预览](figures/03-62.png)
 
 **初阶**
 
@@ -1076,9 +1099,10 @@
 河岸书店要店招、帆布袋和头像三种应用。记录头像裁切框。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「图标母版」，
 再给出一个做法需要改变的条件。
+在同一母版上叠加圆与圆角方框，列出两者都能留下的区域，检查四个极端点。
 ```
 
-**品牌设计师为什么这样做**　统一基准便于修订。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　把裁切放在母版上检查，能发现不同出口共用的越界问题。 [核对本组案例](#zh-check3)
 
 <a id="zh-p31"></a>
 
@@ -1088,7 +1112,7 @@
 
 **通俗解释**　矢量变像素。
 
-![栅格化示意图，矢量变像素](figures/03-63.png)
+![栅格化 · 圆形矢量 → 放大后的像素格](figures/03-63.png)
 
 **初阶**
 
@@ -1109,15 +1133,18 @@
 河岸书店要店招、帆布袋和头像三种应用。实看24像素版。
 写交付清单和每个渠道的拒收条件。结合本例解释为什么这样用「栅格化」，
 再给出一个做法需要改变的条件。
+导出 24 px 版按原尺寸看，再放大检查灰边。比较恰落整格与半格的竖边，保留原矢量稿。
 ```
 
-**品牌设计师为什么这样做**　大图不能验证小图边缘。 [核对本组案例](#zh-check3)
+**品牌设计师为什么这样做**　放大适合定位边缘，原尺寸更能反映最终阅读效果。 [核对本组案例](#zh-check3)
 
 [English](#english) · [标志设计](README.md#zh) · [TERMS](../../TERMS.md#zh-t03) · [图解 · Visual guide](../../GUIDE.md#f03)
 
 ---
 
 <a id="english"></a>
+
+[Next · From positioning to testing and redesign](studio.md#menu)
 
 [简体中文](#zh) · [Logo design](README.md#english) · [TERMS](../../TERMS.md#en-t03) · [图解 · Visual guide](../../GUIDE.md#f03)
 
@@ -1209,7 +1236,7 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Initials as identity.
 
-![Lettermark — Initials as identity](figures/03-33.png)
+![Lettermark · Name → Initials](figures/03-33.png)
 
 **Beginner**
 
@@ -1229,11 +1256,11 @@ Design a sign for a fictional bookshop called River Bend. Focus on
 
 ```text
 Design a sign for a fictional bookshop called River Bend. Set RB separately.
-Compare street and spine-stamp use and identify the essential shape. Explain
-the choice of “Lettermark” and show where this rule could fail.
+Compare street and spine-stamp use and identify the essential shape.
+Cover the name and read R and B separately. If they merge, open the gap before restoring the full name.
 ```
 
-**Professional reasoning · Brand designer**　Initials fit narrow spaces. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Initials save space but may mean little to a first-time visitor. [Check this case](#en-check1)
 
 <a id="en-p02"></a>
 
@@ -1243,7 +1270,7 @@ the choice of “Lettermark” and show where this rule could fail.
 
 **Plain meaning**　Interwoven initials.
 
-![Monogram — Interwoven initials](figures/03-34.png)
+![Monogram · Separate stems → Mirrored R and B share a stem](figures/03-34.png)
 
 **Beginner**
 
@@ -1263,11 +1290,11 @@ Design a sign for a fictional bookshop called River Bend. Focus on
 
 ```text
 Design a sign for a fictional bookshop called River Bend. Share a stem.
-Compare street and spine-stamp use and identify the essential shape. Explain
-the choice of “Monogram” and show where this rule could fail.
+Compare street and spine-stamp use and identify the essential shape.
+Compare upright initials with a reversed R sharing a stem. Mark both counters in B and separate the joint if only B survives.
 ```
 
-**Professional reasoning · Brand designer**　Shared strokes save width. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Sharing saves space at the risk of reversing a familiar reading direction. [Check this case](#en-check1)
 
 <a id="en-p03"></a>
 
@@ -1277,7 +1304,7 @@ the choice of “Monogram” and show where this rule could fail.
 
 **Plain meaning**　Recognizable object.
 
-![Pictorial mark — Recognizable object](figures/03-35.png)
+![Pictorial mark · Open pages and spine → Recognizable book](figures/03-35.png)
 
 **Beginner**
 
@@ -1298,10 +1325,10 @@ Design a sign for a fictional bookshop called River Bend. Focus on
 ```text
 Design a sign for a fictional bookshop called River Bend. Depict an open
 book. Compare street and spine-stamp use and identify the essential shape.
-Explain the choice of “Pictorial mark” and show where this rule could fail.
+Ask for an object description only. Remove page marks and then flatten the spine notch. Find when a roof reading appears.
 ```
 
-**Professional reasoning · Brand designer**　Objects signal category. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Progressive removal reveals the minimum cues for a book. [Check this case](#en-check1)
 
 <a id="en-p04"></a>
 
@@ -1311,7 +1338,7 @@ Explain the choice of “Pictorial mark” and show where this rule could fail.
 
 **Plain meaning**　Nonliteral geometry.
 
-![Abstract mark — Nonliteral geometry](figures/03-36.png)
+![Abstract mark · River bend → Paired currents](figures/03-36.png)
 
 **Beginner**
 
@@ -1332,11 +1359,11 @@ mark”. Suggest a bend with arcs. Show the key step and its result.
 ```text
 Design a sign for a fictional bookshop called River Bend. Suggest a bend
 with arcs. Compare street and spine-stamp use and identify the essential
-shape. Explain the choice of “Abstract mark” and show where this rule could
-fail.
+shape.
+Hold endpoints and vary the bends. If one wave suggests a signal, add a second bank and retest in monochrome.
 ```
 
-**Professional reasoning · Brand designer**　Arcs distinguish generic book shapes. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　The interpretation of an abstract curve depends on nearby cues and context. [Check this case](#en-check1)
 
 <a id="en-p05"></a>
 
@@ -1346,7 +1373,7 @@ fail.
 
 **Plain meaning**　Type enclosed with imagery.
 
-![Emblem — Type enclosed with imagery](figures/03-37.png)
+![Emblem · Enclosed signature → Inspect perimeter type](figures/03-37.png)
 
 **Beginner**
 
@@ -1367,11 +1394,11 @@ Set the name around a circle. Show the key step and its result.
 ```text
 Design a sign for a fictional bookshop called River Bend. Set the name
 around a circle. Compare street and spine-stamp use and identify the
-essential shape. Explain the choice of “Emblem” and show where this rule
-could fail.
+essential shape.
+Set RIVER BEND along the arc. Check tight pairs and lower-arc orientation. Supply a text-free small version with a switch criterion.
 ```
 
-**Professional reasoning · Brand designer**　Enclosures suit stamps. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Arcs change inner and outer letter spacing and can compromise small type first. [Check this case](#en-check1)
 
 <a id="en-p06"></a>
 
@@ -1381,7 +1408,7 @@ could fail.
 
 **Plain meaning**　Character-led identity.
 
-![Mascot logo — Character-led identity](figures/03-38.png)
+![Mascot logo · Waterbird → Reading pose](figures/03-38.png)
 
 **Beginner**
 
@@ -1402,11 +1429,11 @@ logo”. Show a reading waterbird. Show the key step and its result.
 ```text
 Design a sign for a fictional bookshop called River Bend. Show a reading
 waterbird. Compare street and spine-stamp use and identify the essential
-shape. Explain the choice of “Mascot logo” and show where this rule could
-fail.
+shape.
+Hide the book and beak in separate passes. Check character and action independently. Keep the eye line when removing feather detail.
 ```
 
-**Professional reasoning · Brand designer**　An action aids recall. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Species and action depend on different features. [Check this case](#en-check1)
 
 <a id="en-p07"></a>
 
@@ -1416,7 +1443,7 @@ fail.
 
 **Plain meaning**　Variable marks with fixed rules.
 
-![Dynamic identity — Variable marks with fixed rules](figures/03-39.png)
+![Dynamic identity · Spring → Summer → Autumn](figures/03-39.png)
 
 **Beginner**
 
@@ -1437,11 +1464,11 @@ identity”. Vary season but retain bend. Show the key step and its result.
 ```text
 Design a sign for a fictional bookshop called River Bend. Vary season but
 retain bend. Compare street and spine-stamp use and identify the essential
-shape. Explain the choice of “Dynamic identity” and show where this rule
-could fail.
+shape.
+Overlay three grayscale editions. Mark invariant bends and variable areas. Add a noncolor cue if the seasons must remain distinct.
 ```
 
-**Professional reasoning · Brand designer**　Invariants preserve recognition. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　Family resemblance and seasonal distinction require separate checks. [Check this case](#en-check1)
 
 <a id="en-p08"></a>
 
@@ -1451,7 +1478,7 @@ could fail.
 
 **Plain meaning**　Supporting brand motif.
 
-![Secondary graphic — Supporting brand motif](figures/03-40.png)
+![Secondary graphic · River motif → Packaging repeat](figures/03-40.png)
 
 **Beginner**
 
@@ -1473,11 +1500,11 @@ result.
 ```text
 Design a sign for a fictional bookshop called River Bend. Repeat waves on
 wrapping. Compare street and spine-stamp use and identify the essential
-shape. Explain the choice of “Secondary graphic” and show where this rule
-could fail.
+shape.
+Repeat the river across all edges. Simulate folds and cropping. Mark the quiet zone nearest the main logo.
 ```
 
-**Professional reasoning · Brand designer**　Fragments evoke identity. [Check this case](#en-check1)
+**Professional reasoning · Brand designer**　On folded packaging, a fragment can compete with the primary mark. [Check this case](#en-check1)
 
 <a id="en-p09"></a>
 
@@ -1487,7 +1514,7 @@ could fail.
 
 **Plain meaning**　Point defining a path.
 
-![Anchor point — Point defining a path](figures/03-41.png)
+![Anchor point · Top extremum → Endpoints](figures/03-41.png)
 
 **Beginner**
 
@@ -1507,11 +1534,11 @@ points at extrema. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Place points at extrema. Check
-enlarged outlines and tiny raster output. Explain the choice of “Anchor
-point” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Keep both endpoints and compare the curve before and after a point is inserted at the summit. Flag new flat spots.
 ```
 
-**Professional reasoning · Brand designer**　Fewer bumps result. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Placement determines editability. More points need not mean a smoother path. [Check this case](#en-check2)
 
 <a id="en-p10"></a>
 
@@ -1521,7 +1548,7 @@ point” and show where this rule could fail.
 
 **Plain meaning**　Curve direction control.
 
-![Control handle — Curve direction control](figures/03-42.png)
+![Control handle · Long handle → Shorter right handle](figures/03-42.png)
 
 **Beginner**
 
@@ -1541,11 +1568,11 @@ Shorten inner handles. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Shorten inner handles. Check
-enlarged outlines and tiny raster output. Explain the choice of “Control
-handle” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Hold the right endpoint and handle angle. Vary only length and overlay the shift of the summit and bend onset.
 ```
 
-**Professional reasoning · Brand designer**　Short handles tame bulges. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Changing angle and length together obscures the source of a bump. [Check this case](#en-check2)
 
 <a id="en-p11"></a>
 
@@ -1555,7 +1582,7 @@ handle” and show where this rule could fail.
 
 **Plain meaning**　Join with aligned tangents.
 
-![Smooth point — Join with aligned tangents](figures/03-43.png)
+![Smooth point · Flowing curve → Collinear handles](figures/03-43.png)
 
 **Beginner**
 
@@ -1575,11 +1602,11 @@ Smooth the river bend. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Smooth the river bend. Check
-enlarged outlines and tiny raster output. Explain the choice of “Smooth
-point” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Extend the two handle directions at the middle join. Return to actual size and check for a sudden bend.
 ```
 
-**Professional reasoning · Brand designer**　Continuous tangents remove kinks. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Collinear handles support a common tangent. Curvature still needs inspection. [Check this case](#en-check2)
 
 <a id="en-p12"></a>
 
@@ -1589,7 +1616,7 @@ point” and show where this rule could fail.
 
 **Plain meaning**　Join allowing separate directions.
 
-![Corner point — Join allowing separate directions](figures/03-44.png)
+![Corner point · Corner → Curve instead](figures/03-44.png)
 
 **Beginner**
 
@@ -1609,11 +1636,11 @@ page tips sharp. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Keep page tips sharp. Check
-enlarged outlines and tiny raster output. Explain the choice of “Corner
-point” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Compare a sharp corner with an arc between the same endpoints. Identify the turn that conveys a fold.
 ```
 
-**Professional reasoning · Brand designer**　Corners suggest folds. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Automatic smoothing can erase a meaningful corner. [Check this case](#en-check2)
 
 <a id="en-p13"></a>
 
@@ -1623,7 +1650,7 @@ point” and show where this rule could fail.
 
 **Plain meaning**　Unjoined endpoints.
 
-![Open path — Unjoined endpoints](figures/03-45.png)
+![Open path · Two endpoints → Open gap remains](figures/03-45.png)
 
 **Beginner**
 
@@ -1643,11 +1670,11 @@ river ends. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Inspect river ends. Check
-enlarged outlines and tiny raster output. Explain the choice of “Open path”
-and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Temporarily mark both ends. Disable fill to expose joins and log openings meant to remain.
 ```
 
-**Professional reasoning · Brand designer**　Terminals affect strokes. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　A fill preview can conceal an unjoined path. [Check this case](#en-check2)
 
 <a id="en-p14"></a>
 
@@ -1657,7 +1684,7 @@ and show where this rule could fail.
 
 **Plain meaning**　Joined contour.
 
-![Closed path — Joined contour](figures/03-46.png)
+![Closed path · End joined to start → Enclosed form](figures/03-46.png)
 
 **Beginner**
 
@@ -1677,11 +1704,11 @@ the page outline. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Close the page outline. Check
-enlarged outlines and tiny raster output. Explain the choice of “Closed
-path” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Inspect whether endpoints truly join. Compare overlapping nodes with an explicit close operation and inspect the fill.
 ```
 
-**Professional reasoning · Brand designer**　Closed shapes fill predictably. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Coincident endpoints can separate during editing unless joined. [Check this case](#en-check2)
 
 <a id="en-p15"></a>
 
@@ -1691,7 +1718,7 @@ path” and show where this rule could fail.
 
 **Plain meaning**　Subpaths defining one fill.
 
-![Compound path — Subpaths defining one fill](figures/03-47.png)
+![Compound path · Green through both holes → Change the backing](figures/03-47.png)
 
 **Beginner**
 
@@ -1711,11 +1738,11 @@ Preserve both B holes. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Preserve both B holes. Check
-enlarged outlines and tiny raster output. Explain the choice of “Compound
-path” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Place B over two solid colors and a striped backing. Inspect whether the actual background shows through.
 ```
 
-**Professional reasoning · Brand designer**　White patches hide backgrounds. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　A white patch can imitate transparency on white paper. [Check this case](#en-check2)
 
 <a id="en-p16"></a>
 
@@ -1725,7 +1752,7 @@ path” and show where this rule could fail.
 
 **Plain meaning**　Stroke placement relative to path.
 
-![Stroke alignment — Stroke placement relative to path](figures/03-48.png)
+![Stroke alignment · Inside → Centered → Outside](figures/03-48.png)
 
 **Beginner**
 
@@ -1745,11 +1772,11 @@ Compare inside and outside strokes. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Compare inside and outside
-strokes. Check enlarged outlines and tiny raster output. Explain the choice
-of “Stroke alignment” and show where this rule could fail.
+strokes. Check enlarged outlines and tiny raster output.
+Fix a radius of 10 and a stroke of 4. Predict outer radii for inside, centered and outside alignment and check editor support.
 ```
 
-**Professional reasoning · Brand designer**　Bounds can change. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　For an ideal circle the outer radii are 10, 12 and 14. Footprint changes even when the path stays put. [Check this case](#en-check2)
 
 <a id="en-p17"></a>
 
@@ -1759,7 +1786,7 @@ of “Stroke alignment” and show where this rule could fail.
 
 **Plain meaning**　End of an open stroke.
 
-![Line cap — End of an open stroke](figures/03-49.png)
+![Line cap · Butt → Round → Square](figures/03-49.png)
 
 **Beginner**
 
@@ -1779,11 +1806,11 @@ and round caps. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Try butt and round caps. Check
-enlarged outlines and tiny raster output. Explain the choice of “Line cap”
-and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Use equal paths and stroke widths. Measure extension past each end and compensate for equal visible length.
 ```
 
-**Professional reasoning · Brand designer**　Round caps extend reach. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Butt caps end at the path. Round and square caps add half a stroke width per end on a straight line. [Check this case](#en-check2)
 
 <a id="en-p18"></a>
 
@@ -1793,7 +1820,7 @@ and show where this rule could fail.
 
 **Plain meaning**　Extended edges meeting at a point.
 
-![Miter join — Extended edges meeting at a point](figures/03-50.png)
+![Miter join · Miter → Bevel](figures/03-50.png)
 
 **Beginner**
 
@@ -1813,11 +1840,11 @@ spikes on the R leg. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Limit spikes on the R leg.
-Check enlarged outlines and tiny raster output. Explain the choice of “Miter
-join” and show where this rule could fail.
+Check enlarged outlines and tiny raster output.
+Close the angle at fixed weight. Record where the tip clips and compare with an explicit bevel.
 ```
 
-**Professional reasoning · Brand designer**　Acute joins make spikes. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Acute miters project farther and can reach the artboard edge. [Check this case](#en-check2)
 
 <a id="en-p19"></a>
 
@@ -1827,7 +1854,7 @@ join” and show where this rule could fail.
 
 **Plain meaning**　Stroke converted to filled shape.
 
-![Outline stroke — Stroke converted to filled shape](figures/03-51.png)
+![Outline stroke · Centerline → Outline](figures/03-51.png)
 
 **Beginner**
 
@@ -1847,11 +1874,11 @@ Save an outlined copy. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Save an outlined copy. Check
-enlarged outlines and tiny raster output. Explain the choice of “Outline
-stroke” and show where this rule could fail.
+enlarged outlines and tiny raster output.
+Keep the centerline. Expand a copy, overlay caps and joins and inspect overlaps for stray fragments.
 ```
 
-**Professional reasoning · Brand designer**　Outlines preserve scaled proportions. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Outlines simplify transfer while centerlines preserve easy weight edits. [Check this case](#en-check2)
 
 <a id="en-p20"></a>
 
@@ -1861,7 +1888,7 @@ stroke” and show where this rule could fail.
 
 **Plain meaning**　Small finishing strokes.
 
-![Serif — Small finishing strokes](figures/03-52.png)
+![Serif · Sans serif → Serif](figures/03-52.png)
 
 **Beginner**
 
@@ -1881,11 +1908,11 @@ terminals. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Test tiny terminals. Check
-enlarged outlines and tiny raster output. Explain the choice of “Serif” and
-show where this rule could fail.
+enlarged outlines and tiny raster output.
+Add two serif lengths at fixed height. Record when the foot touches a neighboring letter in a reduced proof.
 ```
 
-**Professional reasoning · Brand designer**　Fine detail disappears small. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Serifs consume lateral space and require a spacing check. [Check this case](#en-check2)
 
 <a id="en-p21"></a>
 
@@ -1895,7 +1922,7 @@ show where this rule could fail.
 
 **Plain meaning**　Opening into a letterform.
 
-![Aperture — Opening into a letterform](figures/03-53.png)
+![Aperture · Tight aperture → Open aperture](figures/03-53.png)
 
 **Beginner**
 
@@ -1915,11 +1942,11 @@ e. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Open the e. Check enlarged
-outlines and tiny raster output. Explain the choice of “Aperture” and show
-where this rule could fail.
+outlines and tiny raster output.
+Keep the e bar and bounds fixed. Move only the lower terminal. Locate the narrowest opening and check for an o reading.
 ```
 
-**Professional reasoning · Brand designer**　Small gaps clog. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　An aperture connects internal white space to the outside. [Check this case](#en-check2)
 
 <a id="en-p22"></a>
 
@@ -1929,7 +1956,7 @@ where this rule could fail.
 
 **Plain meaning**　Variation in stroke thickness.
 
-![Stroke contrast — Variation in stroke thickness](figures/03-54.png)
+![Stroke contrast · High contrast → Stronger hairlines](figures/03-54.png)
 
 **Beginner**
 
@@ -1949,11 +1976,11 @@ Strengthen thin crossbars. Show the key step and its result.
 
 ```text
 Vectorize RB and a river bend for a bookshop. Strengthen thin crossbars.
-Check enlarged outlines and tiny raster output. Explain the choice of
-“Stroke contrast” and show where this rule could fail.
+Check enlarged outlines and tiny raster output.
+Test two hairline weights inside one contour. Thicken inward if strokes break and check how much counter space is lost.
 ```
 
-**Professional reasoning · Brand designer**　Foil can lose hairlines. [Check this case](#en-check2)
+**Professional reasoning · Brand designer**　Reinforcing a hairline consumes inner space even at constant outer size. [Check this case](#en-check2)
 
 <a id="en-p23"></a>
 
@@ -1963,7 +1990,7 @@ Check enlarged outlines and tiny raster output. Explain the choice of
 
 **Plain meaning**　Side-by-side arrangement.
 
-![Horizontal lockup — Side-by-side arrangement](figures/03-55.png)
+![Horizontal lockup · Wide sign → Chinese version](figures/03-55.png)
 
 **Beginner**
 
@@ -1983,11 +2010,11 @@ Check a long sign. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Check a long sign. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Horizontal lockup” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Swap Chinese and English in a fixed width. Record symbol width, text height and gap without distorting the longer name.
 ```
 
-**Professional reasoning · Brand designer**　Wide signs suit side-by-side type. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　A horizontal sign constrains total width. The longest name can fail first. [Check this case](#en-check3)
 
 <a id="en-p24"></a>
 
@@ -1997,7 +2024,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Vertical arrangement.
 
-![Stacked lockup — Vertical arrangement](figures/03-56.png)
+![Stacked lockup · Stacked → Chinese variant](figures/03-56.png)
 
 **Beginner**
 
@@ -2017,11 +2044,11 @@ Reduce avatar width. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Reduce avatar width. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Stacked lockup” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Mask the stack with a circle. Check name ends and symbol top. Compare reducing and removing type if clipped.
 ```
 
-**Professional reasoning · Brand designer**　Stacking enlarges the symbol. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　Unused square corners may be lost under a circular crop. [Check this case](#en-check3)
 
 <a id="en-p25"></a>
 
@@ -2031,7 +2058,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Principal identity color.
 
-![Primary brand color — Principal identity color](figures/03-57.png)
+![Primary brand color · Screen reference → Verify on stock](figures/03-57.png)
 
 **Beginner**
 
@@ -2051,11 +2078,11 @@ color”. Request approved swatch. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Request approved swatch. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Primary brand color” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Separate screen values, material, vendor sample ID and approval date. Request a proof before claiming an ink match.
 ```
 
-**Professional reasoning · Brand designer**　Screenshots can drift. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　A code travels easily. An approved swatch defines the target on actual material. [Check this case](#en-check3)
 
 <a id="en-p26"></a>
 
@@ -2065,7 +2092,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Variant with stronger contrast.
 
-![High-contrast variant — Variant with stronger contrast](figures/03-58.png)
+![High-contrast variant · Low separation → Light variant](figures/03-58.png)
 
 **Beginner**
 
@@ -2085,11 +2112,11 @@ variant”. Test dark fabric. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Test dark fabric. List
-deliverables and rejection criteria by channel. Explain the choice of
-“High-contrast variant” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Inspect contours and spine gaps on both canvas tones. Mark a detail lost against the backing and widen it locally.
 ```
 
-**Professional reasoning · Brand designer**　Texture obscures weak edges. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　Texture and tone both affect edges. A color swap may not suffice. [Check this case](#en-check3)
 
 <a id="en-p27"></a>
 
@@ -2099,7 +2126,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Transferring foil to a surface.
 
-![Foil stamping — Transferring foil to a surface](figures/03-59.png)
+![Foil stamping · Print reference → Foil mask in gold](figures/03-59.png)
 
 **Beginner**
 
@@ -2119,11 +2146,11 @@ Isolate foil artwork. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Isolate foil artwork. List
-deliverables and rejection criteria by channel. Explain the choice of “Foil
-stamping” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Isolate the foil mask and overlay it on the print layer. Request minimum stroke, gap and alignment instructions from the vendor.
 ```
 
-**Professional reasoning · Brand designer**　Production needs separate shapes. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　A metallic preview cannot identify the precise die area. [Check this case](#en-check3)
 
 <a id="en-p28"></a>
 
@@ -2133,7 +2160,7 @@ stamping” and show where this rule could fail.
 
 **Plain meaning**　Recessed impression.
 
-![Debossing — Recessed impression](figures/03-60.png)
+![Debossing · Deboss area → Recessed cross-section](figures/03-60.png)
 
 **Beginner**
 
@@ -2153,11 +2180,11 @@ recessed thick stock. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Test recessed thick stock.
-List deliverables and rejection criteria by channel. Explain the choice of
-“Debossing” and show where this rule could fail.
+List deliverables and rejection criteria by channel.
+Mark the recessed region and viewing face. List inspections for front, reverse and grazing light.
 ```
 
-**Professional reasoning · Brand designer**　Shadow defines the mark. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　A clean recess can interfere with content on the reverse. [Check this case](#en-check3)
 
 <a id="en-p29"></a>
 
@@ -2167,7 +2194,7 @@ List deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Translating art into stitches.
 
-![Embroidery digitizing — Translating art into stitches](figures/03-61.png)
+![Embroidery digitizing · Inspect letter spacing → Stitch direction detail only](figures/03-61.png)
 
 **Beginner**
 
@@ -2187,11 +2214,11 @@ digitizing”. Test stitched tote type. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Test stitched tote type. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Embroidery digitizing” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Mark counters, fine stems and stitch turns in RB. Request a sew-out on matching fabric. A diagram cannot serve as machine instructions.
 ```
 
-**Professional reasoning · Brand designer**　Thread has physical width. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　Thread, fabric and tension affect edges. Vector paths do not encode the full stitch plan. [Check this case](#en-check3)
 
 <a id="en-p30"></a>
 
@@ -2201,7 +2228,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Source for size variants.
 
-![Master icon — Source for size variants](figures/03-62.png)
+![Master icon · Master and crop → Mask preview](figures/03-62.png)
 
 **Beginner**
 
@@ -2221,11 +2248,11 @@ avatar crop. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Record avatar crop. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Master icon” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Overlay circle and rounded square on the master. Identify their shared visible region and check outer points.
 ```
 
-**Professional reasoning · Brand designer**　One master simplifies revision. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　Testing masks together exposes a shared vulnerability across exports. [Check this case](#en-check3)
 
 <a id="en-p31"></a>
 
@@ -2235,7 +2262,7 @@ deliverables and rejection criteria by channel. Explain the choice of
 
 **Plain meaning**　Rendering vectors to pixels.
 
-![Rasterization — Rendering vectors to pixels](figures/03-63.png)
+![Rasterization · Vector circle → Enlarged pixel grid](figures/03-63.png)
 
 **Beginner**
 
@@ -2255,10 +2282,10 @@ Inspect at 24 pixels. Show the key step and its result.
 
 ```text
 Prepare sign, tote and avatar for River Bend. Inspect at 24 pixels. List
-deliverables and rejection criteria by channel. Explain the choice of
-“Rasterization” and show where this rule could fail.
+deliverables and rejection criteria by channel.
+Inspect the 24 px export at size, then magnify edge pixels. Compare integer and half-grid vertical edges. Keep the vector master.
 ```
 
-**Professional reasoning · Brand designer**　Large previews hide edge loss. [Check this case](#en-check3)
+**Professional reasoning · Brand designer**　Magnification diagnoses edges. Actual size tests the finished reading. [Check this case](#en-check3)
 
 [简体中文](#zh) · [Logo design](README.md#english) · [TERMS](../../TERMS.md#en-t03) · [图解 · Visual guide](../../GUIDE.md#f03)

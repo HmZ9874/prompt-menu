@@ -4,7 +4,13 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../03-标志设计.md)
 
-# 标志设计 · 63 项分级菜单
+# 标志设计 · 130 项分级菜单
+
+> [**新增 67 项 · 从简报到改版**](studio.md#menu)　/　[山页书店完整委托 · Full brief](studio.md#start)　/　[研究与技术资料 · Sources](studio.md#sources)
+>
+> [定位与方向](studio.md#g1)　·　[构思与视觉组织](studio.md#g2)　·　[造型风格](studio.md#g3)　·　[网格与曲线精修](studio.md#g4)　·　[中文字标](studio.md#g5)　·　[拉丁字标](studio.md#g6)　·　[品牌家族与组合](studio.md#g7)　·　[色彩与印前](studio.md#g8)　·　[数字端与交付](studio.md#g9)　·　[验证、检索与改版](studio.md#g10)
+
+**原有 63 项的读法**　本页 32 项，另有 31 项图解。下方按场景选题，也可以直接去[新专题](studio.md#menu)。
 
 > [**图解与专业术语 · 31 项**](field.md#zh)　[标志类型](field.md#zh-g1) · [路径与字形](field.md#zh-g2) · [品牌交付](field.md#zh-g3)
 
@@ -49,7 +55,7 @@
 | [遮罩](#zh-15) | Mask | 限制图形可见区域的边界。 | 圆裁保护 |
 | [油墨扩散](#zh-16) | Ink spread | 印刷时墨迹扩大，可能填掉细小空隙。 | 深杯浅墨 |
 | [样机展示](#zh-17) | Mockup | 把设计模拟到应用物上预览效果。 | 撤去样机 |
-| [无提示识别](#zh-18) | Unaided recognition | 不透露答案，先记录受测者认出什么。 | 盲认测试 |
+| [无提示识别](#zh-18) | Open-ended identification | 不透露答案，先记录受测者认出什么。 | 盲认测试 |
 | [单变量对照](#zh-19) | Single-variable comparison | 两稿只改变一个特征来定位差异。 | 轮廓碰撞 |
 | [版本冻结](#zh-20) | Design freeze | 确定交付基准，后续更改需另作记录。 | 版本冻结 |
 
@@ -59,7 +65,7 @@
 
 | 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| [图形标](#zh-x01) | Pictorial mark | 以可识别物象代表品牌。 | [品牌联想](01-品牌联想.md#zh) |
+| [独立图形标](#zh-x01) | Standalone symbol | 撤掉店名后仍可单独使用的符号，可以具象也可以抽象。 | [品牌联想](01-品牌联想.md#zh) |
 | [组合标](#zh-x02) | Combination mark | 把图形与文字组合使用。 | [图形合并](02-图形合并.md#zh) |
 | [封闭性](#zh-x03) | Closure | 视觉会补全轮廓中的部分缺口。 | [留白与负形](03-留白与负形.md#zh) |
 | [字偶距](#zh-x04) | Kerning | 单独调整特定两字之间的间距。 | [字标关系](04-字标关系.md#zh) |
@@ -104,7 +110,7 @@
 
 **远距识别 · Distance recognition**　缩小视角后仍能认出标志轮廓。　[术语表](#zh-terms)
 
-![远距识别示意图，缩小视角后仍能认出标志轮廓](figures/03-01.png)
+![远距识别 · 鸟身与面包 → 中距离 → 远看示意](figures/03-01.png)
 
 **适合**　写远看仍可认的方案。
 
@@ -143,7 +149,7 @@
 
 **小尺寸可辨性 · Small-size legibility**　缩到目标像素后细节仍能区分。　[术语表](#zh-terms)
 
-![小尺寸可辨性示意图，缩到目标像素后细节仍能区分](figures/03-02.png)
+![小尺寸可辨性 · 大圆裁 → 小头像 → 查眼睛与刻痕](figures/03-02.png)
 
 **适合**　做圆形小图标。
 
@@ -182,7 +188,7 @@
 
 **标志保护区 · Clear space**　标志周围避免其他元素侵入的范围。　[术语表](#zh-terms)
 
-![标志保护区示意图，标志周围避免其他元素侵入的范围](figures/03-03.png)
+![标志保护区 · 边界内保持空白 → 右下侵入](figures/03-03.png)
 
 **适合**　给纸袋贴纸排版。
 
@@ -225,7 +231,7 @@
 
 **品牌联想 · Brand association**　看到标志时想到的行业、属性和感受。　[术语表](#zh-terms)
 
-![品牌联想示意图，看到标志时想到的行业、属性和感受](figures/03-04.png)
+![品牌联想 · 唱片 → 回声 → 组合读法](figures/03-04.png)
 
 **适合**　列三种回声符号。
 
@@ -264,7 +270,7 @@
 
 **共用轮廓 · Shared contour**　两个形象共用一段边界。　[术语表](#zh-terms)
 
-![共用轮廓示意图，两个形象共用一段边界](figures/03-05.png)
+![共用轮廓 · 分开的声波 → 唱片沟槽作第一道波纹](figures/03-05.png)
 
 **适合**　合并圆盘和声波。
 
@@ -303,7 +309,7 @@
 
 **负形 · Negative space**　由实形边界围出或暗示的空白形状。　[术语表](#zh-terms)
 
-![负形示意图，由实形边界围出或暗示的空白形状](figures/03-06.png)
+![负形 · 纸色留出唱针 → 模拟增墨后细缝](figures/03-06.png)
 
 **适合**　用空隙表现唱针。
 
@@ -342,7 +348,7 @@
 
 **视觉居中 · Optical centering**　按视觉重量修正几何居中位置。　[术语表](#zh-terms)
 
-![视觉居中示意图，按视觉重量修正几何居中位置](figures/03-07.png)
+![视觉居中 · 按外框对中 → 试向右移 · 重看黑圆](figures/03-07.png)
 
 **适合**　安排图与店名居中。
 
@@ -381,7 +387,7 @@
 
 **响应式标志 · Responsive logo**　按显示尺寸准备不同细节量的标志版本。　[术语表](#zh-terms)
 
-![响应式标志示意图，按显示尺寸准备不同细节量的标志版本](figures/03-08.png)
+![响应式标志 · 主标与店名 → 去字 → 只留一道回声](figures/03-08.png)
 
 **适合**　规划大中小三版。
 
@@ -420,7 +426,7 @@
 
 **反白标志 · Reversed logo**　深色底上使用浅色主体的标志版本。　[术语表](#zh-terms)
 
-![反白标志示意图，深色底上使用浅色主体的标志版本](figures/03-09.png)
+![反白标志 · 浅底正稿 → 深底反白 · 检查唱针](figures/03-09.png)
 
 **适合**　给深底版本提修改。
 
@@ -459,7 +465,7 @@
 
 **视觉识别规范 · Visual identity guidelines**　规定版本、色彩、尺寸和文件用途。　[术语表](#zh-terms)
 
-![视觉识别规范示意图，规定版本、色彩、尺寸和文件用途](figures/03-10.png)
+![视觉识别规范 · 网页图形 → 单墨章 · 待打样](figures/03-10.png)
 
 **适合**　命名网页和印刷文件。
 
@@ -502,7 +508,7 @@
 
 **轮廓简化 · Silhouette simplification**　压缩内部细节，保留外形识别点。　[术语表](#zh-terms)
 
-![轮廓简化示意图，压缩内部细节，保留外形识别点](figures/03-11.png)
+![轮廓简化 · 多组针叶 → 一次分叉](figures/03-11.png)
 
 **变化**　把受众改为赶时间的通勤者，线条节奏怎么变？
 
@@ -551,7 +557,7 @@
 
 **品类线索 · Category cue**　让人判断物件或行业的关键特征。　[术语表](#zh-terms)
 
-![品类线索示意图，让人判断物件或行业的关键特征](figures/03-12.png)
+![品类线索 · 杯耳提示 → 撤去杯耳 → 补杯口弧线](figures/03-12.png)
 
 **变化**　拿掉杯耳，再看能否认出杯子？
 
@@ -600,7 +606,7 @@
 
 **图底关系 · Figure–ground relationship**　观察者如何区分前景形状与背景。　[术语表](#zh-terms)
 
-![图底关系示意图，观察者如何区分前景形状与背景](figures/03-13.png)
+![图底关系 · 正形与枝杈空隙 → 反转后查开口](figures/03-13.png)
 
 **变化**　把黑白对调，找最先消失的缺口。
 
@@ -649,7 +655,7 @@
 
 **字标 · Wordmark**　以经过设计的品牌文字作为标志。　[术语表](#zh-terms)
 
-![字标示意图，以经过设计的品牌文字作为标志](figures/03-14.png)
+![字标 · 图文版 → 只留店名](figures/03-14.png)
 
 **变化**　只留中文两字，检查是否仍有品牌特征。
 
@@ -698,7 +704,7 @@
 
 **遮罩 · Mask**　限制图形可见区域的边界。　[术语表](#zh-terms)
 
-![遮罩示意图，限制图形可见区域的边界](figures/03-15.png)
+![遮罩 · 枝梢出界 → 收短外枝](figures/03-15.png)
 
 **变化**　改成圆形裁切，枝梢会碰边吗？
 
@@ -747,7 +753,7 @@
 
 **油墨扩散 · Ink spread**　印刷时墨迹扩大，可能填掉细小空隙。　[术语表](#zh-terms)
 
-![油墨扩散示意图，印刷时墨迹扩大，可能填掉细小空隙](figures/03-16.png)
+![油墨扩散 · 深底透出两股蒸汽 → 浅墨侵入 · 间距不足](figures/03-16.png)
 
 **变化**　改在深色杯上印浅色墨，哪些负形要重画？
 
@@ -796,7 +802,7 @@
 
 **样机展示 · Mockup**　把设计模拟到应用物上预览效果。　[术语表](#zh-terms)
 
-![样机展示示意图，把设计模拟到应用物上预览效果](figures/03-17.png)
+![样机展示 · 杯身样机 → 撤掉载体](figures/03-17.png)
 
 **变化**　移除所有样机背景，只看图形还能判断哪些问题？
 
@@ -847,9 +853,9 @@
 
 [English](#en-18) · [本页目录](#zh) · [轮廓碰撞](#zh-19)
 
-**无提示识别 · Unaided recognition**　不透露答案，先记录受测者认出什么。　[术语表](#zh-terms)
+**无提示识别 · Open-ended identification**　不透露答案，先记录受测者认出什么。　[术语表](#zh-terms)
 
-![无提示识别示意图，不透露答案，先记录受测者认出什么](figures/03-18.png)
+![无提示识别 · 先看图 → 不提示行业](figures/03-18.png)
 
 **适合**　写无提示提问。
 
@@ -888,7 +894,7 @@
 
 **单变量对照 · Single-variable comparison**　两稿只改变一个特征来定位差异。　[术语表](#zh-terms)
 
-![单变量对照示意图，两稿只改变一个特征来定位差异](figures/03-19.png)
+![单变量对照 · 浅凹口 → 只加深凹口](figures/03-19.png)
 
 **适合**　检查和房产标志的混淆。
 
@@ -927,7 +933,7 @@
 
 **版本冻结 · Design freeze**　确定交付基准，后续更改需另作记录。　[术语表](#zh-terms)
 
-![版本冻结示意图，确定交付基准，后续更改需另作记录](figures/03-20.png)
+![版本冻结 · 视觉已确认 → 生产样待确认](figures/03-20.png)
 
 **适合**　写定稿确认单。
 
@@ -962,13 +968,13 @@
 
 <a id="zh-x01"></a>
 
-### 扩展 01　图形标 · Pictorial mark
+### 扩展 01　独立图形标 · Standalone symbol
 
 [English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
-**通俗解释**　以可识别物象代表品牌。
+**通俗解释**　撤掉店名后仍可单独使用的符号，可以具象也可以抽象。
 
-![图形标示意图，以可识别物象代表品牌](figures/03-21.png)
+![独立图形标 · 独立扳手与针眼 → 缩小后检查针眼](figures/03-21.png)
 
 **初阶**
 
@@ -990,10 +996,12 @@
 为社区修理铺「补丁 Patch」设计针线与扳手标志，
 应用在招牌和16像素图标。画独立符号。用扳手开口接出针眼，不依赖文字。
 写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
-以「图形标」为重点，解释一处判断及其依据。
+以「独立图形标」为重点，解释一处判断及其依据。
 ```
 
 **品牌设计师为什么这样做**　独立轮廓方便在方形头像里复用。
+
+**辨析**　独立图形标关心“能不能离开名字使用”，[象形标](field.md#zh-p03)关心“能不能看出具体物件”。抽象的河弯也可独立使用。
 
 <a id="zh-x02"></a>
 
@@ -1003,7 +1011,7 @@
 
 **通俗解释**　把图形与文字组合使用。
 
-![组合标示意图，把图形与文字组合使用](figures/03-22.png)
+![组合标 · 横向配合 → 上下配合](figures/03-22.png)
 
 **初阶**
 
@@ -1040,7 +1048,7 @@
 
 **通俗解释**　视觉会补全轮廓中的部分缺口。
 
-![封闭性示意图，视觉会补全轮廓中的部分缺口](figures/03-23.png)
+![封闭性 · 小缺口 · 仍像圆 → 大缺口 · 可能读成弧](figures/03-23.png)
 
 **初阶**
 
@@ -1077,20 +1085,20 @@
 
 **通俗解释**　单独调整特定两字之间的间距。
 
-![字偶距示意图，单独调整特定两字之间的间距](figures/03-24.png)
+![字偶距 · Pa 偏松 → 缩小 Pa 间隔](figures/03-24.png)
 
 **初阶**
 
 ```text
 为社区修理铺「补丁 Patch」设计针线与扳手标志，
-应用在招牌和16像素图标。单调字母对。
+应用在招牌和16像素图标。单独调整一对字母。
 ```
 
 **中阶**
 
 ```text
 为社区修理铺「补丁 Patch」设计针线与扳手标志，
-应用在招牌和16像素图标。单调字母对。先检查 Pa 和 at 的空隙，
+应用在招牌和16像素图标。单独调整一对字母。先检查 Pa 和 at 的空隙，
 再和全词节奏比较。
 ```
 
@@ -1098,7 +1106,7 @@
 
 ```text
 为社区修理铺「补丁 Patch」设计针线与扳手标志，
-应用在招牌和16像素图标。单调字母对。先检查 Pa 和 at 的空隙，
+应用在招牌和16像素图标。单独调整一对字母。先检查 Pa 和 at 的空隙，
 再和全词节奏比较。写出制图步骤，
 分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「字偶距」为重点，
 解释一处判断及其依据。
@@ -1114,7 +1122,7 @@
 
 **通俗解释**　标志仍满足识别要求的最小尺寸。
 
-![最小使用尺寸示意图，标志仍满足识别要求的最小尺寸](figures/03-25.png)
+![最小使用尺寸 · 先看开口 → 再看孔眼 → 原尺寸另测](figures/03-25.png)
 
 **初阶**
 
@@ -1151,7 +1159,7 @@
 
 **通俗解释**　用单一油墨关系表达标志。
 
-![单色稿示意图，用单一油墨关系表达标志](figures/03-26.png)
+![单色稿 · 两色 → 单色可分](figures/03-26.png)
 
 **初阶**
 
@@ -1186,7 +1194,7 @@
 
 **通俗解释**　保存可编辑路径的基准文件。
 
-![矢量源文件示意图，保存可编辑路径的基准文件](figures/03-27.png)
+![矢量源文件 · 节点仍可编辑 → 放大开口检查](figures/03-27.png)
 
 **初阶**
 
@@ -1222,7 +1230,7 @@
 
 **通俗解释**　为让形状看起来等大而做的小幅修正。
 
-![视觉补偿示意图，为让形状看起来等大而做的小幅修正](figures/03-28.png)
+![视觉补偿 · 几何等高 → 圆形略微放大](figures/03-28.png)
 
 **初阶**
 
@@ -1258,7 +1266,7 @@
 
 **通俗解释**　字形笔画围成的空白。
 
-![内白示意图，字形笔画围成的空白](figures/03-29.png)
+![内白 · P 的内白 → 缩小复查](figures/03-29.png)
 
 **初阶**
 
@@ -1295,7 +1303,7 @@
 
 **通俗解释**　把形状相加、相减或取重叠部分。
 
-![布尔运算示意图，把形状相加、相减或取重叠部分](figures/03-30.png)
+![布尔运算 · 刀具形状 → 差集打开钳口 → 接入柄部](figures/03-30.png)
 
 **初阶**
 
@@ -1331,7 +1339,7 @@
 
 **通俗解释**　通过锚点和控制柄调整的曲线。
 
-![贝塞尔曲线示意图，通过锚点和控制柄调整的曲线](figures/03-31.png)
+![贝塞尔曲线 · 两端与控制点 → 隐藏控制线](figures/03-31.png)
 
 **初阶**
 
@@ -1366,7 +1374,7 @@
 
 **通俗解释**　把关键边缘对准像素网格。
 
-![像素对齐示意图，把关键边缘对准像素网格](figures/03-32.png)
+![像素对齐 · 半格偏移 → 边缘落格](figures/03-32.png)
 
 **初阶**
 
@@ -1405,7 +1413,13 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../03-标志设计.md#english)
 
-# Logo design · 63 choices at three levels
+# Logo design · 130 choices at three levels
+
+> [**67 new choices · Brief to redesign**](studio.md#menu)　/　[山页书店完整委托 · Full brief](studio.md#start)　/　[研究与技术资料 · Sources](studio.md#sources)
+>
+> [Strategy and direction](studio.md#g1)　·　[Concepts and visual grouping](studio.md#g2)　·　[Visual styles](studio.md#g3)　·　[Grids and curve refinement](studio.md#g4)　·　[Chinese lettering](studio.md#g5)　·　[Latin lettering](studio.md#g6)　·　[Brand families and lockups](studio.md#g7)　·　[Color and prepress](studio.md#g8)　·　[Digital assets and handoff](studio.md#g9)　·　[Testing, search and redesign](studio.md#g10)
+
+**The first 63 choices**　This page covers 32 with another 31 in the illustrated glossary. Start below or [browse the new studio](studio.md#menu).
 
 > [**Illustrated terms · 31**](field.md#english)　[Mark families](field.md#en-g1) · [Paths and letterforms](field.md#en-g2) · [Identity delivery](field.md#en-g3)
 
@@ -1450,7 +1464,7 @@ Select a term for its exercise. The last column shows one application of the con
 | [Mask](#en-15) | 遮罩 | A boundary determining which parts remain visible. | Circular mask |
 | [Ink spread](#en-16) | 油墨扩散 | Printed ink can spread into narrow gaps. | Light ink on dark cups |
 | [Mockup](#en-17) | 样机展示 | Preview artwork on a simulated application. | No mockup |
-| [Unaided recognition](#en-18) | 无提示识别 | Record identification before giving any hints. | Blind recognition |
+| [Open-ended identification](#en-18) | 无提示识别 | Record identification before giving any hints. | Blind recognition |
 | [Single-variable comparison](#en-19) | 单变量对照 | Change one feature between drafts to isolate its effect. | Shape collision |
 | [Design freeze](#en-20) | 版本冻结 | Set a release baseline and track subsequent changes. | Version freeze |
 
@@ -1460,7 +1474,7 @@ Select a term for its exercise. The last column shows one application of the con
 
 | Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| [Pictorial mark](#en-x01) | 图形标 | A recognizable image represents a brand. | [Brand associations](01-品牌联想.md#english) |
+| [Standalone symbol](#en-x01) | 独立图形标 | A symbol used without the name, whether literal or abstract. | [Brand associations](01-品牌联想.md#english) |
 | [Combination mark](#en-x02) | 组合标 | Combine a symbol with lettering. | [Shared outlines](02-图形合并.md#english) |
 | [Closure](#en-x03) | 封闭性 | Perception fills gaps in a contour. | [Negative space](03-留白与负形.md#english) |
 | [Kerning](#en-x04) | 字偶距 | Spacing adjusted between a particular pair. | [Wordmark balance](04-字标关系.md#english) |
@@ -1505,7 +1519,7 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Distance recognition · 远距识别**　The mark remains recognizable at a small visual angle.　[Glossary](#en-terms)
 
-![Distance recognition — The mark remains recognizable at a small visual angle](figures/03-01.png)
+![Distance recognition · Loaf and bird → Middle distance → Distance simulation](figures/03-01.png)
 
 **Use for**　Design for viewing across a road.
 
@@ -1547,7 +1561,7 @@ and explain why.
 
 **Small-size legibility · 小尺寸可辨性**　Details remain distinct at the target pixel size.　[Glossary](#en-terms)
 
-![Small-size legibility — Details remain distinct at the target pixel size](figures/03-02.png)
+![Small-size legibility · Large crop → Small avatar → Eye and cuts](figures/03-02.png)
 
 **Use for**　Make a round profile icon.
 
@@ -1587,7 +1601,7 @@ and explain why.
 
 **Clear space · 标志保护区**　Space around a mark kept free of intrusions.　[Glossary](#en-terms)
 
-![Clear space — Space around a mark kept free of intrusions](figures/03-03.png)
+![Clear space · Keep margin clear → Intrusion at lower right](figures/03-03.png)
 
 **Use for**　Lay out a bag sticker.
 
@@ -1633,7 +1647,7 @@ and explain why.
 
 **Brand association · 品牌联想**　Categories, qualities or feelings evoked by a mark.　[Glossary](#en-terms)
 
-![Brand association — Categories, qualities or feelings evoked by a mark](figures/03-04.png)
+![Brand association · Record → Echo → Combined cue](figures/03-04.png)
 
 **Use for**　Propose three echo symbols.
 
@@ -1675,7 +1689,7 @@ screen.
 
 **Shared contour · 共用轮廓**　Two forms use the same outline segment.　[Glossary](#en-terms)
 
-![Shared contour — Two forms use the same outline segment](figures/03-05.png)
+![Shared contour · Separate arcs → Groove as first arc](figures/03-05.png)
 
 **Use for**　Merge disc and wave.
 
@@ -1717,7 +1731,7 @@ screen.
 
 **Negative space · 负形**　An empty shape implied by surrounding forms.　[Glossary](#en-terms)
 
-![Negative space — An empty shape implied by surrounding forms](figures/03-06.png)
+![Negative space · Needle cutout → Narrowing after ink gain](figures/03-06.png)
 
 **Use for**　Suggest a stylus with negative space.
 
@@ -1759,7 +1773,7 @@ screen.
 
 **Optical centering · 视觉居中**　Adjust geometric centering for perceived weight.　[Glossary](#en-terms)
 
-![Optical centering — Adjust geometric centering for perceived weight](figures/03-07.png)
+![Optical centering · Bounds centered → Test shift toward the arcs](figures/03-07.png)
 
 **Use for**　Center mark and name.
 
@@ -1799,7 +1813,7 @@ screen.
 
 **Responsive logo · 响应式标志**　Vary mark detail with display size.　[Glossary](#en-terms)
 
-![Responsive logo — Vary mark detail with display size](figures/03-08.png)
+![Responsive logo · Full signature → Drop name → Keep one echo](figures/03-08.png)
 
 **Use for**　Plan three sizes.
 
@@ -1839,7 +1853,7 @@ screen.
 
 **Reversed logo · 反白标志**　A light mark designed for a dark background.　[Glossary](#en-terms)
 
-![Reversed logo — A light mark designed for a dark background](figures/03-09.png)
+![Reversed logo · Positive → Reverse · check needle](figures/03-09.png)
 
 **Use for**　Revise for dark backgrounds.
 
@@ -1881,7 +1895,7 @@ screen.
 
 **Visual identity guidelines · 视觉识别规范**　Document variants, colors, sizes and intended uses.　[Glossary](#en-terms)
 
-![Visual identity guidelines — Document variants, colors, sizes and intended uses](figures/03-10.png)
+![Visual identity guidelines · Web symbol → Stamp · proof required](figures/03-10.png)
 
 **Use for**　Name web and print assets.
 
@@ -1927,7 +1941,7 @@ Each variation includes the original brief and a new condition. Let the new cond
 
 **Silhouette simplification · 轮廓简化**　Reduce internal detail while retaining defining edges.　[Glossary](#en-terms)
 
-![Silhouette simplification — Reduce internal detail while retaining defining edges](figures/03-11.png)
+![Silhouette simplification · Multiple branches → One fork](figures/03-11.png)
 
 **Change**　How would you adapt it for commuters?
 
@@ -1983,7 +1997,7 @@ Try fewer, shorter strokes pointing the same way. Check the sprig still reads at
 
 **Category cue · 品类线索**　A feature identifying an object or business category.　[Glossary](#en-terms)
 
-![Category cue — A feature identifying an object or business category](figures/03-12.png)
+![Category cue · Cup handle → No handle → Complete the rim](figures/03-12.png)
 
 **Change**　Can you drop the handle?
 
@@ -2039,7 +2053,7 @@ If the cup becomes a flowerpot, test an oval rim or a wisp of steam, one at a ti
 
 **Figure–ground relationship · 图底关系**　How viewers separate foreground shape from background.　[Glossary](#en-terms)
 
-![Figure–ground relationship — How viewers separate foreground shape from background](figures/03-13.png)
+![Figure–ground relationship · Forked negative space → Check the reversed opening](figures/03-13.png)
 
 **Change**　What should you check when reversing black and white?
 
@@ -2092,7 +2106,7 @@ Inspect the fork first. Widen the gap before removing a branch.
 
 **Wordmark · 字标**　A brand name designed as the identifying mark.　[Glossary](#en-terms)
 
-![Wordmark — A brand name designed as the identifying mark](figures/03-14.png)
+![Wordmark · Combined → Name alone](figures/03-14.png)
 
 **Change**　Would the name still feel distinctive alone?
 
@@ -2148,7 +2162,7 @@ Echo a branch angle in one stroke of 松, then check that both characters remain
 
 **Mask · 遮罩**　A boundary determining which parts remain visible.　[Glossary](#en-terms)
 
-![Mask — A boundary determining which parts remain visible](figures/03-15.png)
+![Mask · Tips cross mask → Shorten tips](figures/03-15.png)
 
 **Change**　Will a circular crop clip the tips?
 
@@ -2204,7 +2218,7 @@ Preview the circle at actual size and bring the tips inward where the corners di
 
 **Ink spread · 油墨扩散**　Printed ink can spread into narrow gaps.　[Glossary](#en-terms)
 
-![Ink spread — Printed ink can spread into narrow gaps](figures/03-16.png)
+![Ink spread · Two visible trails → Narrow gap at risk](figures/03-16.png)
 
 **Change**　What changes with pale ink on a dark cup?
 
@@ -2257,7 +2271,7 @@ Recheck the branches, rim and letter openings. Adjust stroke widths after a proo
 
 **Mockup · 样机展示**　Preview artwork on a simulated application.　[Glossary](#en-terms)
 
-![Mockup — Preview artwork on a simulated application](figures/03-17.png)
+![Mockup · Cup mockup → Flat artwork](figures/03-17.png)
 
 **Change**　What can you tell with the mockups removed?
 
@@ -2315,9 +2329,9 @@ Judge shape, proportion, single-color recognition and type. Ink spread and cup c
 
 [简体中文](#zh-18) · [Contents](#english) · [Shape collision](#en-19)
 
-**Unaided recognition · 无提示识别**　Record identification before giving any hints.　[Glossary](#en-terms)
+**Open-ended identification · 无提示识别**　Record identification before giving any hints.　[Glossary](#en-terms)
 
-![Unaided recognition — Record identification before giving any hints](figures/03-18.png)
+![Open-ended identification · Show → No category cue](figures/03-18.png)
 
 **Use for**　Write an unaided question.
 
@@ -2358,7 +2372,7 @@ State what to retain and revise if the card passes but the door sign fails.
 
 **Single-variable comparison · 单变量对照**　Change one feature between drafts to isolate its effect.　[Glossary](#en-terms)
 
-![Single-variable comparison — Change one feature between drafts to isolate its effect](figures/03-19.png)
+![Single-variable comparison · Shallow notch → Deeper notch](figures/03-19.png)
 
 **Use for**　Check confusion with real estate.
 
@@ -2397,7 +2411,7 @@ State what to retain and revise if the card passes but the door sign fails.
 
 **Design freeze · 版本冻结**　Set a release baseline and track subsequent changes.　[Glossary](#en-terms)
 
-![Design freeze — Set a release baseline and track subsequent changes](figures/03-20.png)
+![Design freeze · Design approved → Proof still pending](figures/03-20.png)
 
 **Use for**　Draft a sign-off form.
 
@@ -2434,13 +2448,13 @@ State what to retain and revise if the card passes but the door sign fails.
 
 <a id="en-x01"></a>
 
-### Extension 01　Pictorial mark · 图形标
+### Extension 01　Standalone symbol · 独立图形标
 
 [简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
 
-**Plain meaning**　A recognizable image represents a brand.
+**Plain meaning**　A symbol used without the name, whether literal or abstract.
 
-![Pictorial mark — A recognizable image represents a brand](figures/03-21.png)
+![Standalone symbol · Symbol and needle eye → Eye at reduced size](figures/03-21.png)
 
 **Beginner**
 
@@ -2464,10 +2478,12 @@ Design a needle and wrench logo for Patch, a local repair shop, for a sign and
 a 16 px icon. Sketch a standalone symbol. Link the wrench opening to a needle
 eye without lettering. Give construction steps and specify what survives or
 gets cut at sign distance and actual icon size. Explain one decision about
-Pictorial mark and the evidence behind it.
+Standalone symbol and the evidence behind it.
 ```
 
 **Professional reasoning · Brand designer**　An independent silhouette fits a square avatar.
+
+**Distinction**　A standalone symbol works without a name. A [pictorial mark](field.md#en-p03) depicts a recognizable object. An abstract bend can also stand alone.
 
 <a id="en-x02"></a>
 
@@ -2477,7 +2493,7 @@ Pictorial mark and the evidence behind it.
 
 **Plain meaning**　Combine a symbol with lettering.
 
-![Combination mark — Combine a symbol with lettering](figures/03-22.png)
+![Combination mark · Side by side → Stacked](figures/03-22.png)
 
 **Beginner**
 
@@ -2514,7 +2530,7 @@ Combination mark and the evidence behind it.
 
 **Plain meaning**　Perception fills gaps in a contour.
 
-![Closure — Perception fills gaps in a contour](figures/03-23.png)
+![Closure · Small gap · circle → Large gap · arc](figures/03-23.png)
 
 **Beginner**
 
@@ -2551,7 +2567,7 @@ Closure and the evidence behind it.
 
 **Plain meaning**　Spacing adjusted between a particular pair.
 
-![Kerning — Spacing adjusted between a particular pair](figures/03-24.png)
+![Kerning · Loose Pa → Tighter Pa](figures/03-24.png)
 
 **Beginner**
 
@@ -2588,7 +2604,7 @@ and the evidence behind it.
 
 **Plain meaning**　Smallest approved size retaining recognition.
 
-![Minimum size — Smallest approved size retaining recognition](figures/03-25.png)
+![Minimum size · Jaw → Eye → Test at actual size](figures/03-25.png)
 
 **Beginner**
 
@@ -2625,7 +2641,7 @@ evidence behind it.
 
 **Plain meaning**　Reproduce a mark with one ink.
 
-![One-color artwork — Reproduce a mark with one ink](figures/03-26.png)
+![One-color artwork · Two colors → Single ink](figures/03-26.png)
 
 **Beginner**
 
@@ -2662,7 +2678,7 @@ One-color artwork and the evidence behind it.
 
 **Plain meaning**　Master file retaining editable paths.
 
-![Vector master — Master file retaining editable paths](figures/03-27.png)
+![Vector master · Editable nodes → Jaw detail](figures/03-27.png)
 
 **Beginner**
 
@@ -2699,7 +2715,7 @@ Vector master and the evidence behind it.
 
 **Plain meaning**　Small adjustments that make shapes look balanced.
 
-![Optical correction — Small adjustments that make shapes look balanced](figures/03-28.png)
+![Optical correction · Equal height → Enlarged circle](figures/03-28.png)
 
 **Beginner**
 
@@ -2736,7 +2752,7 @@ correction and the evidence behind it.
 
 **Plain meaning**　Space enclosed or partly enclosed by strokes.
 
-![Counter — Space enclosed or partly enclosed by strokes](figures/03-29.png)
+![Counter · Counter of P → Reduced view](figures/03-29.png)
 
 **Beginner**
 
@@ -2773,7 +2789,7 @@ evidence behind it.
 
 **Plain meaning**　Combining, subtracting or intersecting shapes.
 
-![Boolean operations — Combining, subtracting or intersecting shapes](figures/03-30.png)
+![Boolean operations · Cutter → Subtract slot → Add handle](figures/03-30.png)
 
 **Beginner**
 
@@ -2810,7 +2826,7 @@ Explain one decision about Boolean operations and the evidence behind it.
 
 **Plain meaning**　A curve shaped by anchors and control handles.
 
-![Bézier curve — A curve shaped by anchors and control handles](figures/03-31.png)
+![Bézier curve · Ends and controls → Curve only](figures/03-31.png)
 
 **Beginner**
 
@@ -2847,7 +2863,7 @@ curve and the evidence behind it.
 
 **Plain meaning**　Aligning critical edges to the pixel grid.
 
-![Pixel alignment — Aligning critical edges to the pixel grid](figures/03-32.png)
+![Pixel alignment · Half-cell offset → Edges on grid](figures/03-32.png)
 
 **Beginner**
 
