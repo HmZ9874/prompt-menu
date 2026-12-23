@@ -89,6 +89,8 @@
 
 **通俗解释**　干线前后的短途连接。
 
+![首末段接驳示意图，干线前后的短途连接](figures/19-33.png)
+
 **初阶**
 
 ```text
@@ -124,6 +126,8 @@
 
 **通俗解释**　相邻发车时间间隔。
 
+![班距示意图，相邻发车时间间隔](figures/19-34.png)
+
 **初阶**
 
 ```text
@@ -157,6 +161,8 @@
 [English](#en-p03) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　到站后等到发车。
+
+![候车时间示意图，到站后等到发车](figures/19-35.png)
 
 **初阶**
 
@@ -193,6 +199,8 @@
 
 **通俗解释**　离开车站换车。
 
+![站外换乘示意图，离开车站换车](figures/19-36.png)
+
 **初阶**
 
 ```text
@@ -227,6 +235,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　同一站台两侧换乘。
+
+![同台换乘示意图，同一站台两侧换乘](figures/19-37.png)
 
 **初阶**
 
@@ -263,6 +273,8 @@
 
 **通俗解释**　完成换乘所需最低时间。
 
+![最短衔接时间示意图，完成换乘所需最低时间](figures/19-38.png)
+
 **初阶**
 
 ```text
@@ -297,6 +309,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　停止受理乘车的时间。
+
+![截载时间示意图，停止受理乘车的时间](figures/19-39.png)
 
 **初阶**
 
@@ -333,6 +347,8 @@
 
 **通俗解释**　没赶上下一班。
 
+![误接示意图，没赶上下一班](figures/19-40.png)
+
 **初阶**
 
 ```text
@@ -367,6 +383,8 @@
 
 **通俗解释**　当天最后可乘班次。
 
+![末班车示意图，当天最后可乘班次](figures/19-41.png)
+
 **初阶**
 
 ```text
@@ -400,6 +418,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　出门到最终目的地的用时。
+
+![门到门耗时示意图，出门到最终目的地的用时](figures/19-42.png)
 
 **初阶**
 
@@ -436,6 +456,8 @@
 
 **通俗解释**　绕行后回到起点。
 
+![环线示意图，绕行后回到起点](figures/19-43.png)
+
 **初阶**
 
 ```text
@@ -468,6 +490,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　每站后回同一据点。
+
+![放射式行程示意图，每站后回同一据点](figures/19-44.png)
 
 **初阶**
 
@@ -503,6 +527,8 @@
 
 **通俗解释**　起点终点不同。
 
+![单向路线示意图，起点终点不同](figures/19-45.png)
+
 **初阶**
 
 ```text
@@ -535,6 +561,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　其他安排围绕的固定项目。
+
+![锚点行程示意图，其他安排围绕的固定项目](figures/19-46.png)
 
 **初阶**
 
@@ -569,6 +597,8 @@
 
 **通俗解释**　按空间接近程度分组。
 
+![地理聚类示意图，按空间接近程度分组](figures/19-47.png)
+
 **初阶**
 
 ```text
@@ -602,6 +632,8 @@
 
 **通俗解释**　走一条路线付出的量。
 
+![路径成本示意图，走一条路线付出的量](figures/19-48.png)
+
 **初阶**
 
 ```text
@@ -634,6 +666,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　总代价最低的路径。
+
+![最短路径示意图，总代价最低的路径](figures/19-49.png)
 
 **初阶**
 
@@ -669,6 +703,8 @@
 
 **通俗解释**　整段可用时间。
 
+![时间预算示意图，整段可用时间](figures/19-50.png)
+
 **初阶**
 
 ```text
@@ -701,6 +737,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　改动景点增加的代价。
+
+![替换成本示意图，改动景点增加的代价](figures/19-51.png)
 
 **初阶**
 
@@ -736,6 +774,8 @@
 
 **通俗解释**　一间房住一晚。
 
+![间夜示意图，一间房住一晚](figures/19-52.png)
+
 **初阶**
 
 ```text
@@ -770,6 +810,8 @@
 
 **通俗解释**　一位住客一晚。
 
+![人夜示意图，一位住客一晚](figures/19-53.png)
+
 **初阶**
 
 ```text
@@ -802,6 +844,8 @@
 [English](#en-p22) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　连续入住的段数。
+
+![入住次数示意图，连续入住的段数](figures/19-54.png)
 
 **初阶**
 
@@ -837,6 +881,8 @@
 
 **通俗解释**　住宿空间类别。
 
+![房型示意图，住宿空间类别](figures/19-55.png)
+
 **初阶**
 
 ```text
@@ -870,6 +916,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　床的尺寸和组合。
+
+![床型示意图，床的尺寸和组合](figures/19-56.png)
 
 **初阶**
 
@@ -905,6 +953,8 @@
 
 **通俗解释**　房价所含餐食范围。
 
+![餐食计划示意图，房价所含餐食范围](figures/19-57.png)
+
 **初阶**
 
 ```text
@@ -938,6 +988,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　可按约定取消的时段。
+
+![取消窗口示意图，可按约定取消的时段](figures/19-58.png)
 
 **初阶**
 
@@ -973,6 +1025,8 @@
 
 **通俗解释**　限制退款的报价。
 
+![不可退价示意图，限制退款的报价](figures/19-59.png)
+
 **初阶**
 
 ```text
@@ -1006,6 +1060,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　入住前支付部分或全部。
+
+![预付示意图，入住前支付部分或全部](figures/19-60.png)
 
 **初阶**
 
@@ -1041,6 +1097,8 @@
 
 **通俗解释**　记录已订内容的凭据。
 
+![预订凭证示意图，记录已订内容的凭据](figures/19-61.png)
+
 **初阶**
 
 ```text
@@ -1074,6 +1132,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　时间跨越午夜。
+
+![跨日示意图，时间跨越午夜](figures/19-62.png)
 
 **初阶**
 
@@ -1196,6 +1256,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Connections before and after trunk travel.
 
+![First and last mile — Connections before and after trunk travel](figures/19-33.png)
+
 **Beginner**
 
 ```text
@@ -1230,6 +1292,8 @@ and five-minute delays. Flag missing boarding rules. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Gap between departures.
+
+![Headway — Gap between departures](figures/19-34.png)
 
 **Beginner**
 
@@ -1266,6 +1330,8 @@ choice of “Headway” and show where this rule could fail.
 
 **Plain meaning**　Time from arrival to departure.
 
+![Waiting time — Time from arrival to departure](figures/19-35.png)
+
 **Beginner**
 
 ```text
@@ -1300,6 +1366,8 @@ choice of “Waiting time” and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Connection outside a station.
+
+![Out-of-station transfer — Connection outside a station](figures/19-36.png)
 
 **Beginner**
 
@@ -1336,6 +1404,8 @@ choice of “Out-of-station transfer” and show where this rule could fail.
 
 **Plain meaning**　Changing across one platform.
 
+![Cross-platform transfer — Changing across one platform](figures/19-37.png)
+
 **Beginner**
 
 ```text
@@ -1370,6 +1440,8 @@ the choice of “Cross-platform transfer” and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Minimum time budget for transfer.
+
+![Minimum connection time — Minimum time budget for transfer](figures/19-38.png)
 
 **Beginner**
 
@@ -1406,6 +1478,8 @@ the choice of “Minimum connection time” and show where this rule could fail.
 
 **Plain meaning**　Last accepted boarding time.
 
+![Boarding cutoff — Last accepted boarding time](figures/19-39.png)
+
 **Beginner**
 
 ```text
@@ -1440,6 +1514,8 @@ Explain the choice of “Boarding cutoff” and show where this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Failure to catch onward service.
+
+![Missed connection — Failure to catch onward service](figures/19-40.png)
 
 **Beginner**
 
@@ -1476,6 +1552,8 @@ choice of “Missed connection” and show where this rule could fail.
 
 **Plain meaning**　Final departure of the day.
 
+![Last departure — Final departure of the day](figures/19-41.png)
+
 **Beginner**
 
 ```text
@@ -1510,6 +1588,8 @@ choice of “Last departure” and show where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Elapsed trip between actual endpoints.
+
+![Door-to-door time — Elapsed trip between actual endpoints](figures/19-42.png)
 
 **Beginner**
 
@@ -1546,6 +1626,8 @@ the choice of “Door-to-door time” and show where this rule could fail.
 
 **Plain meaning**　Circuit returning to origin.
 
+![Loop route — Circuit returning to origin](figures/19-43.png)
+
 **Beginner**
 
 ```text
@@ -1580,6 +1662,8 @@ show where this rule could fail.
 
 **Plain meaning**　Separate trips from one base.
 
+![Hub and spoke — Separate trips from one base](figures/19-44.png)
+
 **Beginner**
 
 ```text
@@ -1613,6 +1697,8 @@ and show where this rule could fail.
 [中文](#zh-p13) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Route ending elsewhere.
+
+![Point-to-point route — Route ending elsewhere](figures/19-45.png)
 
 **Beginner**
 
@@ -1649,6 +1735,8 @@ show where this rule could fail.
 
 **Plain meaning**　Fixed activity organizing others.
 
+![Anchor activity — Fixed activity organizing others](figures/19-46.png)
+
 **Beginner**
 
 ```text
@@ -1682,6 +1770,8 @@ and show where this rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Grouping nearby stops.
+
+![Geographic clustering — Grouping nearby stops](figures/19-47.png)
 
 **Beginner**
 
@@ -1718,6 +1808,8 @@ clustering” and show where this rule could fail.
 
 **Plain meaning**　Cost assigned to travel.
 
+![Path cost — Cost assigned to travel](figures/19-48.png)
+
 **Beginner**
 
 ```text
@@ -1751,6 +1843,8 @@ show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Least-cost connection.
+
+![Shortest path — Least-cost connection](figures/19-49.png)
 
 **Beginner**
 
@@ -1786,6 +1880,8 @@ orders without inventing transit or opening hours. Explain the choice of
 
 **Plain meaning**　Total available duration.
 
+![Time budget — Total available duration](figures/19-50.png)
+
 **Beginner**
 
 ```text
@@ -1820,6 +1916,8 @@ show where this rule could fail.
 
 **Plain meaning**　Cost of replacing a stop.
 
+![Substitution cost — Cost of replacing a stop](figures/19-51.png)
+
 **Beginner**
 
 ```text
@@ -1853,6 +1951,8 @@ without inventing transit or opening hours. Explain the choice of
 [中文](#zh-p20) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　One occupied room for one night.
+
+![Room night — One occupied room for one night](figures/19-52.png)
 
 **Beginner**
 
@@ -1889,6 +1989,8 @@ the choice of “Room night” and show where this rule could fail.
 
 **Plain meaning**　One person staying one night.
 
+![Guest night — One person staying one night](figures/19-53.png)
+
 **Beginner**
 
 ```text
@@ -1923,6 +2025,8 @@ Explain the choice of “Guest night” and show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Number of continuous stays.
+
+![Stay count — Number of continuous stays](figures/19-54.png)
 
 **Beginner**
 
@@ -1960,6 +2064,8 @@ fail.
 
 **Plain meaning**　Accommodation category.
 
+![Room type — Accommodation category](figures/19-55.png)
+
 **Beginner**
 
 ```text
@@ -1995,6 +2101,8 @@ the choice of “Room type” and show where this rule could fail.
 
 **Plain meaning**　Bed arrangement.
 
+![Bed configuration — Bed arrangement](figures/19-56.png)
+
 **Beginner**
 
 ```text
@@ -2029,6 +2137,8 @@ the choice of “Bed configuration” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Meals included in lodging.
+
+![Meal plan — Meals included in lodging](figures/19-57.png)
 
 **Beginner**
 
@@ -2066,6 +2176,8 @@ fail.
 
 **Plain meaning**　Time window for cancellation.
 
+![Cancellation window — Time window for cancellation](figures/19-58.png)
+
 **Beginner**
 
 ```text
@@ -2101,6 +2213,8 @@ rule could fail.
 [中文](#zh-p27) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Rate with refund restrictions.
+
+![Nonrefundable rate — Rate with refund restrictions](figures/19-59.png)
 
 **Beginner**
 
@@ -2138,6 +2252,8 @@ fail.
 
 **Plain meaning**　Payment before arrival.
 
+![Prepayment — Payment before arrival](figures/19-60.png)
+
 **Beginner**
 
 ```text
@@ -2174,6 +2290,8 @@ fail.
 
 **Plain meaning**　Record of confirmed arrangements.
 
+![Booking confirmation — Record of confirmed arrangements](figures/19-61.png)
+
 **Beginner**
 
 ```text
@@ -2209,6 +2327,8 @@ fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Crossing midnight.
+
+![Date rollover — Crossing midnight](figures/19-62.png)
 
 **Beginner**
 

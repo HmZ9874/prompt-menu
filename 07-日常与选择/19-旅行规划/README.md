@@ -104,6 +104,8 @@
 
 **边际路程 · Incremental distance**　新增一个停靠点后多出的总路程。　[术语表](#zh-terms)
 
+![边际路程示意图，新增一个停靠点后多出的总路程](figures/19-01.png)
+
 **适合**　安排三个可删节点。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **停留时间 · Dwell time**　到达某地点至离开之间的时间。　[术语表](#zh-terms)
 
+![停留时间示意图，到达某地点至离开之间的时间](figures/19-02.png)
+
 **适合**　做一街区慢游表。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [多看几处](#zh-01)
 
 **时间窗 · Time window**　某活动可以开始或完成的时间区间。　[术语表](#zh-terms)
+
+![时间窗示意图，某活动可以开始或完成的时间区间](figures/19-03.png)
 
 **适合**　以10点半早午餐倒排。
 
@@ -219,6 +225,8 @@
 
 **硬约束 · Hard constraint**　所有可行行程都必须满足的条件。　[术语表](#zh-terms)
 
+![硬约束示意图，所有可行行程都必须满足的条件](figures/19-04.png)
+
 **适合**　列可用行程资源。
 
 **初阶**
@@ -258,6 +266,8 @@
 [English](#en-05) · [本页目录](#zh) · [选点与动线](02-选点与动线.md) · [施工绕行](#zh-12)
 
 **往返距离 · Round-trip distance**　实际去程和回程路程之和。　[术语表](#zh-terms)
+
+![往返距离示意图，实际去程和回程路程之和](figures/19-05.png)
 
 **适合**　判断能否兼顾两点。
 
@@ -299,6 +309,8 @@
 
 **行程时间估算 · Travel time estimation**　按各段距离与速度推算移动用时。　[术语表](#zh-terms)
 
+![行程时间估算示意图，按各段距离与速度推算移动用时](figures/19-06.png)
+
 **适合**　计算灯塔往返用时。
 
 **初阶**
@@ -338,6 +350,8 @@
 [English](#en-07) · [本页目录](#zh) · [步行总量](04-步行总量.md) · [多走两百米](#zh-14)
 
 **剩余里程 · Remaining distance allowance**　总限额扣去已走与必须走的距离。　[术语表](#zh-terms)
+
+![剩余里程示意图，总限额扣去已走与必须走的距离](figures/19-07.png)
 
 **适合**　到灯塔后还能多走多远。
 
@@ -379,6 +393,8 @@
 
 **配速 · Pace**　走完单位距离所用时间。　[术语表](#zh-terms)
 
+![配速示意图，走完单位距离所用时间](figures/19-08.png)
+
 **适合**　速度降至每小时2公里怎么办。
 
 **初阶**
@@ -419,6 +435,8 @@
 
 **备选行程 · Contingency itinerary**　特定条件出现时启用的替代路线。　[术语表](#zh-terms)
 
+![备选行程示意图，特定条件出现时启用的替代路线](figures/19-09.png)
+
 **适合**　拟雨天短线。
 
 **初阶**
@@ -458,6 +476,8 @@
 [English](#en-10) · [本页目录](#zh) · [途中决策](07-途中决策.md) · [回程延长](#zh-17)
 
 **折返时间 · Turnaround time**　为按时返回而必须开始回程的时刻。　[术语表](#zh-terms)
+
+![折返时间示意图，为按时返回而必须开始回程的时刻](figures/19-10.png)
 
 **适合**　算最晚离开灯塔的时间。
 
@@ -502,6 +522,8 @@
 [English](#en-11) · [本页目录](#zh) · [硬条件与偏好](01-硬条件与偏好.md) · [硬约束](#zh-04)
 
 **共同时间窗 · Overlapping availability**　所有同行者都能参加的时间交集。　[术语表](#zh-terms)
+
+![共同时间窗示意图，所有同行者都能参加的时间交集](figures/19-11.png)
 
 **变化**　若一人必须十点半离开，共同行程如何缩短？
 
@@ -553,6 +575,8 @@
 
 **绕行距离 · Detour distance**　改走其他路段比原路线增加的距离。　[术语表](#zh-terms)
 
+![绕行距离示意图，改走其他路段比原路线增加的距离](figures/19-12.png)
+
 **变化**　若去程要绕施工围挡，哪个距离必须重算？
 
 **初阶**
@@ -602,6 +626,8 @@
 [English](#en-13) · [本页目录](#zh) · [时间预算](03-时间预算.md) · [步行时间](#zh-06)
 
 **排队时间 · Queue time**　加入队列至获得服务的等待时长。　[术语表](#zh-terms)
+
+![排队时间示意图，加入队列至获得服务的等待时长](figures/19-13.png)
 
 **变化**　若咖啡店等位二十分钟，先压缩哪段停留？
 
@@ -656,6 +682,8 @@
 
 **单程上限 · One-way distance limit**　扣除其他路程后允许走出的最大距离。　[术语表](#zh-terms)
 
+![单程上限示意图，扣除其他路程后允许走出的最大距离](figures/19-14.png)
+
 **变化**　若多绕行 200 米，同路往返的单程上限减少多少？
 
 **初阶**
@@ -709,6 +737,8 @@
 
 **动态重规划 · En-route replanning**　用实际进度重新计算后续安排。　[术语表](#zh-terms)
 
+![动态重规划示意图，用实际进度重新计算后续安排](figures/19-15.png)
+
 **变化**　若第一段只完成计划一半，还能保留第二个点吗？
 
 **初阶**
@@ -759,6 +789,8 @@
 
 **可达性 · Reachability**　在当前通道、时间和体力条件下能否到达。　[术语表](#zh-terms)
 
+![可达性示意图，在当前通道、时间和体力条件下能否到达](figures/19-16.png)
+
 **变化**　若雨天最看重拍照，如何缩短步行而保留一个画面？
 
 **初阶**
@@ -808,6 +840,8 @@
 [English](#en-17) · [本页目录](#zh) · [途中决策](07-途中决策.md) · [返程阈值](#zh-10)
 
 **逆向排程 · Backward scheduling**　从必须完成的时刻向前扣除各段耗时。　[术语表](#zh-terms)
+
+![逆向排程示意图，从必须完成的时刻向前扣除各段耗时](figures/19-17.png)
 
 **变化**　若回程需多十分钟，新的折返时刻是多少？
 
@@ -863,6 +897,8 @@
 
 **换乘余量 · Transfer slack**　换乘间隔扣除必要移动和进站时间后的剩余。　[术语表](#zh-terms)
 
+![换乘余量示意图，换乘间隔扣除必要移动和进站时间后的剩余](figures/19-18.png)
+
 **适合**　算自由时间。
 
 **初阶**
@@ -900,6 +936,8 @@
 
 **延误情景分析 · Delay scenario analysis**　改变到达时刻检查后续安排是否可行。　[术语表](#zh-terms)
 
+![延误情景分析示意图，改变到达时刻检查后续安排是否可行](figures/19-19.png)
+
 **适合**　若晚到18分钟还能停留多久。
 
 **初阶**
@@ -936,6 +974,8 @@
 [English](#en-20) · [本页目录](#zh) · [窗口估算](#zh-18)
 
 **应变预案 · Contingency plan**　事先列出错过班次后的核查与行动顺序。　[术语表](#zh-terms)
+
+![应变预案示意图，事先列出错过班次后的核查与行动顺序](figures/19-20.png)
 
 **适合**　拟联系与改签核对单。
 
@@ -976,6 +1016,8 @@
 
 **通俗解释**　必要时可以让步的偏好。
 
+![软约束示意图，必要时可以让步的偏好](figures/19-21.png)
+
 **初阶**
 
 ```text
@@ -1011,6 +1053,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　沿同一路径到达再返回。
+
+![折返路线示意图，沿同一路径到达再返回](figures/19-22.png)
 
 **初阶**
 
@@ -1048,6 +1092,8 @@
 
 **通俗解释**　为不确定延误预留的时长。
 
+![时间缓冲示意图，为不确定延误预留的时长](figures/19-23.png)
+
 **初阶**
 
 ```text
@@ -1083,6 +1129,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　所有实际行走路段的长度之和。
+
+![累计距离示意图，所有实际行走路段的长度之和](figures/19-24.png)
 
 **初阶**
 
@@ -1120,6 +1168,8 @@
 
 **通俗解释**　连续活动之间安排的恢复时间。
 
+![休息间隔示意图，连续活动之间安排的恢复时间](figures/19-25.png)
+
 **初阶**
 
 ```text
@@ -1155,6 +1205,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　原地点不可用时的候选停留处。
+
+![替代点示意图，原地点不可用时的候选停留处](figures/19-26.png)
 
 **初阶**
 
@@ -1192,6 +1244,8 @@
 
 **通俗解释**　仍有机会满足到达限制的最晚起点。
 
+![最迟出发时间示意图，仍有机会满足到达限制的最晚起点](figures/19-27.png)
+
 **初阶**
 
 ```text
@@ -1227,6 +1281,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　给定时间内可以到达的范围。
+
+![等时圈示意图，给定时间内可以到达的范围](figures/19-28.png)
 
 **初阶**
 
@@ -1264,6 +1320,8 @@
 
 **通俗解释**　扣掉必要移动后可分配给停留的时间。
 
+![停留预算示意图，扣掉必要移动后可分配给停留的时间](figures/19-29.png)
+
 **初阶**
 
 ```text
@@ -1299,6 +1357,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从不同于抵达点的地方开始返程。
+
+![异地返程示意图，从不同于抵达点的地方开始返程](figures/19-30.png)
 
 **初阶**
 
@@ -1336,6 +1396,8 @@
 
 **通俗解释**　正反方向的耗时或路线不同。
 
+![路径不对称示意图，正反方向的耗时或路线不同](figures/19-31.png)
+
 **初阶**
 
 ```text
@@ -1371,6 +1433,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　途中重新核对进度的指定时刻或位置。
+
+![时间检查点示意图，途中重新核对进度的指定时刻或位置](figures/19-32.png)
 
 **初阶**
 
@@ -1510,6 +1574,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Incremental distance · 边际路程**　Extra travel caused by inserting a stop.　[Glossary](#en-terms)
 
+![Incremental distance — Extra travel caused by inserting a stop](figures/19-01.png)
+
 **Use for**　Plan three optional stops.
 
 **Beginner**
@@ -1552,6 +1618,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 
 **Dwell time · 停留时间**　Time between arrival at and departure from a place.　[Glossary](#en-terms)
 
+![Dwell time — Time between arrival at and departure from a place](figures/19-02.png)
+
 **Use for**　Plan one slow neighborhood.
 
 **Beginner**
@@ -1591,6 +1659,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 [简体中文](#zh-03) · [Contents](#english) · [Several stops](#en-01)
 
 **Time window · 时间窗**　Interval available to start or finish an activity.　[Glossary](#en-terms)
+
+![Time window — Interval available to start or finish an activity](figures/19-03.png)
 
 **Use for**　Plan around a 10.30 brunch.
 
@@ -1636,6 +1706,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 
 **Hard constraint · 硬约束**　A requirement every feasible itinerary must satisfy.　[Glossary](#en-terms)
 
+![Hard constraint — A requirement every feasible itinerary must satisfy](figures/19-04.png)
+
 **Use for**　List usable resources.
 
 **Beginner**
@@ -1676,6 +1748,8 @@ explain when to skip it.
 [简体中文](#zh-05) · [Contents](#english) · [Route shape](02-选点与动线.md#english) · [Detour](#en-12)
 
 **Round-trip distance · 往返距离**　Sum of actual outbound and return distances.　[Glossary](#en-terms)
+
+![Round-trip distance — Sum of actual outbound and return distances](figures/19-05.png)
 
 **Use for**　Can both stops fit.
 
@@ -1718,6 +1792,8 @@ explain when to skip it.
 
 **Travel time estimation · 行程时间估算**　Estimate movement time from segment distances and speeds.　[Glossary](#en-terms)
 
+![Travel time estimation — Estimate movement time from segment distances and speeds](figures/19-06.png)
+
 **Use for**　Time the lighthouse walk.
 
 **Beginner**
@@ -1758,6 +1834,8 @@ explain when to skip it.
 [简体中文](#zh-07) · [Contents](#english) · [Total distance](04-步行总量.md#english) · [Extra distance](#en-14)
 
 **Remaining distance allowance · 剩余里程**　Limit minus traveled and essential future distance.　[Glossary](#en-terms)
+
+![Remaining distance allowance — Limit minus traveled and essential future distance](figures/19-07.png)
 
 **Use for**　Find remaining walk allowance at lighthouse.
 
@@ -1802,6 +1880,8 @@ explain when to skip it.
 
 **Pace · 配速**　Time taken per unit of distance.　[Glossary](#en-terms)
 
+![Pace — Time taken per unit of distance](figures/19-08.png)
+
 **Use for**　Replan at 2 km per hour.
 
 **Beginner**
@@ -1842,6 +1922,8 @@ explain when to skip it.
 [简体中文](#zh-09) · [Contents](#english) · [Rain alternative](06-雨天替代.md#english) · [Rainy photo stop](#en-16)
 
 **Contingency itinerary · 备选行程**　An alternative route triggered by changed conditions.　[Glossary](#en-terms)
+
+![Contingency itinerary — An alternative route triggered by changed conditions](figures/19-09.png)
 
 **Use for**　Offer a short rainy-day alternative.
 
@@ -1885,6 +1967,8 @@ explain when to skip it.
 [简体中文](#zh-10) · [Contents](#english) · [Turnaround rule](07-途中决策.md#english) · [Longer return](#en-17)
 
 **Turnaround time · 折返时间**　Time to turn back to meet the arrival deadline.　[Glossary](#en-terms)
+
+![Turnaround time — Time to turn back to meet the arrival deadline](figures/19-10.png)
 
 **Use for**　Find latest departure from lighthouse.
 
@@ -1930,6 +2014,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Constraints and preferences](01-硬条件与偏好.md#english) · [Hard limits](#en-04)
 
 **Overlapping availability · 共同时间窗**　Intersection of all participants' available times.　[Glossary](#en-terms)
+
+![Overlapping availability — Intersection of all participants' available times](figures/19-11.png)
 
 **Change**　What if one person leaves at 10:30?
 
@@ -1985,6 +2071,8 @@ Plan a shared route ending at their departure point by 10:30. Make any solo exte
 
 **Detour distance · 绕行距离**　Extra distance created by an alternate path.　[Glossary](#en-terms)
 
+![Detour distance — Extra distance created by an alternate path](figures/19-12.png)
+
 **Change**　What if construction forces a detour?
 
 **Beginner**
@@ -2038,6 +2126,8 @@ Recalculate the true outward and return distances. Include the diversion twice i
 [简体中文](#zh-13) · [Contents](#english) · [Time budget](03-时间预算.md#english) · [Travel time](#en-06)
 
 **Queue time · 排队时间**　Delay from joining a queue to receiving service.　[Glossary](#en-terms)
+
+![Queue time — Delay from joining a queue to receiving service](figures/19-13.png)
 
 **Change**　Where do you find time for a 20-minute café queue?
 
@@ -2096,6 +2186,8 @@ Drop an optional stop or skip the queue. Preserve needed rest and return time.
 
 **One-way distance limit · 单程上限**　Maximum outward distance after other travel is reserved.　[Glossary](#en-terms)
 
+![One-way distance limit — Maximum outward distance after other travel is reserved](figures/19-14.png)
+
 **Change**　What if diversions take another 200 m?
 
 **Beginner**
@@ -2153,6 +2245,8 @@ Split that reduction across both directions. The outward allowance falls by 100 
 
 **En-route replanning · 动态重规划**　Revise later stops using actual progress.　[Glossary](#en-terms)
 
+![En-route replanning — Revise later stops using actual progress](figures/19-15.png)
+
 **Change**　What if you cover only half the planned first leg?
 
 **Beginner**
@@ -2207,6 +2301,8 @@ Re-estimate both directions and stops. Cut the second stop if it consumes the ma
 
 **Reachability · 可达性**　Whether a stop can be reached under actual constraints.　[Glossary](#en-terms)
 
+![Reachability — Whether a stop can be reached under actual constraints](figures/19-16.png)
+
 **Change**　What if photography matters most in rain?
 
 **Beginner**
@@ -2260,6 +2356,8 @@ Choose one nearby composition along a verified return path and skip the second l
 [简体中文](#zh-17) · [Contents](#english) · [Turnaround rule](07-途中决策.md#english) · [Return threshold](#en-10)
 
 **Backward scheduling · 逆向排程**　Subtract required durations from a deadline.　[Glossary](#en-terms)
+
+![Backward scheduling — Subtract required durations from a deadline](figures/19-17.png)
 
 **Change**　What if the return takes ten minutes longer?
 
@@ -2324,6 +2422,8 @@ With 45 minutes needed, turn by 10:45. The distance cap still applies.
 
 **Transfer slack · 换乘余量**　Connection interval less walking and required entry time.　[Glossary](#en-terms)
 
+![Transfer slack — Connection interval less walking and required entry time](figures/19-18.png)
+
 **Use for**　Compute free time.
 
 **Beginner**
@@ -2365,6 +2465,8 @@ allowance.
 
 **Delay scenario analysis · 延误情景分析**　Shift arrival time and reassess feasibility.　[Glossary](#en-terms)
 
+![Delay scenario analysis — Shift arrival time and reassess feasibility](figures/19-19.png)
+
 **Use for**　Recompute after an 18-minute delay.
 
 **Beginner**
@@ -2405,6 +2507,8 @@ allowance.
 [简体中文](#zh-20) · [Contents](#english) · [Time window](#en-18)
 
 **Contingency plan · 应变预案**　Plan checks and actions for a missed departure.　[Glossary](#en-terms)
+
+![Contingency plan — Plan checks and actions for a missed departure](figures/19-20.png)
 
 **Use for**　List checks for a missed connection.
 
@@ -2451,6 +2555,8 @@ allowance.
 
 **Plain meaning**　A preference that may be relaxed.
 
+![Soft constraint — A preference that may be relaxed](figures/19-21.png)
+
 **Beginner**
 
 ```text
@@ -2488,6 +2594,8 @@ Explain one decision about Soft constraint and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Return along the same path used outbound.
+
+![Out-and-back route — Return along the same path used outbound](figures/19-22.png)
 
 **Beginner**
 
@@ -2528,6 +2636,8 @@ evidence behind it.
 
 **Plain meaning**　Time reserved for uncertain delays.
 
+![Time buffer — Time reserved for uncertain delays](figures/19-23.png)
+
 **Beginner**
 
 ```text
@@ -2565,6 +2675,8 @@ decision about Time buffer and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Sum of all walking segments.
+
+![Cumulative distance — Sum of all walking segments](figures/19-24.png)
 
 **Beginner**
 
@@ -2604,6 +2716,8 @@ about Cumulative distance and the evidence behind it.
 
 **Plain meaning**　Recovery time between periods of activity.
 
+![Rest interval — Recovery time between periods of activity](figures/19-25.png)
+
 **Beginner**
 
 ```text
@@ -2641,6 +2755,8 @@ about Rest interval and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A candidate stop if the original is unavailable.
+
+![Fallback stop — A candidate stop if the original is unavailable](figures/19-26.png)
 
 **Beginner**
 
@@ -2680,6 +2796,8 @@ Explain one decision about Fallback stop and the evidence behind it.
 
 **Plain meaning**　Last start consistent with the assumed arrival limit.
 
+![Latest departure — Last start consistent with the assumed arrival limit](figures/19-27.png)
+
 **Beginner**
 
 ```text
@@ -2717,6 +2835,8 @@ Explain one decision about Latest departure and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Area reachable within a specified time.
+
+![Isochrone — Area reachable within a specified time](figures/19-28.png)
 
 **Beginner**
 
@@ -2757,6 +2877,8 @@ behind it.
 
 **Plain meaning**　Time available for stops after required travel.
 
+![Dwell budget — Time available for stops after required travel](figures/19-29.png)
+
 **Beginner**
 
 ```text
@@ -2794,6 +2916,8 @@ decision about Dwell budget and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Starting the return journey somewhere other than the arrival point.
+
+![Return from a different location — Starting the return journey somewhere other than the arrival point](figures/19-30.png)
 
 **Beginner**
 
@@ -2834,6 +2958,8 @@ evidence behind it.
 
 **Plain meaning**　Travel time or path differs by direction.
 
+![Route asymmetry — Travel time or path differs by direction](figures/19-31.png)
+
 **Beginner**
 
 ```text
@@ -2871,6 +2997,8 @@ about Route asymmetry and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A planned moment or place to reassess progress.
+
+![Time checkpoint — A planned moment or place to reassess progress](figures/19-32.png)
 
 **Beginner**
 
