@@ -104,6 +104,8 @@
 
 **操作指南 · How-to guide**　按执行顺序拆解一项任务。　[术语表](#zh-terms)
 
+![操作指南示意图，按执行顺序拆解一项任务](figures/05-01.png)
+
 **适合**　写进门三步卡。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **对比表 · Comparison table**　用共同维度并列不同选项。　[术语表](#zh-terms)
 
+![对比表示意图，用共同维度并列不同选项](figures/05-02.png)
+
 **适合**　对比两个区。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [步骤收藏](#zh-01)
 
 **风险提示 · Cautionary note**　指出容易踩错的条件和应对办法。　[术语表](#zh-terms)
+
+![风险提示示意图，指出容易踩错的条件和应对办法](figures/05-03.png)
 
 **适合**　写两条到场误区。
 
@@ -219,6 +225,8 @@
 
 **长尾关键词 · Long-tail keyword**　更具体、通常搜索频次较低的查询词。　[术语表](#zh-terms)
 
+![长尾关键词示意图，更具体、通常搜索频次较低的查询词](figures/05-04.png)
+
 **适合**　用新手会搜的问题开篇。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [标题承诺](02-标题承诺.md) · [规则更新](#zh-12)
 
 **标题与内容一致性 · Headline–content alignment**　正文实际回答标题提出的问题。　[术语表](#zh-terms)
+
+![标题与内容一致性示意图，正文实际回答标题提出的问题](figures/05-05.png)
 
 **适合**　检查当天做完当天拿。
 
@@ -293,6 +303,8 @@
 
 **缩略图可读性 · Thumbnail legibility**　封面缩小时还能辨认关键信息。　[术语表](#zh-terms)
 
+![缩略图可读性示意图，封面缩小时还能辨认关键信息](figures/05-06.png)
+
 **适合**　给材料照片配六字内短句。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [开头两行](04-开头两行.md) · [结伴参加](#zh-14)
 
 **首屏信息 · Above-the-fold content**　滚动或展开前能看到的内容。　[术语表](#zh-terms)
+
+![首屏信息示意图，滚动或展开前能看到的内容](figures/05-07.png)
 
 **适合**　写前两行说明。
 
@@ -367,6 +381,8 @@
 
 **轮播图文 · Carousel**　多张可依次滑看的图卡共同叙事。　[术语表](#zh-terms)
 
+![轮播图文示意图，多张可依次滑看的图卡共同叙事](figures/05-08.png)
+
 **适合**　规划三张卡片。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **身份披露 · Disclosure**　说明作者与活动或商品的关系。　[术语表](#zh-terms)
 
+![身份披露示意图，说明作者与活动或商品的关系](figures/05-09.png)
+
 **适合**　把伪体验改成主办方招募。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论与确认](#zh-17)
 
 **互动提问 · Engagement question**　邀请读者给出具体反馈的问题。　[术语表](#zh-terms)
+
+![互动提问示意图，邀请读者给出具体反馈的问题](figures/05-10.png)
 
 **适合**　问读者最需要哪类信息。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [搜索意图](01-搜索意图.md) · [长尾问题](#zh-04)
 
 **搜索意图 · Search intent**　读者输入关键词时想解决的任务。　[术语表](#zh-terms)
+
+![搜索意图示意图，读者输入关键词时想解决的任务](figures/05-11.png)
 
 **变化**　换成已报名的读者，他们会搜什么？
 
@@ -532,6 +554,8 @@
 
 **事实核查 · Fact-checking**　核对数量、限制和来源是否仍有效。　[术语表](#zh-terms)
 
+![事实核查示意图，核对数量、限制和来源是否仍有效](figures/05-12.png)
+
 **变化**　如果规则改为最多三本，哪些标题要改？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [封面短句](03-封面短句.md) · [封面可读性](#zh-06)
 
 **图文对比 · Text–image contrast**　让叠加文字从图片背景中分离。　[术语表](#zh-terms)
+
+![图文对比示意图，让叠加文字从图片背景中分离](figures/05-13.png)
 
 **变化**　若照片中书脊已有大字，文字放哪里？
 
@@ -632,6 +658,8 @@
 
 **共同背景 · Common ground**　沟通双方已经共享的知识。　[术语表](#zh-terms)
 
+![共同背景示意图，沟通双方已经共享的知识](figures/05-14.png)
+
 **变化**　改给熟人结伴参加，开场还需要破冰吗？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [图文分工](05-图文分工.md) · [轮播脚本](#zh-08)
 
 **素材清单 · Asset inventory**　记录已有、缺少和可替代的材料。　[术语表](#zh-terms)
+
+![素材清单示意图，记录已有、缺少和可替代的材料](figures/05-15.png)
 
 **变化**　只有一张真实店门照，哪两步改用文字？
 
@@ -732,6 +762,8 @@
 
 **容量上限 · Capacity**　活动最多能容纳的人数。　[术语表](#zh-terms)
 
+![容量上限示意图，活动最多能容纳的人数](figures/05-16.png)
+
 **变化**　拿到报名上限后，哪句话可以从疑问改成陈述？
 
 **初阶**
@@ -781,6 +813,8 @@
 [English](#en-17) · [本页目录](#zh) · [结尾互动](07-结尾互动.md) · [评论引导](#zh-10)
 
 **转化事件 · Conversion event**　达到目标所需的可记录行为。　[术语表](#zh-terms)
+
+![转化事件示意图，达到目标所需的可记录行为](figures/05-17.png)
 
 **变化**　若目标是估算人数，需要增加哪一步确认？
 
@@ -836,6 +870,8 @@
 
 **前后对照 · Before-and-after comparison**　用共同参照展示同一对象的变化。　[术语表](#zh-terms)
 
+![前后对照示意图，用共同参照展示同一对象的变化](figures/05-18.png)
+
 **适合**　排两张图的先后。
 
 **初阶**
@@ -873,6 +909,8 @@
 
 **经验性陈述 · Firsthand claim**　作者凭亲身经历可以证实的说法。　[术语表](#zh-terms)
 
+![经验性陈述示意图，作者凭亲身经历可以证实的说法](figures/05-19.png)
+
 **适合**　检查五分钟搞定的说法。
 
 **初阶**
@@ -909,6 +947,8 @@
 [English](#en-20) · [本页目录](#zh) · [前后对照](#zh-18)
 
 **补拍 · Pickup shot**　首次拍摄结束后补充的画面。　[术语表](#zh-terms)
+
+![补拍示意图，首次拍摄结束后补充的画面](figures/05-20.png)
 
 **适合**　拟补拍后的更新说明。
 
@@ -949,6 +989,8 @@
 
 **通俗解释**　最直接描述主题的检索词。
 
+![核心关键词示意图，最直接描述主题的检索词](figures/05-21.png)
+
 **初阶**
 
 ```text
@@ -981,6 +1023,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　已知内容与读者想知道的部分之差。
+
+![信息缺口示意图，已知内容与读者想知道的部分之差](figures/05-22.png)
 
 **初阶**
 
@@ -1015,6 +1059,8 @@
 
 **通俗解释**　缩略图里最先吸引注意的对象。
 
+![封面焦点示意图，缩略图里最先吸引注意的对象](figures/05-23.png)
+
 **初阶**
 
 ```text
@@ -1046,6 +1092,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　打开全文前露出的短段文字。
+
+![展开前预览示意图，打开全文前露出的短段文字](figures/05-24.png)
 
 **初阶**
 
@@ -1080,6 +1128,8 @@
 
 **通俗解释**　图和文字提供不同而互补的信息。
 
+![图文互补示意图，图和文字提供不同而互补的信息](figures/05-25.png)
+
 **初阶**
 
 ```text
@@ -1113,6 +1163,8 @@
 
 **通俗解释**　能支持个人体验陈述的原始记录。
 
+![体验证据示意图，能支持个人体验陈述的原始记录](figures/05-26.png)
+
 **初阶**
 
 ```text
@@ -1145,6 +1197,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　指定互动数与明确曝光基数之比。
+
+![互动率示意图，指定互动数与明确曝光基数之比](figures/05-27.png)
 
 **初阶**
 
@@ -1180,6 +1234,8 @@
 
 **通俗解释**　收藏次数相对约定分母的比例。
 
+![收藏率示意图，收藏次数相对约定分母的比例](figures/05-28.png)
+
 **初阶**
 
 ```text
@@ -1213,6 +1269,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　封面曝光中引发点击的比例。
+
+![封面点击率示意图，封面曝光中引发点击的比例](figures/05-29.png)
 
 **初阶**
 
@@ -1248,6 +1306,8 @@
 
 **通俗解释**　给无法看到图片的读者描述关键内容。
 
+![替代文本示意图，给无法看到图片的读者描述关键内容](figures/05-30.png)
+
 **初阶**
 
 ```text
@@ -1281,6 +1341,8 @@
 
 **通俗解释**　把内容归入可检索主题的标记。
 
+![话题标签示意图，把内容归入可检索主题的标记](figures/05-31.png)
+
 **初阶**
 
 ```text
@@ -1313,6 +1375,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　围绕同一需求安排多篇关联内容。
+
+![系列选题示意图，围绕同一需求安排多篇关联内容](figures/05-32.png)
 
 **初阶**
 
@@ -1449,6 +1513,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **How-to guide · 操作指南**　Break a task into ordered actions.　[Glossary](#en-terms)
 
+![How-to guide — Break a task into ordered actions](figures/05-01.png)
+
 **Use for**　Write a three-step arrival card.
 
 **Beginner**
@@ -1490,6 +1556,8 @@ for calls.
 
 **Comparison table · 对比表**　Compare options against common criteria.　[Glossary](#en-terms)
 
+![Comparison table — Compare options against common criteria](figures/05-02.png)
+
 **Use for**　Compare the zones.
 
 **Beginner**
@@ -1530,6 +1598,8 @@ for calls.
 [简体中文](#zh-03) · [Contents](#english) · [Save a checklist](#en-01)
 
 **Cautionary note · 风险提示**　Identify a likely pitfall and remedy.　[Glossary](#en-terms)
+
+![Cautionary note — Identify a likely pitfall and remedy](figures/05-03.png)
 
 **Use for**　List two arrival mistakes.
 
@@ -1576,6 +1646,8 @@ for calls.
 
 **Long-tail keyword · 长尾关键词**　A specific query typically searched less often.　[Glossary](#en-terms)
 
+![Long-tail keyword — A specific query typically searched less often](figures/05-04.png)
+
 **Use for**　Open with a beginner search question.
 
 **Beginner**
@@ -1619,6 +1691,8 @@ only the cover.
 
 **Headline–content alignment · 标题与内容一致性**　The body delivers the headline's promise.　[Glossary](#en-terms)
 
+![Headline–content alignment — The body delivers the headline's promise](figures/05-05.png)
+
 **Use for**　Check a same-day pickup headline.
 
 **Beginner**
@@ -1659,6 +1733,8 @@ only the cover.
 [简体中文](#zh-06) · [Contents](#english) · [Cover copy](03-封面短句.md#english) · [Competing type](#en-13)
 
 **Thumbnail legibility · 缩略图可读性**　Critical details survive a smaller preview.　[Glossary](#en-terms)
+
+![Thumbnail legibility — Critical details survive a smaller preview](figures/05-06.png)
 
 **Use for**　Give the materials photo a short caption.
 
@@ -1703,6 +1779,8 @@ only the cover.
 
 **Above-the-fold content · 首屏信息**　Material visible before scrolling or expanding.　[Glossary](#en-terms)
 
+![Above-the-fold content — Material visible before scrolling or expanding](figures/05-07.png)
+
 **Use for**　Write two opening lines.
 
 **Beginner**
@@ -1744,6 +1822,8 @@ only the cover.
 
 **Carousel · 轮播图文**　A story told through successive swipeable cards.　[Glossary](#en-terms)
 
+![Carousel — A story told through successive swipeable cards](figures/05-08.png)
+
 **Use for**　Plan three cards.
 
 **Beginner**
@@ -1784,6 +1864,8 @@ only the cover.
 [简体中文](#zh-09) · [Contents](#english) · [Credibility](06-真实体验.md#english) · [Confirmed cap](#en-16)
 
 **Disclosure · 身份披露**　State the author's relationship to the offer.　[Glossary](#en-terms)
+
+![Disclosure — State the author's relationship to the offer](figures/05-09.png)
 
 **Use for**　Replace a fake review with organizer copy.
 
@@ -1827,6 +1909,8 @@ only the cover.
 [简体中文](#zh-10) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comments versus confirmation](#en-17)
 
 **Engagement question · 互动提问**　A prompt inviting a specific reader response.　[Glossary](#en-terms)
+
+![Engagement question — A prompt inviting a specific reader response](figures/05-10.png)
 
 **Use for**　Ask which details matter most.
 
@@ -1874,6 +1958,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Search intent](01-搜索意图.md#english) · [Specific query](#en-04)
 
 **Search intent · 搜索意图**　The need behind a search query.　[Glossary](#en-terms)
+
+![Search intent — The need behind a search query](figures/05-11.png)
 
 **Change**　What might confirmed attendees search for?
 
@@ -1932,6 +2018,8 @@ Check-in point, book count and cancellation process. Start with a verified answe
 
 **Fact-checking · 事实核查**　Recheck quantities, limits and sources.　[Glossary](#en-terms)
 
+![Fact-checking — Recheck quantities, limits and sources](figures/05-12.png)
+
 **Change**　What if the maximum becomes three?
 
 **Beginner**
@@ -1989,6 +2077,8 @@ Revise any title saying only one is allowed. A maximum doesn't establish a minim
 
 **Text–image contrast · 图文对比**　Separate overlaid type from the underlying image.　[Glossary](#en-terms)
 
+![Text–image contrast — Separate overlaid type from the underlying image](figures/05-13.png)
+
 **Change**　What if the book spines already carry large lettering?
 
 **Beginner**
@@ -2043,6 +2133,8 @@ Move the words onto open tabletop or a solid patch, then preview at feed size.
 
 **Common ground · 共同背景**　Knowledge the participants already share.　[Glossary](#en-terms)
 
+![Common ground — Knowledge the participants already share](figures/05-14.png)
+
 **Change**　What if friends come together?
 
 **Beginner**
@@ -2096,6 +2188,8 @@ Try “Which books will you trade?” They may care more about shared activities
 [简体中文](#zh-15) · [Contents](#english) · [Image sequence](05-图文分工.md#english) · [Carousel storyboard](#en-08)
 
 **Asset inventory · 素材清单**　Track available, missing and substitute assets.　[Glossary](#en-terms)
+
+![Asset inventory — Track available, missing and substitute assets](figures/05-15.png)
 
 **Change**　What if you only have a photo of the entrance?
 
@@ -2154,6 +2248,8 @@ Use it for wayfinding. Explain bringing and trading a book in text.
 
 **Capacity · 容量上限**　The maximum number that can be accommodated.　[Glossary](#en-terms)
 
+![Capacity — The maximum number that can be accommodated](figures/05-16.png)
+
 **Change**　What can you say once capacity is confirmed?
 
 **Beginner**
@@ -2210,6 +2306,8 @@ State the limit. Check availability and reservation requirements separately.
 [简体中文](#zh-17) · [Contents](#english) · [Closing interaction](07-结尾互动.md#english) · [Comment prompt](#en-10)
 
 **Conversion event · 转化事件**　An observable action defining goal completion.　[Glossary](#en-terms)
+
+![Conversion event — An observable action defining goal completion](figures/05-17.png)
 
 **Change**　What would let us estimate attendance?
 
@@ -2269,6 +2367,8 @@ Add explicit confirmation, decide who records it and remove duplicate responses.
 
 **Before-and-after comparison · 前后对照**　Show change in the same subject using a shared reference.　[Glossary](#en-terms)
 
+![Before-and-after comparison — Show change in the same subject using a shared reference](figures/05-18.png)
+
 **Use for**　Sequence two photos.
 
 **Beginner**
@@ -2309,6 +2409,8 @@ List visible changes separately from claims requiring new shots or timing record
 
 **Firsthand claim · 经验性陈述**　A statement grounded in the author's own experience.　[Glossary](#en-terms)
 
+![Firsthand claim — A statement grounded in the author's own experience](figures/05-19.png)
+
 **Use for**　Review a five-minute claim.
 
 **Beginner**
@@ -2348,6 +2450,8 @@ List visible changes separately from claims requiring new shots or timing record
 [简体中文](#zh-20) · [Contents](#english) · [Before and after](#en-18)
 
 **Pickup shot · 补拍**　Additional footage captured after the original shoot.　[Glossary](#en-terms)
+
+![Pickup shot — Additional footage captured after the original shoot](figures/05-20.png)
 
 **Use for**　Draft a reshoot notice.
 
@@ -2391,6 +2495,8 @@ List visible changes separately from claims requiring new shots or timing record
 
 **Plain meaning**　Search term most directly naming the subject.
 
+![Primary keyword — Search term most directly naming the subject](figures/05-21.png)
+
 **Beginner**
 
 ```text
@@ -2425,6 +2531,8 @@ one decision about Primary keyword and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Gap between current knowledge and desired information.
+
+![Information gap — Gap between current knowledge and desired information](figures/05-22.png)
 
 **Beginner**
 
@@ -2461,6 +2569,8 @@ Explain one decision about Information gap and the evidence behind it.
 
 **Plain meaning**　First attention anchor in a thumbnail.
 
+![Cover focal point — First attention anchor in a thumbnail](figures/05-23.png)
+
 **Beginner**
 
 ```text
@@ -2495,6 +2605,8 @@ one decision about Cover focal point and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Short text visible before opening the full post.
+
+![Preview snippet — Short text visible before opening the full post](figures/05-24.png)
 
 **Beginner**
 
@@ -2531,6 +2643,8 @@ one decision about Preview snippet and the evidence behind it.
 
 **Plain meaning**　Images and words contribute different information.
 
+![Image–text complementarity — Images and words contribute different information](figures/05-25.png)
+
 **Beginner**
 
 ```text
@@ -2566,6 +2680,8 @@ about Image–text complementarity and the evidence behind it.
 
 **Plain meaning**　Original material supporting firsthand claims.
 
+![Firsthand evidence — Original material supporting firsthand claims](figures/05-26.png)
+
 **Beginner**
 
 ```text
@@ -2600,6 +2716,8 @@ Explain one decision about Firsthand evidence and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Specified interactions divided by a defined exposure base.
+
+![Engagement rate — Specified interactions divided by a defined exposure base](figures/05-27.png)
 
 **Beginner**
 
@@ -2637,6 +2755,8 @@ behind it.
 
 **Plain meaning**　Saves relative to a specified denominator.
 
+![Save rate — Saves relative to a specified denominator](figures/05-28.png)
+
 **Beginner**
 
 ```text
@@ -2673,6 +2793,8 @@ behind it.
 
 **Plain meaning**　Share of cover impressions that produce clicks.
 
+![Cover click-through rate — Share of cover impressions that produce clicks](figures/05-29.png)
+
 **Beginner**
 
 ```text
@@ -2707,6 +2829,8 @@ one decision about Cover click-through rate and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Text conveying essential visual information.
+
+![Alt text — Text conveying essential visual information](figures/05-30.png)
 
 **Beginner**
 
@@ -2743,6 +2867,8 @@ decision about Alt text and the evidence behind it.
 
 **Plain meaning**　A searchable label grouping posts.
 
+![Hashtag — A searchable label grouping posts](figures/05-31.png)
+
 **Beginner**
 
 ```text
@@ -2777,6 +2903,8 @@ decision about Hashtag and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Related posts exploring a common need.
+
+![Content series — Related posts exploring a common need](figures/05-32.png)
 
 **Beginner**
 

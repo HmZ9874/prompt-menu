@@ -87,6 +87,8 @@
 
 **通俗解释**　可持续的核心主题。
 
+![内容支柱示意图，可持续的核心主题](figures/05-33.png)
+
 **初阶**
 
 ```text
@@ -118,6 +120,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　典型使用者模型。
+
+![用户画像示意图，典型使用者模型](figures/05-34.png)
 
 **初阶**
 
@@ -151,6 +155,8 @@
 
 **通俗解释**　具体使用阻力。
 
+![痛点示意图，具体使用阻力](figures/05-35.png)
+
 **初阶**
 
 ```text
@@ -182,6 +188,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　表达使用环境的词。
+
+![场景词示意图，表达使用环境的词](figures/05-36.png)
 
 **初阶**
 
@@ -215,6 +223,8 @@
 
 **通俗解释**　近义检索词组。
 
+![同义词簇示意图，近义检索词组](figures/05-37.png)
+
 **初阶**
 
 ```text
@@ -246,6 +256,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　现有内容未回答的问题。
+
+![内容缺口示意图，现有内容未回答的问题](figures/05-38.png)
 
 **初阶**
 
@@ -279,6 +291,8 @@
 
 **通俗解释**　长期有用的内容。
 
+![常青内容示意图，长期有用的内容](figures/05-39.png)
+
 **初阶**
 
 ```text
@@ -310,6 +324,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　同题的特定切入点。
+
+![差异化角度示意图，同题的特定切入点](figures/05-40.png)
 
 **初阶**
 
@@ -343,6 +359,8 @@
 
 **通俗解释**　约定目标和素材的说明。
 
+![内容简报示意图，约定目标和素材的说明](figures/05-41.png)
+
 **初阶**
 
 ```text
@@ -374,6 +392,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　首图提出的读者收益。
+
+![封面承诺示意图，首图提出的读者收益](figures/05-42.png)
 
 **初阶**
 
@@ -407,6 +427,8 @@
 
 **通俗解释**　跨页固定参照物。
 
+![视觉锚点示意图，跨页固定参照物](figures/05-43.png)
+
 **初阶**
 
 ```text
@@ -438,6 +460,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　放大关键小区域。
+
+![局部放大示意图，放大关键小区域](figures/05-44.png)
 
 **初阶**
 
@@ -471,6 +495,8 @@
 
 **通俗解释**　叠加在图片上的说明。
 
+![标注层示意图，叠加在图片上的说明](figures/05-45.png)
+
 **初阶**
 
 ```text
@@ -502,6 +528,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　说明当前进度。
+
+![页码指示示意图，说明当前进度](figures/05-46.png)
 
 **初阶**
 
@@ -535,6 +563,8 @@
 
 **通俗解释**　单位版面承载的信息量。
 
+![信息密度示意图，单位版面承载的信息量](figures/05-47.png)
+
 **初阶**
 
 ```text
@@ -566,6 +596,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按浏览进度递进的内容。
+
+![滚动叙事示意图，按浏览进度递进的内容](figures/05-48.png)
 
 **初阶**
 
@@ -599,6 +631,8 @@
 
 **通俗解释**　回顾行动和结果的记录。
 
+![复盘笔记示意图，回顾行动和结果的记录](figures/05-49.png)
+
 **初阶**
 
 ```text
@@ -630,6 +664,8 @@
 [English](#en-p18) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　被展示的总次数。
+
+![曝光量示意图，被展示的总次数](figures/05-50.png)
 
 **初阶**
 
@@ -664,6 +700,8 @@
 
 **通俗解释**　去重后的接触人数。
 
+![触达人数示意图，去重后的接触人数](figures/05-51.png)
+
 **初阶**
 
 ```text
@@ -696,6 +734,8 @@
 [English](#en-p20) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　读完次数占阅读比例。
+
+![阅读完成率示意图，读完次数占阅读比例](figures/05-52.png)
 
 **初阶**
 
@@ -731,6 +771,8 @@
 
 **通俗解释**　分享相对约定基数的比例。
 
+![分享率示意图，分享相对约定基数的比例](figures/05-53.png)
+
 **初阶**
 
 ```text
@@ -763,6 +805,8 @@
 [English](#en-p22) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　阅读量除以独立读者。
+
+![人均阅读次数示意图，阅读量除以独立读者](figures/05-54.png)
 
 **初阶**
 
@@ -797,6 +841,8 @@
 
 **通俗解释**　新增减取消关注。
 
+![净增关注示意图，新增减取消关注](figures/05-55.png)
+
 **初阶**
 
 ```text
@@ -829,6 +875,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　一次浏览持续时间。
+
+![停留时长示意图，一次浏览持续时间](figures/05-56.png)
 
 **初阶**
 
@@ -863,6 +911,8 @@
 
 **通俗解释**　进入内容的渠道。
 
+![流量来源示意图，进入内容的渠道](figures/05-57.png)
+
 **初阶**
 
 ```text
@@ -895,6 +945,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　把变化错归某个原因。
+
+![归因偏差示意图，把变化错归某个原因](figures/05-58.png)
 
 **初阶**
 
@@ -929,6 +981,8 @@
 
 **通俗解释**　比较两种版本的效果。
 
+![对照测试示意图，比较两种版本的效果](figures/05-59.png)
+
 **初阶**
 
 ```text
@@ -961,6 +1015,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　关注随时间下降。
+
+![内容衰减示意图，关注随时间下降](figures/05-60.png)
 
 **初阶**
 
@@ -1080,6 +1136,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Recurring editorial theme.
 
+![Content pillar — Recurring editorial theme](figures/05-33.png)
+
 **Beginner**
 
 ```text
@@ -1113,6 +1171,8 @@ fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Model of a typical user.
+
+![Persona — Model of a typical user](figures/05-34.png)
 
 **Beginner**
 
@@ -1148,6 +1208,8 @@ fail.
 
 **Plain meaning**　Specific friction.
 
+![Pain point — Specific friction](figures/05-35.png)
+
 **Beginner**
 
 ```text
@@ -1181,6 +1243,8 @@ could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Term describing use context.
+
+![Context keyword — Term describing use context](figures/05-36.png)
 
 **Beginner**
 
@@ -1216,6 +1280,8 @@ fail.
 
 **Plain meaning**　Related search variants.
 
+![Synonym cluster — Related search variants](figures/05-37.png)
+
 **Beginner**
 
 ```text
@@ -1249,6 +1315,8 @@ this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Question left unanswered.
+
+![Content gap — Question left unanswered](figures/05-38.png)
 
 **Beginner**
 
@@ -1284,6 +1352,8 @@ this rule could fail.
 
 **Plain meaning**　Long-lived material.
 
+![Evergreen content — Long-lived material](figures/05-39.png)
+
 **Beginner**
 
 ```text
@@ -1317,6 +1387,8 @@ where this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Distinct focus within a topic.
+
+![Editorial angle — Distinct focus within a topic](figures/05-40.png)
 
 **Beginner**
 
@@ -1352,6 +1424,8 @@ fail.
 
 **Plain meaning**　Statement of goals and assets.
 
+![Content brief — Statement of goals and assets](figures/05-41.png)
+
 **Beginner**
 
 ```text
@@ -1385,6 +1459,8 @@ could fail.
 [中文](#zh-p10) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Benefit promised by the cover.
+
+![Cover promise — Benefit promised by the cover](figures/05-42.png)
 
 **Beginner**
 
@@ -1420,6 +1496,8 @@ this rule could fail.
 
 **Plain meaning**　Stable reference across slides.
 
+![Visual anchor — Stable reference across slides](figures/05-43.png)
+
 **Beginner**
 
 ```text
@@ -1453,6 +1531,8 @@ rule could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Enlarged region of interest.
+
+![Detail crop — Enlarged region of interest](figures/05-44.png)
 
 **Beginner**
 
@@ -1488,6 +1568,8 @@ this rule could fail.
 
 **Plain meaning**　Notes over an image.
 
+![Annotation layer — Notes over an image](figures/05-45.png)
+
 **Beginner**
 
 ```text
@@ -1521,6 +1603,8 @@ rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Current position in a sequence.
+
+![Pagination cue — Current position in a sequence](figures/05-46.png)
 
 **Beginner**
 
@@ -1556,6 +1640,8 @@ rule could fail.
 
 **Plain meaning**　Information per area.
 
+![Information density — Information per area](figures/05-47.png)
+
 **Beginner**
 
 ```text
@@ -1589,6 +1675,8 @@ where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Story unfolding through scrolling.
+
+![Scroll narrative — Story unfolding through scrolling](figures/05-48.png)
 
 **Beginner**
 
@@ -1624,6 +1712,8 @@ where this rule could fail.
 
 **Plain meaning**　Review of actions and results.
 
+![Retrospective post — Review of actions and results](figures/05-49.png)
+
 **Beginner**
 
 ```text
@@ -1657,6 +1747,8 @@ where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Total displays.
+
+![Impressions — Total displays](figures/05-50.png)
 
 **Beginner**
 
@@ -1692,6 +1784,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Distinct people reached.
 
+![Reach — Distinct people reached](figures/05-51.png)
+
 **Beginner**
 
 ```text
@@ -1725,6 +1819,8 @@ where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Completed reads per read.
+
+![Read completion rate — Completed reads per read](figures/05-52.png)
 
 **Beginner**
 
@@ -1760,6 +1856,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Shares against a stated base.
 
+![Share rate — Shares against a stated base](figures/05-53.png)
+
 **Beginner**
 
 ```text
@@ -1793,6 +1891,8 @@ where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Reads per unique reader.
+
+![Reads per reader — Reads per unique reader](figures/05-54.png)
 
 **Beginner**
 
@@ -1828,6 +1928,8 @@ per reader” and show where this rule could fail.
 
 **Plain meaning**　Follows minus unfollows.
 
+![Net follower change — Follows minus unfollows](figures/05-55.png)
+
 **Beginner**
 
 ```text
@@ -1861,6 +1963,8 @@ change” and show where this rule could fail.
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Duration of a visit.
+
+![Dwell time — Duration of a visit](figures/05-56.png)
 
 **Beginner**
 
@@ -1896,6 +2000,8 @@ time” and show where this rule could fail.
 
 **Plain meaning**　Entry channel.
 
+![Traffic source — Entry channel](figures/05-57.png)
+
 **Beginner**
 
 ```text
@@ -1929,6 +2035,8 @@ window and flag missing fields or attribution. Explain the choice of
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Misassigning a cause.
+
+![Attribution bias — Misassigning a cause](figures/05-58.png)
 
 **Beginner**
 
@@ -1964,6 +2072,8 @@ bias” and show where this rule could fail.
 
 **Plain meaning**　Controlled comparison of variants.
 
+![A/B test — Controlled comparison of variants](figures/05-59.png)
+
 **Beginner**
 
 ```text
@@ -1997,6 +2107,8 @@ show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Attention falling over time.
+
+![Content decay — Attention falling over time](figures/05-60.png)
 
 **Beginner**
 
