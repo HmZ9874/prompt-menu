@@ -106,6 +106,8 @@
 
 **连续折扣 · Successive discounts**　每次折扣都作用于上一步的价格。　[术语表](#zh-terms)
 
+![连续折扣示意图，每次折扣都作用于上一步的价格](figures/10-01.png)
+
 **适合**　用购物小票解释。
 
 **初阶**
@@ -143,6 +145,8 @@
 
 **等效折扣 · Equivalent discount**　一次应用就能得到相同终价的折扣。　[术语表](#zh-terms)
 
+![等效折扣示意图，一次应用就能得到相同终价的折扣](figures/10-02.png)
+
 **适合**　和直接七折比较。
 
 **初阶**
@@ -179,6 +183,8 @@
 [English](#en-03) · [本页目录](#zh) · [白话入门](#zh-01)
 
 **差额 · Shortfall**　所需金额超过可用金额的部分。　[术语表](#zh-terms)
+
+![差额示意图，所需金额超过可用金额的部分](figures/10-03.png)
 
 **适合**　判断71元能否买到。
 
@@ -221,6 +227,8 @@
 
 **均分模型 · Equal sharing model**　把总量平均分配给每个成员来理解均值。　[术语表](#zh-terms)
 
+![均分模型示意图，把总量平均分配给每个成员来理解均值](figures/10-04.png)
+
 **适合**　用十个座位解释。
 
 **初阶**
@@ -257,6 +265,8 @@
 [English](#en-05) · [本页目录](#zh) · [动手计算](02-动手计算.md) · [整体平移](#zh-12)
 
 **加权算术平均数 · Weighted arithmetic mean**　各数值乘权重求和再除以总权重。　[术语表](#zh-terms)
+
+![加权算术平均数示意图，各数值乘权重求和再除以总权重](figures/10-05.png)
 
 **适合**　求合并均分。
 
@@ -295,6 +305,8 @@
 
 **等权平均 · Unweighted mean**　每个参加平均的单位权重相同。　[术语表](#zh-terms)
 
+![等权平均示意图，每个参加平均的单位权重相同](figures/10-06.png)
+
 **适合**　比较74与80。
 
 **初阶**
@@ -331,6 +343,8 @@
 [English](#en-07) · [本页目录](#zh) · [极端值](04-极端值.md) · [连续替换](#zh-14)
 
 **敏感性分析 · Sensitivity analysis**　改变一个输入看结果会变化多少。　[术语表](#zh-terms)
+
+![敏感性分析示意图，改变一个输入看结果会变化多少](figures/10-07.png)
 
 **适合**　把乙组改为98人。
 
@@ -369,6 +383,8 @@
 
 **空集 · Empty set**　没有任何成员的集合，通常不定义其算术平均数。　[术语表](#zh-terms)
 
+![空集示意图，没有任何成员的集合，通常不定义其算术平均数](figures/10-08.png)
+
 **适合**　讨论乙组没有人时怎么办。
 
 **初阶**
@@ -406,6 +422,8 @@
 
 **范围检验 · Range check**　用合法上下界排除不可能的结果。　[术语表](#zh-terms)
 
+![范围检验示意图，用合法上下界排除不可能的结果](figures/10-09.png)
+
 **适合**　找出把160除10的错误。
 
 **初阶**
@@ -442,6 +460,8 @@
 [English](#en-10) · [本页目录](#zh) · [迁移检验](07-迁移检验.md) · [六笔订单](#zh-17)
 
 **知识迁移 · Transfer of learning**　把已学规则用到不同题材的问题中。　[术语表](#zh-terms)
+
+![知识迁移示意图，把已学规则用到不同题材的问题中](figures/10-10.png)
 
 **适合**　换成两批包裹的均重题。
 
@@ -483,6 +503,8 @@
 [English](#en-11) · [本页目录](#zh) · [白话定义](01-白话定义.md) · [直觉模型](#zh-04)
 
 **置换不变性 · Permutation invariance**　重排同一批数据不会改变指定统计量。　[术语表](#zh-terms)
+
+![置换不变性示意图，重排同一批数据不会改变指定统计量](figures/10-11.png)
 
 **变化**　让等 28 分钟的人最先到，结论变吗？
 
@@ -531,6 +553,8 @@
 
 **平移等变性 · Translation equivariance**　每个数加同一常数，均值也加该常数。　[术语表](#zh-terms)
 
+![平移等变性示意图，每个数加同一常数，均值也加该常数](figures/10-12.png)
+
 **变化**　把所有人的时间都加一分钟，平均数怎么动？
 
 **初阶**
@@ -577,6 +601,8 @@
 [English](#en-13) · [本页目录](#zh) · [概念对比](03-概念对比.md) · [两种平均](#zh-06)
 
 **反例法 · Disproof by counterexample**　用一个不符合断言的例子推翻普遍判断。　[术语表](#zh-terms)
+
+![反例法示意图，用一个不符合断言的例子推翻普遍判断](figures/10-13.png)
 
 **变化**　如果每个人都等 3 分钟，两个结果相同意味着定义相同吗？
 
@@ -625,6 +651,8 @@
 
 **顺序统计量 · Order statistic**　数据从小到大排列后指定位置的值。　[术语表](#zh-terms)
 
+![顺序统计量示意图，数据从小到大排列后指定位置的值](figures/10-14.png)
+
 **变化**　把 28 改成 1，再把其中一个 3 改成 9。分别排序，观察中位数。
 
 **初阶**
@@ -671,6 +699,8 @@
 [English](#en-15) · [本页目录](#zh) · [边界情况](05-边界情况.md) · [零人数](#zh-08)
 
 **偶数样本中位数 · Even-sample median**　通常取排序后中央两个数的平均。　[术语表](#zh-terms)
+
+![偶数样本中位数示意图，通常取排序后中央两个数的平均](figures/10-15.png)
 
 **变化**　只保留 2 和 28，两种算法各得到什么？
 
@@ -719,6 +749,8 @@
 
 **超阈值计数 · Exceedance count**　统计严格超过给定界限的观测数量。　[术语表](#zh-terms)
 
+![超阈值计数示意图，统计严格超过给定界限的观测数量](figures/10-16.png)
+
 **变化**　目标改为检查是否有人超过十分钟，直接统计什么？
 
 **初阶**
@@ -765,6 +797,8 @@
 [English](#en-17) · [本页目录](#zh) · [迁移检验](07-迁移检验.md) · [迁移练习](#zh-10)
 
 **中间秩次 · Central ranks**　偶数个数排序后中间的两个位置。　[术语表](#zh-terms)
+
+![中间秩次示意图，偶数个数排序后中间的两个位置](figures/10-17.png)
 
 **变化**　出一道六笔订单的题，观察哪一步需要新增操作。
 
@@ -817,6 +851,8 @@
 
 **增长率 · Growth rate**　增加量除以非零基期值。　[术语表](#zh-terms)
 
+![增长率示意图，增加量除以非零基期值](figures/10-18.png)
+
 **适合**　解释增加多少。
 
 **初阶**
@@ -854,6 +890,8 @@
 
 **降幅 · Percentage decrease**　减少量占原正数值的百分比。　[术语表](#zh-terms)
 
+![降幅示意图，减少量占原正数值的百分比](figures/10-19.png)
+
 **适合**　算回落幅度。
 
 **初阶**
@@ -890,6 +928,8 @@
 [English](#en-20) · [本页目录](#zh) · [正向变化](#zh-18)
 
 **累计变化率 · Cumulative change**　各期变化倍率相乘后减一。　[术语表](#zh-terms)
+
+![累计变化率示意图，各期变化倍率相乘后减一](figures/10-20.png)
 
 **适合**　解释为何回到原点。
 
@@ -930,6 +970,8 @@
 
 **通俗解释**　全部数值的和除以非零个数。
 
+![算术平均数示意图，全部数值的和除以非零个数](figures/10-21.png)
+
 **初阶**
 
 ```text
@@ -960,6 +1002,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把全部观察值相加的结果。
+
+![总和示意图，把全部观察值相加的结果](figures/10-22.png)
 
 **初阶**
 
@@ -992,6 +1036,8 @@
 
 **通俗解释**　排序后的中间值，偶数项通常取中间两项均值。
 
+![中位数示意图，排序后的中间值，偶数项通常取中间两项均值](figures/10-23.png)
+
 **初阶**
 
 ```text
@@ -1022,6 +1068,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　与大多数观测相距很远的值。
+
+![离群值示意图，与大多数观测相距很远的值](figures/10-24.png)
 
 **初阶**
 
@@ -1055,6 +1103,8 @@
 
 **通俗解释**　进入分析的观察个数。
 
+![样本量示意图，进入分析的观察个数](figures/10-25.png)
+
 **初阶**
 
 ```text
@@ -1085,6 +1135,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　对应指定累计比例的数据位置或取值。
+
+![分位数示意图，对应指定累计比例的数据位置或取值](figures/10-26.png)
 
 **初阶**
 
@@ -1117,6 +1169,8 @@
 
 **通俗解释**　出现频次最高的值，可能不止一个。
 
+![众数示意图，出现频次最高的值，可能不止一个](figures/10-27.png)
+
 **初阶**
 
 ```text
@@ -1147,6 +1201,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　最大值与最小值的差。
+
+![极差示意图，最大值与最小值的差](figures/10-28.png)
 
 **初阶**
 
@@ -1179,6 +1235,8 @@
 
 **通俗解释**　上四分位数减下四分位数。
 
+![四分位距示意图，上四分位数减下四分位数](figures/10-29.png)
+
 **初阶**
 
 ```text
@@ -1209,6 +1267,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　所有值与总体均值的偏差平方的平均数。
+
+![总体方差示意图，所有值与总体均值的偏差平方的平均数](figures/10-30.png)
 
 **初阶**
 
@@ -1241,6 +1301,8 @@
 
 **通俗解释**　每个门槛下不超过该值的观察占比。
 
+![经验累积分布示意图，每个门槛下不超过该值的观察占比](figures/10-31.png)
+
 **初阶**
 
 ```text
@@ -1272,6 +1334,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　两端各去掉约定比例后算的均值。
+
+![截尾均值示意图，两端各去掉约定比例后算的均值](figures/10-32.png)
 
 **初阶**
 
@@ -1408,6 +1472,8 @@ Further reading · [NIST · Outlier fences](https://www.itl.nist.gov/div898/hand
 
 **Successive discounts · 连续折扣**　Each discount applies to the previous price.　[Glossary](#en-terms)
 
+![Successive discounts — Each discount applies to the previous price](figures/10-01.png)
+
 **Use for**　Explain with a receipt.
 
 **Beginner**
@@ -1448,6 +1514,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 
 **Equivalent discount · 等效折扣**　A single discount yielding the same final price.　[Glossary](#en-terms)
 
+![Equivalent discount — A single discount yielding the same final price](figures/10-02.png)
+
 **Use for**　Compare with 30 percent off.
 
 **Beginner**
@@ -1487,6 +1555,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 [简体中文](#zh-03) · [Contents](#english) · [Plain language](#en-01)
 
 **Shortfall · 差额**　Amount by which cost exceeds available funds.　[Glossary](#en-terms)
+
+![Shortfall — Amount by which cost exceeds available funds](figures/10-03.png)
 
 **Use for**　Check a budget of 71.
 
@@ -1532,6 +1602,8 @@ Show where a solution adding the two percentage discounts first goes wrong.
 
 **Equal sharing model · 均分模型**　Represent a mean by sharing the total equally.　[Glossary](#en-terms)
 
+![Equal sharing model — Represent a mean by sharing the total equally](figures/10-04.png)
+
 **Use for**　Explain with ten seats.
 
 **Beginner**
@@ -1571,6 +1643,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 [简体中文](#zh-05) · [Contents](#english) · [Calculating the mean](02-动手计算.md#english) · [Equal shift](#en-12)
 
 **Weighted arithmetic mean · 加权算术平均数**　Divide the sum of weighted values by total weight.　[Glossary](#en-terms)
+
+![Weighted arithmetic mean — Divide the sum of weighted values by total weight](figures/10-05.png)
 
 **Use for**　Find pooled mean.
 
@@ -1612,6 +1686,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 **Unweighted mean · 等权平均**　Give each unit in the calculation equal weight.　[Glossary](#en-terms)
 
+![Unweighted mean — Give each unit in the calculation equal weight](figures/10-06.png)
+
 **Use for**　Compare 74 and 80.
 
 **Beginner**
@@ -1652,6 +1728,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 **Sensitivity analysis · 敏感性分析**　Vary one input to measure changes in output.　[Glossary](#en-terms)
 
+![Sensitivity analysis — Vary one input to measure changes in output](figures/10-07.png)
+
 **Use for**　Change the second group to 98.
 
 **Beginner**
@@ -1691,6 +1769,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 [简体中文](#zh-08) · [Contents](#english) · [Even samples](05-边界情况.md#english) · [Two observations](#en-15)
 
 **Empty set · 空集**　A set with no members has no ordinary arithmetic mean.　[Glossary](#en-terms)
+
+![Empty set — A set with no members has no ordinary arithmetic mean](figures/10-08.png)
 
 **Use for**　Consider an empty second group.
 
@@ -1734,6 +1814,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 
 **Range check · 范围检验**　Reject results outside permissible bounds.　[Glossary](#en-terms)
 
+![Range check — Reject results outside permissible bounds](figures/10-09.png)
+
 **Use for**　Diagnose dividing 160 by ten.
 
 **Beginner**
@@ -1773,6 +1855,8 @@ Ask for a directional estimate and identify what an answer of 80 weights equally
 [简体中文](#zh-10) · [Contents](#english) · [Transfer test](07-迁移检验.md#english) · [Six orders](#en-17)
 
 **Transfer of learning · 知识迁移**　Apply a learned rule in a new context.　[Glossary](#en-terms)
+
+![Transfer of learning — Apply a learned rule in a new context](figures/10-10.png)
 
 **Use for**　Transfer to parcel weights.
 
@@ -1819,6 +1903,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Plain definitions](01-白话定义.md#english) · [Intuition](#en-04)
 
 **Permutation invariance · 置换不变性**　Reordering observations leaves the statistic unchanged.　[Glossary](#en-terms)
+
+![Permutation invariance — Reordering observations leaves the statistic unchanged](figures/10-11.png)
 
 **Change**　Move the longest wait to the start of the queue. What changes?
 
@@ -1871,6 +1957,8 @@ Sorting still yields 2, 3, 3, 4, 28. The median stays at 3.
 [简体中文](#zh-12) · [Contents](#english) · [Calculating the mean](02-动手计算.md#english) · [Arithmetic](#en-05)
 
 **Translation equivariance · 平移等变性**　Adding a constant to all values shifts the mean equally.　[Glossary](#en-terms)
+
+![Translation equivariance — Adding a constant to all values shifts the mean equally](figures/10-12.png)
 
 **Change**　Add one minute to each wait. What happens?
 
@@ -1927,6 +2015,8 @@ The total increases by five. The mean rises by one to 9.
 
 **Disproof by counterexample · 反例法**　A single exception disproves a universal claim.　[Glossary](#en-terms)
 
+![Disproof by counterexample — A single exception disproves a universal claim](figures/10-13.png)
+
 **Change**　What if everyone waits three minutes? Are the definitions identical?
 
 **Beginner**
@@ -1982,6 +2072,8 @@ Both give 3 in this case. The original data show how they can differ.
 
 **Order statistic · 顺序统计量**　Value at a given rank after sorting.　[Glossary](#en-terms)
 
+![Order statistic — Value at a given rank after sorting](figures/10-14.png)
+
 **Change**　Replace 28 with 1, then change one 3 to 9. Re-sort each time.
 
 **Beginner**
@@ -2034,6 +2126,8 @@ Both new medians remain 3. To see a change, replace 5 with 0 in 1, 2, 3, 4, 5. T
 
 **Even-sample median · 偶数样本中位数**　Conventionally the average of the middle pair.　[Glossary](#en-terms)
 
+![Even-sample median — Conventionally the average of the middle pair](figures/10-15.png)
+
 **Change**　Keep only 2 and 28. What do both methods give?
 
 **Beginner**
@@ -2085,6 +2179,8 @@ Both give 15 minutes because the two middle observations are the entire sample.
 [简体中文](#zh-16) · [Contents](#english) · [Picking a measure](06-选择指标.md#english) · [Error diagnosis](#en-09)
 
 **Exceedance count · 超阈值计数**　Count observations strictly above a specified bound.　[Glossary](#en-terms)
+
+![Exceedance count — Count observations strictly above a specified bound](figures/10-16.png)
 
 **Change**　What if the question is whether anyone exceeded ten minutes?
 
@@ -2140,6 +2236,8 @@ Count directly. One of five exceeded ten minutes. The longest wait was 28.
 [简体中文](#zh-17) · [Contents](#english) · [Transfer test](07-迁移检验.md#english) · [Transfer](#en-10)
 
 **Central ranks · 中间秩次**　The two central positions in an even-sized ordered sample.　[Glossary](#en-terms)
+
+![Central ranks — The two central positions in an even-sized ordered sample](figures/10-17.png)
 
 **Change**　Try six deliveries. What extra step appears?
 
@@ -2197,6 +2295,8 @@ For 9, 2, 7, 1, 6, 4, the two middle values after sorting are 4 and 6. Average t
 
 **Growth rate · 增长率**　Increase divided by a nonzero starting value.　[Glossary](#en-terms)
 
+![Growth rate — Increase divided by a nonzero starting value](figures/10-18.png)
+
 **Use for**　Explain the gain.
 
 **Beginner**
@@ -2234,6 +2334,8 @@ If the rates are added, trace the error back to the actual headcounts.
 
 **Percentage decrease · 降幅**　Reduction as a fraction of a positive starting value.　[Glossary](#en-terms)
 
+![Percentage decrease — Reduction as a fraction of a positive starting value](figures/10-19.png)
+
 **Use for**　Calculate the drop.
 
 **Beginner**
@@ -2270,6 +2372,8 @@ If the rates are added, trace the error back to the actual headcounts.
 [简体中文](#zh-20) · [Contents](#english) · [Forward rate](#en-18)
 
 **Cumulative change · 累计变化率**　Multiply successive growth factors and subtract one.　[Glossary](#en-terms)
+
+![Cumulative change — Multiply successive growth factors and subtract one](figures/10-20.png)
 
 **Use for**　Explain the return.
 
@@ -2310,6 +2414,8 @@ If the rates are added, trace the error back to the actual headcounts.
 
 **Plain meaning**　Sum divided by a positive count.
 
+![Arithmetic mean — Sum divided by a positive count](figures/10-21.png)
+
 **Beginner**
 
 ```text
@@ -2342,6 +2448,8 @@ about Arithmetic mean and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Result of adding all observations.
+
+![Sum — Result of adding all observations](figures/10-22.png)
 
 **Beginner**
 
@@ -2376,6 +2484,8 @@ Sum and the evidence behind it.
 
 **Plain meaning**　Center of ordered data, averaging the middle pair for even counts.
 
+![Median — Center of ordered data, averaging the middle pair for even counts](figures/10-23.png)
+
 **Beginner**
 
 ```text
@@ -2408,6 +2518,8 @@ Explain one decision about Median and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　An observation unusually far from most others.
+
+![Outlier — An observation unusually far from most others](figures/10-24.png)
 
 **Beginner**
 
@@ -2443,6 +2555,8 @@ any change. Explain one decision about Outlier and the evidence behind it.
 
 **Plain meaning**　Number of observations analyzed.
 
+![Sample size — Number of observations analyzed](figures/10-25.png)
+
 **Beginner**
 
 ```text
@@ -2475,6 +2589,8 @@ Explain one decision about Sample size and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Value corresponding to a specified cumulative proportion.
+
+![Quantile — Value corresponding to a specified cumulative proportion](figures/10-26.png)
 
 **Beginner**
 
@@ -2510,6 +2626,8 @@ change. Explain one decision about Quantile and the evidence behind it.
 
 **Plain meaning**　A most frequent value, possibly tied.
 
+![Mode — A most frequent value, possibly tied](figures/10-27.png)
+
 **Beginner**
 
 ```text
@@ -2542,6 +2660,8 @@ decision about Mode and the evidence behind it.
 
 **Plain meaning**　Maximum minus minimum.
 
+![Range — Maximum minus minimum](figures/10-28.png)
+
 **Beginner**
 
 ```text
@@ -2573,6 +2693,8 @@ evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Upper quartile minus lower quartile.
+
+![Interquartile range — Upper quartile minus lower quartile](figures/10-29.png)
 
 **Beginner**
 
@@ -2609,6 +2731,8 @@ evidence behind it.
 
 **Plain meaning**　Mean squared deviation from the population mean.
 
+![Population variance — Mean squared deviation from the population mean](figures/10-30.png)
+
 **Beginner**
 
 ```text
@@ -2644,6 +2768,8 @@ Population variance and the evidence behind it.
 
 **Plain meaning**　Observed share at or below each threshold.
 
+![Empirical cumulative distribution — Observed share at or below each threshold](figures/10-31.png)
+
 **Beginner**
 
 ```text
@@ -2678,6 +2804,8 @@ the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Mean after trimming a specified share from each end.
+
+![Trimmed mean — Mean after trimming a specified share from each end](figures/10-32.png)
 
 **Beginner**
 

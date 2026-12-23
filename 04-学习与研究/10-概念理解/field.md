@@ -94,6 +94,8 @@
 
 **通俗解释**　概念要求的属性。
 
+![内涵示意图，概念要求的属性](figures/10-33.png)
+
 **初阶**
 
 ```text
@@ -125,6 +127,8 @@
 
 **通俗解释**　符合概念的全部对象。
 
+![外延示意图，符合概念的全部对象](figures/10-34.png)
+
 **初阶**
 
 ```text
@@ -155,6 +159,8 @@
 [English](#en-p03) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　包含它的较大类别。
+
+![上位概念示意图，包含它的较大类别](figures/10-35.png)
 
 **初阶**
 
@@ -188,6 +194,8 @@
 
 **通俗解释**　区分同类成员的特征。
 
+![种差示意图，区分同类成员的特征](figures/10-36.png)
+
 **初阶**
 
 ```text
@@ -218,6 +226,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　缺少就不能成立。
+
+![必要条件示意图，缺少就不能成立](figures/10-37.png)
 
 **初阶**
 
@@ -251,6 +261,8 @@
 
 **通俗解释**　具备就保证成立。
 
+![充分条件示意图，具备就保证成立](figures/10-38.png)
+
 **初阶**
 
 ```text
@@ -282,6 +294,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　两个方向都能推出。
+
+![充要条件示意图，两个方向都能推出](figures/10-39.png)
 
 **初阶**
 
@@ -315,6 +329,8 @@
 
 **通俗解释**　针对全部对象的判断。
 
+![全称命题示意图，针对全部对象的判断](figures/10-40.png)
+
 **初阶**
 
 ```text
@@ -346,6 +362,8 @@
 [English](#en-p09) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　至少一个对象成立。
+
+![存在命题示意图，至少一个对象成立](figures/10-41.png)
 
 **初阶**
 
@@ -379,6 +397,8 @@
 
 **通俗解释**　交换条件和结论。
 
+![逆命题示意图，交换条件和结论](figures/10-42.png)
+
 **初阶**
 
 ```text
@@ -409,6 +429,8 @@
 [English](#en-p11) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　对调并同时否定。
+
+![逆否命题示意图，对调并同时否定](figures/10-43.png)
 
 **初阶**
 
@@ -442,6 +464,8 @@
 
 **通俗解释**　两组共同成员。
 
+![交集示意图，两组共同成员](figures/10-44.png)
+
 **初阶**
 
 ```text
@@ -472,6 +496,8 @@
 [English](#en-p13) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　至少属于一组。
+
+![并集示意图，至少属于一组](figures/10-45.png)
 
 **初阶**
 
@@ -504,6 +530,8 @@
 
 **通俗解释**　限定范围中其余对象。
 
+![补集示意图，限定范围中其余对象](figures/10-46.png)
+
 **初阶**
 
 ```text
@@ -534,6 +562,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　全部可能结果。
+
+![样本空间示意图，全部可能结果](figures/10-47.png)
 
 **初阶**
 
@@ -566,6 +596,8 @@
 
 **通俗解释**　满足条件的一组结果。
 
+![事件示意图，满足条件的一组结果](figures/10-48.png)
+
 **初阶**
 
 ```text
@@ -596,6 +628,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　不能同时发生。
+
+![互斥事件示意图，不能同时发生](figures/10-49.png)
 
 **初阶**
 
@@ -628,6 +662,8 @@
 
 **通俗解释**　一个不改变另一个的概率。
 
+![独立事件示意图，一个不改变另一个的概率](figures/10-50.png)
+
 **初阶**
 
 ```text
@@ -658,6 +694,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　已知条件后的概率。
+
+![条件概率示意图，已知条件后的概率](figures/10-51.png)
 
 **初阶**
 
@@ -690,6 +728,8 @@
 
 **通俗解释**　多个事件同时发生的概率。
 
+![联合概率示意图，多个事件同时发生的概率](figures/10-52.png)
+
 **初阶**
 
 ```text
@@ -721,6 +761,8 @@
 
 **通俗解释**　忽略另一变量的概率。
 
+![边缘概率示意图，忽略另一变量的概率](figures/10-53.png)
+
 **初阶**
 
 ```text
@@ -751,6 +793,8 @@
 [English](#en-p22) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按互斥完备情形加权。
+
+![全概率公式示意图，按互斥完备情形加权](figures/10-54.png)
 
 **初阶**
 
@@ -784,6 +828,8 @@
 
 **通俗解释**　用观察反推条件概率。
 
+![贝叶斯公式示意图，用观察反推条件概率](figures/10-55.png)
+
 **初阶**
 
 ```text
@@ -816,6 +862,8 @@
 
 **通俗解释**　把结果映射为数值。
 
+![随机变量示意图，把结果映射为数值](figures/10-56.png)
+
 **初阶**
 
 ```text
@@ -846,6 +894,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按概率加权的平均。
+
+![期望值示意图，按概率加权的平均](figures/10-57.png)
 
 **初阶**
 
@@ -878,6 +928,8 @@
 
 **通俗解释**　原事件没发生。
 
+![补事件示意图，原事件没发生](figures/10-58.png)
+
 **初阶**
 
 ```text
@@ -908,6 +960,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　选定的输入量。
+
+![自变量示意图，选定的输入量](figures/10-59.png)
 
 **初阶**
 
@@ -941,6 +995,8 @@
 
 **通俗解释**　不随输入变的部分。
 
+![常数项示意图，不随输入变的部分](figures/10-60.png)
+
 **初阶**
 
 ```text
@@ -972,6 +1028,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　单位输入变化对应的输出变化。
+
+![斜率示意图，单位输入变化对应的输出变化](figures/10-61.png)
 
 **初阶**
 
@@ -1005,6 +1063,8 @@
 
 **通俗解释**　允许输入的集合。
 
+![定义域示意图，允许输入的集合](figures/10-62.png)
+
 **初阶**
 
 ```text
@@ -1036,6 +1096,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　可能输出的集合。
+
+![值域示意图，可能输出的集合](figures/10-63.png)
 
 **初阶**
 
@@ -1069,6 +1131,8 @@
 
 **通俗解释**　输出与输入比值恒定。
 
+![正比例示意图，输出与输入比值恒定](figures/10-64.png)
+
 **初阶**
 
 ```text
@@ -1100,6 +1164,8 @@
 [English](#en-p33) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　通过单位关系检查运算。
+
+![量纲分析示意图，通过单位关系检查运算](figures/10-65.png)
 
 **初阶**
 
@@ -1133,6 +1199,8 @@
 
 **通俗解释**　只能取分立数值的量。
 
+![离散变量示意图，只能取分立数值的量](figures/10-66.png)
+
 **初阶**
 
 ```text
@@ -1164,6 +1232,8 @@
 [English](#en-p35) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　由结果找输入。
+
+![逆向求解示意图，由结果找输入](figures/10-67.png)
 
 **初阶**
 
@@ -1289,6 +1359,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Defining properties.
 
+![Intension — Defining properties](figures/10-33.png)
+
 **Beginner**
 
 ```text
@@ -1322,6 +1394,8 @@ could fail.
 
 **Plain meaning**　All qualifying objects.
 
+![Extension — All qualifying objects](figures/10-34.png)
+
 **Beginner**
 
 ```text
@@ -1354,6 +1428,8 @@ could fail.
 [中文](#zh-p03) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Broader containing class.
+
+![Superordinate concept — Broader containing class](figures/10-35.png)
 
 **Beginner**
 
@@ -1389,6 +1465,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Distinguishing attribute.
 
+![Differentia — Distinguishing attribute](figures/10-36.png)
+
 **Beginner**
 
 ```text
@@ -1422,6 +1500,8 @@ rule could fail.
 [中文](#zh-p05) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Required property.
+
+![Necessary condition — Required property](figures/10-37.png)
 
 **Beginner**
 
@@ -1457,6 +1537,8 @@ this rule could fail.
 
 **Plain meaning**　A guarantee.
 
+![Sufficient condition — A guarantee](figures/10-38.png)
+
 **Beginner**
 
 ```text
@@ -1490,6 +1572,8 @@ and show where this rule could fail.
 [中文](#zh-p07) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Implication in both directions.
+
+![Necessary and sufficient condition — Implication in both directions](figures/10-39.png)
 
 **Beginner**
 
@@ -1525,6 +1609,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Claim about every member.
 
+![Universal statement — Claim about every member](figures/10-40.png)
+
 **Beginner**
 
 ```text
@@ -1558,6 +1644,8 @@ and show where this rule could fail.
 [中文](#zh-p09) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Claim about at least one member.
+
+![Existential statement — Claim about at least one member](figures/10-41.png)
 
 **Beginner**
 
@@ -1593,6 +1681,8 @@ where this rule could fail.
 
 **Plain meaning**　Reversed implication.
 
+![Converse — Reversed implication](figures/10-42.png)
+
 **Beginner**
 
 ```text
@@ -1626,6 +1716,8 @@ where this rule could fail.
 [中文](#zh-p11) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Reversed and negated implication.
+
+![Contrapositive — Reversed and negated implication](figures/10-43.png)
 
 **Beginner**
 
@@ -1661,6 +1753,8 @@ show where this rule could fail.
 
 **Plain meaning**　Members shared by sets.
 
+![Intersection — Members shared by sets](figures/10-44.png)
+
 **Beginner**
 
 ```text
@@ -1693,6 +1787,8 @@ rule could fail.
 [中文](#zh-p13) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Membership in either set.
+
+![Union — Membership in either set](figures/10-45.png)
 
 **Beginner**
 
@@ -1727,6 +1823,8 @@ could fail.
 
 **Plain meaning**　Everything else in a universe.
 
+![Complement — Everything else in a universe](figures/10-46.png)
+
 **Beginner**
 
 ```text
@@ -1759,6 +1857,8 @@ rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　All possible outcomes.
+
+![Sample space — All possible outcomes](figures/10-47.png)
 
 **Beginner**
 
@@ -1794,6 +1894,8 @@ probabilities and identify changes with replacement. Explain the choice of
 
 **Plain meaning**　Subset of outcomes.
 
+![Event — Subset of outcomes](figures/10-48.png)
+
 **Beginner**
 
 ```text
@@ -1827,6 +1929,8 @@ show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Events that cannot coincide.
+
+![Mutually exclusive events — Events that cannot coincide](figures/10-49.png)
 
 **Beginner**
 
@@ -1862,6 +1966,8 @@ probabilities and identify changes with replacement. Explain the choice of
 
 **Plain meaning**　One leaves the other’s probability unchanged.
 
+![Independent events — One leaves the other’s probability unchanged](figures/10-50.png)
+
 **Beginner**
 
 ```text
@@ -1895,6 +2001,8 @@ probabilities and identify changes with replacement. Explain the choice of
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Probability given information.
+
+![Conditional probability — Probability given information](figures/10-51.png)
 
 **Beginner**
 
@@ -1930,6 +2038,8 @@ probabilities and identify changes with replacement. Explain the choice of
 
 **Plain meaning**　Probability of both events.
 
+![Joint probability — Probability of both events](figures/10-52.png)
+
 **Beginner**
 
 ```text
@@ -1963,6 +2073,8 @@ probability” and show where this rule could fail.
 [中文](#zh-p21) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Probability across other outcomes.
+
+![Marginal probability — Probability across other outcomes](figures/10-53.png)
 
 **Beginner**
 
@@ -1998,6 +2110,8 @@ probability” and show where this rule could fail.
 
 **Plain meaning**　Weighted sum across a partition.
 
+![Law of total probability — Weighted sum across a partition](figures/10-54.png)
+
 **Beginner**
 
 ```text
@@ -2031,6 +2145,8 @@ probabilities and identify changes with replacement. Explain the choice of
 [中文](#zh-p23) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Updating probabilities from evidence.
+
+![Bayes’ rule — Updating probabilities from evidence](figures/10-55.png)
 
 **Beginner**
 
@@ -2066,6 +2182,8 @@ probabilities and identify changes with replacement. Explain the choice of
 
 **Plain meaning**　Numeric function of outcomes.
 
+![Random variable — Numeric function of outcomes](figures/10-56.png)
+
 **Beginner**
 
 ```text
@@ -2099,6 +2217,8 @@ and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Probability-weighted average.
+
+![Expected value — Probability-weighted average](figures/10-57.png)
 
 **Beginner**
 
@@ -2134,6 +2254,8 @@ value” and show where this rule could fail.
 
 **Plain meaning**　Event failing to occur.
 
+![Complementary event — Event failing to occur](figures/10-58.png)
+
 **Beginner**
 
 ```text
@@ -2167,6 +2289,8 @@ probabilities and identify changes with replacement. Explain the choice of
 [中文](#zh-p27) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Chosen input.
+
+![Independent variable — Chosen input](figures/10-59.png)
 
 **Beginner**
 
@@ -2202,6 +2326,8 @@ could fail.
 
 **Plain meaning**　Fixed additive term.
 
+![Constant term — Fixed additive term](figures/10-60.png)
+
 **Beginner**
 
 ```text
@@ -2236,6 +2362,8 @@ this rule could fail.
 
 **Plain meaning**　Output change per input unit.
 
+![Slope — Output change per input unit](figures/10-61.png)
+
 **Beginner**
 
 ```text
@@ -2269,6 +2397,8 @@ could fail.
 
 **Plain meaning**　Allowed inputs.
 
+![Domain — Allowed inputs](figures/10-62.png)
+
 **Beginner**
 
 ```text
@@ -2301,6 +2431,8 @@ fail.
 [中文](#zh-p31) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Attainable outputs.
+
+![Range of a function — Attainable outputs](figures/10-63.png)
 
 **Beginner**
 
@@ -2336,6 +2468,8 @@ this rule could fail.
 
 **Plain meaning**　Constant output-to-input ratio.
 
+![Direct proportion — Constant output-to-input ratio](figures/10-64.png)
+
 **Beginner**
 
 ```text
@@ -2369,6 +2503,8 @@ proportion” and show where this rule could fail.
 [中文](#zh-p33) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Checking operations through units.
+
+![Dimensional analysis — Checking operations through units](figures/10-65.png)
 
 **Beginner**
 
@@ -2404,6 +2540,8 @@ where this rule could fail.
 
 **Plain meaning**　Variable with separate possible values.
 
+![Discrete variable — Variable with separate possible values](figures/10-66.png)
+
 **Beginner**
 
 ```text
@@ -2437,6 +2575,8 @@ and show where this rule could fail.
 [中文](#zh-p35) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Recovering input from outcome.
+
+![Inverse problem — Recovering input from outcome](figures/10-67.png)
 
 **Beginner**
 
