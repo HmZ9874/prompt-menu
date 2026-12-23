@@ -58,6 +58,8 @@
 
 **远距离观察 · Distant viewpoint**　让相机与人物隔着一段可见空间。　[术语表](#zh-terms) · [机位示例 25](camera.md#zh-c25)
 
+![远距离观察示意图，让相机与人物隔着一段可见空间](figures/06-01.png)
+
 **怎么选**　隔着马路看店面。想换成「隔几步斜看开门」，看[同侧人行道](06-viewpoint.md#zh-06-02)。
 
 **初阶**
@@ -90,6 +92,8 @@
 [English](#en-06-02) · [本章目录](#zh)
 
 **斜侧机位 · Oblique view**　从侧前方或侧后方同时看到两个朝向的面。　[术语表](#zh-terms) · [机位示例 20](camera.md#zh-c20)
+
+![斜侧机位示意图，从侧前方或侧后方同时看到两个朝向的面](figures/06-02.png)
 
 **怎么选**　隔几步斜看开门。想换成「隔着马路看店面」，看[街对面](06-viewpoint.md#zh-06-01)。
 
@@ -124,6 +128,8 @@
 
 **背面机位 · Rear view**　从人物背后看向他面对的方向。　[术语表](#zh-terms) · [机位示例 23](camera.md#zh-c23)
 
+![背面机位示意图，从人物背后看向他面对的方向](figures/06-03.png)
+
 **怎么选**　跟在访客背后。想换成「越过左肩看花束」，看[过肩镜头](06-viewpoint.md#zh-06-04)。
 
 **初阶**
@@ -156,6 +162,8 @@
 [English](#en-06-04) · [本章目录](#zh)
 
 **过肩镜头 · Over-the-shoulder shot · OTS**　让近处一小块肩部为远处视线定位。　[术语表](#zh-terms) · [机位示例 27](camera.md#zh-c27)
+
+![过肩镜头示意图，让近处一小块肩部为远处视线定位](figures/06-04.png)
 
 **怎么选**　越过左肩看花束。想换成「从自己眼中看推门的手」，看[第一人称](06-viewpoint.md#zh-06-05)。
 
@@ -190,6 +198,8 @@
 
 **主观镜头 · Point-of-view shot · POV**　让镜头代替指定人物的双眼。　[术语表](#zh-terms) · [机位示例 26](camera.md#zh-c26)
 
+![主观镜头示意图，让镜头代替指定人物的双眼](figures/06-05.png)
+
 **怎么选**　从自己眼中看推门的手。想换成「越过左肩看花束」，看[过肩镜头](06-viewpoint.md#zh-06-04)。
 
 **初阶**
@@ -223,6 +233,8 @@
 
 **由内向外取景 · Interior looking out**　从内部空间透过入口观察外部。　[术语表](#zh-terms) · [机位示例 25](camera.md#zh-c25)
 
+![由内向外取景示意图，从内部空间透过入口观察外部](figures/06-06.png)
+
 **怎么选**　隔着花架看访客正脸。想换成「跟在访客背后」，看[人物身后](06-viewpoint.md#zh-06-03)。
 
 **初阶**
@@ -255,6 +267,8 @@
 [English](#en-06-07) · [本章目录](#zh)
 
 **水面机位 · Water-level shot**　把镜头降到水面上方很近的位置。　[术语表](#zh-terms) · [机位示例 42](camera.md#zh-c42)
+
+![水面机位示意图，把镜头降到水面上方很近的位置](figures/06-07.png)
 
 **怎么选**　从水边看访客跨过倒影。想换成「隔着马路看店面」，看[街对面](06-viewpoint.md#zh-06-01)。
 
@@ -295,6 +309,8 @@
 
 **视平机位 · Eye level**　以指定人物的眼睛为高度基准。　[术语表](#zh-terms) · [机位示例 01](camera.md#zh-c01)
 
+![视平机位示意图，以指定人物的眼睛为高度基准](figures/06-08.png)
+
 **怎么选**　和站着的同伴一样高。想换成「从台下朝天空拍板底」，看[低机位仰拍](06-viewpoint.md#zh-06-09)。
 
 **初阶**
@@ -327,6 +343,8 @@
 [English](#en-06-09) · [本章目录](#zh)
 
 **仰拍 · Low angle**　从低处向上看主体。　[术语表](#zh-terms) · [机位示例 12](camera.md#zh-c12)
+
+![仰拍示意图，从低处向上看主体](figures/06-09.png)
 
 **怎么选**　从台下朝天空拍板底。想换成「镜头离地一轮高，水平拍」，看[贴地平拍](06-viewpoint.md#zh-06-12)。
 
@@ -361,6 +379,8 @@
 
 **俯拍 · High angle**　从较高处朝下看主体。　[术语表](#zh-terms) · [机位示例 13](camera.md#zh-c13)
 
+![俯拍示意图，从较高处朝下看主体](figures/06-10.png)
+
 **怎么选**　从看台看起跳和落点。想换成「垂直向下拍板与台阶」，看[垂直顶拍](06-viewpoint.md#zh-06-11)。
 
 **初阶**
@@ -393,6 +413,8 @@
 [English](#en-06-11) · [本章目录](#zh)
 
 **垂直顶拍 · Overhead shot**　本例光轴垂直朝下，只见顶面布局。　[术语表](#zh-terms) · [机位示例 16](camera.md#zh-c16)
+
+![垂直顶拍示意图，本例光轴垂直朝下，只见顶面布局](figures/06-11.png)
 
 **怎么选**　垂直向下拍板与台阶。想换成「从看台看起跳和落点」，看[高机位俯拍](06-viewpoint.md#zh-06-10)。
 
@@ -427,6 +449,8 @@
 
 **贴地平拍 · Level ground shot**　机身贴近地面，光轴仍水平。　[术语表](#zh-terms) · [机位示例 08](camera.md#zh-c08)
 
+![贴地平拍示意图，机身贴近地面，光轴仍水平](figures/06-12.png)
+
 **怎么选**　镜头离地一轮高，水平拍。想换成「从台下朝天空拍板底」，看[低机位仰拍](06-viewpoint.md#zh-06-09)。
 
 **初阶**
@@ -459,6 +483,8 @@
 [English](#en-06-13) · [本章目录](#zh)
 
 **荷兰角 · Dutch angle**　绕镜头光轴滚转，使水平线倾斜。　[术语表](#zh-terms) · [机位示例 18](camera.md#zh-c18)
+
+![荷兰角示意图，绕镜头光轴滚转，使水平线倾斜](figures/06-13.png)
 
 **怎么选**　横滚相机让地平线倾斜。想换成「和站着的同伴一样高」，看[视线平齐](06-viewpoint.md#zh-06-08)。
 
@@ -549,6 +575,8 @@ Treat the threshold as a boundary. Inside reveals the arrival’s expression, be
 
 **Distant viewpoint · 远距离观察**　Place a visible interval between camera and subject.　[Glossary](#en-terms) · [Camera example 25](camera.md#en-c25)
 
+![Distant viewpoint — Place a visible interval between camera and subject.](figures/06-01.png)
+
 **Choose by effect**　Look across the road at the shop. For “Watch the door open obliquely from nearby” try [Same sidewalk](06-viewpoint.md#en-06-02).
 
 **Beginner**
@@ -584,6 +612,8 @@ doorway and reflections of opposite houses.
 [中文](#zh-06-02) · [Chapter menu](#english)
 
 **Oblique view · 斜侧机位**　See two surfaces from a front or rear diagonal.　[Glossary](#en-terms) · [Camera example 20](camera.md#en-c20)
+
+![Oblique view — See two surfaces from a front or rear diagonal.](figures/06-02.png)
 
 **Choose by effect**　Watch the door open obliquely from nearby. For “Look across the road at the shop” try [Across the street](06-viewpoint.md#en-06-01).
 
@@ -621,6 +651,8 @@ flowers peeking through the opening.
 
 **Rear view · 背面机位**　Look past the subject's back along their heading.　[Glossary](#en-terms) · [Camera example 23](camera.md#en-c23)
 
+![Rear view — Look past the subject's back along their heading.](figures/06-03.png)
+
 **Choose by effect**　Follow the visitor from behind. For “Look over the left shoulder at flowers” try [Over the shoulder](06-viewpoint.md#en-06-04).
 
 **Beginner**
@@ -656,6 +688,8 @@ Extend the aisle past it.
 [中文](#zh-06-04) · [Chapter menu](#english)
 
 **Over-the-shoulder shot · OTS · 过肩镜头**　Use a near shoulder to orient the view beyond.　[Glossary](#en-terms) · [Camera example 27](camera.md#en-c27)
+
+![Over-the-shoulder shot · OTS — Use a near shoulder to orient the view beyond.](figures/06-04.png)
 
 **Choose by effect**　Look over the left shoulder at flowers. For “See my own hand opening the door” try [First person](06-viewpoint.md#en-06-05).
 
@@ -693,6 +727,8 @@ quarter. Focus on lilies and reveal a receiving hand.
 
 **Point-of-view shot · POV · 主观镜头**　Take the visual position of a chosen character.　[Glossary](#en-terms) · [Camera example 26](camera.md#en-c26)
 
+![Point-of-view shot · POV — Take the visual position of a chosen character.](figures/06-05.png)
+
 **Choose by effect**　See my own hand opening the door. For “Look over the left shoulder at flowers” try [Over the shoulder](06-viewpoint.md#en-06-04).
 
 **Beginner**
@@ -729,6 +765,8 @@ handle. Look down from eye height with my head out of frame.
 
 **Interior looking out · 由内向外取景**　Look through an opening from an interior space.　[Glossary](#en-terms) · [Camera example 25](camera.md#en-c25)
 
+![Interior looking out — Look through an opening from an interior space.](figures/06-06.png)
+
 **Choose by effect**　See the visitor head-on beyond a flower rack. For “Follow the visitor from behind” try [Following behind](06-viewpoint.md#en-06-03).
 
 **Beginner**
@@ -764,6 +802,8 @@ door inward with wet pavement behind the face.
 [中文](#zh-06-07) · [Chapter menu](#english)
 
 **Water-level shot · 水面机位**　Lower the camera close to the surface of the water.　[Glossary](#en-terms) · [Camera example 42](camera.md#en-c42)
+
+![Water-level shot — Lower the camera close to the surface of the water.](figures/06-07.png)
 
 **Choose by effect**　Watch the visitor step over a reflection. For “Look across the road at the shop” try [Across the street](06-viewpoint.md#en-06-01).
 
@@ -807,6 +847,8 @@ A gap beneath wheels proves lift and the shadow locates landing. If a low angle 
 
 **Eye level · 视平机位**　Use a chosen person's eyes as the reference height.　[Glossary](#en-terms) · [Camera example 01](camera.md#en-c01)
 
+![Eye level — Use a chosen person's eyes as the reference height.](figures/06-08.png)
+
 **Choose by effect**　Watch from a standing friend’s height. For “Look up from below the ledge at the underside” try [Low angle](06-viewpoint.md#en-06-09).
 
 **Beginner**
@@ -841,6 +883,8 @@ and a sliver of deck underside visible.
 [中文](#zh-06-09) · [Chapter menu](#english)
 
 **Low angle · 仰拍**　Look up at the subject from below.　[Glossary](#en-terms) · [Camera example 12](camera.md#en-c12)
+
+![Low angle — Look up at the subject from below.](figures/06-09.png)
 
 **Choose by effect**　Look up from below the ledge at the underside. For “Shoot horizontally at wheel height” try [Ground level](06-viewpoint.md#en-06-12).
 
@@ -878,6 +922,8 @@ Extend arms into sky and leave landing room.
 
 **High angle · 俯拍**　Look down on the subject from above.　[Glossary](#en-terms) · [Camera example 13](camera.md#en-c13)
 
+![High angle — Look down on the subject from above.](figures/06-10.png)
+
 **Choose by effect**　Look down from bleachers at takeoff and landing. For “Look straight down at board and steps” try [Direct overhead](06-viewpoint.md#en-06-11).
 
 **Beginner**
@@ -913,6 +959,8 @@ shadow on landing zone and ground beyond.
 [中文](#zh-06-11) · [Chapter menu](#english)
 
 **Overhead shot · 垂直顶拍**　Here the lens points straight down to reveal a plan.　[Glossary](#en-terms) · [Camera example 16](camera.md#en-c16)
+
+![Overhead shot — Here the lens points straight down to reveal a plan.](figures/06-11.png)
 
 **Choose by effect**　Look straight down at board and steps. For “Look down from bleachers at takeoff and landing” try [High angle](06-viewpoint.md#en-06-10).
 
@@ -950,6 +998,8 @@ horizon. Cross diagonally with a sideways shadow.
 
 **Level ground shot · 贴地平拍**　Keep the lens near ground and point horizontally.　[Glossary](#en-terms) · [Camera example 08](camera.md#en-c08)
 
+![Level ground shot — Keep the lens near ground and point horizontally.](figures/06-12.png)
+
 **Choose by effect**　Shoot horizontally at wheel height. For “Look up from below the ledge at the underside” try [Low angle](06-viewpoint.md#en-06-09).
 
 **Beginner**
@@ -984,6 +1034,8 @@ daylight below wheels and keep ledge level.
 [中文](#zh-06-13) · [Chapter menu](#english)
 
 **Dutch angle · 荷兰角**　Roll around the optical axis to slope the horizon.　[Glossary](#en-terms) · [Camera example 18](camera.md#en-c18)
+
+![Dutch angle — Roll around the optical axis to slope the horizon.](figures/06-13.png)
 
 **Choose by effect**　Roll the camera to tilt the horizon. For “Watch from a standing friend’s height” try [Eye level](06-viewpoint.md#en-06-08).
 

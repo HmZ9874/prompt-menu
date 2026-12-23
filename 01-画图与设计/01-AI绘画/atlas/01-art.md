@@ -71,6 +71,8 @@
 
 **印象派 · Impressionism**　用相邻色块和短笔触捕捉瞬时光色。　[术语表](#zh-terms)
 
+![印象派示意图，用相邻色块和短笔触捕捉瞬时光色](figures/01-01.png)
+
 **怎么选**　短笔触并排点出粉墙和海光。想换成「屋墙内倾，天空翻卷成酸绿色」，看[表现主义](01-art.md#zh-01-02)。
 
 **初阶**
@@ -103,6 +105,8 @@
 [English](#en-01-02) · [本章目录](#zh)
 
 **表现主义 · Expressionism**　改变形体和色彩来外化主观感受。　[术语表](#zh-terms)
+
+![表现主义示意图，改变形体和色彩来外化主观感受](figures/01-02.png)
 
 **怎么选**　屋墙内倾，天空翻卷成酸绿色。想换成「短笔触并排点出粉墙和海光」，看[印象派](01-art.md#zh-01-01)。
 
@@ -137,6 +141,8 @@
 
 **巴洛克 · Baroque**　常以强明暗、动势与纵深组织戏剧场面。　[术语表](#zh-terms)
 
+![巴洛克示意图，常以强明暗、动势与纵深组织戏剧场面](figures/01-03.png)
+
 **怎么选**　斜光穿过翻滚的云，照到石阶。想换成「灰白立面只留一盏铜灯」，看[北欧极简](01-art.md#zh-01-05)。
 
 **初阶**
@@ -170,6 +176,8 @@
 
 **新艺术运动 · Art Nouveau**　用植物般连续的曲线把结构和装饰连起来。　[术语表](#zh-terms)
 
+![新艺术运动示意图，用植物般连续的曲线把结构和装饰连起来](figures/01-04.png)
+
 **怎么选**　海浪曲线接到藤蔓边框。想换成「斜光穿过翻滚的云，照到石阶」，看[巴洛克](01-art.md#zh-01-03)。
 
 **初阶**
@@ -202,6 +210,8 @@
 [English](#en-01-05) · [本章目录](#zh)
 
 **斯堪的纳维亚设计 · Scandinavian design**　这里取其功能清楚、自然材料和简洁轮廓的倾向。　[术语表](#zh-terms)
+
+![斯堪的纳维亚设计示意图，这里取其功能清楚、自然材料和简洁轮廓的倾向](figures/01-05.png)
 
 **怎么选**　灰白立面只留一盏铜灯。想换成「海浪曲线接到藤蔓边框」，看[新艺术风格](01-art.md#zh-01-04)。
 
@@ -242,6 +252,8 @@
 
 **年代美术设计 · Period production design**　用特定时期的招牌、交通和陈设交代年代地域。　[术语表](#zh-terms)
 
+![年代美术设计示意图，用特定时期的招牌、交通和陈设交代年代地域](figures/01-06.png)
+
 **怎么选**　旧灯箱叠在窄巷上方。想换成「旧砖墙上挂着自动分拣机械臂」，看[赛博朋克](01-art.md#zh-01-08)。
 
 **初阶**
@@ -274,6 +286,8 @@
 [English](#en-01-07) · [本章目录](#zh)
 
 **绘本插画 · Picture-book illustration**　靠角色动作、形状和翻页节奏推进故事。　[术语表](#zh-terms)
+
+![绘本插画示意图，靠角色动作、形状和翻页节奏推进故事](figures/01-07.png)
 
 **怎么选**　屋顶像软帽，圆窗透着蜂蜜色。想换成「转筒里是一片晴朗海岸」，看[超现实主义](01-art.md#zh-01-09)。
 
@@ -308,6 +322,8 @@
 
 **赛博朋克 · Cyberpunk**　把先进科技与受挤压的日常生活并置。　[术语表](#zh-terms)
 
+![赛博朋克示意图，把先进科技与受挤压的日常生活并置](figures/01-08.png)
+
 **怎么选**　旧砖墙上挂着自动分拣机械臂。想换成「旧灯箱叠在窄巷上方」，看[复古港风](01-art.md#zh-01-06)。
 
 **初阶**
@@ -341,6 +357,8 @@
 
 **超现实主义 · Surrealism**　把可辨认的事物放入梦境般的反常关系。　[术语表](#zh-terms)
 
+![超现实主义示意图，把可辨认的事物放入梦境般的反常关系](figures/01-09.png)
+
 **怎么选**　转筒里是一片晴朗海岸。想换成「屋顶像软帽，圆窗透着蜂蜜色」，看[童话绘本](01-art.md#zh-01-07)。
 
 **初阶**
@@ -373,6 +391,8 @@
 [English](#en-01-10) · [本章目录](#zh)
 
 **写实主义 · Realism**　以可观察的日常生活为依据，保留普通细节。　[术语表](#zh-terms)
+
+![写实主义示意图，以可观察的日常生活为依据，保留普通细节](figures/01-10.png)
 
 **怎么选**　描绘工人洗去袖口的油渍。想换成「转筒里是一片晴朗海岸」，看[超现实主义](01-art.md#zh-01-09)。
 
@@ -409,6 +429,8 @@
 
 **通俗解释**　将同一对象的多个观察角度重组到平面上。
 
+![立体主义示意图，将同一对象的多个观察角度重组到平面上](figures/01-11.png)
+
 **初阶**
 
 ```text
@@ -437,6 +459,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用强烈的非自然色块组织形体。
+
+![野兽派示意图，用强烈的非自然色块组织形体](figures/01-12.png)
 
 **初阶**
 
@@ -467,6 +491,8 @@
 
 **通俗解释**　细小异色点在观看距离下形成混色感。
 
+![点彩主义示意图，细小异色点在观看距离下形成混色感](figures/01-13.png)
+
 **初阶**
 
 ```text
@@ -495,6 +521,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　设计与艺术教育传统，常强调材料、功能与几何结构。
+
+![包豪斯示意图，设计与艺术教育传统，常强调材料、功能与几何结构](figures/01-14.png)
 
 **初阶**
 
@@ -526,6 +554,8 @@
 
 **通俗解释**　常用阶梯几何、对称和装饰性材质。
 
+![装饰艺术示意图，常用阶梯几何、对称和装饰性材质](figures/01-15.png)
+
 **初阶**
 
 ```text
@@ -554,6 +584,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　减少形体和装饰，让尺度和空间关系突出。
+
+![极简主义示意图，减少形体和装饰，让尺度和空间关系突出](figures/01-16.png)
 
 **初阶**
 
@@ -584,6 +616,8 @@
 
 **通俗解释**　日本绘画与版画传统，常以轮廓和平涂表现世俗生活。
 
+![浮世绘示意图，日本绘画与版画传统，常以轮廓和平涂表现世俗生活](figures/01-17.png)
+
 **初阶**
 
 ```text
@@ -612,6 +646,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把广告、商品和大众图像带入艺术表达。
+
+![波普艺术示意图，把广告、商品和大众图像带入艺术表达](figures/01-18.png)
 
 **初阶**
 
@@ -643,6 +679,8 @@
 
 **通俗解释**　以重复、斜线和碎片化形体表现速度。
 
+![未来主义示意图，以重复、斜线和碎片化形体表现速度](figures/01-19.png)
+
 **初阶**
 
 ```text
@@ -671,6 +709,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　强调个人情感、想象和自然的崇高感。
+
+![浪漫主义示意图，强调个人情感、想象和自然的崇高感](figures/01-20.png)
 
 **初阶**
 
@@ -701,6 +741,8 @@
 
 **通俗解释**　借古典比例与清晰轮廓表达秩序。
 
+![新古典主义示意图，借古典比例与清晰轮廓表达秩序](figures/01-21.png)
+
 **初阶**
 
 ```text
@@ -729,6 +771,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让来源不同的碎片产生意外关联。
+
+![达达拼贴示意图，让来源不同的碎片产生意外关联](figures/01-22.png)
 
 **初阶**
 
@@ -759,6 +803,8 @@
 
 **通俗解释**　以几何形和结构组织图像传达信息。
 
+![构成主义示意图，以几何形和结构组织图像传达信息](figures/01-23.png)
+
 **初阶**
 
 ```text
@@ -787,6 +833,8 @@
 [English](#en-x14) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用分离色触形成光学混色。
+
+![新印象派分色法示意图，用分离色触形成光学混色](figures/01-24.png)
 
 **初阶**
 
@@ -817,6 +865,8 @@
 [English](#en-x15) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让物象承载心理或抽象意义。
+
+![象征主义示意图，让物象承载心理或抽象意义](figures/01-25.png)
 
 **初阶**
 
@@ -916,6 +966,8 @@ For covers, hold the tower upright and vary surrounding strokes. For wayfinding 
 
 **Impressionism · 印象派**　Broken strokes and adjacent colors register fleeting light.　[Glossary](#en-terms)
 
+![Impressionism — Broken strokes and adjacent colors register fleeting light.](figures/01-01.png)
+
 **Choose by effect**　Set short strokes of pink walls beside glints of sea. For “Lean walls inward beneath a curling acid-green sky” try [Expressionism](01-art.md#en-01-02).
 
 **Beginner**
@@ -951,6 +1003,8 @@ through pink light. Anchor the tower with three dark violet strokes.
 [中文](#zh-01-02) · [Chapter menu](#english)
 
 **Expressionism · 表现主义**　Distorted shapes and colors convey inner feeling.　[Glossary](#en-terms)
+
+![Expressionism — Distorted shapes and colors convey inner feeling.](figures/01-02.png)
 
 **Choose by effect**　Lean walls inward beneath a curling acid-green sky. For “Set short strokes of pink walls beside glints of sea” try [Impressionism](01-art.md#en-01-01).
 
@@ -988,6 +1042,8 @@ under an upright tower. Cut windows into black slits.
 
 **Baroque · 巴洛克**　Dramatic scenes often use strong tonal contrast, movement and depth.　[Glossary](#en-terms)
 
+![Baroque — Dramatic scenes often use strong tonal contrast, movement and depth.](figures/01-03.png)
+
 **Choose by effect**　Break rolling clouds with diagonal light on stone steps. For “Keep one brass lamp on a chalk facade” try [Nordic minimalism](01-art.md#en-01-05).
 
 **Beginner**
@@ -1024,6 +1080,8 @@ under a dark arch. Alternate light and shade up to a radiant spire.
 
 **Art Nouveau · 新艺术运动**　Flowing organic curves unite structure and ornament.　[Glossary](#en-terms)
 
+![Art Nouveau — Flowing organic curves unite structure and ornament.](figures/01-04.png)
+
 **Choose by effect**　Turn wave crests into curling vine borders. For “Break rolling clouds with diagonal light on stone steps” try [Baroque](01-art.md#en-01-03).
 
 **Beginner**
@@ -1058,6 +1116,8 @@ railing curves around a flat gold sun.
 [中文](#zh-01-05) · [Chapter menu](#english)
 
 **Scandinavian design · 斯堪的纳维亚设计**　Here the emphasis is on function, natural materials and simple forms.　[Glossary](#en-terms)
+
+![Scandinavian design — Here the emphasis is on function, natural materials and simple forms.](figures/01-05.png)
 
 **Choose by effect**　Keep one brass lamp on a chalk facade. For “Turn wave crests into curling vine borders” try [Art Nouveau](01-art.md#en-01-04).
 
@@ -1100,6 +1160,8 @@ A frontal medium view keeps the window comparable. Enlarge the sock for children
 
 **Period production design · 年代美术设计**　Signs, transport and props locate a place in time.　[Glossary](#en-terms)
 
+![Period production design — Signs, transport and props locate a place in time.](figures/01-06.png)
+
 **Choose by effect**　Stack faded lightboxes above the tight alley. For “Mount a sorting arm on battered brick” try [Cyberpunk](01-art.md#en-01-08).
 
 **Beginner**
@@ -1135,6 +1197,8 @@ tiles. Keep rust along the wet shutter and turn sign faces away.
 [中文](#zh-01-07) · [Chapter menu](#english)
 
 **Picture-book illustration · 绘本插画**　Gestures, shapes and page turns carry a story.　[Glossary](#en-terms)
+
+![Picture-book illustration — Gestures, shapes and page turns carry a story.](figures/01-07.png)
 
 **Choose by effect**　Bend the roof like a cap over honey light. For “Put a sunlit coast inside the drum” try [Surrealism](01-art.md#en-01-09).
 
@@ -1172,6 +1236,8 @@ door. Show a striped sock in the drum with rounded contours.
 
 **Cyberpunk · 赛博朋克**　Advanced technology meets precarious everyday life.　[Glossary](#en-terms)
 
+![Cyberpunk — Advanced technology meets precarious everyday life.](figures/01-08.png)
+
 **Choose by effect**　Mount a sorting arm on battered brick. For “Stack faded lightboxes above the tight alley” try [Retro Hong Kong streetscape](01-art.md#en-01-06).
 
 **Beginner**
@@ -1208,6 +1274,8 @@ Expose wiring and reserve red for the coin slot.
 
 **Surrealism · 超现实主义**　Familiar objects enter improbable dreamlike relationships.　[Glossary](#en-terms)
 
+![Surrealism — Familiar objects enter improbable dreamlike relationships.](figures/01-09.png)
+
 **Choose by effect**　Put a sunlit coast inside the drum. For “Bend the roof like a cap over honey light” try [Storybook](01-art.md#en-01-07).
 
 **Beginner**
@@ -1243,6 +1311,8 @@ trickle of seawater down the sloped tiles.
 [中文](#zh-01-10) · [Chapter menu](#english)
 
 **Realism · 写实主义**　Depict observable daily life with its ordinary particulars.　[Glossary](#en-terms)
+
+![Realism — Depict observable daily life with its ordinary particulars.](figures/01-10.png)
 
 **Choose by effect**　Show a worker rinsing grease from a cuff. For “Put a sunlit coast inside the drum” try [Surrealism](01-art.md#en-01-09).
 
@@ -1282,6 +1352,8 @@ laminate. Let wet cloth sag. Keep knuckle folds and a faint fluorescent cast.
 
 **Plain meaning**　Reassemble several viewpoints on one surface.
 
+![Cubism — Reassemble several viewpoints on one surface.](figures/01-11.png)
+
 **Beginner**
 
 ```text
@@ -1312,6 +1384,8 @@ one bend in the tracks.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Model forms with bold non-naturalistic color.
+
+![Fauvism — Model forms with bold non-naturalistic color.](figures/01-12.png)
 
 **Beginner**
 
@@ -1344,6 +1418,8 @@ reserve bright yellow for lamps.
 
 **Plain meaning**　Small colored dots blend perceptually at a distance.
 
+![Pointillism — Small colored dots blend perceptually at a distance.](figures/01-13.png)
+
 **Beginner**
 
 ```text
@@ -1374,6 +1450,8 @@ distant dots and retain wheel edges.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Design school associated with material, function and geometry.
+
+![Bauhaus — Design school associated with material, function and geometry.](figures/01-14.png)
 
 **Beginner**
 
@@ -1406,6 +1484,8 @@ and align sign and door vertically.
 
 **Plain meaning**　Stepped geometry, symmetry and luxurious surfaces are common.
 
+![Art Deco — Stepped geometry, symmetry and luxurious surfaces are common.](figures/01-15.png)
+
 **Beginner**
 
 ```text
@@ -1436,6 +1516,8 @@ along the sides.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Reduce forms to foreground scale and space.
+
+![Minimalism — Reduce forms to foreground scale and space.](figures/01-16.png)
 
 **Beginner**
 
@@ -1468,6 +1550,8 @@ cutouts.
 
 **Plain meaning**　Japanese prints and paintings often depicting everyday life in outlined shapes.
 
+![Ukiyo-e — Japanese prints and paintings often depicting everyday life in outlined shapes.](figures/01-17.png)
+
 **Beginner**
 
 ```text
@@ -1498,6 +1582,8 @@ and align rain strokes.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Use commercial and popular imagery within art.
+
+![Pop art — Use commercial and popular imagery within art.](figures/01-18.png)
 
 **Beginner**
 
@@ -1530,6 +1616,8 @@ with a wave.
 
 **Plain meaning**　Suggest speed with repetition, diagonals and fragmented forms.
 
+![Futurism — Suggest speed with repetition, diagonals and fragmented forms.](figures/01-19.png)
+
 **Beginner**
 
 ```text
@@ -1560,6 +1648,8 @@ along the track.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Emphasize emotion, imagination and sublime nature.
+
+![Romanticism — Emphasize emotion, imagination and sublime nature.](figures/01-20.png)
 
 **Beginner**
 
@@ -1592,6 +1682,8 @@ one line of warm windows.
 
 **Plain meaning**　Classical proportions and clear contours express order.
 
+![Neoclassicism — Classical proportions and clear contours express order.](figures/01-21.png)
+
 **Beginner**
 
 ```text
@@ -1622,6 +1714,8 @@ between columns in light rain.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Unrelated fragments meet in unexpected combinations.
+
+![Dada collage — Unrelated fragments meet in unexpected combinations.](figures/01-22.png)
 
 **Beginner**
 
@@ -1654,6 +1748,8 @@ misalignments.
 
 **Plain meaning**　Geometric structure drives graphic communication.
 
+![Constructivism — Geometric structure drives graphic communication.](figures/01-23.png)
+
 **Beginner**
 
 ```text
@@ -1685,6 +1781,8 @@ reserve the upper right for type.
 
 **Plain meaning**　Separate strokes mix optically.
 
+![Divisionism — Separate strokes mix optically.](figures/01-24.png)
+
 **Beginner**
 
 ```text
@@ -1715,6 +1813,8 @@ strokes chromatically distinct.
 [简体中文](#zh-x15) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Objects embody psychological or abstract meaning.
+
+![Symbolism — Objects embody psychological or abstract meaning.](figures/01-25.png)
 
 **Beginner**
 

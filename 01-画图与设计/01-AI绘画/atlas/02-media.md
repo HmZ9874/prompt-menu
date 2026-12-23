@@ -81,6 +81,8 @@
 
 **透明水彩 · Transparent watercolor**　透过薄颜料层让纸白形成亮部。　[术语表](#zh-terms)
 
+![透明水彩示意图，透过薄颜料层让纸白形成亮部](figures/02-01.png)
+
 **怎么选**　透明蓝洗出壶腹，留纸白。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
 
 **初阶**
@@ -113,6 +115,8 @@
 [English](#en-02-02) · [本章目录](#zh)
 
 **油画 · Oil painting**　以油为颜料结合剂，可薄罩也可厚堆。　[术语表](#zh-terms)
+
+![油画示意图，以油为颜料结合剂，可薄罩也可厚堆](figures/02-02.png)
 
 **怎么选**　暗面薄涂，亮部堆颜料。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
 
@@ -147,6 +151,8 @@
 
 **水粉 · Gouache**　遮盖力较强的水性颜料，适合平涂和叠色。　[术语表](#zh-terms)
 
+![水粉示意图，遮盖力较强的水性颜料，适合平涂和叠色](figures/02-03.png)
+
 **怎么选**　不透明色块平铺壶身。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
 
 **初阶**
@@ -179,6 +185,8 @@
 [English](#en-02-04) · [本章目录](#zh)
 
 **彩色铅笔 · Colored pencil**　靠笔压与层层排线调节颜色浓度。　[术语表](#zh-terms)
+
+![彩色铅笔示意图，靠笔压与层层排线调节颜色浓度](figures/02-04.png)
 
 **怎么选**　沿壶身交叠细线。想换成「炭粉揉出桌影，壶口用硬线」，看[炭笔](02-media.md#zh-02-05)。
 
@@ -213,6 +221,8 @@
 
 **炭笔素描 · Charcoal drawing**　用炭材的黑度和可擦性塑造大块明暗。　[术语表](#zh-terms)
 
+![炭笔素描示意图，用炭材的黑度和可擦性塑造大块明暗](figures/02-05.png)
+
 **怎么选**　炭粉揉出桌影，壶口用硬线。想换成「沿壶身交叠细线」，看[彩铅](02-media.md#zh-02-04)。
 
 **初阶**
@@ -245,6 +255,8 @@
 [English](#en-02-06) · [本章目录](#zh)
 
 **木刻凸版 · Woodcut**　凸起部分着墨，刻掉的部分通常留出纸色。　[术语表](#zh-terms)
+
+![木刻凸版示意图，凸起部分着墨，刻掉的部分通常留出纸色](figures/02-06.png)
 
 **怎么选**　黑块里刻出白色弯线。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
 
@@ -279,6 +291,8 @@
 
 **数字绘画 · Digital painting**　以数字笔刷的边缘、流量和叠层塑形。　[术语表](#zh-terms)
 
+![数字绘画示意图，以数字笔刷的边缘、流量和叠层塑形](figures/02-07.png)
+
 **怎么选**　用不透明方笔刷切出大面。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
 
 **初阶**
@@ -312,6 +326,8 @@
 
 **显性笔触 · Visible brushwork**　让观者看见每次笔刷的方向和边缘。　[术语表](#zh-terms)
 
+![显性笔触示意图，让观者看见每次笔刷的方向和边缘](figures/02-08.png)
+
 **怎么选**　大笔概括壶腹。想换成「用不透明方笔刷切出大面」，看[数字厚涂](02-media.md#zh-02-07)。
 
 **初阶**
@@ -344,6 +360,8 @@
 [English](#en-02-09) · [本章目录](#zh)
 
 **纸纹 · Paper grain**　纸面凹凸会让颜料产生断续的覆盖。　[术语表](#zh-terms)
+
+![纸纹示意图，纸面凹凸会让颜料产生断续的覆盖](figures/02-09.png)
 
 **怎么选**　纸纹从浅色里露出来。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
 
@@ -384,6 +402,8 @@
 
 **钢笔淡彩 · Pen and wash**　线条定结构，稀薄水色交代明暗。　[术语表](#zh-terms)
 
+![钢笔淡彩示意图，线条定结构，稀薄水色交代明暗](figures/02-10.png)
+
 **怎么选**　黑线搭桥，伞面上一层红。想换成「浓墨桥墩，留白作水」，看[水墨](02-media.md#zh-02-11)。
 
 **初阶**
@@ -416,6 +436,8 @@
 [English](#en-02-11) · [本章目录](#zh)
 
 **水墨渲染 · Ink wash**　用墨的浓淡、含水量和渗化形成层次。　[术语表](#zh-terms)
+
+![水墨渲染示意图，用墨的浓淡、含水量和渗化形成层次](figures/02-11.png)
 
 **怎么选**　浓墨桥墩，留白作水。想换成「黑线搭桥，伞面上一层红」，看[钢笔淡彩](02-media.md#zh-02-10)。
 
@@ -450,6 +472,8 @@
 
 **矢量图形 · Vector graphics**　用可缩放的路径和填充色定义形状。　[术语表](#zh-terms)
 
+![矢量图形示意图，用可缩放的路径和填充色定义形状](figures/02-12.png)
+
 **怎么选**　半圆伞和色块桥面。想换成「用色块拼阶梯形伞沿」，看[像素画](02-media.md#zh-02-15)。
 
 **初阶**
@@ -482,6 +506,8 @@
 [English](#en-02-13) · [本章目录](#zh)
 
 **逐帧手绘 · Hand-drawn animation**　用一系列手绘姿态表现动作，静图可取其中一帧。　[术语表](#zh-terms)
+
+![逐帧手绘示意图，用一系列手绘姿态表现动作，静图可取其中一帧](figures/02-13.png)
 
 **怎么选**　伞用两档平涂，背景手绘。想换成「桥下阴影铺网点」，看[漫画网点](02-media.md#zh-02-14)。
 
@@ -516,6 +542,8 @@
 
 **网点 · Halftone**　用点的大小或密度模拟连续明暗。　[术语表](#zh-terms)
 
+![网点示意图，用点的大小或密度模拟连续明暗](figures/02-14.png)
+
 **怎么选**　桥下阴影铺网点。想换成「半圆伞和色块桥面」，看[平面矢量插画](02-media.md#zh-02-12)。
 
 **初阶**
@@ -548,6 +576,8 @@
 [English](#en-02-15) · [本章目录](#zh)
 
 **像素艺术 · Pixel art**　逐格控制有限网格中的色块和阶梯边缘。　[术语表](#zh-terms)
+
+![像素艺术示意图，逐格控制有限网格中的色块和阶梯边缘](figures/02-15.png)
 
 **怎么选**　用色块拼阶梯形伞沿。想换成「半圆伞和色块桥面」，看[平面矢量插画](02-media.md#zh-02-12)。
 
@@ -582,6 +612,8 @@
 
 **剪纸拼贴 · Cut-paper collage**　叠放裁切纸片，用纸边和层间阴影分层。　[术语表](#zh-terms)
 
+![剪纸拼贴示意图，叠放裁切纸片，用纸边和层间阴影分层](figures/02-16.png)
+
 **怎么选**　用剪纸分出桥与河岸。想换成「用软陶捏出圆钝伞尖」，看[黏土定格](02-media.md#zh-02-17)。
 
 **初阶**
@@ -614,6 +646,8 @@
 [English](#en-02-17) · [本章目录](#zh)
 
 **黏土定格 · Clay animation**　逐次调整黏土模型拍摄，静帧能见手塑痕迹。　[术语表](#zh-terms)
+
+![黏土定格示意图，逐次调整黏土模型拍摄，静帧能见手塑痕迹](figures/02-17.png)
 
 **怎么选**　用软陶捏出圆钝伞尖。想换成「桥架在桌面底座上」，看[3D 微缩模型](02-media.md#zh-02-18)。
 
@@ -648,6 +682,8 @@
 
 **微缩布景 · Miniature set**　按缩小比例搭建或模拟人物与环境。　[术语表](#zh-terms)
 
+![微缩布景示意图，按缩小比例搭建或模拟人物与环境](figures/02-18.png)
+
 **怎么选**　桥架在桌面底座上。想换成「用软陶捏出圆钝伞尖」，看[黏土定格](02-media.md#zh-02-17)。
 
 **初阶**
@@ -680,6 +716,8 @@
 [English](#en-02-19) · [本章目录](#zh)
 
 **基于物理的渲染 · Physically based rendering · PBR**　用材质参数模拟光照下的表面反应。　[术语表](#zh-terms)
+
+![基于物理的渲染示意图，用材质参数模拟光照下的表面反应](figures/02-19.png)
 
 **怎么选**　竹节、伞布和流水反光各异。想换成「桥架在桌面底座上」，看[3D 微缩模型](02-media.md#zh-02-18)。
 
@@ -716,6 +754,8 @@
 
 **通俗解释**　在未干底层继续落色，使边缘融合。
 
+![湿画法示意图，在未干底层继续落色，使边缘融合](figures/02-20.png)
+
 **初阶**
 
 ```text
@@ -744,6 +784,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用少量颜料掠过纸面凸起处。
+
+![干笔示意图，用少量颜料掠过纸面凸起处](figures/02-21.png)
 
 **初阶**
 
@@ -774,6 +816,8 @@
 
 **通俗解释**　堆出有实际厚度和投影的颜料脊线。
 
+![厚涂示意图，堆出有实际厚度和投影的颜料脊线](figures/02-22.png)
+
 **初阶**
 
 ```text
@@ -802,6 +846,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在已干底层覆盖透明或半透明薄色。
+
+![罩染示意图，在已干底层覆盖透明或半透明薄色](figures/02-23.png)
 
 **初阶**
 
@@ -832,6 +878,8 @@
 
 **通俗解释**　以平行线间距控制明暗。
 
+![排线示意图，以平行线间距控制明暗](figures/02-24.png)
+
 **初阶**
 
 ```text
@@ -860,6 +908,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　叠加不同方向的排线加深暗面。
+
+![交叉排线示意图，叠加不同方向的排线加深暗面](figures/02-25.png)
 
 **初阶**
 
@@ -890,6 +940,8 @@
 
 **通俗解释**　暂时遮住纸面局部以保留纸白。
 
+![留白液示意图，暂时遮住纸面局部以保留纸白](figures/02-26.png)
+
 **初阶**
 
 ```text
@@ -918,6 +970,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用细小明暗过渡软化轮廓。
+
+![晕涂法示意图，用细小明暗过渡软化轮廓](figures/02-27.png)
 
 **初阶**
 
@@ -948,6 +1002,8 @@
 
 **通俗解释**　用刀面铺色或刀边刻出笔迹。
 
+![刮刀画示意图，用刀面铺色或刀边刻出笔迹](figures/02-28.png)
+
 **初阶**
 
 ```text
@@ -976,6 +1032,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把版面上的颜料转印成独特印痕。
+
+![单版画示意图，把版面上的颜料转印成独特印痕](figures/02-29.png)
 
 **初阶**
 
@@ -1006,6 +1064,8 @@
 
 **通俗解释**　借网版让油墨穿过开放区域。
 
+![丝网印刷示意图，借网版让油墨穿过开放区域](figures/02-30.png)
+
 **初阶**
 
 ```text
@@ -1034,6 +1094,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　主要用墨线勾勒形体。
+
+![白描示意图，主要用墨线勾勒形体](figures/02-31.png)
 
 **初阶**
 
@@ -1143,6 +1205,8 @@ Use a 50 mm still-life view with the handle left. Reserve paper for watercolor h
 
 **Transparent watercolor · 透明水彩**　Thin washes allow the white paper to supply light.　[Glossary](#en-terms)
 
+![Transparent watercolor — Thin washes allow the white paper to supply light.](figures/02-01.png)
+
 **Choose by effect**　Wash in transparent blue and reserve white paper. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
 
 **Beginner**
@@ -1178,6 +1242,8 @@ wash. Glaze a narrow spout edge once dry. Drybrush the peel.
 [中文](#zh-02-02) · [Chapter menu](#english)
 
 **Oil painting · 油画**　Oil-bound pigments allow translucent glazes and raised strokes.　[Glossary](#en-terms)
+
+![Oil painting — Oil-bound pigments allow translucent glazes and raised strokes.](figures/02-02.png)
 
 **Choose by effect**　Thin shadows and raised impasto highlights. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
 
@@ -1215,6 +1281,8 @@ Scrape a horizontal table glint. Expose warm ground in shaded fruit.
 
 **Gouache · 水粉**　Opaque water-based paint supports flat areas and layering.　[Glossary](#en-terms)
 
+![Gouache — Opaque water-based paint supports flat areas and layering.](figures/02-03.png)
+
 **Choose by effect**　Block the body in opaque color. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
 
 **Beginner**
@@ -1249,6 +1317,8 @@ the base with pale orange. Keep cast shadows matte.
 [中文](#zh-02-04) · [Chapter menu](#english)
 
 **Colored pencil · 彩色铅笔**　Pressure and layered strokes vary color density.　[Glossary](#en-terms)
+
+![Colored pencil — Pressure and layered strokes vary color density.](figures/02-04.png)
 
 **Choose by effect**　Layer fine pencil hatching around the pot. For “Smudge the table shadow and draw a crisp rim” try [Charcoal](02-media.md#en-02-05).
 
@@ -1286,6 +1356,8 @@ and let paper tooth show in light.
 
 **Charcoal drawing · 炭笔素描**　Dark, liftable charcoal builds broad masses of light and shade.　[Glossary](#en-terms)
 
+![Charcoal drawing — Dark, liftable charcoal builds broad masses of light and shade.](figures/02-05.png)
+
 **Choose by effect**　Smudge the table shadow and draw a crisp rim. For “Layer fine pencil hatching around the pot” try [Colored pencil](02-media.md#en-02-04).
 
 **Beginner**
@@ -1322,6 +1394,8 @@ stick. Lift the shoulder with kneaded eraser. Leave rubbed grays.
 
 **Woodcut · 木刻凸版**　Raised wood prints ink while cut areas usually reveal paper.　[Glossary](#en-terms)
 
+![Woodcut — Raised wood prints ink while cut areas usually reveal paper.](figures/02-06.png)
+
 **Choose by effect**　Carve white curves out of solid black. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
 
 **Beginner**
@@ -1356,6 +1430,8 @@ short dots into peel and cut horizontal white grain without gray.
 [中文](#zh-02-07) · [Chapter menu](#english)
 
 **Digital painting · 数字绘画**　Brush edges, flow and digital layers build form.　[Glossary](#en-terms)
+
+![Digital painting — Brush edges, flow and digital layers build form.](figures/02-07.png)
 
 **Choose by effect**　Block broad planes with an opaque square brush. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
 
@@ -1393,6 +1469,8 @@ only. Overlap planes in shadow without uniform outlines.
 
 **Visible brushwork · 显性笔触**　Visible stroke edges reveal the direction of the brush.　[Glossary](#en-terms)
 
+![Visible brushwork — Visible stroke edges reveal the direction of the brush.](figures/02-08.png)
+
 **Choose by effect**　Describe the belly in broad strokes. For “Block broad planes with an opaque square brush” try [Digital painting](02-media.md#en-02-07).
 
 **Beginner**
@@ -1428,6 +1506,8 @@ Sweep the belly in arcs. Dab one dark stem.
 [中文](#zh-02-09) · [Chapter menu](#english)
 
 **Paper grain · 纸纹**　Paper texture interrupts pigment coverage.　[Glossary](#en-terms)
+
+![Paper grain — Paper texture interrupts pigment coverage.](figures/02-09.png)
 
 **Choose by effect**　Expose fibers in pale pigment. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
 
@@ -1470,6 +1550,8 @@ A side elevation preserves the canopy arc. Small images need gaps, while miniatu
 
 **Pen and wash · 钢笔淡彩**　Ink lines define structure and washes supply tone.　[Glossary](#en-terms)
 
+![Pen and wash — Ink lines define structure and washes supply tone.](figures/02-10.png)
+
 **Choose by effect**　Draw the bridge in ink and wash red over the canopy. For “Dark piers against untouched paper for water” try [Chinese ink painting](02-media.md#en-02-11).
 
 **Beginner**
@@ -1505,6 +1587,8 @@ distant lines, spill wash past contours and mark water with short dashes.
 [中文](#zh-02-11) · [Chapter menu](#english)
 
 **Ink wash · 水墨渲染**　Ink dilution, moisture and bleed create tonal layers.　[Glossary](#en-terms)
+
+![Ink wash — Ink dilution, moisture and bleed create tonal layers.](figures/02-11.png)
 
 **Choose by effect**　Dark piers against untouched paper for water. For “Draw the bridge in ink and wash red over the canopy” try [Ink and wash](02-media.md#en-02-10).
 
@@ -1543,6 +1627,8 @@ mist.
 
 **Vector graphics · 矢量图形**　Scalable paths and fills define shapes.　[Glossary](#en-terms)
 
+![Vector graphics — Scalable paths and fills define shapes.](figures/02-12.png)
+
 **Choose by effect**　Build a semicircle above a flat bridge. For “Step the canopy edge in pixel clusters” try [Pixel art](02-media.md#en-02-15).
 
 **Beginner**
@@ -1578,6 +1664,8 @@ four flat colors and keep a clear gap at icon size.
 [中文](#zh-02-13) · [Chapter menu](#english)
 
 **Hand-drawn animation · 逐帧手绘**　Successive drawings depict motion. A still can represent one frame.　[Glossary](#en-terms)
+
+![Hand-drawn animation — Successive drawings depict motion. A still can represent one frame.](figures/02-13.png)
 
 **Choose by effect**　Use two cel tones over a painted background. For “Tone the underside with dots” try [Comic halftone](02-media.md#en-02-14).
 
@@ -1615,6 +1703,8 @@ rightward and keep a clean action contour over softer brushwork.
 
 **Halftone · 网点**　Dot size or density simulates continuous tone.　[Glossary](#en-terms)
 
+![Halftone — Dot size or density simulates continuous tone.](figures/02-14.png)
+
 **Choose by effect**　Tone the underside with dots. For “Build a semicircle above a flat bridge” try [Flat vector illustration](02-media.md#en-02-12).
 
 **Beginner**
@@ -1650,6 +1740,8 @@ highlights and fine lines on the bank.
 [中文](#zh-02-15) · [Chapter menu](#english)
 
 **Pixel art · 像素艺术**　Deliberately shape pixel clusters and stepped edges on a grid.　[Glossary](#en-terms)
+
+![Pixel art — Deliberately shape pixel clusters and stepped edges on a grid.](figures/02-15.png)
 
 **Choose by effect**　Step the canopy edge in pixel clusters. For “Build a semicircle above a flat bridge” try [Flat vector illustration](02-media.md#en-02-12).
 
@@ -1687,6 +1779,8 @@ and isolated glint pixels without smoothing.
 
 **Cut-paper collage · 剪纸拼贴**　Cut edges and small cast shadows separate paper layers.　[Glossary](#en-terms)
 
+![Cut-paper collage — Cut edges and small cast shadows separate paper layers.](figures/02-16.png)
+
 **Choose by effect**　Cut separate paper planes for bridge and bank. For “Model a rounded clay umbrella tip” try [Clay stop-motion still](02-media.md#en-02-17).
 
 **Beginner**
@@ -1722,6 +1816,8 @@ Fold a raised canopy seam. Show blue backing through bridge gaps.
 [中文](#zh-02-17) · [Chapter menu](#english)
 
 **Clay animation · 黏土定格**　Repositioned clay figures retain tactile marks in each frame.　[Glossary](#en-terms)
+
+![Clay animation — Repositioned clay figures retain tactile marks in each frame.](figures/02-17.png)
 
 **Choose by effect**　Model a rounded clay umbrella tip. For “Mount the bridge on a tabletop plinth” try [Miniature diorama](02-media.md#en-02-18).
 
@@ -1759,6 +1855,8 @@ rail and scatter fingerprints over matte clay.
 
 **Miniature set · 微缩布景**　Recreate characters and settings at reduced scale.　[Glossary](#en-terms)
 
+![Miniature set — Recreate characters and settings at reduced scale.](figures/02-18.png)
+
 **Choose by effect**　Mount the bridge on a tabletop plinth. For “Model a rounded clay umbrella tip” try [Clay stop-motion still](02-media.md#en-02-17).
 
 **Beginner**
@@ -1794,6 +1892,8 @@ support the canopy with fine wire and soften the rear rim.
 [中文](#zh-02-19) · [Chapter menu](#english)
 
 **Physically based rendering · PBR · 基于物理的渲染**　Material properties approximate how surfaces respond to light.　[Glossary](#en-terms)
+
+![Physically based rendering · PBR — Material properties approximate how surfaces respond to light.](figures/02-19.png)
 
 **Choose by effect**　Vary sheen across bamboo, fabric and water. For “Mount the bridge on a tabletop plinth” try [Miniature diorama](02-media.md#en-02-18).
 
@@ -1833,6 +1933,8 @@ ribs through cloth, fragment reflections in ripples and darken joints.
 
 **Plain meaning**　Apply paint to a wet layer for blending.
 
+![Wet-on-wet — Apply paint to a wet layer for blending.](figures/02-20.png)
+
 **Beginner**
 
 ```text
@@ -1864,6 +1966,8 @@ dry.
 
 **Plain meaning**　Drag a lightly loaded brush over raised texture.
 
+![Drybrush — Drag a lightly loaded brush over raised texture.](figures/02-21.png)
+
 **Beginner**
 
 ```text
@@ -1893,6 +1997,8 @@ marks into waves. Skim paper peaks and preserve continuous dark water.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Raise ridges of paint that cast shadows.
+
+![Impasto — Raise ridges of paint that cast shadows.](figures/02-22.png)
 
 **Beginner**
 
@@ -1924,6 +2030,8 @@ ridges at the bow. Follow planks with raised strokes and keep water thin.
 
 **Plain meaning**　Lay transparent color over a dry layer.
 
+![Glazing — Lay transparent color over a dry layer.](figures/02-23.png)
+
 **Beginner**
 
 ```text
@@ -1953,6 +2061,8 @@ transparent blue. Double the glaze in shade and spare the knot highlights.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Vary parallel line spacing to shade.
+
+![Hatching — Vary parallel line spacing to shade.](figures/02-24.png)
 
 **Beginner**
 
@@ -1984,6 +2094,8 @@ parallel strokes. Curve hatching around the hull and tighten it near the keel.
 
 **Plain meaning**　Cross sets of hatch marks to deepen tone.
 
+![Cross-hatching — Cross sets of hatch marks to deepen tone.](figures/02-25.png)
+
 **Beginner**
 
 ```text
@@ -2013,6 +2125,8 @@ post base. Add a third layer only at contact shadows and hatch rope once.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Temporarily protect paper white during painting.
+
+![Masking fluid — Temporarily protect paper white during painting.](figures/02-26.png)
 
 **Beginner**
 
@@ -2044,6 +2158,8 @@ white on knots and glints. Tint secondary whites gray after lifting the mask.
 
 **Plain meaning**　Fine tonal transitions soften outlines.
 
+![Sfumato — Fine tonal transitions soften outlines.](figures/02-27.png)
+
 **Beginner**
 
 ```text
@@ -2073,6 +2189,8 @@ into mist. Retain a sharp bow and fade distant contours gradually.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Use the blade face or edge to lay paint.
+
+![Palette knife painting — Use the blade face or edge to lay paint.](figures/02-28.png)
 
 **Beginner**
 
@@ -2104,6 +2222,8 @@ broad ripples with a knife. Incise a fine line for rope with the blade edge.
 
 **Plain meaning**　Transfer a painted plate to make a unique impression.
 
+![Monotype — Transfer a painted plate to make a unique impression.](figures/02-29.png)
+
 **Beginner**
 
 ```text
@@ -2134,6 +2254,8 @@ plate impression. Wipe light near the post and leave roller marks at the edge.
 
 **Plain meaning**　Ink passes through open areas of a mesh.
 
+![Screen printing — Ink passes through open areas of a mesh.](figures/02-30.png)
+
 **Beginner**
 
 ```text
@@ -2163,6 +2285,8 @@ blue and black screens. Darken overlaps and leave paper in the knot.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Define form primarily with ink contours.
+
+![Baimiao line drawing — Define form primarily with ink contours.](figures/02-31.png)
 
 **Beginner**
 

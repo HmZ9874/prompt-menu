@@ -77,6 +77,8 @@
 
 **超广角 · Ultra-wide angle**　以全画幅为例，极宽视野能纳入大量近景和环境。　[术语表](#zh-terms)
 
+![超广角示意图，以全画幅为例，极宽视野能纳入大量近景和环境](figures/05-01.png)
+
 **怎么选**　贴近前轮看桥面急速后退。想换成「近距离带入两侧桥栏」，看[24–28 mm 广角](05-lenses.md#zh-05-02)。
 
 **初阶**
@@ -109,6 +111,8 @@
 [English](#en-05-02) · [本章目录](#zh)
 
 **广角 · Wide angle**　同一位置比标准镜头收进更多周边。　[术语表](#zh-terms)
+
+![广角示意图，同一位置比标准镜头收进更多周边](figures/05-02.png)
 
 **怎么选**　近距离带入两侧桥栏。想换成「贴近前轮看桥面急速后退」，看[14–20 mm 超广角](05-lenses.md#zh-05-01)。
 
@@ -143,6 +147,8 @@
 
 **小广角 · Moderate wide angle**　在全画幅上，35毫米常兼顾人物和附近环境。　[术语表](#zh-terms)
 
+![小广角示意图，在全画幅上，35毫米常兼顾人物和附近环境](figures/05-03.png)
+
 **怎么选**　隔几步带入一段街景。想换成「退到能装下车身的位置」，看[50 mm 标准](05-lenses.md#zh-05-04)。
 
 **初阶**
@@ -175,6 +181,8 @@
 [English](#en-05-04) · [本章目录](#zh)
 
 **标准镜头 · Normal lens**　视角适中，50毫米是常见全画幅示例。　[术语表](#zh-terms)
+
+![标准镜头示意图，视角适中，50毫米是常见全画幅示例](figures/05-04.png)
 
 **怎么选**　退到能装下车身的位置。想换成「隔几步带入一段街景」，看[35 mm 小广角](05-lenses.md#zh-05-03)。
 
@@ -209,6 +217,8 @@
 
 **中长焦 · Short telephoto**　较窄视角让摄影师在较远处取得紧凑肖像。　[术语表](#zh-terms)
 
+![中长焦示意图，较窄视角让摄影师在较远处取得紧凑肖像](figures/05-05.png)
+
 **怎么选**　退远收紧到骑手上身。想换成「从桥头远拍层叠车流」，看[135–200 mm 长焦](05-lenses.md#zh-05-06)。
 
 **初阶**
@@ -242,6 +252,8 @@
 
 **长焦镜头 · Telephoto**　同机位放大远物，常见的透视压缩感来自退远拍摄。　[术语表](#zh-terms)
 
+![长焦镜头示意图，同机位放大远物，常见的透视压缩感来自退远拍摄](figures/05-06.png)
+
 **怎么选**　从桥头远拍层叠车流。想换成「退远收紧到骑手上身」，看[85 mm 中长焦](05-lenses.md#zh-05-05)。
 
 **初阶**
@@ -274,6 +286,8 @@
 [English](#en-05-07) · [本章目录](#zh)
 
 **鱼眼镜头 · Fisheye**　用非直线投影容纳极宽视角，离中心的直线常弯曲。　[术语表](#zh-terms)
+
+![鱼眼镜头示意图，用非直线投影容纳极宽视角，离中心的直线常弯曲](figures/05-07.png)
 
 **怎么选**　桥栏在画边弯成弧线。想换成「贴近前轮看桥面急速后退」，看[14–20 mm 超广角](05-lenses.md#zh-05-01)。
 
@@ -314,6 +328,8 @@
 
 **微距摄影 · Macro photography**　在近处以较大放大倍率记录微小物体。　[术语表](#zh-terms)
 
+![微距摄影示意图，在近处以较大放大倍率记录微小物体](figures/05-08.png)
+
 **怎么选**　靠近钟面螺钉上的水滴。想换成「保持塔身竖线平行」，看[移轴校正](05-lenses.md#zh-05-09)。
 
 **初阶**
@@ -347,6 +363,8 @@
 
 **移轴平移 · Lens shift**　平移镜头取景，保持机身水平以减少建筑竖线汇聚。　[术语表](#zh-terms)
 
+![移轴平移示意图，平移镜头取景，保持机身水平以减少建筑竖线汇聚](figures/05-09.png)
+
 **怎么选**　保持塔身竖线平行。想换成「从高处留一条清晰站台」，看[倾斜焦平面](05-lenses.md#zh-05-10)。
 
 **初阶**
@@ -379,6 +397,8 @@
 [English](#en-05-10) · [本章目录](#zh)
 
 **镜头倾斜 · Lens tilt**　让镜头平面相对感光面倾斜，改变清晰平面的方向。　[术语表](#zh-terms)
+
+![镜头倾斜示意图，让镜头平面相对感光面倾斜，改变清晰平面的方向](figures/05-10.png)
 
 **怎么选**　从高处留一条清晰站台。想换成「保持塔身竖线平行」，看[移轴校正](05-lenses.md#zh-05-09)。
 
@@ -415,6 +435,8 @@
 
 **通俗解释**　影响给定画幅下的视角，以毫米表示。
 
+![焦距示意图，影响给定画幅下的视角，以毫米表示](figures/05-11.png)
+
 **初阶**
 
 ```text
@@ -444,6 +466,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用参照画幅上相同视角的焦距作比较。
+
+![等效焦距示意图，用参照画幅上相同视角的焦距作比较](figures/05-12.png)
 
 **初阶**
 
@@ -475,6 +499,8 @@
 
 **通俗解释**　控制通过镜头光束的孔径，也影响景深。
 
+![光圈示意图，控制通过镜头光束的孔径，也影响景深](figures/05-13.png)
+
 **初阶**
 
 ```text
@@ -504,6 +530,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　只有一个标称焦距的镜头。
+
+![定焦镜头示意图，只有一个标称焦距的镜头](figures/05-14.png)
 
 **初阶**
 
@@ -535,6 +563,8 @@
 
 **通俗解释**　焦距可在一定范围内变化。
 
+![变焦镜头示意图，焦距可在一定范围内变化](figures/05-15.png)
+
 **初阶**
 
 ```text
@@ -564,6 +594,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　尽量让空间直线在影像里仍呈直线。
+
+![直线投影示意图，尽量让空间直线在影像里仍呈直线](figures/05-16.png)
 
 **初阶**
 
@@ -595,6 +627,8 @@
 
 **通俗解释**　在一个方向压缩影像，显示时再反向展开。
 
+![变形宽银幕镜头示意图，在一个方向压缩影像，显示时再反向展开](figures/05-17.png)
+
 **初阶**
 
 ```text
@@ -624,6 +658,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　边缘直线向画面外侧弓起。
+
+![桶形畸变示意图，边缘直线向画面外侧弓起](figures/05-18.png)
 
 **初阶**
 
@@ -655,6 +691,8 @@
 
 **通俗解释**　边缘直线向画面中心弯入。
 
+![枕形畸变示意图，边缘直线向画面中心弯入](figures/05-19.png)
+
 **初阶**
 
 ```text
@@ -684,6 +722,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　镜头可清楚对焦的最近物距。
+
+![最近对焦距离示意图，镜头可清楚对焦的最近物距](figures/05-20.png)
 
 **初阶**
 
@@ -715,6 +755,8 @@
 
 **通俗解释**　画面收进场景的角度范围。
 
+![视场角示意图，画面收进场景的角度范围](figures/05-21.png)
+
 **初阶**
 
 ```text
@@ -745,6 +787,8 @@
 
 **通俗解释**　不同波长成像未完全重合形成色边。
 
+![色差示意图，不同波长成像未完全重合形成色边](figures/05-22.png)
+
 **初阶**
 
 ```text
@@ -773,6 +817,8 @@
 [English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　对焦变化时视角也发生变化。
+
+![呼吸效应示意图，对焦变化时视角也发生变化](figures/05-23.png)
 
 **初阶**
 
@@ -879,6 +925,8 @@ Use helmet size as a reference. Up close the wheel is proportionally much nearer
 
 **Ultra-wide angle · 超广角**　On full frame, a very wide field includes foreground and setting.　[Glossary](#en-terms)
 
+![Ultra-wide angle — On full frame, a very wide field includes foreground and setting.](figures/05-01.png)
+
 **Choose by effect**　Go close to the wheel with deck receding fast. For “Work close and include both rails” try [24–28 mm wide](05-lenses.md#en-05-02).
 
 **Beginner**
@@ -914,6 +962,8 @@ center the face and draw cables inward from both edges.
 [中文](#zh-05-02) · [Chapter menu](#english)
 
 **Wide angle · 广角**　Includes more surroundings than a normal lens from the same position.　[Glossary](#en-terms)
+
+![Wide angle — Includes more surroundings than a normal lens from the same position.](figures/05-02.png)
 
 **Choose by effect**　Work close and include both rails. For “Go close to the wheel with deck receding fast” try [14–20 mm ultra-wide](05-lenses.md#en-05-01).
 
@@ -951,6 +1001,8 @@ whole and include arch and sky.
 
 **Moderate wide angle · 小广角**　On full frame, 35 mm often balances a person and their setting.　[Glossary](#en-terms)
 
+![Moderate wide angle — On full frame, 35 mm often balances a person and their setting.](figures/05-03.png)
+
 **Choose by effect**　Include street context from a few paces. For “Step back to fit the bike” try [50 mm normal](05-lenses.md#en-05-04).
 
 **Beginner**
@@ -987,6 +1039,8 @@ the tower clear of the shoulder and road ahead.
 
 **Normal lens · 标准镜头**　A moderate field of view, often exemplified by 50 mm on full frame.　[Glossary](#en-terms)
 
+![Normal lens — A moderate field of view, often exemplified by 50 mm on full frame.](figures/05-04.png)
+
 **Choose by effect**　Step back to fit the bike. For “Include street context from a few paces” try [35 mm moderate wide](05-lenses.md#en-05-03).
 
 **Beginner**
@@ -1021,6 +1075,8 @@ sizes against one arch.
 [中文](#zh-05-05) · [Chapter menu](#english)
 
 **Short telephoto · 中长焦**　A narrower field permits a tight portrait from farther away.　[Glossary](#en-terms)
+
+![Short telephoto — A narrower field permits a tight portrait from farther away.](figures/05-05.png)
 
 **Choose by effect**　Step away for an upper-body view. For “Shoot stacked traffic from a distant approach” try [135–200 mm telephoto](05-lenses.md#en-05-06).
 
@@ -1058,6 +1114,8 @@ behind and soften pedestrians.
 
 **Telephoto · 长焦镜头**　Magnifies distant subjects. Perspective compression comes from stepping back.　[Glossary](#en-terms)
 
+![Telephoto — Magnifies distant subjects. Perspective compression comes from stepping back.](figures/05-06.png)
+
 **Choose by effect**　Shoot stacked traffic from a distant approach. For “Step away for an upper-body view” try [85 mm short telephoto](05-lenses.md#en-05-05).
 
 **Beginner**
@@ -1093,6 +1151,8 @@ Reveal rider between two posts over a thin strip of road.
 [中文](#zh-05-07) · [Chapter menu](#english)
 
 **Fisheye · 鱼眼镜头**　A nonlinear projection bends many off-center lines across a broad field.　[Glossary](#en-terms)
+
+![Fisheye — A nonlinear projection bends many off-center lines across a broad field.](figures/05-07.png)
 
 **Choose by effect**　Bend rails around the edges. For “Go close to the wheel with deck receding fast” try [14–20 mm ultra-wide](05-lenses.md#en-05-01).
 
@@ -1135,6 +1195,8 @@ Enlarge a screw for detail, preserve verticals for architecture or shape focus f
 
 **Macro photography · 微距摄影**　Photograph small objects close up at high magnification.　[Glossary](#en-terms)
 
+![Macro photography — Photograph small objects close up at high magnification.](figures/05-08.png)
+
 **Choose by effect**　Move close to a drop on a dial screw. For “Keep tower verticals parallel” try [Shift correction](05-lenses.md#en-05-09).
 
 **Beginner**
@@ -1169,6 +1231,8 @@ on its rim and reveal oxidation.
 [中文](#zh-05-09) · [Chapter menu](#english)
 
 **Lens shift · 移轴平移**　Shift the lens while keeping the camera level to preserve verticals.　[Glossary](#en-terms)
+
+![Lens shift — Shift the lens while keeping the camera level to preserve verticals.](figures/05-09.png)
 
 **Choose by effect**　Keep tower verticals parallel. For “Keep a sharp strip of platform from high above” try [Tilted focus plane](05-lenses.md#en-05-10).
 
@@ -1205,6 +1269,8 @@ include the crown while eaves recede.
 [中文](#zh-05-10) · [Chapter menu](#english)
 
 **Lens tilt · 镜头倾斜**　Tilting the lens relative to the sensor changes focus-plane orientation.　[Glossary](#en-terms)
+
+![Lens tilt — Tilting the lens relative to the sensor changes focus-plane orientation.](figures/05-10.png)
 
 **Choose by effect**　Keep a sharp strip of platform from high above. For “Keep tower verticals parallel” try [Shift correction](05-lenses.md#en-05-09).
 
@@ -1244,6 +1310,8 @@ along benches. Blur trains progressively on both sides around tiny figures.
 
 **Plain meaning**　Optical measure in millimeters affecting field of view for a given format.
 
+![Focal length — Optical measure in millimeters affecting field of view for a given format.](figures/05-11.png)
+
 **Beginner**
 
 ```text
@@ -1275,6 +1343,8 @@ match and check window overlaps.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Compare fields of view using a common reference format.
+
+![Equivalent focal length — Compare fields of view using a common reference format.](figures/05-12.png)
 
 **Beginner**
 
@@ -1308,6 +1378,8 @@ Equivalent focal length. Compare full frame and a 1.5× crop format. Use 45 and
 
 **Plain meaning**　Opening controlling the light cone and affecting depth of field.
 
+![Aperture — Opening controlling the light cone and affecting depth of field.](figures/05-13.png)
+
 **Beginner**
 
 ```text
@@ -1339,6 +1411,8 @@ brightness and compare clock clarity.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A lens with a single nominal focal length.
+
+![Prime lens — A lens with a single nominal focal length.](figures/05-14.png)
 
 **Beginner**
 
@@ -1372,6 +1446,8 @@ against clock size.
 
 **Plain meaning**　A lens with adjustable focal length.
 
+![Zoom lens — A lens with adjustable focal length.](figures/05-15.png)
+
 **Beginner**
 
 ```text
@@ -1403,6 +1479,8 @@ missing buildings at the edges.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Render straight scene lines as straight image lines.
+
+![Rectilinear projection — Render straight scene lines as straight image lines.](figures/05-16.png)
 
 **Beginner**
 
@@ -1436,6 +1514,8 @@ dial at center and near the edge.
 
 **Plain meaning**　Compress the image along one axis for later desqueezing.
 
+![Anamorphic lens — Compress the image along one axis for later desqueezing.](figures/05-17.png)
+
 **Beginner**
 
 ```text
@@ -1467,6 +1547,8 @@ Use subtle oval bokeh and a horizontal flare only in the second.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Straight lines near the edges bow outward.
+
+![Barrel distortion — Straight lines near the edges bow outward.](figures/05-18.png)
 
 **Beginner**
 
@@ -1500,6 +1582,8 @@ centered and compare edges against a grid.
 
 **Plain meaning**　Straight lines near the edges bend inward.
 
+![Pincushion distortion — Straight lines near the edges bend inward.](figures/05-19.png)
+
 **Beginner**
 
 ```text
@@ -1531,6 +1615,8 @@ and inspect inward bends at edge midpoints.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Nearest distance at which a lens can focus.
+
+![Minimum focus distance — Nearest distance at which a lens can focus.](figures/05-20.png)
 
 **Beginner**
 
@@ -1564,6 +1650,8 @@ too near to just legible.
 
 **Plain meaning**　Angular extent visible in frame.
 
+![Angle of view — Angular extent visible in frame.](figures/05-21.png)
+
 **Beginner**
 
 ```text
@@ -1596,6 +1684,8 @@ position.
 
 **Plain meaning**　Color fringes from imperfect wavelength alignment.
 
+![Chromatic aberration — Color fringes from imperfect wavelength alignment.](figures/05-22.png)
+
 **Beginner**
 
 ```text
@@ -1627,6 +1717,8 @@ contrast edges and one corrected view.
 [简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Framing changes when focus shifts.
+
+![Focus breathing — Framing changes when focus shifts.](figures/05-23.png)
 
 **Beginner**
 

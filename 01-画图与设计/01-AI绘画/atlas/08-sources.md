@@ -71,6 +71,8 @@
 
 **晨雾中的散射 · Morning mist scattering**　细小水滴散射光线，远物反差下降。　[术语表](#zh-terms)
 
+![晨雾中的散射示意图，细小水滴散射光线，远物反差下降](figures/08-01.png)
+
 **怎么选**　远山淡去，舱灯未熄。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
 
 **初阶**
@@ -103,6 +105,8 @@
 [English](#en-08-02) · [本章目录](#zh)
 
 **阴天漫射光 · Overcast light**　云层把天空变成广阔光源，影缘变软。　[术语表](#zh-terms)
+
+![阴天漫射光示意图，云层把天空变成广阔光源，影缘变软](figures/08-02.png)
 
 **怎么选**　船体受光均匀，水面泛银。想换成「云隙亮光只打中船头」，看[雨后放晴](08-sources.md#zh-08-03)。
 
@@ -137,6 +141,8 @@
 
 **破云光 · Sun breaks**　阳光从云隙直射，在阴天底光上留下亮斑。　[术语表](#zh-terms)
 
+![破云光示意图，阳光从云隙直射，在阴天底光上留下亮斑](figures/08-03.png)
+
 **怎么选**　云隙亮光只打中船头。想换成「船体受光均匀，水面泛银」，看[阴雨白天](08-sources.md#zh-08-02)。
 
 **初阶**
@@ -169,6 +175,8 @@
 [English](#en-08-04) · [本章目录](#zh)
 
 **黄金时刻 · Golden hour**　日出后或日落前太阳较低、光色常偏暖的时段。　[术语表](#zh-terms)
+
+![黄金时刻示意图，日出后或日落前太阳较低、光色常偏暖的时段](figures/08-04.png)
 
 **怎么选**　低角度夕阳擦过船身。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
 
@@ -203,6 +211,8 @@
 
 **蓝调时刻 · Blue hour**　日出前或日落后天空仍有蓝色余光的时段。　[术语表](#zh-terms)
 
+![蓝调时刻示意图，日出前或日落后天空仍有蓝色余光的时段](figures/08-05.png)
+
 **怎么选**　深蓝天空下亮起暖舱灯。想换成「低角度夕阳擦过船身」，看[黄昏金色时刻](08-sources.md#zh-08-04)。
 
 **初阶**
@@ -235,6 +245,8 @@
 [English](#en-08-06) · [本章目录](#zh)
 
 **夜景摄影 · Night photography**　利用低环境亮度和局部光源组织明暗。　[术语表](#zh-terms)
+
+![夜景摄影示意图，利用低环境亮度和局部光源组织明暗](figures/08-06.png)
 
 **怎么选**　靠航灯辨认船身。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
 
@@ -275,6 +287,8 @@
 
 **天光 · Skylight**　从天空各方向到来的散射自然光。　[术语表](#zh-terms)
 
+![天光示意图，从天空各方向到来的散射自然光](figures/08-07.png)
+
 **怎么选**　门外阴天漫射光包围肩头。想换成「午后太阳穿过车库门」，看[自然直射光](08-sources.md#zh-08-15)。
 
 **初阶**
@@ -307,6 +321,8 @@
 [English](#en-08-08) · [本章目录](#zh)
 
 **窗光 · Window light**　窗洞限制入射范围，形成有方向的室内光。　[术语表](#zh-terms)
+
+![窗光示意图，窗洞限制入射范围，形成有方向的室内光](figures/08-08.png)
 
 **怎么选**　侧窗照亮一只手。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
 
@@ -341,6 +357,8 @@
 
 **钨丝灯光 · Tungsten light**　发热灯丝产生的光，相对白昼天光通常偏暖。　[术语表](#zh-terms)
 
+![钨丝灯光示意图，发热灯丝产生的光，相对白昼天光通常偏暖](figures/08-09.png)
+
 **怎么选**　小灯在头顶偏左发橙光。想换成「门外一圈路灯光池」，看[路灯](08-sources.md#zh-08-10)。
 
 **初阶**
@@ -373,6 +391,8 @@
 [English](#en-08-10) · [本章目录](#zh)
 
 **实景光源 · Practical light**　画面里看得见的灯具也提供照明线索。　[术语表](#zh-terms)
+
+![实景光源示意图，画面里看得见的灯具也提供照明线索](figures/08-10.png)
 
 **怎么选**　门外一圈路灯光池。想换成「小灯在头顶偏左发橙光」，看[钨丝灯泡](08-sources.md#zh-08-09)。
 
@@ -407,6 +427,8 @@
 
 **定向光束 · Directional beam**　有限角度内集中的光，在路面形成明确亮区。　[术语表](#zh-terms)
 
+![定向光束示意图，有限角度内集中的光，在路面形成明确亮区](figures/08-11.png)
+
 **怎么选**　低处车灯横扫裤脚。想换成「青色灯管映在湿地」，看[霓虹灯](08-sources.md#zh-08-12)。
 
 **初阶**
@@ -439,6 +461,8 @@
 [English](#en-08-12) · [本章目录](#zh)
 
 **霓虹发光 · Neon glow**　发光灯管的彩色亮线及其向周围的溢光。　[术语表](#zh-terms)
+
+![霓虹发光示意图，发光灯管的彩色亮线及其向周围的溢光](figures/08-12.png)
 
 **怎么选**　青色灯管映在湿地。想换成「低处车灯横扫裤脚」，看[车灯](08-sources.md#zh-08-11)。
 
@@ -473,6 +497,8 @@
 
 **闪光照明 · Flash lighting**　短时间脉冲光，可与现场环境光共同曝光。　[术语表](#zh-terms)
 
+![闪光照明示意图，短时间脉冲光，可与现场环境光共同曝光](figures/08-13.png)
+
 **怎么选**　机顶直闪照亮近处水滴。想换成「午后太阳穿过车库门」，看[自然直射光](08-sources.md#zh-08-15)。
 
 **初阶**
@@ -505,6 +531,8 @@
 [English](#en-08-14) · [本章目录](#zh)
 
 **反射补光 · Bounce fill**　先把光打到墙面或反光板，再照亮暗部。　[术语表](#zh-terms)
+
+![反射补光示意图，先把光打到墙面或反光板，再照亮暗部](figures/08-14.png)
 
 **怎么选**　右侧白墙把左窗光反回脸上。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
 
@@ -539,6 +567,8 @@
 
 **直射日光 · Direct sunlight**　太阳光直接照到主体，常留下清晰影缘。　[术语表](#zh-terms)
 
+![直射日光示意图，太阳光直接照到主体，常留下清晰影缘](figures/08-15.png)
+
 **怎么选**　午后太阳穿过车库门。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
 
 **初阶**
@@ -571,6 +601,8 @@
 [English](#en-08-16) · [本章目录](#zh)
 
 **环境光 · Ambient light**　场景中已有的整体照明，影响暗部底色。　[术语表](#zh-terms)
+
+![环境光示意图，场景中已有的整体照明，影响暗部底色](figures/08-16.png)
 
 **怎么选**　让暮色填满没有灯照的区域。想换成「右侧白墙把左窗光反回脸上」，看[反射补光](08-sources.md#zh-08-14)。
 
@@ -607,6 +639,8 @@
 
 **通俗解释**　来自太阳、天空等自然光源的照明。
 
+![自然光示意图，来自太阳、天空等自然光源的照明](figures/08-17.png)
+
 **初阶**
 
 ```text
@@ -635,6 +669,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　曝光前后持续发亮的光源。
+
+![持续光示意图，曝光前后持续发亮的光源](figures/08-18.png)
 
 **初阶**
 
@@ -665,6 +701,8 @@
 
 **通俗解释**　同时采用多种来源或色温的光。
 
+![混合光示意图，同时采用多种来源或色温的光](figures/08-19.png)
+
 **初阶**
 
 ```text
@@ -693,6 +731,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　布光方向和颜色有场景内的合理来源。
+
+![动机光示意图，布光方向和颜色有场景内的合理来源](figures/08-20.png)
 
 **初阶**
 
@@ -723,6 +763,8 @@
 
 **通俗解释**　用黑色表面吸收环境反射，压暗阴影。
 
+![负补光示意图，用黑色表面吸收环境反射，压暗阴影](figures/08-21.png)
+
 **初阶**
 
 ```text
@@ -751,6 +793,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从背后擦亮外缘的光。
+
+![轮廓背光示意图，从背后擦亮外缘的光](figures/08-22.png)
 
 **初阶**
 
@@ -781,6 +825,8 @@
 
 **通俗解释**　从屋顶开口进入的日光。
 
+![天窗光示意图，从屋顶开口进入的日光](figures/08-23.png)
+
 **初阶**
 
 ```text
@@ -810,6 +856,8 @@
 
 **通俗解释**　小火焰附近的局部暖光。
 
+![烛光示意图，小火焰附近的局部暖光](figures/08-24.png)
+
 **初阶**
 
 ```text
@@ -838,6 +886,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　经其他表面反弹后到达主体的光。
+
+![反射光示意图，经其他表面反弹后到达主体的光](figures/08-25.png)
 
 **初阶**
 
@@ -937,6 +987,8 @@ Read hull shadows, horizon and reflected windows against white paint. Use overca
 
 **Morning mist scattering · 晨雾中的散射**　Tiny droplets scatter light and reduce distant contrast.　[Glossary](#en-terms)
 
+![Morning mist scattering — Tiny droplets scatter light and reduce distant contrast.](figures/08-01.png)
+
 **Choose by effect**　Fade the ridge with cabin lights still on. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
 
 **Beginner**
@@ -972,6 +1024,8 @@ rose-gray mist and flatten water contrast.
 [中文](#zh-08-02) · [Chapter menu](#english)
 
 **Overcast light · 阴天漫射光**　Cloud cover spreads illumination across the sky and softens shadows.　[Glossary](#en-terms)
+
+![Overcast light — Cloud cover spreads illumination across the sky and softens shadows.](figures/08-02.png)
 
 **Choose by effect**　Light hull evenly over silver water. For “Break sunlight onto the bow only” try [Sunbreak](08-sources.md#en-08-03).
 
@@ -1009,6 +1063,8 @@ in white paint and stippled reflections.
 
 **Sun breaks · 破云光**　Direct sun breaks through clouds in patches.　[Glossary](#en-terms)
 
+![Sun breaks — Direct sun breaks through clouds in patches.](figures/08-03.png)
+
 **Choose by effect**　Break sunlight onto the bow only. For “Light hull evenly over silver water” try [Overcast rain](08-sources.md#en-08-02).
 
 **Beginner**
@@ -1043,6 +1099,8 @@ ridge cool in clearing vapor.
 [中文](#zh-08-04) · [Chapter menu](#english)
 
 **Golden hour · 黄金时刻**　Low sun near sunrise or sunset often gives warm light.　[Glossary](#en-terms)
+
+![Golden hour — Low sun near sunrise or sunset often gives warm light.](figures/08-04.png)
 
 **Choose by effect**　Skim the hull with low warm sun. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
 
@@ -1079,6 +1137,8 @@ glitter with sun and cool shaded paint.
 
 **Blue hour · 蓝调时刻**　Blue twilight before sunrise or after sunset.　[Glossary](#en-terms)
 
+![Blue hour — Blue twilight before sunrise or after sunset.](figures/08-05.png)
+
 **Choose by effect**　Light warm windows under deep blue sky. For “Skim the hull with low warm sun” try [Golden hour](08-sources.md#en-08-04).
 
 **Beginner**
@@ -1114,6 +1174,8 @@ blue and break short warm reflections beneath windows.
 [中文](#zh-08-06) · [Chapter menu](#english)
 
 **Night photography · 夜景摄影**　Build tone around low ambient light and local sources.　[Glossary](#en-terms)
+
+![Night photography — Build tone around low ambient light and local sources.](figures/08-06.png)
 
 **Choose by effect**　Reveal the ferry by navigation lights. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
 
@@ -1157,6 +1219,8 @@ Frame waist up around 50 mm for face and wrench. Steel mirrors its surroundings 
 
 **Skylight · 天光**　Scattered daylight arriving from the sky.　[Glossary](#en-terms)
 
+![Skylight — Scattered daylight arriving from the sky.](figures/08-07.png)
+
 **Choose by effect**　Wrap shoulders in overcast daylight. For “Admit afternoon sun through the opening” try [Direct sunlight](08-sources.md#en-08-15).
 
 **Beginner**
@@ -1192,6 +1256,8 @@ in eyes and keep short contact shadows.
 [中文](#zh-08-08) · [Chapter menu](#english)
 
 **Window light · 窗光**　A window limits incoming daylight to a defined direction.　[Glossary](#en-terms)
+
+![Window light — A window limits incoming daylight to a defined direction.](figures/08-08.png)
 
 **Choose by effect**　Light one hand through a side window. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
 
@@ -1229,6 +1295,8 @@ rectangle in steel and darken the background two steps back.
 
 **Tungsten light · 钨丝灯光**　A heated filament typically gives warmer light than daylight.　[Glossary](#en-terms)
 
+![Tungsten light — A heated filament typically gives warmer light than daylight.](figures/08-09.png)
+
 **Choose by effect**　Hang an amber bulb above left. For “Pool streetlight outside the entrance” try [Streetlight](08-sources.md#en-08-10).
 
 **Beginner**
@@ -1264,6 +1332,8 @@ Cast nose shadow down right and retain filament shape.
 [中文](#zh-08-10) · [Chapter menu](#english)
 
 **Practical light · 实景光源**　A visible fixture motivates light within the scene.　[Glossary](#en-terms)
+
+![Practical light — A visible fixture motivates light within the scene.](figures/08-10.png)
 
 **Choose by effect**　Pool streetlight outside the entrance. For “Hang an amber bulb above left” try [Incandescent bulb](08-sources.md#en-08-09).
 
@@ -1301,6 +1371,8 @@ streak toward camera and cars fading outside the pool.
 
 **Directional beam · 定向光束**　Light concentrated within an angle forms a distinct pool.　[Glossary](#en-terms)
 
+![Directional beam — Light concentrated within an angle forms a distinct pool.](figures/08-11.png)
+
 **Choose by effect**　Sweep a low beam across trouser cuffs. For “Reflect cyan tubing on wet pavement” try [Neon](08-sources.md#en-08-12).
 
 **Beginner**
@@ -1337,6 +1409,8 @@ the wrench below and keep face in blue shade.
 
 **Neon glow · 霓虹发光**　Bright colored tubes cast light onto nearby surfaces.　[Glossary](#en-terms)
 
+![Neon glow — Bright colored tubes cast light onto nearby surfaces.](figures/08-12.png)
+
 **Choose by effect**　Reflect cyan tubing on wet pavement. For “Sweep a low beam across trouser cuffs” try [Headlights](08-sources.md#en-08-11).
 
 **Beginner**
@@ -1371,6 +1445,8 @@ one cheek and preserve skin opposite.
 [中文](#zh-08-13) · [Chapter menu](#english)
 
 **Flash lighting · 闪光照明**　A brief burst can contribute alongside ambient light.　[Glossary](#en-terms)
+
+![Flash lighting — A brief burst can contribute alongside ambient light.](figures/08-13.png)
 
 **Choose by effect**　Freeze near drops with direct on-camera flash. For “Admit afternoon sun through the opening” try [Direct sunlight](08-sources.md#en-08-15).
 
@@ -1408,6 +1484,8 @@ tight hard shadow on the wall and keep distant cars dim.
 
 **Bounce fill · 反射补光**　Redirect light from a surface into shadows.　[Glossary](#en-terms)
 
+![Bounce fill — Redirect light from a surface into shadows.](figures/08-14.png)
+
 **Choose by effect**　Bounce left window light from a white wall on the right. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
 
 **Beginner**
@@ -1444,6 +1522,8 @@ texture on the right. Keep left brightest without a second hard nose shadow.
 
 **Direct sunlight · 直射日光**　Unobstructed sunlight often produces crisp shadow edges.　[Glossary](#en-terms)
 
+![Direct sunlight — Unobstructed sunlight often produces crisp shadow edges.](figures/08-15.png)
+
 **Choose by effect**　Admit afternoon sun through the opening. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
 
 **Beginner**
@@ -1479,6 +1559,8 @@ door. Light knuckles and project a clear wrench shadow.
 [中文](#zh-08-16) · [Chapter menu](#english)
 
 **Ambient light · 环境光**　Existing scene illumination sets the underlying shadow color.　[Glossary](#en-terms)
+
+![Ambient light — Existing scene illumination sets the underlying shadow color.](figures/08-16.png)
 
 **Choose by effect**　Fill unlit areas with dusk. For “Bounce left window light from a white wall on the right” try [Bounce fill](08-sources.md#en-08-14).
 
@@ -1517,6 +1599,8 @@ only broad sky in metal.
 
 **Plain meaning**　Illumination from natural sources such as sun and sky.
 
+![Natural light — Illumination from natural sources such as sun and sky.](figures/08-17.png)
+
 **Beginner**
 
 ```text
@@ -1545,6 +1629,8 @@ Light loaves by the window and darken deeper shelves.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A source that stays lit across an exposure.
+
+![Continuous light — A source that stays lit across an exposure.](figures/08-18.png)
 
 **Beginner**
 
@@ -1576,6 +1662,8 @@ continuous task lamp. Show hand movement in two panels under one fixed light.
 
 **Plain meaning**　Combine sources of different kinds or colors.
 
+![Mixed lighting — Combine sources of different kinds or colors.](figures/08-19.png)
+
 **Beginner**
 
 ```text
@@ -1605,6 +1693,8 @@ amber inside. Blend both casts across the white apron.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A plausible scene source motivates direction and color.
+
+![Motivated lighting — A plausible scene source motivates direction and color.](figures/08-20.png)
 
 **Beginner**
 
@@ -1637,6 +1727,8 @@ wall bounce.
 
 **Plain meaning**　Use dark surfaces to absorb bounce and deepen shadows.
 
+![Negative fill — Use dark surfaces to absorb bounce and deepen shadows.](figures/08-21.png)
+
 **Beginner**
 
 ```text
@@ -1668,6 +1760,8 @@ detail.
 
 **Plain meaning**　Rear illumination grazing an edge.
 
+![Edge backlight — Rear illumination grazing an edge.](figures/08-22.png)
+
 **Beginner**
 
 ```text
@@ -1696,6 +1790,8 @@ Keep highlights window-side without a halo.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Daylight through a roof opening.
+
+![Skylight from above — Daylight through a roof opening.](figures/08-23.png)
 
 **Beginner**
 
@@ -1727,6 +1823,8 @@ a roof opening. Echo the opening on the board and respect occlusion.
 
 **Plain meaning**　Localized warm light from a flame.
 
+![Candlelight — Localized warm light from a flame.](figures/08-24.png)
+
 **Beginner**
 
 ```text
@@ -1756,6 +1854,8 @@ till. Light fingers and coins while leaving the far wall to daylight.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Light redirected from surrounding surfaces.
+
+![Reflected light — Light redirected from surrounding surfaces.](figures/08-25.png)
 
 **Beginner**
 

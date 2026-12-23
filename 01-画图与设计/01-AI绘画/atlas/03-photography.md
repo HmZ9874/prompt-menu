@@ -60,6 +60,8 @@
 
 **自然主义摄影 · Naturalistic photography**　让光线、质感和动作符合现场观察。　[术语表](#zh-terms)
 
+![自然主义摄影示意图，让光线、质感和动作符合现场观察](figures/03-01.png)
+
 **怎么选**　面粉粘在湿指尖。想换成「趁师傅低头称面时抓拍」，看[生活纪实](03-photography.md#zh-03-02)。
 
 **初阶**
@@ -92,6 +94,8 @@
 [English](#en-03-02) · [本章目录](#zh)
 
 **纪实摄影 · Documentary photography**　以真实情境和可核查背景记录事件，生成图只能模拟其外观。　[术语表](#zh-terms)
+
+![纪实摄影示意图，以真实情境和可核查背景记录事件，生成图只能模拟其外观](figures/03-02.png)
 
 **怎么选**　趁师傅低头称面时抓拍。想换成「面粉粘在湿指尖」，看[写实摄影](03-photography.md#zh-03-01)。
 
@@ -126,6 +130,8 @@
 
 **场面调度 · Mise-en-scène**　安排人物、环境、灯光与道具，让一帧包含事件线索。　[术语表](#zh-terms)
 
+![场面调度示意图，安排人物、环境、灯光与道具，让一帧包含事件线索](figures/03-03.png)
+
 **怎么选**　听见敲门声，手停在半空。想换成「百叶窗影切过半张脸」，看[黑色电影](03-photography.md#zh-03-04)。
 
 **初阶**
@@ -158,6 +164,8 @@
 [English](#en-03-04) · [本章目录](#zh)
 
 **黑色电影 · Film noir**　常以低调布光、遮挡和斜线营造不安。　[术语表](#zh-terms)
+
+![黑色电影示意图，常以低调布光、遮挡和斜线营造不安](figures/03-04.png)
 
 **怎么选**　百叶窗影切过半张脸。想换成「听见敲门声，手停在半空」，看[叙事电影](03-photography.md#zh-03-03)。
 
@@ -192,6 +200,8 @@
 
 **高明度配色 · High-value palette**　让浅色占较大面积，同时保留少量深色支点。　[术语表](#zh-terms)
 
+![高明度配色示意图，让浅色占较大面积，同时保留少量深色支点](figures/03-05.png)
+
 **怎么选**　侧窗透白，浅木台反光。想换成「百叶窗影切过半张脸」，看[黑色电影](03-photography.md#zh-03-04)。
 
 **初阶**
@@ -225,6 +235,8 @@
 
 **商业摄影 · Commercial photography**　按传播目的安排产品、卖点和版面空间。　[术语表](#zh-terms)
 
+![商业摄影示意图，按传播目的安排产品、卖点和版面空间](figures/03-06.png)
+
 **怎么选**　刚切开的面包占前景。想换成「重点展示靛蓝工装的剪裁」，看[时尚摄影](03-photography.md#zh-03-07)。
 
 **初阶**
@@ -257,6 +269,8 @@
 [English](#en-03-07) · [本章目录](#zh)
 
 **时装摄影 · Fashion photography**　让姿势、光线和场景呈现服装的结构与风格。　[术语表](#zh-terms)
+
+![时装摄影示意图，让姿势、光线和场景呈现服装的结构与风格](figures/03-07.png)
 
 **怎么选**　重点展示靛蓝工装的剪裁。想换成「刚切开的面包占前景」，看[商业摄影](03-photography.md#zh-03-06)。
 
@@ -293,6 +307,8 @@
 
 **通俗解释**　把职业或生活环境作为人物信息。
 
+![环境肖像示意图，把职业或生活环境作为人物信息](figures/03-08.png)
+
 **初阶**
 
 ```text
@@ -321,6 +337,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　观察公共空间中自然发生的瞬间。
+
+![街头摄影示意图，观察公共空间中自然发生的瞬间](figures/03-09.png)
 
 **初阶**
 
@@ -351,6 +369,8 @@
 
 **通俗解释**　围绕静止物件安排摆放和用光。
 
+![静物摄影示意图，围绕静止物件安排摆放和用光](figures/03-10.png)
+
 **初阶**
 
 ```text
@@ -379,6 +399,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　拍摄比例模型并控制尺度线索。
+
+![微缩摄影示意图，拍摄比例模型并控制尺度线索](figures/03-11.png)
 
 **初阶**
 
@@ -409,6 +431,8 @@
 
 **通俗解释**　用视点和明暗描述建筑空间。
 
+![建筑摄影示意图，用视点和明暗描述建筑空间](figures/03-12.png)
+
 **初阶**
 
 ```text
@@ -437,6 +461,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用具体人物和现场信息记录身份。
+
+![纪实肖像示意图，用具体人物和现场信息记录身份](figures/03-13.png)
 
 **初阶**
 
@@ -468,6 +494,8 @@
 
 **通俗解释**　把产品或空间放进生活动作。
 
+![生活方式摄影示意图，把产品或空间放进生活动作](figures/03-14.png)
+
 **初阶**
 
 ```text
@@ -497,6 +525,8 @@
 
 **通俗解释**　物品置于平面并从上方取景。
 
+![平铺摄影示意图，物品置于平面并从上方取景](figures/03-15.png)
+
 **初阶**
 
 ```text
@@ -525,6 +555,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　记录移动光源随时间形成的轨迹。
+
+![长曝光夜景示意图，记录移动光源随时间形成的轨迹](figures/03-16.png)
 
 **初阶**
 
@@ -613,6 +645,8 @@ Decide whom viewers meet, what they learn or what they buy. Preserve context in 
 
 **Naturalistic photography · 自然主义摄影**　Light, texture and gestures follow observed conditions.　[Glossary](#en-terms)
 
+![Naturalistic photography — Light, texture and gestures follow observed conditions.](figures/03-01.png)
+
 **Choose by effect**　Flour sticks to damp fingertips. For “Catch the baker looking down at the scale” try [Documentary](03-photography.md#en-03-02).
 
 **Beginner**
@@ -648,6 +682,8 @@ under the palm and retain worn edges.
 [中文](#zh-03-02) · [Chapter menu](#english)
 
 **Documentary photography · 纪实摄影**　Documents real events in context. Synthetic images can emulate the look only.　[Glossary](#en-terms)
+
+![Documentary photography — Documents real events in context. Synthetic images can emulate the look only.](figures/03-02.png)
 
 **Choose by effect**　Catch the baker looking down at the scale. For “Flour sticks to damp fingertips” try [Realistic photography](03-photography.md#en-03-01).
 
@@ -685,6 +721,8 @@ worn aprons behind and keep eyes off camera.
 
 **Mise-en-scène · 场面调度**　Arrange actors, setting, light and props to suggest a story.　[Glossary](#en-terms)
 
+![Mise-en-scène — Arrange actors, setting, light and props to suggest a story.](figures/03-03.png)
+
 **Choose by effect**　Hands pause at a knock. For “Blind shadows cut across half the face” try [Film noir](03-photography.md#en-03-04).
 
 **Beginner**
@@ -719,6 +757,8 @@ timer glows behind on the left.
 [中文](#zh-03-04) · [Chapter menu](#english)
 
 **Film noir · 黑色电影**　Low-key light, obstructions and diagonals often suggest unease.　[Glossary](#en-terms)
+
+![Film noir — Low-key light, obstructions and diagonals often suggest unease.](figures/03-04.png)
 
 **Choose by effect**　Blind shadows cut across half the face. For “Hands pause at a knock” try [Cinematic still](03-photography.md#en-03-03).
 
@@ -756,6 +796,8 @@ shadow, exposing one eye and the scale needle.
 
 **High-value palette · 高明度配色**　Light colors dominate with a few dark anchors.　[Glossary](#en-terms)
 
+![High-value palette — Light colors dominate with a few dark anchors.](figures/03-05.png)
+
 **Choose by effect**　Use a luminous window and pale wood bounce. For “Blind shadows cut across half the face” try [Film noir](03-photography.md#en-03-04).
 
 **Beginner**
@@ -790,6 +832,8 @@ apron seams, cool gray shadows and pale gold crust.
 [中文](#zh-03-06) · [Chapter menu](#english)
 
 **Commercial photography · 商业摄影**　Stage products, benefits and layout space for a communication goal.　[Glossary](#en-terms)
+
+![Commercial photography — Stage products, benefits and layout space for a communication goal.](figures/03-06.png)
 
 **Choose by effect**　Feature a freshly split loaf up front. For “Feature the cut of an indigo work jacket” try [Fashion editorial](03-photography.md#en-03-07).
 
@@ -826,6 +870,8 @@ forward and support it from below. Reserve the right for pricing.
 [中文](#zh-03-07) · [Chapter menu](#english)
 
 **Fashion photography · 时装摄影**　Pose, lighting and setting reveal garment construction and style.　[Glossary](#en-terms)
+
+![Fashion photography — Pose, lighting and setting reveal garment construction and style.](figures/03-07.png)
 
 **Choose by effect**　Feature the cut of an indigo work jacket. For “Feature a freshly split loaf up front” try [Commercial photography](03-photography.md#en-03-06).
 
@@ -865,6 +911,8 @@ from torso. Rake seams with light and mute flour sacks.
 
 **Plain meaning**　Use surroundings to describe a sitter.
 
+![Environmental portrait — Use surroundings to describe a sitter.](figures/03-08.png)
+
 **Beginner**
 
 ```text
@@ -895,6 +943,8 @@ recognizable.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Observe unscripted moments in public places.
+
+![Street photography — Observe unscripted moments in public places.](figures/03-09.png)
 
 **Beginner**
 
@@ -927,6 +977,8 @@ window and retain reflections.
 
 **Plain meaning**　Stage and light stationary objects.
 
+![Still-life photography — Stage and light stationary objects.](figures/03-10.png)
+
 **Beginner**
 
 ```text
@@ -958,6 +1010,8 @@ spine glare.
 
 **Plain meaning**　Photograph scale models while controlling cues to size.
 
+![Miniature photography — Photograph scale models while controlling cues to size.](figures/03-11.png)
+
 **Beginner**
 
 ```text
@@ -988,6 +1042,8 @@ cardboard at the doorway.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Describe built spaces through viewpoint and light.
+
+![Architectural photography — Describe built spaces through viewpoint and light.](figures/03-12.png)
 
 **Beginner**
 
@@ -1021,6 +1077,8 @@ entrance recess.
 
 **Plain meaning**　Describe identity through a person and real context.
 
+![Documentary portrait — Describe identity through a person and real context.](figures/03-13.png)
+
 **Beginner**
 
 ```text
@@ -1051,6 +1109,8 @@ avoid invented history.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Show a product or space in ordinary use.
+
+![Lifestyle photography — Show a product or space in ordinary use.](figures/03-14.png)
 
 **Beginner**
 
@@ -1083,6 +1143,8 @@ and remove clutter.
 
 **Plain meaning**　Arrange items on a surface and shoot from above.
 
+![Flat lay — Arrange items on a surface and shoot from above.](figures/03-15.png)
+
 **Beginner**
 
 ```text
@@ -1112,6 +1174,8 @@ a book haul. Align spines and turn a receipt diagonally.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Record paths of moving lights at night.
+
+![Night light trails — Record paths of moving lights at night.](figures/03-16.png)
 
 **Beginner**
 

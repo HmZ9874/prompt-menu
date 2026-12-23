@@ -77,6 +77,8 @@
 
 **硬光 · Hard light**　影子从亮到暗过渡很窄，边界清楚。　[术语表](#zh-terms)
 
+![硬光示意图，影子从亮到暗过渡很窄，边界清楚](figures/10-01.png)
+
 **怎么选**　小而远的灯投出清楚杯影。想换成「近处大窗让明暗缓慢过渡」，看[柔光](10-quality.md#zh-10-02)。
 
 **初阶**
@@ -109,6 +111,8 @@
 [English](#en-10-02) · [本章目录](#zh)
 
 **柔光 · Soft light**　影缘过渡宽，常来自相对主体较大的光源。　[术语表](#zh-terms)
+
+![柔光示意图，影缘过渡宽，常来自相对主体较大的光源](figures/10-02.png)
 
 **怎么选**　近处大窗让明暗缓慢过渡。想换成「透过整幅亮纱帘照杯」，看[漫射光](10-quality.md#zh-10-03)。
 
@@ -143,6 +147,8 @@
 
 **漫射 · Diffusion**　让光向更多方向分散，改变光源表观大小和分布。　[术语表](#zh-terms)
 
+![漫射示意图，让光向更多方向分散，改变光源表观大小和分布](figures/10-03.png)
+
 **怎么选**　透过整幅亮纱帘照杯。想换成「小而远的灯投出清楚杯影」，看[硬光](10-quality.md#zh-10-01)。
 
 **初阶**
@@ -175,6 +181,8 @@
 [English](#en-10-04) · [本章目录](#zh)
 
 **低反差 · Low contrast**　亮暗差异较小，细节集中在接近的明度中。　[术语表](#zh-terms)
+
+![低反差示意图，亮暗差异较小，细节集中在接近的明度中](figures/10-04.png)
 
 **怎么选**　亮面与暗面很接近。想换成「白色亮面贴着深影」，看[高反差](10-quality.md#zh-10-06)。
 
@@ -209,6 +217,8 @@
 
 **中等反差 · Moderate contrast**　亮部和暗部能分辨，同时保留丰富过渡。　[术语表](#zh-terms)
 
+![中等反差示意图，亮部和暗部能分辨，同时保留丰富过渡](figures/10-05.png)
+
 **怎么选**　暗面有细节，亮面有纹理。想换成「亮面与暗面很接近」，看[低反差](10-quality.md#zh-10-04)。
 
 **初阶**
@@ -241,6 +251,8 @@
 [English](#en-10-06) · [本章目录](#zh)
 
 **高反差 · High contrast**　相邻或主要明暗区域差异明显。　[术语表](#zh-terms)
+
+![高反差示意图，相邻或主要明暗区域差异明显](figures/10-06.png)
 
 **怎么选**　白色亮面贴着深影。想换成「暗面有细节，亮面有纹理」，看[中反差](10-quality.md#zh-10-05)。
 
@@ -275,6 +287,8 @@
 
 **高调 · High key**　整幅以亮调为主，仍可保留暗色细节。　[术语表](#zh-terms)
 
+![高调示意图，整幅以亮调为主，仍可保留暗色细节](figures/10-07.png)
+
 **怎么选**　大部分画面是浅色。想换成「暗室里只照亮一角」，看[低调](10-quality.md#zh-10-09)。
 
 **初阶**
@@ -308,6 +322,8 @@
 
 **中间调 · Midtones**　落在深暗和高亮之间的明度区域。　[术语表](#zh-terms)
 
+![中间调示意图，落在深暗和高亮之间的明度区域](figures/10-08.png)
+
 **怎么选**　灰墙木桌占主要面积。想换成「大部分画面是浅色」，看[高调](10-quality.md#zh-10-07)。
 
 **初阶**
@@ -340,6 +356,8 @@
 [English](#en-10-09) · [本章目录](#zh)
 
 **低调 · Low key**　深色面积占主导，局部亮区突出重点。　[术语表](#zh-terms)
+
+![低调示意图，深色面积占主导，局部亮区突出重点](figures/10-09.png)
 
 **怎么选**　暗室里只照亮一角。想换成「大部分画面是浅色」，看[高调](10-quality.md#zh-10-07)。
 
@@ -380,6 +398,8 @@
 
 **暖色光 · Warm light**　相对于参照白色呈黄橙倾向的光。　[术语表](#zh-terms)
 
+![暖色光示意图，相对于参照白色呈黄橙倾向的光](figures/10-10.png)
+
 **怎么选**　琥珀灯照到脸上。想换成「蓝白路灯落在头盔上」，看[冷光](10-quality.md#zh-10-11)。
 
 **初阶**
@@ -412,6 +432,8 @@
 [English](#en-10-11) · [本章目录](#zh)
 
 **冷色光 · Cool light**　相对参照白色偏蓝的光。　[术语表](#zh-terms)
+
+![冷色光示意图，相对参照白色偏蓝的光](figures/10-11.png)
 
 **怎么选**　蓝白路灯落在头盔上。想换成「琥珀灯照到脸上」，看[暖光](10-quality.md#zh-10-10)。
 
@@ -446,6 +468,8 @@
 
 **混合色温 · Mixed color temperatures**　不同冷暖倾向的光同时落在场景里。　[术语表](#zh-terms)
 
+![混合色温示意图，不同冷暖倾向的光同时落在场景里](figures/10-12.png)
+
 **怎么选**　隧道暖，出口冷。想换成「洋红灯在车架上反射」，看[彩色光](10-quality.md#zh-10-13)。
 
 **初阶**
@@ -478,6 +502,8 @@
 [English](#en-10-13) · [本章目录](#zh)
 
 **色片布光 · Gelled lighting**　在灯前加彩色滤片或模拟其着色效果。　[术语表](#zh-terms)
+
+![色片布光示意图，在灯前加彩色滤片或模拟其着色效果](figures/10-13.png)
 
 **怎么选**　洋红灯在车架上反射。想换成「隧道暖，出口冷」，看[冷暖混合](10-quality.md#zh-10-12)。
 
@@ -512,6 +538,8 @@
 
 **体积光 · Volumetric lighting**　雾尘散射让空气中的光路显形。　[术语表](#zh-terms)
 
+![体积光示意图，雾尘散射让空气中的光路显形](figures/10-14.png)
+
 **怎么选**　斜光穿过薄雾。想换成「远车灯虚成圆斑」，看[散景光斑](10-quality.md#zh-10-16)。
 
 **初阶**
@@ -544,6 +572,8 @@
 [English](#en-10-15) · [本章目录](#zh)
 
 **镜面反射 · Specular reflection**　光在较光滑表面沿特定方向集中反射。　[术语表](#zh-terms)
+
+![镜面反射示意图，光在较光滑表面沿特定方向集中反射](figures/10-15.png)
 
 **怎么选**　灯影沿路面延伸。想换成「壁灯周围一层微晕」，看[辉光](10-quality.md#zh-10-17)。
 
@@ -578,6 +608,8 @@
 
 **散景 · Bokeh**　焦外区域的呈现质感，亮点可能化成光斑。　[术语表](#zh-terms)
 
+![散景示意图，焦外区域的呈现质感，亮点可能化成光斑](figures/10-16.png)
+
 **怎么选**　远车灯虚成圆斑。想换成「斜光穿过薄雾」，看[体积光](10-quality.md#zh-10-14)。
 
 **初阶**
@@ -610,6 +642,8 @@
 [English](#en-10-17) · [本章目录](#zh)
 
 **辉光 · Bloom**　画面高亮周围出现柔和外溢的亮晕。　[术语表](#zh-terms)
+
+![辉光示意图，画面高亮周围出现柔和外溢的亮晕](figures/10-17.png)
 
 **怎么选**　壁灯周围一层微晕。想换成「逆向车灯在镜头里留下淡斑」，看[镜头眩光](10-quality.md#zh-10-18)。
 
@@ -644,6 +678,8 @@
 
 **镜头眩光 · Lens flare**　强光进入镜头后产生鬼影或降低局部反差。　[术语表](#zh-terms)
 
+![镜头眩光示意图，强光进入镜头后产生鬼影或降低局部反差](figures/10-18.png)
+
 **怎么选**　逆向车灯在镜头里留下淡斑。想换成「远车灯虚成圆斑」，看[散景光斑](10-quality.md#zh-10-16)。
 
 **初阶**
@@ -677,6 +713,8 @@
 
 **图案投影 · Gobo projection**　用遮片限定光束形状，投出窗格等图案。　[术语表](#zh-terms)
 
+![图案投影示意图，用遮片限定光束形状，投出窗格等图案](figures/10-19.png)
+
 **怎么选**　格栅将灯切成条纹。想换成「亮出口前只见骑车人轮廓」，看[剪影](10-quality.md#zh-10-20)。
 
 **初阶**
@@ -709,6 +747,8 @@
 [English](#en-10-20) · [本章目录](#zh)
 
 **剪影 · Silhouette**　以亮背景衬托缺少内部明亮细节的暗轮廓。　[术语表](#zh-terms)
+
+![剪影示意图，以亮背景衬托缺少内部明亮细节的暗轮廓](figures/10-20.png)
 
 **怎么选**　亮出口前只见骑车人轮廓。想换成「格栅将灯切成条纹」，看[投影图案](10-quality.md#zh-10-19)。
 
@@ -745,6 +785,8 @@
 
 **通俗解释**　指定亮暗两侧或主辅光之间的比例，先说明测量对象。
 
+![光比示意图，指定亮暗两侧或主辅光之间的比例，先说明测量对象](figures/10-21.png)
+
 **初阶**
 
 ```text
@@ -773,6 +815,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　只有部分光源被挡住的过渡区域。
+
+![半影示意图，只有部分光源被挡住的过渡区域](figures/10-22.png)
 
 **初阶**
 
@@ -803,6 +847,8 @@
 
 **通俗解释**　光源在表面反射形成的局部亮区。
 
+![高光示意图，光源在表面反射形成的局部亮区](figures/10-23.png)
+
 **初阶**
 
 ```text
@@ -831,6 +877,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　反射或折射的光聚集形成亮纹。
+
+![焦散示意图，反射或折射的光聚集形成亮纹](figures/10-24.png)
 
 **初阶**
 
@@ -861,6 +909,8 @@
 
 **通俗解释**　画面边缘亮度低于中心。
 
+![边缘暗角示意图，画面边缘亮度低于中心](figures/10-25.png)
+
 **初阶**
 
 ```text
@@ -889,6 +939,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　理想点光照度与距离平方成反比。
+
+![平方反比定律（逆平方定律）示意图，理想点光照度与距离平方成反比](figures/10-26.png)
 
 **初阶**
 
@@ -920,6 +972,8 @@
 
 **通俗解释**　阻挡部分入射光的不透明板。
 
+![遮光旗示意图，阻挡部分入射光的不透明板](figures/10-27.png)
+
 **初阶**
 
 ```text
@@ -948,6 +1002,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　光束展开的角度范围。
+
+![光束扩散角示意图，光束展开的角度范围](figures/10-28.png)
 
 **初阶**
 
@@ -978,6 +1034,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　曝光偏高造成亮部层次变少。
+
+![过曝示意图，曝光偏高造成亮部层次变少](figures/10-29.png)
 
 **初阶**
 
@@ -1083,6 +1141,8 @@ A large close window softens edges while black card opposite preserves deep shad
 
 **Hard light · 硬光**　A narrow transition creates crisp shadow edges.　[Glossary](#en-terms)
 
+![Hard light — A narrow transition creates crisp shadow edges.](figures/10-01.png)
+
 **Choose by effect**　Cast a sharp shadow from a small distant lamp. For “Wrap form in broad light from a nearby window” try [Soft light](10-quality.md#en-10-02).
 
 **Beginner**
@@ -1118,6 +1178,8 @@ the handle opening in shadow and a narrow rim glint.
 [中文](#zh-10-02) · [Chapter menu](#english)
 
 **Soft light · 柔光**　A broad shadow transition often comes from a large apparent source.　[Glossary](#en-terms)
+
+![Soft light — A broad shadow transition often comes from a large apparent source.](figures/10-02.png)
 
 **Choose by effect**　Wrap form in broad light from a nearby window. For “Light through a glowing sheer curtain” try [Diffused light](10-quality.md#en-10-03).
 
@@ -1155,6 +1217,8 @@ feather the shadow away from a dark contact base.
 
 **Diffusion · 漫射**　Scatter light across directions to change its apparent spread.　[Glossary](#en-terms)
 
+![Diffusion — Scatter light across directions to change its apparent spread.](figures/10-03.png)
+
 **Choose by effect**　Light through a glowing sheer curtain. For “Cast a sharp shadow from a small distant lamp” try [Hard light](10-quality.md#en-10-01).
 
 **Beginner**
@@ -1190,6 +1254,8 @@ Remove the solar hotspot and retain a gray right edge.
 [中文](#zh-10-04) · [Chapter menu](#english)
 
 **Low contrast · 低反差**　Small tonal differences keep values close.　[Glossary](#en-terms)
+
+![Low contrast — Small tonal differences keep values close.](figures/10-04.png)
 
 **Choose by effect**　Keep bright and shaded planes close in value. For “Set white porcelain against deep shadow” try [High contrast](10-quality.md#en-10-06).
 
@@ -1227,6 +1293,8 @@ leaving a pale gray line inside the lip.
 
 **Moderate contrast · 中等反差**　Light and dark separate with intermediate tones intact.　[Glossary](#en-terms)
 
+![Moderate contrast — Light and dark separate with intermediate tones intact.](figures/10-05.png)
+
 **Choose by effect**　Hold texture in both light and shade. For “Keep bright and shaded planes close in value” try [Low contrast](10-quality.md#en-10-04).
 
 **Beginner**
@@ -1262,6 +1330,8 @@ handle recess and retain wood grain in shadow.
 [中文](#zh-10-06) · [Chapter menu](#english)
 
 **High contrast · 高反差**　Major light and dark areas differ strongly.　[Glossary](#en-terms)
+
+![High contrast — Major light and dark areas differ strongly.](figures/10-06.png)
 
 **Choose by effect**　Set white porcelain against deep shadow. For “Hold texture in both light and shade” try [Moderate contrast](10-quality.md#en-10-05).
 
@@ -1299,6 +1369,8 @@ Cut one white rim arc against near black.
 
 **High key · 高调**　Light tones dominate with some dark details retained.　[Glossary](#en-terms)
 
+![High key — Light tones dominate with some dark details retained.](figures/10-07.png)
+
 **Choose by effect**　Fill most of the frame with pale values. For “Light a small corner of a dim room” try [Low key](10-quality.md#en-10-09).
 
 **Beginner**
@@ -1335,6 +1407,8 @@ white. Separate the rim in gray and retain glaze detail.
 
 **Midtones · 中间调**　Values between deep shadows and bright highlights.　[Glossary](#en-terms)
 
+![Midtones — Values between deep shadows and bright highlights.](figures/10-08.png)
+
 **Choose by effect**　Let gray wall and wood dominate. For “Fill most of the frame with pale values” try [High key](10-quality.md#en-10-07).
 
 **Beginner**
@@ -1370,6 +1444,8 @@ quarter for white and place the darkest tone inside.
 [中文](#zh-10-09) · [Chapter menu](#english)
 
 **Low key · 低调**　Dark values dominate with selective bright accents.　[Glossary](#en-terms)
+
+![Low key — Dark values dominate with selective bright accents.](figures/10-09.png)
 
 **Choose by effect**　Light a small corner of a dim room. For “Fill most of the frame with pale values” try [High key](10-quality.md#en-10-07).
 
@@ -1412,6 +1488,8 @@ Beams occupy mist, reflections lie on wet ground and flare follows the camera. T
 
 **Warm light · 暖色光**　Illumination appears yellow or orange relative to neutral.　[Glossary](#en-terms)
 
+![Warm light — Illumination appears yellow or orange relative to neutral.](figures/10-10.png)
+
 **Choose by effect**　Cast amber on the face. For “Cast icy streetlight on helmet” try [Cool light](10-quality.md#en-10-11).
 
 **Beginner**
@@ -1447,6 +1525,8 @@ exit neutral.
 [中文](#zh-10-11) · [Chapter menu](#english)
 
 **Cool light · 冷色光**　Illumination appears blue relative to neutral.　[Glossary](#en-terms)
+
+![Cool light — Illumination appears blue relative to neutral.](figures/10-11.png)
 
 **Choose by effect**　Cast icy streetlight on helmet. For “Cast amber on the face” try [Warm light](10-quality.md#en-10-10).
 
@@ -1484,6 +1564,8 @@ blush and shade in slate.
 
 **Mixed color temperatures · 混合色温**　Sources with different warm and cool casts coexist.　[Glossary](#en-terms)
 
+![Mixed color temperatures — Sources with different warm and cool casts coexist.](figures/10-12.png)
+
 **Choose by effect**　Warm tunnel, cool exit. For “Reflect magenta along the frame” try [Colored light](10-quality.md#en-10-13).
 
 **Beginner**
@@ -1519,6 +1601,8 @@ and blend at the jaw.
 [中文](#zh-10-13) · [Chapter menu](#english)
 
 **Gelled lighting · 色片布光**　Colored filters tint a source or inspire its simulated tint.　[Glossary](#en-terms)
+
+![Gelled lighting — Colored filters tint a source or inspire its simulated tint.](figures/10-13.png)
 
 **Choose by effect**　Reflect magenta along the frame. For “Warm tunnel, cool exit” try [Mixed temperatures](10-quality.md#en-10-12).
 
@@ -1556,6 +1640,8 @@ against neutral gray.
 
 **Volumetric lighting · 体积光**　Scattering in mist or dust reveals a beam in air.　[Glossary](#en-terms)
 
+![Volumetric lighting — Scattering in mist or dust reveals a beam in air.](figures/10-14.png)
+
 **Choose by effect**　Send a diagonal beam through mist. For “Blur distant headlights into discs” try [Bokeh](10-quality.md#en-10-16).
 
 **Beginner**
@@ -1591,6 +1677,8 @@ sparse vapor and clear air elsewhere.
 [中文](#zh-10-15) · [Chapter menu](#english)
 
 **Specular reflection · 镜面反射**　A smooth surface reflects light strongly in particular directions.　[Glossary](#en-terms)
+
+![Specular reflection — A smooth surface reflects light strongly in particular directions.](figures/10-15.png)
 
 **Choose by effect**　Stretch lamp reflections over asphalt. For “Soften the wall lamp with a halo” try [Bloom](10-quality.md#en-10-17).
 
@@ -1628,6 +1716,8 @@ over grit and ripples and stop at dry patches.
 
 **Bokeh · 散景**　The character of defocus, including blurred highlights.　[Glossary](#en-terms)
 
+![Bokeh — The character of defocus, including blurred highlights.](figures/10-16.png)
+
 **Choose by effect**　Blur distant headlights into discs. For “Send a diagonal beam through mist” try [Volumetric light](10-quality.md#en-10-14).
 
 **Beginner**
@@ -1663,6 +1753,8 @@ legible and distant lights as separate soft discs.
 [中文](#zh-10-17) · [Chapter menu](#english)
 
 **Bloom · 辉光**　A soft spill surrounds intense highlights.　[Glossary](#en-terms)
+
+![Bloom — A soft spill surrounds intense highlights.](figures/10-17.png)
 
 **Choose by effect**　Soften the wall lamp with a halo. For “Let oncoming headlights leave faint ghosts” try [Lens flare](10-quality.md#en-10-18).
 
@@ -1700,6 +1792,8 @@ edges crisp.
 
 **Lens flare · 镜头眩光**　Stray lens light creates ghosts or reduces contrast.　[Glossary](#en-terms)
 
+![Lens flare — Stray lens light creates ghosts or reduces contrast.](figures/10-18.png)
+
 **Choose by effect**　Let oncoming headlights leave faint ghosts. For “Blur distant headlights into discs” try [Bokeh](10-quality.md#en-10-16).
 
 **Beginner**
@@ -1736,6 +1830,8 @@ the light-to-center axis away from the face.
 
 **Gobo projection · 图案投影**　A patterned mask shapes light into motifs such as window bars.　[Glossary](#en-terms)
 
+![Gobo projection — A patterned mask shapes light into motifs such as window bars.](figures/10-19.png)
+
 **Choose by effect**　Stripe the light through a grille. For “Silhouette the cyclist against the exit” try [Silhouette](10-quality.md#en-10-20).
 
 **Beginner**
@@ -1771,6 +1867,8 @@ arms and stretch across ground.
 [中文](#zh-10-20) · [Chapter menu](#english)
 
 **Silhouette · 剪影**　A dark outline with little internal detail stands against light.　[Glossary](#en-terms)
+
+![Silhouette — A dark outline with little internal detail stands against light.](figures/10-20.png)
 
 **Choose by effect**　Silhouette the cyclist against the exit. For “Stripe the light through a grille” try [Patterned shadows](10-quality.md#en-10-19).
 
@@ -1810,6 +1908,8 @@ Show sky through wheels and blacken the front.
 
 **Plain meaning**　Specify what is compared, such as lit and shadow sides or key and fill.
 
+![Lighting ratio — Specify what is compared, such as lit and shadow sides or key and fill.](figures/10-21.png)
+
 **Beginner**
 
 ```text
@@ -1841,6 +1941,8 @@ shadow-side bounce.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Transition where a source is partly blocked.
+
+![Penumbra — Transition where a source is partly blocked.](figures/10-22.png)
 
 **Beginner**
 
@@ -1874,6 +1976,8 @@ widen the transition gradually.
 
 **Plain meaning**　A bright reflection of a source on a surface.
 
+![Specular highlight — A bright reflection of a source on a surface.](figures/10-23.png)
+
 **Beginner**
 
 ```text
@@ -1905,6 +2009,8 @@ window side and grade the wall.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Bright patterns from concentrated reflected or refracted light.
+
+![Caustics — Bright patterns from concentrated reflected or refracted light.](figures/10-24.png)
 
 **Beginner**
 
@@ -1938,6 +2044,8 @@ projection only.
 
 **Plain meaning**　Light falls off toward the frame edges.
 
+![Vignetting — Light falls off toward the frame edges.](figures/10-25.png)
+
 **Beginner**
 
 ```text
@@ -1969,6 +2077,8 @@ shadow.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Ideal point-source illuminance varies with inverse distance squared.
+
+![Inverse-square law — Ideal point-source illuminance varies with inverse distance squared.](figures/10-26.png)
 
 **Beginner**
 
@@ -2002,6 +2112,8 @@ distance at equal incidence without bounce and mark quarter illuminance.
 
 **Plain meaning**　Opaque panel blocking selected light.
 
+![Flag — Opaque panel blocking selected light.](figures/10-27.png)
+
 **Beginner**
 
 ```text
@@ -2031,6 +2143,8 @@ Block glare behind the glass. Darken only the backdrop and preserve the rim.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Angular spread of a light beam.
+
+![Beam angle — Angular spread of a light beam.](figures/10-28.png)
 
 **Beginner**
 
@@ -2063,6 +2177,8 @@ coverage at the table edge.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Excess exposure reduces highlight detail.
+
+![Overexposure — Excess exposure reduces highlight detail.](figures/10-29.png)
 
 **Beginner**
 

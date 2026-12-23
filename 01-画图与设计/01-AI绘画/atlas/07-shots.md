@@ -66,6 +66,8 @@
 
 **大远景 · Extreme long shot · ELS**　环境占绝大部分，人物可能只是一个点。　[术语表](#zh-terms)
 
+![大远景示意图，环境占绝大部分，人物可能只是一个点](figures/07-01.png)
+
 **怎么选**　从高处看整个街区。想换成「隔街看整间店和来人」，看[远景](07-shots.md#zh-07-02)。
 
 **初阶**
@@ -98,6 +100,8 @@
 [English](#en-07-02) · [本章目录](#zh)
 
 **远景 · Long shot · LS**　人物全身可辨，周围环境仍占较大比例。　[术语表](#zh-terms)
+
+![远景示意图，人物全身可辨，周围环境仍占较大比例](figures/07-02.png)
 
 **怎么选**　隔街看整间店和来人。想换成「从高处看整个街区」，看[大远景](07-shots.md#zh-07-01)。
 
@@ -132,6 +136,8 @@
 
 **全景 · Full shot · FS**　人物头脚完整，身高接近画面高度。　[术语表](#zh-terms)
 
+![全景示意图，人物头脚完整，身高接近画面高度](figures/07-03.png)
+
 **怎么选**　帽顶到鞋底完整入画。想换成「从腰部以上看伸手」，看[中景](07-shots.md#zh-07-04)。
 
 **初阶**
@@ -164,6 +170,8 @@
 [English](#en-07-04) · [本章目录](#zh)
 
 **中景 · Medium shot · MS**　常从腰部附近取到头顶，兼顾手势与表情。　[术语表](#zh-terms)
+
+![中景示意图，常从腰部附近取到头顶，兼顾手势与表情](figures/07-04.png)
 
 **怎么选**　从腰部以上看伸手。想换成「只看肩部以上和湿发」，看[近景](07-shots.md#zh-07-05)。
 
@@ -198,6 +206,8 @@
 
 **近景 · Medium close-up · MCU**　常取胸口以上，保留部分肩部姿态。　[术语表](#zh-terms)
 
+![近景示意图，常取胸口以上，保留部分肩部姿态](figures/07-05.png)
+
 **怎么选**　只看肩部以上和湿发。想换成「手指按住黄铜门把」，看[特写](07-shots.md#zh-07-06)。
 
 **初阶**
@@ -231,6 +241,8 @@
 
 **特写 · Close-up · CU**　让一张脸或一个物件成为主要画面。　[术语表](#zh-terms)
 
+![特写示意图，让一张脸或一个物件成为主要画面](figures/07-06.png)
+
 **怎么选**　手指按住黄铜门把。想换成「放大袖口一滴水」，看[大特写](07-shots.md#zh-07-07)。
 
 **初阶**
@@ -263,6 +275,8 @@
 [English](#en-07-07) · [本章目录](#zh)
 
 **大特写 · Extreme close-up · ECU**　让局部细节单独占据画面。　[术语表](#zh-terms)
+
+![大特写示意图，让局部细节单独占据画面](figures/07-07.png)
 
 **怎么选**　放大袖口一滴水。想换成「手指按住黄铜门把」，看[特写](07-shots.md#zh-07-06)。
 
@@ -299,6 +313,8 @@
 
 **通俗解释**　常从膝附近取到头顶，能读出整体姿态。
 
+![中远景示意图，常从膝附近取到头顶，能读出整体姿态](figures/07-08.png)
+
 **初阶**
 
 ```text
@@ -327,6 +343,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　常从大腿附近取景，保留腰侧的手部动作。
+
+![牛仔镜头示意图，常从大腿附近取景，保留腰侧的手部动作](figures/07-09.png)
 
 **初阶**
 
@@ -358,6 +376,8 @@
 
 **通俗解释**　两张脸同时在较紧画面里占据重点。
 
+![双人近景示意图，两张脸同时在较紧画面里占据重点](figures/07-10.png)
+
 **初阶**
 
 ```text
@@ -387,6 +407,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在同一画面组织多个人物及其关系。
+
+![群像镜头示意图，在同一画面组织多个人物及其关系](figures/07-11.png)
 
 **初阶**
 
@@ -418,6 +440,8 @@
 
 **通俗解释**　暂时切到主动作之外的相关内容。
 
+![切出镜头示意图，暂时切到主动作之外的相关内容](figures/07-12.png)
+
 **初阶**
 
 ```text
@@ -447,6 +471,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　画面以一个人物为主要观察对象。
+
+![单人镜头示意图，画面以一个人物为主要观察对象](figures/07-13.png)
 
 **初阶**
 
@@ -478,6 +504,8 @@
 
 **通俗解释**　以一个小部件说明关键变化。
 
+![细节特写示意图，以一个小部件说明关键变化](figures/07-14.png)
+
 **初阶**
 
 ```text
@@ -508,6 +536,8 @@
 
 **通俗解释**　前后两层人物各执行一个动作。
 
+![双层构图示意图，前后两层人物各执行一个动作](figures/07-15.png)
+
 **初阶**
 
 ```text
@@ -537,6 +567,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从对方肩后反向看回原角色。
+
+![越肩反打示意图，从对方肩后反向看回原角色](figures/07-16.png)
 
 **初阶**
 
@@ -631,6 +663,8 @@ Establish place in a wide, purpose in a medium and the pause in a close shot. Ke
 
 **Extreme long shot · ELS · 大远景**　Setting dominates and a figure may be a dot.　[Glossary](#en-terms)
 
+![Extreme long shot · ELS — Setting dominates and a figure may be a dot.](figures/07-01.png)
+
 **Choose by effect**　Show the whole district from above. For “See the whole shop and visitor across the street” try [Wide shot](07-shots.md#en-07-02).
 
 **Beginner**
@@ -666,6 +700,8 @@ a red spot and visitor to a yellow speck.
 [中文](#zh-07-02) · [Chapter menu](#english)
 
 **Long shot · LS · 远景**　A recognizable whole figure sits in substantial surroundings.　[Glossary](#en-terms)
+
+![Long shot · LS — A recognizable whole figure sits in substantial surroundings.](figures/07-02.png)
 
 **Choose by effect**　See the whole shop and visitor across the street. For “Show the whole district from above” try [Extreme wide](07-shots.md#en-07-01).
 
@@ -703,6 +739,8 @@ with figure about a sixth of frame height.
 
 **Full shot · FS · 全景**　A complete figure fills much of the frame height.　[Glossary](#en-terms)
 
+![Full shot · FS — A complete figure fills much of the frame height.](figures/07-03.png)
+
 **Choose by effect**　Show hood to soles. For “Frame the reach from waist up” try [Medium shot](07-shots.md#en-07-04).
 
 **Beginner**
@@ -738,6 +776,8 @@ clear the awning above the head.
 [中文](#zh-07-04) · [Chapter menu](#english)
 
 **Medium shot · MS · 中景**　Often frame from waist to head for gestures and expression.　[Glossary](#en-terms)
+
+![Medium shot · MS — Often frame from waist to head for gestures and expression.](figures/07-04.png)
 
 **Choose by effect**　Frame the reach from waist up. For “Show shoulders up and wet hair” try [Medium close-up](07-shots.md#en-07-05).
 
@@ -775,6 +815,8 @@ together and inset the handle.
 
 **Medium close-up · MCU · 近景**　Often frame from the chest up to retain shoulders.　[Glossary](#en-terms)
 
+![Medium close-up · MCU — Often frame from the chest up to retain shoulders.](figures/07-05.png)
+
 **Choose by effect**　Show shoulders up and wet hair. For “Frame fingers pressing brass” try [Close-up](07-shots.md#en-07-06).
 
 **Beginner**
@@ -811,6 +853,8 @@ soft gold bread shapes behind.
 
 **Close-up · CU · 特写**　A face or object fills most of the frame.　[Glossary](#en-terms)
 
+![Close-up · CU — A face or object fills most of the frame.](figures/07-06.png)
+
 **Choose by effect**　Frame fingers pressing brass. For “Magnify one cuff droplet” try [Extreme close-up](07-shots.md#en-07-07).
 
 **Beginner**
@@ -846,6 +890,8 @@ pressure marks.
 [中文](#zh-07-07) · [Chapter menu](#english)
 
 **Extreme close-up · ECU · 大特写**　One small detail fills the frame.　[Glossary](#en-terms)
+
+![Extreme close-up · ECU — One small detail fills the frame.](figures/07-07.png)
 
 **Choose by effect**　Magnify one cuff droplet. For “Frame fingers pressing brass” try [Close-up](07-shots.md#en-07-06).
 
@@ -885,6 +931,8 @@ bulb. Resolve fibers at its edge.
 
 **Plain meaning**　A knee-up framing that retains posture.
 
+![Medium long shot · MLS — A knee-up framing that retains posture.](figures/07-08.png)
+
 **Beginner**
 
 ```text
@@ -917,6 +965,8 @@ piano leg.
 
 **Plain meaning**　Frame from the thigh to show hands at the hip.
 
+![Cowboy shot — Frame from the thigh to show hands at the hip.](figures/07-09.png)
+
 **Beginner**
 
 ```text
@@ -947,6 +997,8 @@ around mid-thigh. Separate grips, piano edge and belts.
 
 **Plain meaning**　Two faces share a tight frame.
 
+![Two-shot close-up — Two faces share a tight frame.](figures/07-10.png)
+
 **Beginner**
 
 ```text
@@ -976,6 +1028,8 @@ Include both faces closely. Match eye heights and show a nod before lifting.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Compose multiple people and their relationships.
+
+![Group shot — Compose multiple people and their relationships.](figures/07-11.png)
 
 **Beginner**
 
@@ -1008,6 +1062,8 @@ arm clear of the grip.
 
 **Plain meaning**　Briefly leave the main action for related material.
 
+![Cutaway — Briefly leave the main action for related material.](figures/07-12.png)
+
 **Beginner**
 
 ```text
@@ -1037,6 +1093,8 @@ waiting helper outside. Return at the same piano height.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Frame one primary character.
+
+![Single shot — Frame one primary character.](figures/07-13.png)
 
 **Beginner**
 
@@ -1069,6 +1127,8 @@ the partner.
 
 **Plain meaning**　Isolate a small feature that reveals a change.
 
+![Detail close-up — Isolate a small feature that reveals a change.](figures/07-14.png)
+
 **Beginner**
 
 ```text
@@ -1098,6 +1158,8 @@ Close in on the gloved grip. Show compression against a sliver of wood.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Stage separate actions at two depths.
+
+![Two-plane staging — Stage separate actions at two depths.](figures/07-15.png)
 
 **Beginner**
 
@@ -1129,6 +1191,8 @@ glove.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Reverse the view over the other shoulder.
+
+![Reverse OTS — Reverse the view over the other shoulder.](figures/07-16.png)
 
 **Beginner**
 

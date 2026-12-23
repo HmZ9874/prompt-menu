@@ -80,6 +80,8 @@
 
 **伦勃朗光 · Rembrandt lighting**　鼻影与颊影相连，暗侧眼下留下三角亮斑。　[术语表](#zh-terms)
 
+![伦勃朗光示意图，鼻影与颊影相连，暗侧眼下留下三角亮斑](figures/09-01.png)
+
 **怎么选**　从左前上方照脸，右眼下留三角亮区。想换成「鼻侧有短弯影，与颊影分开」，看[环形光](09-lighting.md#zh-09-04)。
 
 **初阶**
@@ -120,6 +122,8 @@
 
 **蝴蝶光／派拉蒙光 · Butterfly · Paramount lighting**　正前上方主光在鼻下投出近似对称的短影。　[术语表](#zh-terms)
 
+![蝴蝶光／派拉蒙光示意图，正前上方主光在鼻下投出近似对称的短影](figures/09-02.png)
+
 **怎么选**　主光居中高于镜头，鼻下留小蝶影。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
 
 **初阶**
@@ -152,6 +156,8 @@
 [English](#en-09-03) · [本章目录](#zh)
 
 **分割光 · Split lighting**　侧光把脸大致分成亮暗两半。　[术语表](#zh-terms)
+
+![分割光示意图，侧光把脸大致分成亮暗两半](figures/09-03.png)
 
 **怎么选**　左侧正侧光将脸分明暗两半。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
 
@@ -186,6 +192,8 @@
 
 **环形光／环状鼻影 · Loop lighting**　鼻侧短影与颊影分开，描述光型，与环形灯具无关。　[术语表](#zh-terms)
 
+![环形光／环状鼻影示意图，鼻侧短影与颊影分开，描述光型，与环形灯具无关](figures/09-04.png)
+
 **怎么选**　鼻侧有短弯影，与颊影分开。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
 
 **初阶**
@@ -218,6 +226,8 @@
 [English](#en-09-05) · [本章目录](#zh)
 
 **三点布光 · Three-point lighting**　主光塑形，辅光调节暗部，背光分离轮廓。　[术语表](#zh-terms)
+
+![三点布光示意图，主光塑形，辅光调节暗部，背光分离轮廓](figures/09-05.png)
 
 **怎么选**　左前主光、右侧弱补光、背后发光。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
 
@@ -258,6 +268,8 @@
 
 **顺光 · Frontal lighting**　光从拍摄方向照向主体，正面阴影较少。　[术语表](#zh-terms)
 
+![顺光示意图，光从拍摄方向照向主体，正面阴影较少](figures/09-06.png)
+
 **怎么选**　光从镜头附近正照衣服。想换成「从右前方照亮面颊」，看[前侧光](09-lighting.md#zh-09-07)。
 
 **初阶**
@@ -290,6 +302,8 @@
 [English](#en-09-07) · [本章目录](#zh)
 
 **前侧光 · Three-quarter front light**　光从斜前方来，同时照亮正面与一个侧面。　[术语表](#zh-terms)
+
+![前侧光示意图，光从斜前方来，同时照亮正面与一个侧面](figures/09-07.png)
 
 **怎么选**　从右前方照亮面颊。想换成「光从左侧贴着布料扫过」，看[正侧光](09-lighting.md#zh-09-08)。
 
@@ -324,6 +338,8 @@
 
 **正侧光 · Side lighting**　光从拍摄方向约90°处横向照入。　[术语表](#zh-terms)
 
+![正侧光示意图，光从拍摄方向约90°处横向照入](figures/09-08.png)
+
 **怎么选**　光从左侧贴着布料扫过。想换成「从右前方照亮面颊」，看[前侧光](09-lighting.md#zh-09-07)。
 
 **初阶**
@@ -356,6 +372,8 @@
 [English](#en-09-09) · [本章目录](#zh)
 
 **侧逆光 · Three-quarter backlight**　光从斜后方擦过一侧边缘。　[术语表](#zh-terms)
+
+![侧逆光示意图，光从斜后方擦过一侧边缘](figures/09-09.png)
 
 **怎么选**　右后光擦亮肩头和耳边。想换成「光从正后方穿透碎发」，看[逆光](09-lighting.md#zh-09-10)。
 
@@ -390,6 +408,8 @@
 
 **逆光 · Backlighting**　主体处在光源与镜头之间，正面可能偏暗。　[术语表](#zh-terms)
 
+![逆光示意图，主体处在光源与镜头之间，正面可能偏暗](figures/09-10.png)
+
 **怎么选**　光从正后方穿透碎发。想换成「右后光擦亮肩头和耳边」，看[侧逆光](09-lighting.md#zh-09-09)。
 
 **初阶**
@@ -422,6 +442,8 @@
 [English](#en-09-11) · [本章目录](#zh)
 
 **顶光 · Top lighting**　从主体上方照下，突出头顶和水平面。　[术语表](#zh-terms)
+
+![顶光示意图，从主体上方照下，突出头顶和水平面](figures/09-11.png)
 
 **怎么选**　垂直光打亮头顶和肩峰。想换成「舞台脚灯从下托亮下巴」，看[底光](09-lighting.md#zh-09-12)。
 
@@ -456,6 +478,8 @@
 
 **底光 · Underlighting**　从下向上照，鼻影和下巴影子方向会改变。　[术语表](#zh-terms)
 
+![底光示意图，从下向上照，鼻影和下巴影子方向会改变](figures/09-12.png)
+
 **怎么选**　舞台脚灯从下托亮下巴。想换成「垂直光打亮头顶和肩峰」，看[顶光](09-lighting.md#zh-09-11)。
 
 **初阶**
@@ -488,6 +512,8 @@
 [English](#en-09-13) · [本章目录](#zh)
 
 **轮廓光 · Rim lighting**　沿边缘形成亮线，把主体从背景中分开。　[术语表](#zh-terms)
+
+![轮廓光示意图，沿边缘形成亮线，把主体从背景中分开](figures/09-13.png)
 
 **怎么选**　细光勾出肩线。想换成「右后光擦亮肩头和耳边」，看[侧逆光](09-lighting.md#zh-09-09)。
 
@@ -524,6 +550,8 @@
 
 **通俗解释**　决定主体主要明暗形状的光。
 
+![主光示意图，决定主体主要明暗形状的光](figures/09-14.png)
+
 **初阶**
 
 ```text
@@ -552,6 +580,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　控制主光留下的阴影深度。
+
+![辅光示意图，控制主光留下的阴影深度](figures/09-15.png)
 
 **初阶**
 
@@ -582,6 +612,8 @@
 
 **通俗解释**　单独照亮背景控制层次和分离度。
 
+![背景光示意图，单独照亮背景控制层次和分离度](figures/09-16.png)
+
 **初阶**
 
 ```text
@@ -610,6 +642,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　专门打亮发丝边缘，让头发与背景分离。
+
+![发丝光示意图，专门打亮发丝边缘，让头发与背景分离](figures/09-17.png)
 
 **初阶**
 
@@ -640,6 +674,8 @@
 
 **通俗解释**　眼睛里反射出的亮点。
 
+![眼神光示意图，眼睛里反射出的亮点](figures/09-18.png)
+
 **初阶**
 
 ```text
@@ -668,6 +704,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　主要照亮脸朝向相机的较宽一侧。
+
+![宽面光示意图，主要照亮脸朝向相机的较宽一侧](figures/09-19.png)
 
 **初阶**
 
@@ -698,6 +736,8 @@
 
 **通俗解释**　主要照亮转离相机的较窄一侧。
 
+![窄面光示意图，主要照亮转离相机的较窄一侧](figures/09-20.png)
+
 **初阶**
 
 ```text
@@ -726,6 +766,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　正面上下安排光源或反光板包住面部。
+
+![贝壳光示意图，正面上下安排光源或反光板包住面部](figures/09-21.png)
 
 **初阶**
 
@@ -756,6 +798,8 @@
 
 **通俗解释**　用来自相对方向的光分别勾出轮廓。
 
+![交叉布光示意图，用来自相对方向的光分别勾出轮廓](figures/09-22.png)
+
 **初阶**
 
 ```text
@@ -784,6 +828,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从偏后方照亮局部边缘的小面积硬光。
+
+![硬质侧逆光示意图，从偏后方照亮局部边缘的小面积硬光](figures/09-23.png)
 
 **初阶**
 
@@ -814,6 +860,8 @@
 
 **通俗解释**　限制灯光照射范围的活动叶片。
 
+![遮扉示意图，限制灯光照射范围的活动叶片](figures/09-24.png)
+
 **初阶**
 
 ```text
@@ -843,6 +891,8 @@
 
 **通俗解释**　把灯光扩展为较大柔和发光面的附件。
 
+![柔光箱示意图，把灯光扩展为较大柔和发光面的附件](figures/09-25.png)
+
 **初阶**
 
 ```text
@@ -871,6 +921,8 @@
 [English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　限制光束向侧方扩散的网格附件。
+
+![蜂巢控光示意图，限制光束向侧方扩散的网格附件](figures/09-26.png)
 
 **初阶**
 
@@ -979,6 +1031,8 @@ Fix the pose and move the key sideways. Loop leaves nose and cheek shadows apart
 
 **Rembrandt lighting · 伦勃朗光**　Nose and cheek shadows meet around a lit triangle below the far eye.　[Glossary](#en-terms)
 
+![Rembrandt lighting — Nose and cheek shadows meet around a lit triangle below the far eye.](figures/09-01.png)
+
 **Choose by effect**　Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer. For “Cast a short curved nose shadow clear of the cheek shadow” try [Loop lighting](09-lighting.md#en-09-04).
 
 **Beginner**
@@ -1025,6 +1079,8 @@ base and bounce faint light into the wrinkles.
 
 **Butterfly · Paramount lighting · 蝴蝶光／派拉蒙光**　A high frontal key casts a compact symmetrical nose shadow.　[Glossary](#en-terms)
 
+![Butterfly · Paramount lighting — A high frontal key casts a compact symmetrical nose shadow.](figures/09-02.png)
+
 **Choose by effect**　Center a high frontal key for a small butterfly shadow. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
 
 **Beginner**
@@ -1062,6 +1118,8 @@ keep high catchlights.
 
 **Split lighting · 分割光**　Side light divides a face into lit and shaded halves.　[Glossary](#en-terms)
 
+![Split lighting — Side light divides a face into lit and shaded halves.](figures/09-03.png)
+
 **Choose by effect**　Divide the face with a light directly to the left. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
 
 **Beginner**
@@ -1097,6 +1155,8 @@ bridge. Leave the far cheek dark with only a faint eye glint.
 [中文](#zh-09-04) · [Chapter menu](#english)
 
 **Loop lighting · 环形光／环状鼻影**　A short nose shadow stays separate from the cheek shadow. Lamp shape is irrelevant.　[Glossary](#en-terms)
+
+![Loop lighting — A short nose shadow stays separate from the cheek shadow. Lamp shape is irrelevant.](figures/09-04.png)
 
 **Choose by effect**　Cast a short curved nose shadow clear of the cheek shadow. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
 
@@ -1134,6 +1194,8 @@ to cheek.
 [中文](#zh-09-05) · [Chapter menu](#english)
 
 **Three-point lighting · 三点布光**　Key shapes form, fill controls shadows and backlight separates edges.　[Glossary](#en-terms)
+
+![Three-point lighting — Key shapes form, fill controls shadows and backlight separates edges.](figures/09-05.png)
 
 **Choose by effect**　Use a front-left key, weak right fill and rear hair light. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
 
@@ -1178,6 +1240,8 @@ Front light shows color, side light texture and backlight silhouette. Gauze tran
 
 **Frontal lighting · 顺光**　Light travels from near the camera and reduces visible frontal shadows.　[Glossary](#en-terms)
 
+![Frontal lighting — Light travels from near the camera and reduces visible frontal shadows.](figures/09-06.png)
+
 **Choose by effect**　Light the garment from beside the camera. For “Light the cheek from front right” try [Front-side light](09-lighting.md#en-09-07).
 
 **Beginner**
@@ -1214,6 +1278,8 @@ nose shadow below the nose and dim the backdrop.
 
 **Three-quarter front light · 前侧光**　A diagonal front source lights the face and one side.　[Glossary](#en-terms)
 
+![Three-quarter front light — A diagonal front source lights the face and one side.](figures/09-07.png)
+
 **Choose by effect**　Light the cheek from front right. For “Rake fabric from camera left” try [Side light](09-lighting.md#en-09-08).
 
 **Beginner**
@@ -1249,6 +1315,8 @@ color visible and nose shadow angled left.
 
 **Side lighting · 正侧光**　Light comes from roughly 90° to the viewing direction.　[Glossary](#en-terms)
 
+![Side lighting — Light comes from roughly 90° to the viewing direction.](figures/09-08.png)
+
 **Choose by effect**　Rake fabric from camera left. For “Light the cheek from front right” try [Front-side light](09-lighting.md#en-09-07).
 
 **Beginner**
@@ -1283,6 +1351,8 @@ minimize curtain bounce.
 [中文](#zh-09-09) · [Chapter menu](#english)
 
 **Three-quarter backlight · 侧逆光**　An oblique rear source skims one edge.　[Glossary](#en-terms)
+
+![Three-quarter backlight — An oblique rear source skims one edge.](figures/09-09.png)
 
 **Choose by effect**　Skim shoulder and ear from behind right. For “Send light through loose hair from directly behind” try [Backlight](09-lighting.md#en-09-10).
 
@@ -1320,6 +1390,8 @@ Keep faint bounce in front and lose the left shoulder.
 
 **Backlighting · 逆光**　The subject stands between source and lens, often shading the front.　[Glossary](#en-terms)
 
+![Backlighting — The subject stands between source and lens, often shading the front.](figures/09-10.png)
+
 **Choose by effect**　Send light through loose hair from directly behind. For “Skim shoulder and ear from behind right” try [Rear-side light](09-lighting.md#en-09-09).
 
 **Beginner**
@@ -1355,6 +1427,8 @@ head. Transmit light through hair and simplify the chest into broad tones.
 [中文](#zh-09-11) · [Chapter menu](#english)
 
 **Top lighting · 顶光**　Light falls from above onto upward-facing surfaces.　[Glossary](#en-terms)
+
+![Top lighting — Light falls from above onto upward-facing surfaces.](figures/09-11.png)
 
 **Choose by effect**　Light crown and shoulders from overhead. For “Lift the chin with footlights” try [Underlighting](09-lighting.md#en-09-12).
 
@@ -1392,6 +1466,8 @@ shadow over the chest and darken the lower backdrop.
 
 **Underlighting · 底光**　Light from below reverses familiar facial shadows.　[Glossary](#en-terms)
 
+![Underlighting — Light from below reverses familiar facial shadows.](figures/09-12.png)
+
 **Choose by effect**　Lift the chin with footlights. For “Light crown and shoulders from overhead” try [Overhead light](09-lighting.md#en-09-11).
 
 **Beginner**
@@ -1426,6 +1502,8 @@ low glints in eyes beneath a dark crown.
 [中文](#zh-09-13) · [Chapter menu](#english)
 
 **Rim lighting · 轮廓光**　A bright edge separates the subject from the background.　[Glossary](#en-terms)
+
+![Rim lighting — A bright edge separates the subject from the background.](figures/09-13.png)
 
 **Choose by effect**　Outline the shoulder with a thin light. For “Skim shoulder and ear from behind right” try [Rear-side light](09-lighting.md#en-09-09).
 
@@ -1464,6 +1542,8 @@ only against uninterrupted dark cloth.
 
 **Plain meaning**　The principal source shaping the subject.
 
+![Key light — The principal source shaping the subject.](figures/09-14.png)
+
 **Beginner**
 
 ```text
@@ -1495,6 +1575,8 @@ nose shadow right with base detail.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Control the depth of shadows left by the key.
+
+![Fill light — Control the depth of shadows left by the key.](figures/09-15.png)
 
 **Beginner**
 
@@ -1528,6 +1610,8 @@ without reversing the nose shadow.
 
 **Plain meaning**　Light the backdrop independently to control separation.
 
+![Background light — Light the backdrop independently to control separation.](figures/09-16.png)
+
 **Beginner**
 
 ```text
@@ -1559,6 +1643,8 @@ hair away from the bowl.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Pick out strands to separate hair from the background.
+
+![Hair light — Pick out strands to separate hair from the background.](figures/09-17.png)
 
 **Beginner**
 
@@ -1592,6 +1678,8 @@ nose.
 
 **Plain meaning**　A source reflected in the eye.
 
+![Catchlight — A source reflected in the eye.](figures/09-18.png)
+
 **Beginner**
 
 ```text
@@ -1623,6 +1711,8 @@ softbox and retain pupils.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Light the broader cheek facing the camera.
+
+![Broad lighting — Light the broader cheek facing the camera.](figures/09-19.png)
 
 **Beginner**
 
@@ -1656,6 +1746,8 @@ narrow side and subdue the bowl.
 
 **Plain meaning**　Light the narrower side turned away from camera.
 
+![Short lighting — Light the narrower side turned away from camera.](figures/09-20.png)
+
 **Beginner**
 
 ```text
@@ -1687,6 +1779,8 @@ protect the far eye.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Shape the face with sources or a reflector above and below.
+
+![Clamshell lighting — Shape the face with sources or a reflector above and below.](figures/09-21.png)
 
 **Beginner**
 
@@ -1720,6 +1814,8 @@ bounce weaker and preserve the jawline.
 
 **Plain meaning**　Light from opposing directions to define forms.
 
+![Cross lighting — Light from opposing directions to define forms.](figures/09-22.png)
+
 **Beginner**
 
 ```text
@@ -1751,6 +1847,8 @@ separately with one main bowl reflection.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A small hard source grazing a rear edge.
+
+![Hard kicker — A small hard source grazing a rear edge.](figures/09-23.png)
 
 **Beginner**
 
@@ -1784,6 +1882,8 @@ softly lit.
 
 **Plain meaning**　Adjustable leaves restricting a beam.
 
+![Barn doors — Adjustable leaves restricting a beam.](figures/09-24.png)
+
 **Beginner**
 
 ```text
@@ -1816,6 +1916,8 @@ spare the bowl.
 
 **Plain meaning**　A modifier creating a larger luminous surface.
 
+![Softbox — A modifier creating a larger luminous surface.](figures/09-25.png)
+
 **Beginner**
 
 ```text
@@ -1847,6 +1949,8 @@ a broad cheek transition.
 [简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A modifier limiting sideways light spread.
+
+![Grid — A modifier limiting sideways light spread.](figures/09-26.png)
 
 **Beginner**
 

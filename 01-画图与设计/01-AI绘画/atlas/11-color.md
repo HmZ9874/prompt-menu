@@ -68,6 +68,8 @@
 
 **互补色 · Complementary colors**　所用色环上彼此相对的两种色相。　[术语表](#zh-terms)
 
+![互补色示意图，所用色环上彼此相对的两种色相](figures/11-01.png)
+
 **怎么选**　蓝裙配橙袋。想换成「蓝色配黄橙和红橙」，看[分裂互补色](11-color.md#zh-11-03)。
 
 **初阶**
@@ -100,6 +102,8 @@
 [English](#en-11-02) · [本章目录](#zh)
 
 **类似色 · Analogous colors**　选取色环上彼此相邻的色相。　[术语表](#zh-terms)
+
+![类似色示意图，选取色环上彼此相邻的色相](figures/11-02.png)
 
 **怎么选**　黄绿、绿和蓝绿相邻。想换成「暖裙靠冷墙」，看[冷暖对比](11-color.md#zh-11-04)。
 
@@ -134,6 +138,8 @@
 
 **分裂互补 · Split complement**　用主色及其补色两侧的邻近色配色。　[术语表](#zh-terms)
 
+![分裂互补示意图，用主色及其补色两侧的邻近色配色](figures/11-03.png)
+
 **怎么选**　蓝色配黄橙和红橙。想换成「蓝裙配橙袋」，看[互补色](11-color.md#zh-11-01)。
 
 **初阶**
@@ -166,6 +172,8 @@
 [English](#en-11-04) · [本章目录](#zh)
 
 **冷暖对比 · Warm–cool contrast**　用相对偏冷与偏暖的色域分开区域。　[术语表](#zh-terms)
+
+![冷暖对比示意图，用相对偏冷与偏暖的色域分开区域](figures/11-04.png)
 
 **怎么选**　暖裙靠冷墙。想换成「黄绿、绿和蓝绿相邻」，看[类似色](11-color.md#zh-11-02)。
 
@@ -200,6 +208,8 @@
 
 **强调色 · Accent color**　用少量区别于基调的颜色抓住视线。　[术语表](#zh-terms)
 
+![强调色示意图，用少量区别于基调的颜色抓住视线](figures/11-05.png)
+
 **怎么选**　蓝灰裙，蜜色手袋。想换成「暖裙靠冷墙」，看[冷暖对比](11-color.md#zh-11-04)。
 
 **初阶**
@@ -232,6 +242,8 @@
 [English](#en-11-06) · [本章目录](#zh)
 
 **低明度配色 · Dark color palette**　用较深的颜色构成主调，靠色相差异区分区域。　[术语表](#zh-terms)
+
+![低明度配色示意图，用较深的颜色构成主调，靠色相差异区分区域](figures/11-06.png)
 
 **怎么选**　绿绒裙配酒红包。想换成「蓝裙配橙袋」，看[互补色](11-color.md#zh-11-01)。
 
@@ -266,6 +278,8 @@
 
 **自然色系 · Earth tones**　用接近土壤、树皮和植被的颜色建立联系。　[术语表](#zh-terms)
 
+![自然色系示意图，用接近土壤、树皮和植被的颜色建立联系](figures/11-07.png)
+
 **怎么选**　米白裙和浅棕皮袋。想换成「黄绿、绿和蓝绿相邻」，看[类似色](11-color.md#zh-11-02)。
 
 **初阶**
@@ -298,6 +312,8 @@
 [English](#en-11-08) · [本章目录](#zh)
 
 **霓虹配色 · Neon palette**　让高彩度亮色在较暗底色上呈发光感。　[术语表](#zh-terms)
+
+![霓虹配色示意图，让高彩度亮色在较暗底色上呈发光感](figures/11-08.png)
 
 **怎么选**　靛蓝底上点粉。想换成「蓝灰裙，蜜色手袋」，看[蓝灰与琥珀黄](11-color.md#zh-11-05)。
 
@@ -332,6 +348,8 @@
 
 **无彩色 · Achromatic palette**　用黑、白和中性灰组织明暗。　[术语表](#zh-terms)
 
+![无彩色示意图，用黑、白和中性灰组织明暗](figures/11-09.png)
+
 **怎么选**　纯黑白灰展示版型。想换成「改为黄雨衣，其他全部灰阶」，看[黑白中只留黄雨衣](11-color.md#zh-11-10)。
 
 **初阶**
@@ -364,6 +382,8 @@
 [English](#en-11-10) · [本章目录](#zh)
 
 **局部留色 · Selective color**　大部分画面去色，仅保留选定区域的颜色。　[术语表](#zh-terms)
+
+![局部留色示意图，大部分画面去色，仅保留选定区域的颜色](figures/11-10.png)
 
 **怎么选**　改为黄雨衣，其他全部灰阶。想换成「纯黑白灰展示版型」，看[黑白灰](11-color.md#zh-11-09)。
 
@@ -398,6 +418,8 @@
 
 **近中性色 · Near neutrals**　接近灰色但仍带微弱色相倾向。　[术语表](#zh-terms)
 
+![近中性色示意图，接近灰色但仍带微弱色相倾向](figures/11-11.png)
+
 **怎么选**　仅留微弱色相。想换成「纯黑白灰展示版型」，看[黑白灰](11-color.md#zh-11-09)。
 
 **初阶**
@@ -430,6 +452,8 @@
 [English](#en-11-12) · [本章目录](#zh)
 
 **饱和度对比 · Saturation contrast**　用鲜艳程度的差异引导注意。　[术语表](#zh-terms)
+
+![饱和度对比示意图，用鲜艳程度的差异引导注意](figures/11-12.png)
 
 **怎么选**　灰调橱窗突出红裙。想换成「宝蓝裙配鲜红袋」，看[浓烈鲜艳](11-color.md#zh-11-14)。
 
@@ -464,6 +488,8 @@
 
 **固有色 · Local color**　描述物体在相对中性照明下的典型颜色。　[术语表](#zh-terms)
 
+![固有色示意图，描述物体在相对中性照明下的典型颜色](figures/11-13.png)
+
 **怎么选**　白墙中性，面料如日光下。想换成「灰调橱窗突出红裙」，看[整体低饱和、主角鲜明](11-color.md#zh-11-12)。
 
 **初阶**
@@ -496,6 +522,8 @@
 [English](#en-11-14) · [本章目录](#zh)
 
 **高饱和度 · High saturation**　颜色显得鲜明纯浓，明度仍可高可低。　[术语表](#zh-terms)
+
+![高饱和度示意图，颜色显得鲜明纯浓，明度仍可高可低](figures/11-14.png)
 
 **怎么选**　宝蓝裙配鲜红袋。想换成「白墙中性，面料如日光下」，看[自然色彩](11-color.md#zh-11-13)。
 
@@ -532,6 +560,8 @@
 
 **通俗解释**　颜色属于红、绿、蓝等哪一类。
 
+![色相示意图，颜色属于红、绿、蓝等哪一类](figures/11-15.png)
+
 **初阶**
 
 ```text
@@ -560,6 +590,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　颜色看起来有多亮或多暗。
+
+![明度示意图，颜色看起来有多亮或多暗](figures/11-16.png)
 
 **初阶**
 
@@ -590,6 +622,8 @@
 
 **通俗解释**　颜色看起来鲜明还是灰淡。
 
+![饱和度示意图，颜色看起来鲜明还是灰淡](figures/11-17.png)
+
 **初阶**
 
 ```text
@@ -618,6 +652,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　同一色相变化明度与饱和度。
+
+![单色配色示意图，同一色相变化明度与饱和度](figures/11-18.png)
 
 **初阶**
 
@@ -648,6 +684,8 @@
 
 **通俗解释**　在色环上选取近似等间距的三色。
 
+![三等分配色示意图，在色环上选取近似等间距的三色](figures/11-19.png)
+
 **初阶**
 
 ```text
@@ -676,6 +714,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用两组互补色安排四种色相。
+
+![双互补色示意图，用两组互补色安排四种色相](figures/11-20.png)
 
 **初阶**
 
@@ -706,6 +746,8 @@
 
 **通俗解释**　物体本色与周围反光共同决定外观。
 
+![固有色与环境色示意图，物体本色与周围反光共同决定外观](figures/11-21.png)
+
 **初阶**
 
 ```text
@@ -734,6 +776,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　各颜色覆盖画面的相对份额。
+
+![色彩面积比示意图，各颜色覆盖画面的相对份额](figures/11-22.png)
 
 **初阶**
 
@@ -764,6 +808,8 @@
 
 **通俗解释**　同色会因邻色不同看起来有差异。
 
+![同时对比示意图，同色会因邻色不同看起来有差异](figures/11-23.png)
+
 **初阶**
 
 ```text
@@ -792,6 +838,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　某种介质或设备可表现的颜色范围。
+
+![色域示意图，某种介质或设备可表现的颜色范围](figures/11-24.png)
 
 **初阶**
 
@@ -888,6 +936,8 @@ Set tone with a large field and draw the eye with a small vivid accent. Use neut
 
 **Complementary colors · 互补色**　Hues opposite each other on the chosen color wheel.　[Glossary](#en-terms)
 
+![Complementary colors — Hues opposite each other on the chosen color wheel.](figures/11-01.png)
+
 **Choose by effect**　Pair blue dress with orange bag. For “Use blue with yellow-orange and red-orange” try [Split complementary](11-color.md#en-11-03).
 
 **Beginner**
@@ -924,6 +974,8 @@ flap against neutral walls.
 
 **Analogous colors · 类似色**　Hues selected from neighboring positions on a color wheel.　[Glossary](#en-terms)
 
+![Analogous colors — Hues selected from neighboring positions on a color wheel.](figures/11-02.png)
+
 **Choose by effect**　Pair lime, green and teal. For “Warm dress against a cool wall” try [Warm and cool](11-color.md#en-11-04).
 
 **Beginner**
@@ -958,6 +1010,8 @@ bag.
 [中文](#zh-11-03) · [Chapter menu](#english)
 
 **Split complement · 分裂互补**　Combine a hue with neighbors of its complement.　[Glossary](#en-terms)
+
+![Split complement — Combine a hue with neighbors of its complement.](figures/11-03.png)
 
 **Choose by effect**　Use blue with yellow-orange and red-orange. For “Pair blue dress with orange bag” try [Complementary](11-color.md#en-11-01).
 
@@ -995,6 +1049,8 @@ narrow vermilion strap.
 
 **Warm–cool contrast · 冷暖对比**　Separate regions through relative warmth and coolness.　[Glossary](#en-terms)
 
+![Warm–cool contrast — Separate regions through relative warmth and coolness.](figures/11-04.png)
+
 **Choose by effect**　Warm dress against a cool wall. For “Pair lime, green and teal” try [Analogous](11-color.md#en-11-02).
 
 **Beginner**
@@ -1031,6 +1087,8 @@ reflect the wall into shadows.
 
 **Accent color · 强调色**　A small contrasting color attracts attention.　[Glossary](#en-terms)
 
+![Accent color — A small contrasting color attracts attention.](figures/11-05.png)
+
 **Choose by effect**　Slate dress with honey bag. For “Warm dress against a cool wall” try [Warm and cool](11-color.md#en-11-04).
 
 **Beginner**
@@ -1065,6 +1123,8 @@ Slate dress with honey bag. Brightest clasp, lighter wall and blue folds.
 [中文](#zh-11-06) · [Chapter menu](#english)
 
 **Dark color palette · 低明度配色**　Deep colors dominate with hue differences separating areas.　[Glossary](#en-terms)
+
+![Dark color palette — Deep colors dominate with hue differences separating areas.](figures/11-06.png)
 
 **Choose by effect**　Green velvet and wine leather. For “Pair blue dress with orange bag” try [Complementary](11-color.md#en-11-01).
 
@@ -1102,6 +1162,8 @@ burgundy leather on gray.
 
 **Earth tones · 自然色系**　Connect colors drawn from soil, bark and foliage.　[Glossary](#en-terms)
 
+![Earth tones — Connect colors drawn from soil, bark and foliage.](figures/11-07.png)
+
 **Choose by effect**　Ivory dress and tan leather. For “Pair lime, green and teal” try [Analogous](11-color.md#en-11-02).
 
 **Beginner**
@@ -1137,6 +1199,8 @@ to bag.
 [中文](#zh-11-08) · [Chapter menu](#english)
 
 **Neon palette · 霓虹配色**　Vivid highlights appear luminous against a dark base.　[Glossary](#en-terms)
+
+![Neon palette — Vivid highlights appear luminous against a dark base.](figures/11-08.png)
 
 **Choose by effect**　Accent indigo with hot pink. For “Slate dress with honey bag” try [Slate and amber](11-color.md#en-11-05).
 
@@ -1174,6 +1238,8 @@ indigo folds.
 
 **Achromatic palette · 无彩色**　Use only black, white and neutral grays.　[Glossary](#en-terms)
 
+![Achromatic palette — Use only black, white and neutral grays.](figures/11-09.png)
+
 **Choose by effect**　Show cut in grayscale. For “Replace the dress with a yellow raincoat in grayscale surroundings” try [Selective yellow](11-color.md#en-11-10).
 
 **Beginner**
@@ -1208,6 +1274,8 @@ distinct dark folds.
 [中文](#zh-11-10) · [Chapter menu](#english)
 
 **Selective color · 局部留色**　Desaturate most of the image while retaining chosen colors.　[Glossary](#en-terms)
+
+![Selective color — Desaturate most of the image while retaining chosen colors.](figures/11-10.png)
 
 **Choose by effect**　Replace the dress with a yellow raincoat in grayscale surroundings. For “Show cut in grayscale” try [Grayscale](11-color.md#en-11-09).
 
@@ -1245,6 +1313,8 @@ buttons, reflections and bag.
 
 **Near neutrals · 近中性色**　Subtle hue remains in otherwise gray colors.　[Glossary](#en-terms)
 
+![Near neutrals — Subtle hue remains in otherwise gray colors.](figures/11-11.png)
+
 **Choose by effect**　Retain a trace of hue. For “Show cut in grayscale” try [Grayscale](11-color.md#en-11-09).
 
 **Beginner**
@@ -1279,6 +1349,8 @@ neutral gray.
 [中文](#zh-11-12) · [Chapter menu](#english)
 
 **Saturation contrast · 饱和度对比**　Differences in vividness direct attention.　[Glossary](#en-terms)
+
+![Saturation contrast — Differences in vividness direct attention.](figures/11-12.png)
 
 **Choose by effect**　Isolate a red dress in muted surroundings. For “Cobalt dress with scarlet bag” try [High saturation](11-color.md#en-11-14).
 
@@ -1316,6 +1388,8 @@ through fabric folds.
 
 **Local color · 固有色**　An object's characteristic color under relatively neutral light.　[Glossary](#en-terms)
 
+![Local color — An object's characteristic color under relatively neutral light.](figures/11-13.png)
+
 **Choose by effect**　Neutral whites and daylight fabric. For “Isolate a red dress in muted surroundings” try [Muted scene, vivid subject](11-color.md#en-11-12).
 
 **Beginner**
@@ -1351,6 +1425,8 @@ reflections.
 [中文](#zh-11-14) · [Chapter menu](#english)
 
 **High saturation · 高饱和度**　Colors appear vivid at either dark or light values.　[Glossary](#en-terms)
+
+![High saturation — Colors appear vivid at either dark or light values.](figures/11-14.png)
 
 **Choose by effect**　Cobalt dress with scarlet bag. For “Neutral whites and daylight fabric” try [Natural color](11-color.md#en-11-13).
 
@@ -1390,6 +1466,8 @@ white surround and visible weave.
 
 **Plain meaning**　Color family such as red, green or blue.
 
+![Hue — Color family such as red, green or blue.](figures/11-15.png)
+
 **Beginner**
 
 ```text
@@ -1419,6 +1497,8 @@ tower hue from red to blue. Match lightness and chroma across variants.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　How light or dark a color appears.
+
+![Value — How light or dark a color appears.](figures/11-16.png)
 
 **Beginner**
 
@@ -1450,6 +1530,8 @@ grayscale study. Separate tower, sea and sky into distinct values.
 
 **Plain meaning**　How vivid or muted a color appears.
 
+![Saturation — How vivid or muted a color appears.](figures/11-17.png)
+
 **Beginner**
 
 ```text
@@ -1479,6 +1561,8 @@ beacon the most vivid hue. Mute the sea while preserving wave values.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Vary value and saturation within a hue.
+
+![Monochromatic scheme — Vary value and saturation within a hue.](figures/11-18.png)
 
 **Beginner**
 
@@ -1510,6 +1594,8 @@ Use blue alone. Pale blue tower against deep blue rocks.
 
 **Plain meaning**　Choose three evenly spaced hues on a color wheel.
 
+![Triadic scheme — Choose three evenly spaced hues on a color wheel.](figures/11-19.png)
+
 **Beginner**
 
 ```text
@@ -1540,6 +1626,8 @@ red-yellow-blue triad. Let blue dominate with red tower and yellow lamp.
 
 **Plain meaning**　Organize four hues in two complementary pairs.
 
+![Tetradic scheme — Organize four hues in two complementary pairs.](figures/11-20.png)
+
 **Beginner**
 
 ```text
@@ -1569,6 +1657,8 @@ blue and orange with red and green. Restrict red and green to tiny flags.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Surface color interacts with surrounding bounce.
+
+![Local and reflected color — Surface color interacts with surrounding bounce.](figures/11-21.png)
 
 **Beginner**
 
@@ -1602,6 +1692,8 @@ increase blue toward the sea.
 
 **Plain meaning**　Relative area assigned to each color.
 
+![Color proportion — Relative area assigned to each color.](figures/11-22.png)
+
 **Beginner**
 
 ```text
@@ -1633,6 +1725,8 @@ swap sky and sea colors.
 
 **Plain meaning**　Neighbor colors alter perceived color.
 
+![Simultaneous contrast — Neighbor colors alter perceived color.](figures/11-23.png)
+
 **Beginner**
 
 ```text
@@ -1663,6 +1757,8 @@ continuous gray strip.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Colors reproducible by a medium or device.
+
+![Color gamut — Colors reproducible by a medium or device.](figures/11-24.png)
 
 **Beginner**
 
