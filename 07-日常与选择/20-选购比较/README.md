@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../20-选购比较.md)
 
-# 选购比较 · 20 项分级菜单
+# 选购比较 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t20)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t20)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 使用频率 | Usage frequency | 单位时间内实际用到某功能的次数。 | [使用任务](01-使用任务.md#zh) |
-| 兼容性 | Compatibility | 能否与已有设备或条件共同使用。 | [尺寸与兼容](02-尺寸与兼容.md#zh) |
-| 标准化比较 | Like-for-like comparison | 统一单位、配置与测试条件后再比较。 | [统一比较](03-统一比较.md#zh) |
-| 优先级排序 | Prioritization | 确定各项要求先后顺序。 | [取舍顺序](04-取舍顺序.md#zh) |
-| 交叉试验 | Crossover design | 同一人分阶段试用多种方案。 | [对照试背](05-对照试背.md#zh) |
-| 耗材成本 | Consumable cost | 使用期间需要更换的物料费用。 | [总成本](06-总成本.md#zh) |
-| 决策反转 | Preference reversal | 条件改变后首选方案发生变化。 | [条件结论](07-条件结论.md#zh) |
+| [使用频率](#zh-x01) | Usage frequency | 单位时间内实际用到某功能的次数。 | [使用任务](01-使用任务.md#zh) |
+| [兼容性](#zh-x02) | Compatibility | 能否与已有设备或条件共同使用。 | [尺寸与兼容](02-尺寸与兼容.md#zh) |
+| [标准化比较](#zh-x03) | Like-for-like comparison | 统一单位、配置与测试条件后再比较。 | [统一比较](03-统一比较.md#zh) |
+| [优先级排序](#zh-x04) | Prioritization | 确定各项要求先后顺序。 | [取舍顺序](04-取舍顺序.md#zh) |
+| [交叉试验](#zh-x05) | Crossover design | 同一人分阶段试用多种方案。 | [对照试背](05-对照试背.md#zh) |
+| [耗材成本](#zh-x06) | Consumable cost | 使用期间需要更换的物料费用。 | [总成本](06-总成本.md#zh) |
+| [决策反转](#zh-x07) | Preference reversal | 条件改变后首选方案发生变化。 | [条件结论](07-条件结论.md#zh) |
+| [固定成本](#zh-x08) | Fixed cost | 在所看用量范围内不随张数变化的支出。 | [本页示例](#zh-x08) |
+| [边际成本](#zh-x09) | Marginal cost | 再多做一件增加的成本。 | [本页示例](#zh-x09) |
+| [残值](#zh-x10) | Residual value | 比较期末设备还能回收的价值。 | [本页示例](#zh-x10) |
+| [沉没成本](#zh-x11) | Sunk cost | 已经付出且不能回收的开支。 | [本页示例](#zh-x11) |
+| [有效产出成本](#zh-x12) | Cost per usable unit | 总支出除以实际可用成品数。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t20)
 
@@ -991,6 +996,419 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 > **示例或检查点**　额外四芯，共五芯。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　使用频率 · Usage frequency
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　单位时间内实际用到某功能的次数。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算年用量。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算年用量。
+再把月用量减半对照年成本。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算年用量。
+再把月用量减半对照年成本。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「使用频率」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　频率决定单张差价能否抵消购机差价。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　兼容性 · Compatibility
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能否与已有设备或条件共同使用。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。列出适配检查。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。列出适配检查。
+先核对纸宽与型号再采用单张报价。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。列出适配检查。
+先核对纸宽与型号再采用单张报价。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「兼容性」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　不能装入的便宜纸没有比较价值。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　标准化比较 · Like-for-like comparison
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　统一单位、配置与测试条件后再比较。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。统一计价口径。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。统一计价口径。
+按一年1200张计算每张含机器的成本。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。统一计价口径。
+按一年1200张计算每张含机器的成本。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「标准化比较」为重点，
+解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　一次性和逐次支出需要同一基准。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　优先级排序 · Prioritization
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　确定各项要求先后顺序。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。安排筛选顺序。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。安排筛选顺序。
+先排除纸宽不符，再比较总价和速度。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。安排筛选顺序。
+先排除纸宽不符，再比较总价和速度。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「优先级排序」为重点，
+解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　先筛必需条件可避免低价误导。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　交叉试验 · Crossover design
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一人分阶段试用多种方案。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。设计两机轮换试用。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。设计两机轮换试用。
+同一批人各试两机，一半先甲一半先乙。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。设计两机轮换试用。
+同一批人各试两机，一半先甲一半先乙。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「交叉试验」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　平衡顺序有助减少熟练度带来的偏差。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　耗材成本 · Consumable cost
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　使用期间需要更换的物料费用。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。计算全年标签费用。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。计算全年标签费用。
+机器价格另列，核对单张费用含哪些项目。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。计算全年标签费用。
+机器价格另列，核对单张费用含哪些项目。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「耗材成本」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　重复计入纸费会夸大差距。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　决策反转 · Preference reversal
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　条件改变后首选方案发生变化。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找出何时改选。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找出何时改选。
+比较一年600张与1200张的选择。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找出何时改选。
+比较一年600张与1200张的选择。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「决策反转」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　推荐必须随用量变化而更新。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　固定成本 · Fixed cost
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在所看用量范围内不随张数变化的支出。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找固定开支。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找固定开支。
+假设各买一台，算两台购入差额。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。找固定开支。
+假设各买一台，算两台购入差额。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「固定成本」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　低用量时购入差额占比更大。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　边际成本 · Marginal cost
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　再多做一件增加的成本。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算多打一张的费用。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算多打一张的费用。
+假设不换机器和纸卷规格，比较增量。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。算多打一张的费用。
+假设不换机器和纸卷规格，比较增量。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「边际成本」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　额外一张通常无需重新购机。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　残值 · Residual value
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　比较期末设备还能回收的价值。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑一年后转卖。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑一年后转卖。
+先按零残值，再假设甲可多回收50元重算。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑一年后转卖。
+先按零残值，再假设甲可多回收50元重算。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「残值」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　转卖差额可能抵消运行节省。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　沉没成本 · Sunk cost
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　已经付出且不能回收的开支。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。假设已经拥有甲。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。假设已经拥有甲。
+甲不能退卖，比较继续用甲与另买乙。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。假设已经拥有甲。
+甲不能退卖，比较继续用甲与另买乙。交付选择表、计算过程和改选条件，
+注明未核实的耗材适配和其他费用。以「沉没成本」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　已付且不可收回的款项不会随当前决定改变。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　有效产出成本 · Cost per usable unit
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　总支出除以实际可用成品数。
+
+**初阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑废张。
+```
+
+**中阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑废张。
+假设甲印1200张废60张，乙无废张，按可用量算。
+```
+
+**高阶**
+
+```text
+比较两台标签机。甲机120元、标签每张0.2元，乙机200元、
+标签每张0.1元，机价均不含纸，每月印100张，先看一年。考虑废张。
+假设甲印1200张废60张，乙无废张，按可用量算。交付选择表、
+计算过程和改选条件，注明未核实的耗材适配和其他费用。
+以「有效产出成本」为重点，解释一处判断及其依据。
+```
+
+**采购员为什么这样做**　印出来的张数可能高于可交付量。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../20-选购比较.md)
 
 ---
@@ -1001,9 +1419,9 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../20-选购比较.md#english)
 
-# Product comparisons · 20 choices at three levels
+# Product comparisons · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t20)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t20)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1046,17 +1464,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Usage frequency | 使用频率 | How often a feature is used per period. | [Daily use](01-使用任务.md#english) |
-| Compatibility | 兼容性 | Ability to work with existing equipment or constraints. | [Fit and compatibility](02-尺寸与兼容.md#english) |
-| Like-for-like comparison | 标准化比较 | Align units, configurations and test conditions. | [Comparable specifications](03-统一比较.md#english) |
-| Prioritization | 优先级排序 | Order requirements by importance. | [Trade-offs](04-取舍顺序.md#english) |
-| Crossover design | 交叉试验 | Each person tries alternatives in successive periods. | [Controlled try-on](05-对照试背.md#english) |
-| Consumable cost | 耗材成本 | Cost of replacement supplies during use. | [Total cost](06-总成本.md#english) |
-| Preference reversal | 决策反转 | A change in conditions reverses the preferred choice. | [Conditional recommendation](07-条件结论.md#english) |
+| [Usage frequency](#en-x01) | 使用频率 | How often a feature is used per period. | [Daily use](01-使用任务.md#english) |
+| [Compatibility](#en-x02) | 兼容性 | Ability to work with existing equipment or constraints. | [Fit and compatibility](02-尺寸与兼容.md#english) |
+| [Like-for-like comparison](#en-x03) | 标准化比较 | Align units, configurations and test conditions. | [Comparable specifications](03-统一比较.md#english) |
+| [Prioritization](#en-x04) | 优先级排序 | Order requirements by importance. | [Trade-offs](04-取舍顺序.md#english) |
+| [Crossover design](#en-x05) | 交叉试验 | Each person tries alternatives in successive periods. | [Controlled try-on](05-对照试背.md#english) |
+| [Consumable cost](#en-x06) | 耗材成本 | Cost of replacement supplies during use. | [Total cost](06-总成本.md#english) |
+| [Preference reversal](#en-x07) | 决策反转 | A change in conditions reverses the preferred choice. | [Conditional recommendation](07-条件结论.md#english) |
+| [Fixed cost](#en-x08) | 固定成本 | Expense unchanged across the volume range considered. | [Worked example](#en-x08) |
+| [Marginal cost](#en-x09) | 边际成本 | Extra cost of producing one more unit. | [Worked example](#en-x09) |
+| [Residual value](#en-x10) | 残值 | Value recoverable at the end of a comparison period. | [Worked example](#en-x10) |
+| [Sunk cost](#en-x11) | 沉没成本 | Past expenditure that cannot be recovered. | [Worked example](#en-x11) |
+| [Cost per usable unit](#en-x12) | 有效产出成本 | Total spend divided by usable output. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t20)
 
@@ -2023,5 +2446,439 @@ purchases.
 **Professional reasoning · Purchasing adviser**　The first cartridge comes included. Cost is no performance test.
 
 > **Example or check**　Four refills, five total.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Usage frequency · 使用频率
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How often a feature is used per period.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+volume.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+volume. Halve monthly volume and compare annual costs.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+volume. Halve monthly volume and compare annual costs. Give a choice table,
+workings and a switch condition. Flag unverified supply fit and other fees.
+Explain one decision about Usage frequency and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Volume determines whether savings cover the price premium.
+
+<a id="en-x02"></a>
+
+### Extension 02　Compatibility · 兼容性
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ability to work with existing equipment or constraints.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. List fit checks.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. List fit checks.
+Check roll width and model before applying per-label prices.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. List fit checks.
+Check roll width and model before applying per-label prices. Give a choice
+table, workings and a switch condition. Flag unverified supply fit and other
+fees. Explain one decision about Compatibility and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Unusable supplies cannot deliver promised savings.
+
+<a id="en-x03"></a>
+
+### Extension 03　Like-for-like comparison · 标准化比较
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Align units, configurations and test conditions.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Normalize costs.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Normalize costs.
+Spread machine and label costs over 1200 labels.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Normalize costs.
+Spread machine and label costs over 1200 labels. Give a choice table, workings
+and a switch condition. Flag unverified supply fit and other fees. Explain one
+decision about Like-for-like comparison and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　One-time and recurring costs need a common basis.
+
+<a id="en-x04"></a>
+
+### Extension 04　Prioritization · 优先级排序
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Order requirements by importance.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Order the criteria.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Order the criteria.
+Check width before cost and speed.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Order the criteria.
+Check width before cost and speed. Give a choice table, workings and a switch
+condition. Flag unverified supply fit and other fees. Explain one decision
+about Prioritization and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Hard requirements prevent a false bargain.
+
+<a id="en-x05"></a>
+
+### Extension 05　Crossover design · 交叉试验
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Each person tries alternatives in successive periods.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Design a crossover
+trial.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Design a crossover
+trial. Have each tester use both and balance the order.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Design a crossover
+trial. Have each tester use both and balance the order. Give a choice table,
+workings and a switch condition. Flag unverified supply fit and other fees.
+Explain one decision about Crossover design and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Counterbalancing reduces order-related practice bias.
+
+<a id="en-x06"></a>
+
+### Extension 06　Consumable cost · 耗材成本
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Cost of replacement supplies during use.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+label spend.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+label spend. Separate purchase price and verify what unit cost covers.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Calculate annual
+label spend. Separate purchase price and verify what unit cost covers. Give a
+choice table, workings and a switch condition. Flag unverified supply fit and
+other fees. Explain one decision about Consumable cost and the evidence behind
+it.
+```
+
+**Professional reasoning · Buyer**　Counting paper twice inflates differences.
+
+<a id="en-x07"></a>
+
+### Extension 07　Preference reversal · 决策反转
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A change in conditions reverses the preferred choice.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Find when the
+choice reverses.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Find when the
+choice reverses. Compare 600 and 1200 labels in a year.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Find when the
+choice reverses. Compare 600 and 1200 labels in a year. Give a choice table,
+workings and a switch condition. Flag unverified supply fit and other fees.
+Explain one decision about Preference reversal and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　The best choice can change with volume.
+
+<a id="en-x08"></a>
+
+### Extension 08　Fixed cost · 固定成本
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Expense unchanged across the volume range considered.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Identify fixed
+expense.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Identify fixed
+expense. Assume one unit per option and compute purchase gap.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Identify fixed
+expense. Assume one unit per option and compute purchase gap. Give a choice
+table, workings and a switch condition. Flag unverified supply fit and other
+fees. Explain one decision about Fixed cost and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　The purchase gap matters more at low volume.
+
+<a id="en-x09"></a>
+
+### Extension 09　Marginal cost · 边际成本
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Extra cost of producing one more unit.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Price one extra
+label.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Price one extra
+label. Hold machine and roll format fixed and compare increments.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Price one extra
+label. Hold machine and roll format fixed and compare increments. Give a
+choice table, workings and a switch condition. Flag unverified supply fit and
+other fees. Explain one decision about Marginal cost and the evidence behind
+it.
+```
+
+**Professional reasoning · Buyer**　One additional label rarely requires another machine.
+
+<a id="en-x10"></a>
+
+### Extension 10　Residual value · 残值
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Value recoverable at the end of a comparison period.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Consider resale
+after a year.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Consider resale
+after a year. Compare zero recovery with A recovering 50 yuan more.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Consider resale
+after a year. Compare zero recovery with A recovering 50 yuan more. Give a
+choice table, workings and a switch condition. Flag unverified supply fit and
+other fees. Explain one decision about Residual value and the evidence behind
+it.
+```
+
+**Professional reasoning · Buyer**　Resale differences can offset running savings.
+
+<a id="en-x11"></a>
+
+### Extension 11　Sunk cost · 沉没成本
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Past expenditure that cannot be recovered.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Assume A is already
+owned.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Assume A is already
+owned. Assume no refund or resale and compare keeping A with buying B.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Assume A is already
+owned. Assume no refund or resale and compare keeping A with buying B. Give a
+choice table, workings and a switch condition. Flag unverified supply fit and
+other fees. Explain one decision about Sunk cost and the evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Irrecoverable payments do not change with today’s decision.
+
+<a id="en-x12"></a>
+
+### Extension 12　Cost per usable unit · 有效产出成本
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Total spend divided by usable output.
+
+**Beginner**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Account for waste.
+```
+
+**Intermediate**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Account for waste.
+Assume 60 rejects for A out of 1200 and none for B and divide by good output.
+```
+
+**Advanced**
+
+```text
+Compare labelers. A costs 120 yuan plus 0.2 per label and B costs 200 plus
+0.1. No paper included. Print 100 per month over one year. Account for waste.
+Assume 60 rejects for A out of 1200 and none for B and divide by good output.
+Give a choice table, workings and a switch condition. Flag unverified supply
+fit and other fees. Explain one decision about Cost per usable unit and the
+evidence behind it.
+```
+
+**Professional reasoning · Buyer**　Printed volume can exceed usable output.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../20-选购比较.md#english)
