@@ -10,7 +10,7 @@
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
 
-> [**437 项双语绘画菜单**](atlas/README.md) · [看三组对照图](atlas/gallery.md)
+> [**437 项双语绘画菜单**](atlas/README.md) · [497 张逐词图解](atlas/figures/README.md#zh) · [看三组对照图](atlas/gallery.md)
 >
 > 20 个模块，32 组案例。点开一个选项，直接复制初阶、中阶或高阶提示词，比较替代方案。
 
@@ -97,7 +97,7 @@
 >
 > Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
-> [**437 bilingual illustration choices**](atlas/README.md#english) · [Three visual comparisons](atlas/gallery.md#english)
+> [**437 bilingual illustration choices**](atlas/README.md#english) · [497 illustrated terms](atlas/figures/README.md#english) · [Three visual comparisons](atlas/gallery.md#english)
 >
 > 20 chapters and 32 case studies. Pick a choice, copy any of three prompts and compare alternatives.
 
