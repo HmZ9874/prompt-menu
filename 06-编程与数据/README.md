@@ -6,7 +6,7 @@
 
 # 编程与数据
 
-> **按细节选提示词**　[小工具开发 · 32 项](16-小工具开发/README.md) · [报错排查 · 32 项](17-报错排查/README.md) · [表格分析 · 32 项](18-表格分析/README.md)
+> **按细节选提示词**　[小工具开发 · 72 项](16-小工具开发/README.md) · [报错排查 · 75 项](17-报错排查/README.md) · [表格分析 · 123 项](18-表格分析/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 # Programming & data
 
-> **Browse individual choices**　[Building a utility · 32](16-小工具开发/README.md#english) · [Debugging · 32](17-报错排查/README.md#english) · [Table analysis · 32](18-表格分析/README.md#english)
+> **Browse individual choices**　[Building a utility · 72](16-小工具开发/README.md#english) · [Debugging · 75](17-报错排查/README.md#english) · [Table analysis · 123](18-表格分析/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
