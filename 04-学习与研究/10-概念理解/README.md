@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../10-概念理解.md)
 
-# 概念理解 · 20 项分级菜单
+# 概念理解 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t10)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t10)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,24 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 算术平均数 | Arithmetic mean | 全部数值的和除以非零个数。 | [白话定义](01-白话定义.md#zh) |
-| 总和 | Sum | 把全部观察值相加的结果。 | [动手计算](02-动手计算.md#zh) |
-| 中位数 | Median | 排序后的中间值，偶数项通常取中间两项均值。 | [概念对比](03-概念对比.md#zh) |
-| 离群值 | Outlier | 与大多数观测相距很远的值。 | [极端值](04-极端值.md#zh) |
-| 样本量 | Sample size | 进入分析的观察个数。 | [边界情况](05-边界情况.md#zh) |
-| 分位数 | Quantile | 对应指定累计比例的数据位置或取值。 | [选择指标](06-选择指标.md#zh) |
-| 众数 | Mode | 出现频次最高的值，可能不止一个。 | [迁移检验](07-迁移检验.md#zh) |
+| [算术平均数](#zh-x01) | Arithmetic mean | 全部数值的和除以非零个数。 | [白话定义](01-白话定义.md#zh) |
+| [总和](#zh-x02) | Sum | 把全部观察值相加的结果。 | [动手计算](02-动手计算.md#zh) |
+| [中位数](#zh-x03) | Median | 排序后的中间值，偶数项通常取中间两项均值。 | [概念对比](03-概念对比.md#zh) |
+| [离群值](#zh-x04) | Outlier | 与大多数观测相距很远的值。 | [极端值](04-极端值.md#zh) |
+| [样本量](#zh-x05) | Sample size | 进入分析的观察个数。 | [边界情况](05-边界情况.md#zh) |
+| [分位数](#zh-x06) | Quantile | 对应指定累计比例的数据位置或取值。 | [选择指标](06-选择指标.md#zh) |
+| [众数](#zh-x07) | Mode | 出现频次最高的值，可能不止一个。 | [迁移检验](07-迁移检验.md#zh) |
+| [极差](#zh-x08) | Range | 最大值与最小值的差。 | [本页示例](#zh-x08) |
+| [四分位距](#zh-x09) | Interquartile range | 上四分位数减下四分位数。 | [本页示例](#zh-x09) |
+| [总体方差](#zh-x10) | Population variance | 所有值与总体均值的偏差平方的平均数。 | [本页示例](#zh-x10) |
+| [经验累积分布](#zh-x11) | Empirical cumulative distribution | 每个门槛下不超过该值的观察占比。 | [本页示例](#zh-x11) |
+| [截尾均值](#zh-x12) | Trimmed mean | 两端各去掉约定比例后算的均值。 | [本页示例](#zh-x12) |
+
+延伸阅读 · [NIST · Outlier fences](https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm)
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t10)
 
@@ -907,6 +914,382 @@
 
 > **示例或检查点**　1.25乘0.8等于1。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　算术平均数 · Arithmetic mean
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　全部数值的和除以非零个数。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算平均等待时间。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算平均等待时间。先合计再平分，
+说明每次权重。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算平均等待时间。先合计再平分，
+说明每次权重。给出算式、单位和验算，再把8换成18说明结果是否改变。
+以「算术平均数」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　等权时每次多等一分钟都按相同比例影响均值。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　总和 · Sum
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把全部观察值相加的结果。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算累计时长。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算累计时长。按次数逐项加，
+保留两个3。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算累计时长。按次数逐项加，
+保留两个3。给出算式、单位和验算，再把8换成18说明结果是否改变。
+以「总和」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　相同观测值可能来自不同事件。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　中位数 · Median
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　排序后的中间值，偶数项通常取中间两项均值。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找排在中间的时间。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找排在中间的时间。
+排序并圈出第三个数，与平均数对比。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找排在中间的时间。
+排序并圈出第三个数，与平均数对比。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「中位数」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　极端时长变化时中间位置可能保持稳定。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　离群值 · Outlier
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　与大多数观测相距很远的值。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找值得复查的一次。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找值得复查的一次。
+用含中央值的上下半组中位数求四分位数，再用1.5倍四分位距围栏筛查。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找值得复查的一次。
+用含中央值的上下半组中位数求四分位数，再用1.5倍四分位距围栏筛查。
+给出算式、单位和验算，再把8换成18说明结果是否改变。以「离群值」为重点，
+解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　围栏只提示复查，排队确实可能很久。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　样本量 · Sample size
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　进入分析的观察个数。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。数有几次观察。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。数有几次观察。
+解释重复值为何各计一次，别推断人数。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。数有几次观察。
+解释重复值为何各计一次，别推断人数。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「样本量」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　记录条数不能说明不同人的数量。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　分位数 · Quantile
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对应指定累计比例的数据位置或取值。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。解释第三四分位数。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。解释第三四分位数。
+采用含中位数的上半组三项，找其中位数。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。解释第三四分位数。
+采用含中位数的上半组三项，找其中位数。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「分位数」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　小样本不同算法会给出不同分位数。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　众数 · Mode
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　出现频次最高的值，可能不止一个。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找最常见的时长。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找最常见的时长。逐值列频数，
+区分最常见和占多数。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。找最常见的时长。逐值列频数，
+区分最常见和占多数。给出算式、单位和验算，再把8换成18说明结果是否改变。
+以「众数」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　出现最多也可能不到一半。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　极差 · Range
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　最大值与最小值的差。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。计算跨度。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。计算跨度。
+只标出决定结果的两个端点。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。计算跨度。
+只标出决定结果的两个端点。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「极差」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　只看两端会忽略中间的集中程度。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　四分位距 · Interquartile range
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　上四分位数减下四分位数。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算中间一半的跨度。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算中间一半的跨度。
+上下半组都含中间项，用上半组中位数减下半组中位数。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算中间一半的跨度。
+上下半组都含中间项，用上半组中位数减下半组中位数。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「四分位距」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　中段跨度受极端数值的直接影响较小。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　总体方差 · Population variance
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　所有值与总体均值的偏差平方的平均数。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。把五次看作完整总体算方差。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。把五次看作完整总体算方差。
+列各偏差平方再除以五，写平方分钟。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。把五次看作完整总体算方差。
+列各偏差平方再除以五，写平方分钟。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「总体方差」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　平方可避免正负偏差抵消，但改变单位。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　经验累积分布 · Empirical cumulative distribution
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　每个门槛下不超过该值的观察占比。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算不超过三分钟的比例。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算不超过三分钟的比例。
+按不同等待时长列出阶梯表，包含等号。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算不超过三分钟的比例。
+按不同等待时长列出阶梯表，包含等号。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「经验累积分布」为重点，
+解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　同值记录会让阶梯一次上升多格。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　截尾均值 · Trimmed mean
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　两端各去掉约定比例后算的均值。
+
+**初阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算两端各去一项的均值。
+```
+
+**中阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算两端各去一项的均值。
+说明每端去掉20%，另报原始均值。
+```
+
+**高阶**
+
+```text
+用五次排队时长2、3、3、4、8分钟教新手。算两端各去一项的均值。
+说明每端去掉20%，另报原始均值。给出算式、单位和验算，
+再把8换成18说明结果是否改变。以「截尾均值」为重点，解释一处判断及其依据。
+```
+
+**数学教师为什么这样做**　小样本截尾会丢掉相当多的信息。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../10-概念理解.md)
 
 ---
@@ -917,9 +1300,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../10-概念理解.md#english)
 
-# Understanding concepts · 20 choices at three levels
+# Understanding concepts · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t10)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t10)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -962,17 +1345,24 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Arithmetic mean | 算术平均数 | Sum divided by a positive count. | [Plain definitions](01-白话定义.md#english) |
-| Sum | 总和 | Result of adding all observations. | [Calculating the mean](02-动手计算.md#english) |
-| Median | 中位数 | Center of ordered data, averaging the middle pair for even counts. | [Choosing words carefully](03-概念对比.md#english) |
-| Outlier | 离群值 | An observation unusually far from most others. | [Extreme values](04-极端值.md#english) |
-| Sample size | 样本量 | Number of observations analyzed. | [Even samples](05-边界情况.md#english) |
-| Quantile | 分位数 | Value corresponding to a specified cumulative proportion. | [Picking a measure](06-选择指标.md#english) |
-| Mode | 众数 | A most frequent value, possibly tied. | [Transfer test](07-迁移检验.md#english) |
+| [Arithmetic mean](#en-x01) | 算术平均数 | Sum divided by a positive count. | [Plain definitions](01-白话定义.md#english) |
+| [Sum](#en-x02) | 总和 | Result of adding all observations. | [Calculating the mean](02-动手计算.md#english) |
+| [Median](#en-x03) | 中位数 | Center of ordered data, averaging the middle pair for even counts. | [Choosing words carefully](03-概念对比.md#english) |
+| [Outlier](#en-x04) | 离群值 | An observation unusually far from most others. | [Extreme values](04-极端值.md#english) |
+| [Sample size](#en-x05) | 样本量 | Number of observations analyzed. | [Even samples](05-边界情况.md#english) |
+| [Quantile](#en-x06) | 分位数 | Value corresponding to a specified cumulative proportion. | [Picking a measure](06-选择指标.md#english) |
+| [Mode](#en-x07) | 众数 | A most frequent value, possibly tied. | [Transfer test](07-迁移检验.md#english) |
+| [Range](#en-x08) | 极差 | Maximum minus minimum. | [Worked example](#en-x08) |
+| [Interquartile range](#en-x09) | 四分位距 | Upper quartile minus lower quartile. | [Worked example](#en-x09) |
+| [Population variance](#en-x10) | 总体方差 | Mean squared deviation from the population mean. | [Worked example](#en-x10) |
+| [Empirical cumulative distribution](#en-x11) | 经验累积分布 | Observed share at or below each threshold. | [Worked example](#en-x11) |
+| [Trimmed mean](#en-x12) | 截尾均值 | Mean after trimming a specified share from each end. | [Worked example](#en-x12) |
+
+Further reading · [NIST · Outlier fences](https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm)
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t10)
 
@@ -1897,5 +2287,411 @@ If the rates are added, trace the error back to the actual headcounts.
 **Professional reasoning · Math teacher**　Each factor acts on the previous result. Reversal changes the reference.
 
 > **Example or check**　1.25 times 0.8 equals one.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Arithmetic mean · 算术平均数
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Sum divided by a positive count.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mean
+wait.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mean
+wait. Sum then divide equally and explain each weight.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mean
+wait. Sum then divide equally and explain each weight. Show arithmetic, units
+and a check. Replace 8 with 18 and explain any change. Explain one decision
+about Arithmetic mean and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Each extra minute contributes equally to an unweighted mean.
+
+<a id="en-x02"></a>
+
+### Extension 02　Sum · 总和
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Result of adding all observations.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find total
+wait.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find total
+wait. Add every observation including both threes.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find total
+wait. Add every observation including both threes. Show arithmetic, units and
+a check. Replace 8 with 18 and explain any change. Explain one decision about
+Sum and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Identical values can belong to separate events.
+
+<a id="en-x03"></a>
+
+### Extension 03　Median · 中位数
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Center of ordered data, averaging the middle pair for even counts.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the middle
+wait.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the middle
+wait. Sort and circle the third value and compare with the mean.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the middle
+wait. Sort and circle the third value and compare with the mean. Show
+arithmetic, units and a check. Replace 8 with 18 and explain any change.
+Explain one decision about Median and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　The middle rank can remain stable as the tail changes.
+
+<a id="en-x04"></a>
+
+### Extension 04　Outlier · 离群值
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An observation unusually far from most others.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Flag a wait
+worth checking.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Flag a wait
+worth checking. Include the median in each half for quartiles and apply 1.5
+IQR fences.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Flag a wait
+worth checking. Include the median in each half for quartiles and apply 1.5
+IQR fences. Show arithmetic, units and a check. Replace 8 with 18 and explain
+any change. Explain one decision about Outlier and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　A flag calls for review and a long wait may be real.
+
+<a id="en-x05"></a>
+
+### Extension 05　Sample size · 样本量
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Number of observations analyzed.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Count
+observations.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Count
+observations. Count repeats separately without inferring the number of people.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Count
+observations. Count repeats separately without inferring the number of people.
+Show arithmetic, units and a check. Replace 8 with 18 and explain any change.
+Explain one decision about Sample size and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Record counts do not establish distinct participants.
+
+<a id="en-x06"></a>
+
+### Extension 06　Quantile · 分位数
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Value corresponding to a specified cumulative proportion.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Explain the
+third quartile.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Explain the
+third quartile. Take the median of the upper three including the overall
+median.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Explain the
+third quartile. Take the median of the upper three including the overall
+median. Show arithmetic, units and a check. Replace 8 with 18 and explain any
+change. Explain one decision about Quantile and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Small samples make convention differences conspicuous.
+
+<a id="en-x07"></a>
+
+### Extension 07　Mode · 众数
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A most frequent value, possibly tied.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mode.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mode.
+Tabulate counts and separate most frequent from majority.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the mode.
+Tabulate counts and separate most frequent from majority. Show arithmetic,
+units and a check. Replace 8 with 18 and explain any change. Explain one
+decision about Mode and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　The most frequent value can occur less than half the time.
+
+<a id="en-x08"></a>
+
+### Extension 08　Range · 极差
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Maximum minus minimum.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the span.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the span.
+Mark the two decisive endpoints.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the span.
+Mark the two decisive endpoints. Show arithmetic, units and a check. Replace 8
+with 18 and explain any change. Explain one decision about Range and the
+evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Endpoints hide clustering in the middle.
+
+<a id="en-x09"></a>
+
+### Extension 09　Interquartile range · 四分位距
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Upper quartile minus lower quartile.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Measure the
+middle spread.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Measure the
+middle spread. Include the center in both halves and subtract the lower median
+from the upper.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Measure the
+middle spread. Include the center in both halves and subtract the lower median
+from the upper. Show arithmetic, units and a check. Replace 8 with 18 and
+explain any change. Explain one decision about Interquartile range and the
+evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　The central spread is less sensitive to extremes.
+
+<a id="en-x10"></a>
+
+### Extension 10　Population variance · 总体方差
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Mean squared deviation from the population mean.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Treat all five
+as the population and compute variance.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Treat all five
+as the population and compute variance. List squared deviations and divide
+their sum by five in minutes squared.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Treat all five
+as the population and compute variance. List squared deviations and divide
+their sum by five in minutes squared. Show arithmetic, units and a check.
+Replace 8 with 18 and explain any change. Explain one decision about
+Population variance and the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Squaring prevents cancellation and changes units.
+
+<a id="en-x11"></a>
+
+### Extension 11　Empirical cumulative distribution · 经验累积分布
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Observed share at or below each threshold.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the share
+waiting at most three minutes.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the share
+waiting at most three minutes. Tabulate inclusive shares at every distinct
+duration.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Find the share
+waiting at most three minutes. Tabulate inclusive shares at every distinct
+duration. Show arithmetic, units and a check. Replace 8 with 18 and explain
+any change. Explain one decision about Empirical cumulative distribution and
+the evidence behind it.
+```
+
+**Professional reasoning · Math teacher**　Ties increase a step by multiple observations.
+
+<a id="en-x12"></a>
+
+### Extension 12　Trimmed mean · 截尾均值
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Mean after trimming a specified share from each end.
+
+**Beginner**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Average after
+dropping one value per tail.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Average after
+dropping one value per tail. Specify 20 percent per tail and report the
+original mean too.
+```
+
+**Advanced**
+
+```text
+Teach a beginner using five waits of 2, 3, 3, 4 and 8 minutes. Average after
+dropping one value per tail. Specify 20 percent per tail and report the
+original mean too. Show arithmetic, units and a check. Replace 8 with 18 and
+explain any change. Explain one decision about Trimmed mean and the evidence
+behind it.
+```
+
+**Professional reasoning · Math teacher**　Trimming a small sample discards substantial information.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../10-概念理解.md#english)
