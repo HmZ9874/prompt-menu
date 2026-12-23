@@ -6,6 +6,8 @@
 
 # 标志设计 · 130 项分级菜单
 
+[设计学工作室 · 8 所院校课程分析](../design-studio.md)　·　[15 讲双语图解](../design-labs.md)　·　[43 篇研究导读](../design-research.md)　·　[评图与答辩](../design-review.md)
+
 > [**新增 67 项 · 从简报到改版**](studio.md#menu)　/　[山页书店完整委托 · Full brief](studio.md#start)　/　[研究与技术资料 · Sources](studio.md#sources)
 >
 > [定位与方向](studio.md#g1)　·　[构思与视觉组织](studio.md#g2)　·　[造型风格](studio.md#g3)　·　[网格与曲线精修](studio.md#g4)　·　[中文字标](studio.md#g5)　·　[拉丁字标](studio.md#g6)　·　[品牌家族与组合](studio.md#g7)　·　[色彩与印前](studio.md#g8)　·　[数字端与交付](studio.md#g9)　·　[验证、检索与改版](studio.md#g10)
@@ -1414,6 +1416,8 @@
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../03-标志设计.md#english)
 
 # Logo design · 130 choices at three levels
+
+[Design studio · 8 curricula](../design-studio.md)　·　[15 illustrated labs](../design-labs.md)　·　[43 annotated readings](../design-research.md)　·　[Critique and defence](../design-review.md)
 
 > [**67 new choices · Brief to redesign**](studio.md#menu)　/　[山页书店完整委托 · Full brief](studio.md#start)　/　[研究与技术资料 · Sources](studio.md#sources)
 >
