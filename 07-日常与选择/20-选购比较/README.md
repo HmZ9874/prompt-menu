@@ -104,6 +104,8 @@
 
 **增量成本 · Incremental cost**　从现有选项换到另一个方案多付的金额。　[术语表](#zh-terms)
 
+![增量成本示意图，从现有选项换到另一个方案多付的金额](figures/20-01.png)
+
 **适合**　判断定时功能值多少。
 
 **初阶**
@@ -144,6 +146,8 @@
 
 **最低要求 · Minimum requirement**　产品能承担基本任务的最低条件。　[术语表](#zh-terms)
 
+![最低要求示意图，产品能承担基本任务的最低条件](figures/20-02.png)
+
 **适合**　检查是否够用。
 
 **初阶**
@@ -183,6 +187,8 @@
 [English](#en-03) · [本页目录](#zh) · [闲置功能](#zh-01)
 
 **可维护性 · Maintainability**　维护、替换部件和恢复使用的难易程度。　[术语表](#zh-terms)
+
+![可维护性示意图，维护、替换部件和恢复使用的难易程度](figures/20-03.png)
 
 **适合**　列购买前要问的事。
 
@@ -228,6 +234,8 @@
 
 **需求规格 · Requirements specification**　把使用目的转成可验证的条件。　[术语表](#zh-terms)
 
+![需求规格示意图，把使用目的转成可验证的条件](figures/20-04.png)
+
 **适合**　分每天办公与周末搬动。
 
 **初阶**
@@ -267,6 +275,8 @@
 [English](#en-05) · [本页目录](#zh) · [尺寸与兼容](02-尺寸与兼容.md) · [带保护套](#zh-12)
 
 **净空 · Clearance**　容纳或展开物件所需的无阻空间。　[术语表](#zh-terms)
+
+![净空示意图，容纳或展开物件所需的无阻空间](figures/20-05.png)
 
 **适合**　检查两张桌是否容得下。
 
@@ -308,6 +318,8 @@
 
 **可比性 · Comparability**　被比较的数值使用一致单位、状态与定义。　[术语表](#zh-terms)
 
+![可比性示意图，被比较的数值使用一致单位、状态与定义](figures/20-06.png)
+
 **适合**　做可比规格表。
 
 **初阶**
@@ -347,6 +359,8 @@
 [English](#en-07) · [本页目录](#zh) · [取舍顺序](04-取舍顺序.md) · [都不合格](#zh-14)
 
 **非补偿性规则 · Noncompensatory rule**　未达到必要条件时其他优势不能抵消。　[术语表](#zh-terms)
+
+![非补偿性规则示意图，未达到必要条件时其他优势不能抵消](figures/20-07.png)
 
 **适合**　定义筛选顺序。
 
@@ -388,6 +402,8 @@
 
 **可用性测试 · Usability test**　在真实或模拟任务中观察使用是否顺利。　[术语表](#zh-terms)
 
+![可用性测试示意图，在真实或模拟任务中观察使用是否顺利](figures/20-08.png)
+
 **适合**　写实物试用步骤。
 
 **初阶**
@@ -428,6 +444,8 @@
 
 **到手总价 · Total purchase cost**　货价加购买时必付的其他费用。　[术语表](#zh-terms)
 
+![到手总价示意图，货价加购买时必付的其他费用](figures/20-09.png)
+
 **适合**　若甲运费另收45怎么算。
 
 **初阶**
@@ -467,6 +485,8 @@
 [English](#en-10) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [都能装下](#zh-17)
 
 **条件推荐 · Conditional recommendation**　说明结论在什么前提下成立或改变。　[术语表](#zh-terms)
+
+![条件推荐示意图，说明结论在什么前提下成立或改变](figures/20-10.png)
 
 **适合**　给暂定结论。
 
@@ -511,6 +531,8 @@
 [English](#en-11) · [本页目录](#zh) · [使用任务](01-使用任务.md) · [任务清单](#zh-04)
 
 **权重 · Criterion weight**　某项指标在整体判断中的相对重要性。　[术语表](#zh-terms)
+
+![权重示意图，某项指标在整体判断中的相对重要性](figures/20-11.png)
 
 **变化**　若改成地铁通勤只走五分钟，哪项权重会下降？
 
@@ -565,6 +587,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **外廓尺寸 · Overall dimensions**　包含保护套等突出部分的最大外部尺寸。　[术语表](#zh-terms)
 
+![外廓尺寸示意图，包含保护套等突出部分的最大外部尺寸](figures/20-12.png)
+
 **变化**　如果还带硬壳保护套，应该重新测哪个尺寸？
 
 **初阶**
@@ -617,6 +641,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-13) · [本页目录](#zh) · [统一比较](03-统一比较.md) · [单位对齐](#zh-06)
 
 **净重 · Net weight**　按指定范围扣除包装等部分后的重量。　[术语表](#zh-terms)
+
+![净重示意图，按指定范围扣除包装等部分后的重量](figures/20-13.png)
 
 **变化**　如果一个重量含配件另一个不含，还能直接比吗？
 
@@ -671,6 +697,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **否决条件 · Veto criterion**　不满足就直接排除该选项的条件。　[术语表](#zh-terms)
 
+![否决条件示意图，不满足就直接排除该选项的条件](figures/20-14.png)
+
 **变化**　若两款都放不下长伞，应该硬选一款吗？
 
 **初阶**
@@ -724,6 +752,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **观察期 · Observation period**　实际收集使用表现的时长。　[术语表](#zh-terms)
 
+![观察期示意图，实际收集使用表现的时长](figures/20-15.png)
+
 **变化**　若只能试背五分钟，四十分钟的体验如何标记？
 
 **初阶**
@@ -776,6 +806,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-16) · [本页目录](#zh) · [总成本](06-总成本.md) · [到手成本](#zh-09)
 
 **可选费用 · Optional cost**　只有选择额外配置时才产生的费用。　[术语表](#zh-terms)
+
+![可选费用示意图，只有选择额外配置时才产生的费用](figures/20-16.png)
 
 **变化**　若配件是可选的，能因此判定 B 不合格吗？
 
@@ -832,6 +864,8 @@ B 会超预算。
 [English](#en-17) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [条件推荐](#zh-10)
 
 **配对比较 · Paired comparison**　同一测试者在可比条件下依次体验两款。　[术语表](#zh-terms)
+
+![配对比较示意图，同一测试者在可比条件下依次体验两款](figures/20-17.png)
 
 **变化**　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
 
@@ -890,6 +924,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **总拥有成本 · Total cost of ownership · TCO**　指定周期内购置和使用的相关支出总和。　[术语表](#zh-terms)
 
+![总拥有成本示意图，指定周期内购置和使用的相关支出总和](figures/20-18.png)
+
 **适合**　算首年支出。
 
 **初阶**
@@ -930,6 +966,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **情景分析 · Scenario analysis**　代入不同使用量重算结果。　[术语表](#zh-terms)
 
+![情景分析示意图，代入不同使用量重算结果](figures/20-19.png)
+
 **适合**　改为一年三芯。
 
 **初阶**
@@ -969,6 +1007,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-20) · [本页目录](#zh) · [首年总价](#zh-18)
 
 **成本交叉点 · Cost crossover point**　两个方案累计费用相等时的使用量。　[术语表](#zh-terms)
+
+![成本交叉点示意图，两个方案累计费用相等时的使用量](figures/20-20.png)
 
 **适合**　找何时总支出相同。
 
@@ -1012,6 +1052,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　单位时间内实际用到某功能的次数。
 
+![使用频率示意图，单位时间内实际用到某功能的次数](figures/20-21.png)
+
 **初阶**
 
 ```text
@@ -1046,6 +1088,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　能否与已有设备或条件共同使用。
 
+![兼容性示意图，能否与已有设备或条件共同使用](figures/20-22.png)
+
 **初阶**
 
 ```text
@@ -1079,6 +1123,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　统一单位、配置与测试条件后再比较。
+
+![标准化比较示意图，统一单位、配置与测试条件后再比较](figures/20-23.png)
 
 **初阶**
 
@@ -1115,6 +1161,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　确定各项要求先后顺序。
 
+![优先级排序示意图，确定各项要求先后顺序](figures/20-24.png)
+
 **初阶**
 
 ```text
@@ -1150,6 +1198,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　同一人分阶段试用多种方案。
 
+![交叉试验示意图，同一人分阶段试用多种方案](figures/20-25.png)
+
 **初阶**
 
 ```text
@@ -1183,6 +1233,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　使用期间需要更换的物料费用。
+
+![耗材成本示意图，使用期间需要更换的物料费用](figures/20-26.png)
 
 **初阶**
 
@@ -1218,6 +1270,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　条件改变后首选方案发生变化。
 
+![决策反转示意图，条件改变后首选方案发生变化](figures/20-27.png)
+
 **初阶**
 
 ```text
@@ -1251,6 +1305,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在所看用量范围内不随张数变化的支出。
+
+![固定成本示意图，在所看用量范围内不随张数变化的支出](figures/20-28.png)
 
 **初阶**
 
@@ -1286,6 +1342,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　再多做一件增加的成本。
 
+![边际成本示意图，再多做一件增加的成本](figures/20-29.png)
+
 **初阶**
 
 ```text
@@ -1319,6 +1377,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　比较期末设备还能回收的价值。
+
+![残值示意图，比较期末设备还能回收的价值](figures/20-30.png)
 
 **初阶**
 
@@ -1354,6 +1414,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 **通俗解释**　已经付出且不能回收的开支。
 
+![沉没成本示意图，已经付出且不能回收的开支](figures/20-31.png)
+
 **初阶**
 
 ```text
@@ -1387,6 +1449,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　总支出除以实际可用成品数。
+
+![有效产出成本示意图，总支出除以实际可用成品数](figures/20-32.png)
 
 **初阶**
 
@@ -1525,6 +1589,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Incremental cost · 增量成本**　Additional cost of moving to another option.　[Glossary](#en-terms)
 
+![Incremental cost — Additional cost of moving to another option](figures/20-01.png)
+
 **Use for**　Assess the timer.
 
 **Beginner**
@@ -1568,6 +1634,8 @@ the decision.
 
 **Minimum requirement · 最低要求**　The minimum needed to perform the core task.　[Glossary](#en-terms)
 
+![Minimum requirement — The minimum needed to perform the core task](figures/20-02.png)
+
 **Use for**　Check adequacy.
 
 **Beginner**
@@ -1608,6 +1676,8 @@ the decision.
 [简体中文](#zh-03) · [Contents](#english) · [Unused extras](#en-01)
 
 **Maintainability · 可维护性**　Ease of service, replacement and restoration.　[Glossary](#en-terms)
+
+![Maintainability — Ease of service, replacement and restoration](figures/20-03.png)
 
 **Use for**　List presale questions.
 
@@ -1654,6 +1724,8 @@ the decision.
 
 **Requirements specification · 需求规格**　Translate intended use into verifiable criteria.　[Glossary](#en-terms)
 
+![Requirements specification — Translate intended use into verifiable criteria](figures/20-04.png)
+
 **Use for**　Distinguish daily work from weekend moves.
 
 **Beginner**
@@ -1696,6 +1768,8 @@ dimensions.
 [简体中文](#zh-05) · [Contents](#english) · [Fit and compatibility](02-尺寸与兼容.md#english) · [Laptop sleeve](#en-12)
 
 **Clearance · 净空**　Unobstructed room for an object or its deployment.　[Glossary](#en-terms)
+
+![Clearance — Unobstructed room for an object or its deployment](figures/20-05.png)
 
 **Use for**　Check both footprints.
 
@@ -1740,6 +1814,8 @@ dimensions.
 
 **Comparability · 可比性**　Values share units, conditions and definitions.　[Glossary](#en-terms)
 
+![Comparability — Values share units, conditions and definitions](figures/20-06.png)
+
 **Use for**　Make a comparable table.
 
 **Beginner**
@@ -1780,6 +1856,8 @@ dimensions.
 [简体中文](#zh-07) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Both fail](#en-14)
 
 **Noncompensatory rule · 非补偿性规则**　Other benefits cannot offset failure of a requirement.　[Glossary](#en-terms)
+
+![Noncompensatory rule — Other benefits cannot offset failure of a requirement](figures/20-07.png)
 
 **Use for**　Set decision order.
 
@@ -1822,6 +1900,8 @@ dimensions.
 
 **Usability test · 可用性测试**　Observe task performance under realistic conditions.　[Glossary](#en-terms)
 
+![Usability test — Observe task performance under realistic conditions](figures/20-08.png)
+
 **Use for**　Design a trial.
 
 **Beginner**
@@ -1863,6 +1943,8 @@ dimensions.
 
 **Total purchase cost · 到手总价**　Item price plus mandatory purchase charges.　[Glossary](#en-terms)
 
+![Total purchase cost — Item price plus mandatory purchase charges](figures/20-09.png)
+
 **Use for**　Include 45 shipping for A.
 
 **Beginner**
@@ -1903,6 +1985,8 @@ dimensions.
 [简体中文](#zh-10) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Both fit](#en-17)
 
 **Conditional recommendation · 条件推荐**　State which conditions support or reverse the choice.　[Glossary](#en-terms)
+
+![Conditional recommendation — State which conditions support or reverse the choice](figures/20-10.png)
 
 **Use for**　Offer a provisional choice.
 
@@ -1948,6 +2032,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Daily use](01-使用任务.md#english) · [Use tasks](#en-04)
 
 **Criterion weight · 权重**　Relative importance of one criterion in a decision.　[Glossary](#en-terms)
+
+![Criterion weight — Relative importance of one criterion in a decision](figures/20-11.png)
 
 **Change**　What if you walk only five minutes to the train?
 
@@ -2007,6 +2093,8 @@ Lower the emphasis on long-walk comfort. Keep fit, cost and access on the train.
 
 **Overall dimensions · 外廓尺寸**　Maximum external size including cases and protrusions.　[Glossary](#en-terms)
 
+![Overall dimensions — Maximum external size including cases and protrusions](figures/20-12.png)
+
 **Change**　What if you add a hard shell?
 
 **Beginner**
@@ -2062,6 +2150,8 @@ Recheck overall dimensions, corners and thickest point against the opening and z
 
 **Net weight · 净重**　Weight excluding packaging under a stated convention.　[Glossary](#en-terms)
 
+![Net weight — Weight excluding packaging under a stated convention](figures/20-13.png)
+
 **Change**　What if one weight includes accessories?
 
 **Beginner**
@@ -2116,6 +2206,8 @@ Compare weights with the accessories you will actually carry. Otherwise keep the
 [简体中文](#zh-14) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Decision order](#en-07)
 
 **Veto criterion · 否决条件**　A failed criterion that rules out an option.　[Glossary](#en-terms)
+
+![Veto criterion — A failed criterion that rules out an option](figures/20-14.png)
 
 **Change**　What if neither holds the umbrella?
 
@@ -2175,6 +2267,8 @@ Reject both if internal storage is essential. Otherwise assess the cost and stab
 
 **Observation period · 观察期**　Duration over which performance was observed.　[Glossary](#en-terms)
 
+![Observation period — Duration over which performance was observed](figures/20-15.png)
+
 **Change**　How should you report a five-minute test?
 
 **Beginner**
@@ -2230,6 +2324,8 @@ Record short-test results and flag 40-minute comfort as unknown.
 
 **Optional cost · 可选费用**　A charge incurred only for a selected extra.　[Glossary](#en-terms)
 
+![Optional cost — A charge incurred only for a selected extra](figures/20-16.png)
+
 **Change**　What if the accessory is optional?
 
 **Beginner**
@@ -2284,6 +2380,8 @@ Show a second total. The base bag still meets the limit. With a 40 yuan add-on, 
 [简体中文](#zh-17) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Conditional pick](#en-10)
 
 **Paired comparison · 配对比较**　The same tester compares two alternatives under matched conditions.　[Glossary](#en-terms)
+
+![Paired comparison — The same tester compares two alternatives under matched conditions](figures/20-17.png)
 
 **Change**　Both bags fit. What next?
 
@@ -2344,6 +2442,8 @@ Compare slippage and pressure under the same load. Similar performance preserves
 
 **Total cost of ownership · TCO · 总拥有成本**　Acquisition and operating costs over a defined period.　[Glossary](#en-terms)
 
+![Total cost of ownership · TCO — Acquisition and operating costs over a defined period](figures/20-18.png)
+
 **Use for**　Compute year-one costs.
 
 **Beginner**
@@ -2385,6 +2485,8 @@ purchases.
 
 **Scenario analysis · 情景分析**　Recalculate outcomes at different usage levels.　[Glossary](#en-terms)
 
+![Scenario analysis — Recalculate outcomes at different usage levels](figures/20-19.png)
+
 **Use for**　Test three per year.
 
 **Beginner**
@@ -2425,6 +2527,8 @@ purchases.
 [简体中文](#zh-20) · [Contents](#english) · [First year](#en-18)
 
 **Cost crossover point · 成本交叉点**　Usage level where two cumulative costs coincide.　[Glossary](#en-terms)
+
+![Cost crossover point — Usage level where two cumulative costs coincide](figures/20-20.png)
 
 **Use for**　Find equal spend.
 
@@ -2469,6 +2573,8 @@ purchases.
 
 **Plain meaning**　How often a feature is used per period.
 
+![Usage frequency — How often a feature is used per period](figures/20-21.png)
+
 **Beginner**
 
 ```text
@@ -2505,6 +2611,8 @@ Explain one decision about Usage frequency and the evidence behind it.
 
 **Plain meaning**　Ability to work with existing equipment or constraints.
 
+![Compatibility — Ability to work with existing equipment or constraints](figures/20-22.png)
+
 **Beginner**
 
 ```text
@@ -2539,6 +2647,8 @@ fees. Explain one decision about Compatibility and the evidence behind it.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Align units, configurations and test conditions.
+
+![Like-for-like comparison — Align units, configurations and test conditions](figures/20-23.png)
 
 **Beginner**
 
@@ -2575,6 +2685,8 @@ decision about Like-for-like comparison and the evidence behind it.
 
 **Plain meaning**　Order requirements by importance.
 
+![Prioritization — Order requirements by importance](figures/20-24.png)
+
 **Beginner**
 
 ```text
@@ -2609,6 +2721,8 @@ about Prioritization and the evidence behind it.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Each person tries alternatives in successive periods.
+
+![Crossover design — Each person tries alternatives in successive periods](figures/20-25.png)
 
 **Beginner**
 
@@ -2645,6 +2759,8 @@ Explain one decision about Crossover design and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Cost of replacement supplies during use.
+
+![Consumable cost — Cost of replacement supplies during use](figures/20-26.png)
 
 **Beginner**
 
@@ -2683,6 +2799,8 @@ it.
 
 **Plain meaning**　A change in conditions reverses the preferred choice.
 
+![Preference reversal — A change in conditions reverses the preferred choice](figures/20-27.png)
+
 **Beginner**
 
 ```text
@@ -2719,6 +2837,8 @@ Explain one decision about Preference reversal and the evidence behind it.
 
 **Plain meaning**　Expense unchanged across the volume range considered.
 
+![Fixed cost — Expense unchanged across the volume range considered](figures/20-28.png)
+
 **Beginner**
 
 ```text
@@ -2754,6 +2874,8 @@ fees. Explain one decision about Fixed cost and the evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Extra cost of producing one more unit.
+
+![Marginal cost — Extra cost of producing one more unit](figures/20-29.png)
 
 **Beginner**
 
@@ -2792,6 +2914,8 @@ it.
 
 **Plain meaning**　Value recoverable at the end of a comparison period.
 
+![Residual value — Value recoverable at the end of a comparison period](figures/20-30.png)
+
 **Beginner**
 
 ```text
@@ -2829,6 +2953,8 @@ it.
 
 **Plain meaning**　Past expenditure that cannot be recovered.
 
+![Sunk cost — Past expenditure that cannot be recovered](figures/20-31.png)
+
 **Beginner**
 
 ```text
@@ -2864,6 +2990,8 @@ other fees. Explain one decision about Sunk cost and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Total spend divided by usable output.
+
+![Cost per usable unit — Total spend divided by usable output](figures/20-32.png)
 
 **Beginner**
 

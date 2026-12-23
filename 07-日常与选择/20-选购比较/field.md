@@ -90,6 +90,8 @@
 
 **通俗解释**　候选与指标交叉表。
 
+![决策矩阵示意图，候选与指标交叉表](figures/20-33.png)
+
 **初阶**
 
 ```text
@@ -124,6 +126,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　越高越好的量。
+
+![效益型指标示意图，越高越好的量](figures/20-34.png)
 
 **初阶**
 
@@ -160,6 +164,8 @@
 
 **通俗解释**　越低越好的量。
 
+![成本型指标示意图，越低越好的量](figures/20-35.png)
+
 **初阶**
 
 ```text
@@ -194,6 +200,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　把区间映射到统一尺度。
+
+![极差归一化示意图，把区间映射到统一尺度](figures/20-36.png)
 
 **初阶**
 
@@ -231,6 +239,8 @@
 
 **通俗解释**　各项评分乘权再相加。
 
+![加权评分示意图，各项评分乘权再相加](figures/20-37.png)
+
 **初阶**
 
 ```text
@@ -266,6 +276,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　每项同等重要。
+
+![等权法示意图，每项同等重要](figures/20-38.png)
 
 **初阶**
 
@@ -303,6 +315,8 @@
 
 **通俗解释**　各项不差且至少一项更好。
 
+![支配关系示意图，各项不差且至少一项更好](figures/20-39.png)
+
 **初阶**
 
 ```text
@@ -337,6 +351,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　未被其他选择支配的集合。
+
+![帕累托前沿示意图，未被其他选择支配的集合](figures/20-40.png)
 
 **初阶**
 
@@ -373,6 +389,8 @@
 
 **通俗解释**　先比首要指标再破同分。
 
+![字典序法示意图，先比首要指标再破同分](figures/20-41.png)
+
 **初阶**
 
 ```text
@@ -407,6 +425,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　找到够用方案即可。
+
+![满意化决策示意图，找到够用方案即可](figures/20-42.png)
 
 **初阶**
 
@@ -444,6 +464,8 @@
 
 **通俗解释**　改变参数检查排序。
 
+![敏感性分析示意图，改变参数检查排序](figures/20-43.png)
+
 **初阶**
 
 ```text
@@ -479,6 +501,8 @@
 
 **通俗解释**　展示两目标相互牵制。
 
+![权衡曲线示意图，展示两目标相互牵制](figures/20-44.png)
+
 **初阶**
 
 ```text
@@ -513,6 +537,8 @@
 [English](#en-p13) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　价格除以性能单位。
+
+![单位性能成本示意图，价格除以性能单位](figures/20-45.png)
 
 **初阶**
 
@@ -550,6 +576,8 @@
 
 **通俗解释**　按固定任务测表现。
 
+![基准测试示意图，按固定任务测表现](figures/20-46.png)
+
 **初阶**
 
 ```text
@@ -581,6 +609,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　有意保持相同的条件。
+
+![控制变量示意图，有意保持相同的条件](figures/20-47.png)
 
 **初阶**
 
@@ -614,6 +644,8 @@
 
 **通俗解释**　同一对象多次测量。
 
+![重复测量示意图，同一对象多次测量](figures/20-48.png)
+
 **初阶**
 
 ```text
@@ -645,6 +677,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　试用先后影响评价。
+
+![顺序效应示意图，试用先后影响评价](figures/20-49.png)
 
 **初阶**
 
@@ -678,6 +712,8 @@
 
 **通俗解释**　隐藏可能影响评价的身份。
 
+![盲测示意图，隐藏可能影响评价的身份](figures/20-50.png)
+
 **初阶**
 
 ```text
@@ -709,6 +745,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　把感受映射为等级。
+
+![主观量表示意图，把感受映射为等级](figures/20-51.png)
 
 **初阶**
 
@@ -742,6 +780,8 @@
 
 **通俗解释**　产品可能怎样失灵。
 
+![失效模式示意图，产品可能怎样失灵](figures/20-52.png)
+
 **初阶**
 
 ```text
@@ -773,6 +813,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　长期维持功能的能力。
+
+![耐久性示意图，长期维持功能的能力](figures/20-53.png)
 
 **初阶**
 
@@ -806,6 +848,8 @@
 
 **通俗解释**　送修到可用的时间。
 
+![维修周期示意图，送修到可用的时间](figures/20-54.png)
+
 **初阶**
 
 ```text
@@ -838,6 +882,8 @@
 
 **通俗解释**　替换零件能否取得。
 
+![备件可得性示意图，替换零件能否取得](figures/20-55.png)
+
 **初阶**
 
 ```text
@@ -869,6 +915,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用来判断贵贱的基准。
+
+![参考价格示意图，用来判断贵贱的基准](figures/20-56.png)
 
 **初阶**
 
@@ -904,6 +952,8 @@
 
 **通俗解释**　先见数字影响估值。
 
+![锚定效应示意图，先见数字影响估值](figures/20-57.png)
+
 **初阶**
 
 ```text
@@ -937,6 +987,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　表述改变偏好。
+
+![框架效应示意图，表述改变偏好](figures/20-58.png)
 
 **初阶**
 
@@ -972,6 +1024,8 @@
 
 **通俗解释**　多项一起报价。
 
+![捆绑定价示意图，多项一起报价](figures/20-59.png)
+
 **初阶**
 
 ```text
@@ -1006,6 +1060,8 @@
 
 **通俗解释**　独立买到等效物的成本。
 
+![替代成本示意图，独立买到等效物的成本](figures/20-60.png)
+
 **初阶**
 
 ```text
@@ -1039,6 +1095,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　两种方案总代价相等的用量。
+
+![盈亏平衡量示意图，两种方案总代价相等的用量](figures/20-61.png)
 
 **初阶**
 
@@ -1075,6 +1133,8 @@
 
 **通俗解释**　偏向寻找支持原偏好的证据。
 
+![确认偏误示意图，偏向寻找支持原偏好的证据](figures/20-62.png)
+
 **初阶**
 
 ```text
@@ -1108,6 +1168,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　相对该情境最佳结果的损失。
+
+![后悔值示意图，相对该情境最佳结果的损失](figures/20-63.png)
 
 **初阶**
 
@@ -1231,6 +1293,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Options by criteria table.
 
+![Decision matrix — Options by criteria table](figures/20-33.png)
+
 **Beginner**
 
 ```text
@@ -1266,6 +1330,8 @@ rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Higher is preferred.
+
+![Benefit criterion — Higher is preferred](figures/20-34.png)
 
 **Beginner**
 
@@ -1303,6 +1369,8 @@ rule could fail.
 
 **Plain meaning**　Lower is preferred.
 
+![Cost criterion — Lower is preferred](figures/20-35.png)
+
 **Beginner**
 
 ```text
@@ -1339,6 +1407,8 @@ rule could fail.
 
 **Plain meaning**　Rescaling to a common range.
 
+![Min-max scaling — Rescaling to a common range](figures/20-36.png)
+
 **Beginner**
 
 ```text
@@ -1374,6 +1444,8 @@ this rule could fail.
 [中文](#zh-p05) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Sum of weighted scores.
+
+![Weighted scoring — Sum of weighted scores](figures/20-37.png)
 
 **Beginner**
 
@@ -1412,6 +1484,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Equal criterion importance.
 
+![Equal weighting — Equal criterion importance](figures/20-38.png)
+
 **Beginner**
 
 ```text
@@ -1449,6 +1523,8 @@ where this rule could fail.
 
 **Plain meaning**　No worse anywhere and better somewhere.
 
+![Dominance — No worse anywhere and better somewhere](figures/20-39.png)
+
 **Beginner**
 
 ```text
@@ -1484,6 +1560,8 @@ could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Set of undominated options.
+
+![Pareto frontier — Set of undominated options](figures/20-40.png)
 
 **Beginner**
 
@@ -1521,6 +1599,8 @@ rule could fail.
 
 **Plain meaning**　Compare top priority first.
 
+![Lexicographic rule — Compare top priority first](figures/20-41.png)
+
 **Beginner**
 
 ```text
@@ -1556,6 +1636,8 @@ where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Accepting an adequate option.
+
+![Satisficing — Accepting an adequate option](figures/20-42.png)
 
 **Beginner**
 
@@ -1593,6 +1675,8 @@ this rule could fail.
 
 **Plain meaning**　Testing rankings under parameter changes.
 
+![Sensitivity analysis — Testing rankings under parameter changes](figures/20-43.png)
+
 **Beginner**
 
 ```text
@@ -1629,6 +1713,8 @@ this rule could fail.
 
 **Plain meaning**　Plot of competing objectives.
 
+![Trade-off curve — Plot of competing objectives](figures/20-44.png)
+
 **Beginner**
 
 ```text
@@ -1664,6 +1750,8 @@ where this rule could fail.
 [中文](#zh-p13) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Price per performance unit.
+
+![Cost per performance unit — Price per performance unit](figures/20-45.png)
 
 **Beginner**
 
@@ -1702,6 +1790,8 @@ where this rule could fail.
 
 **Plain meaning**　Standard task comparison.
 
+![Benchmark — Standard task comparison](figures/20-46.png)
+
 **Beginner**
 
 ```text
@@ -1735,6 +1825,8 @@ observations, preferences and unknown longevity. Explain the choice of
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Condition held constant.
+
+![Controlled variable — Condition held constant](figures/20-47.png)
 
 **Beginner**
 
@@ -1770,6 +1862,8 @@ observations, preferences and unknown longevity. Explain the choice of
 
 **Plain meaning**　Multiple observations on one subject.
 
+![Repeated measures — Multiple observations on one subject](figures/20-48.png)
+
 **Beginner**
 
 ```text
@@ -1803,6 +1897,8 @@ and show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Sequence influences judgment.
+
+![Order effect — Sequence influences judgment](figures/20-49.png)
 
 **Beginner**
 
@@ -1838,6 +1934,8 @@ observations, preferences and unknown longevity. Explain the choice of
 
 **Plain meaning**　Masking identifying cues.
 
+![Blind test — Masking identifying cues](figures/20-50.png)
+
 **Beginner**
 
 ```text
@@ -1871,6 +1969,8 @@ observations, preferences and unknown longevity. Explain the choice of
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Ordered ratings of experience.
+
+![Rating scale — Ordered ratings of experience](figures/20-51.png)
 
 **Beginner**
 
@@ -1906,6 +2006,8 @@ observations, preferences and unknown longevity. Explain the choice of
 
 **Plain meaning**　How a product may fail.
 
+![Failure mode — How a product may fail](figures/20-52.png)
+
 **Beginner**
 
 ```text
@@ -1939,6 +2041,8 @@ observations, preferences and unknown longevity. Explain the choice of
 [中文](#zh-p21) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Ability to retain function.
+
+![Durability — Ability to retain function](figures/20-53.png)
 
 **Beginner**
 
@@ -1974,6 +2078,8 @@ observations, preferences and unknown longevity. Explain the choice of
 
 **Plain meaning**　Time to restore service.
 
+![Repair turnaround — Time to restore service](figures/20-54.png)
+
 **Beginner**
 
 ```text
@@ -2007,6 +2113,8 @@ observations, preferences and unknown longevity. Explain the choice of
 [中文](#zh-p23) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Access to replacement parts.
+
+![Spare parts availability — Access to replacement parts](figures/20-55.png)
 
 **Beginner**
 
@@ -2042,6 +2150,8 @@ observations, preferences and unknown longevity. Explain the choice of
 
 **Plain meaning**　Comparison price.
 
+![Reference price — Comparison price](figures/20-56.png)
+
 **Beginner**
 
 ```text
@@ -2075,6 +2185,8 @@ price” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Initial number biases valuation.
+
+![Anchoring effect — Initial number biases valuation](figures/20-57.png)
 
 **Beginner**
 
@@ -2110,6 +2222,8 @@ show where this rule could fail.
 
 **Plain meaning**　Presentation changes preferences.
 
+![Framing effect — Presentation changes preferences](figures/20-58.png)
+
 **Beginner**
 
 ```text
@@ -2143,6 +2257,8 @@ effect” and show where this rule could fail.
 [中文](#zh-p27) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Joint price for multiple items.
+
+![Bundle pricing — Joint price for multiple items](figures/20-59.png)
 
 **Beginner**
 
@@ -2178,6 +2294,8 @@ show where this rule could fail.
 
 **Plain meaning**　Cost to buy an equivalent.
 
+![Replacement cost — Cost to buy an equivalent](figures/20-60.png)
+
 **Beginner**
 
 ```text
@@ -2211,6 +2329,8 @@ and specify evidence for valuing the bonus. Explain the choice of
 [中文](#zh-p29) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Quantity equalizing total cost.
+
+![Break-even quantity — Quantity equalizing total cost](figures/20-61.png)
 
 **Beginner**
 
@@ -2246,6 +2366,8 @@ of “Break-even quantity” and show where this rule could fail.
 
 **Plain meaning**　Seeking support for existing preferences.
 
+![Confirmation bias — Seeking support for existing preferences](figures/20-62.png)
+
 **Beginner**
 
 ```text
@@ -2279,6 +2401,8 @@ and specify evidence for valuing the bonus. Explain the choice of
 [中文](#zh-p31) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Loss relative to scenario best.
+
+![Regret — Loss relative to scenario best](figures/20-63.png)
 
 **Beginner**
 
