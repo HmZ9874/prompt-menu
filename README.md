@@ -12,6 +12,8 @@
 
 不知道从哪里下手？先看初阶。想让结果更贴合情况？看中阶增加了哪些条件。高阶会把专业人士的选择逐句拆开，解释为什么这样做，以及条件改变后怎么调整。
 
+> [**248 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
+
 ## 按任务找提示词
 
 | 大分区 | 小分区 |
@@ -92,6 +94,8 @@
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
 Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an English section. The links below open the English text.
+
+> [**248 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
 
 ## Browse by task
 
