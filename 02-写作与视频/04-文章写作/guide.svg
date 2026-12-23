@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>数字能证明什么 / From evidence to claim</title><desc>今天记了80人次。只有补上可比的上期数字，才能检验翻倍的说法。 Today’s 80 entries need a comparable baseline before a doubling claim can be tested.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">04</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">数字能证明什么</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">From evidence to claim</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<rect x="46" y="169" width="233" height="178" rx="12" fill="#D4EBE6"/>
+<text x="162.5" y="254.0" fill="#15334A" font-size="25" font-weight="650" text-anchor="middle">今日 80 人次</text>
+<text x="162.5" y="282.0" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">80 visits today</text>
+<line x1="286" y1="260" x2="333" y2="260" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<path d="M 328 253 L 341 260 L 328 267 Z" fill="#52687A"/>
+<rect x="350" y="169" width="300" height="178" rx="12" fill="#F9DDC6"/>
+<text x="500.0" y="254.0" fill="#15334A" font-size="25" font-weight="650" text-anchor="middle">上期多少人次？</text>
+<text x="500.0" y="282.0" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Previous count?</text>
+<line x1="660" y1="260" x2="703" y2="260" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<path d="M 698 253 L 711 260 L 698 267 Z" fill="#52687A"/>
+<rect x="717" y="132" width="245" height="114" rx="12" fill="#087D73"/>
+<text x="839.5" y="185.0" fill="#FFFFFF" font-size="25" font-weight="650" text-anchor="middle">若为 40 → 2 倍</text>
+<text x="839.5" y="213.0" fill="#FFFFFF" font-size="19" font-weight="500" text-anchor="middle">40 → doubled</text>
+<rect x="717" y="272" width="245" height="114" rx="12" fill="#15334A"/>
+<text x="839.5" y="325.0" fill="#FFFFFF" font-size="25" font-weight="650" text-anchor="middle">若为 80 → 持平</text>
+<text x="839.5" y="353.0" fill="#FFFFFF" font-size="19" font-weight="500" text-anchor="middle">80 → unchanged</text>
+</g></svg>

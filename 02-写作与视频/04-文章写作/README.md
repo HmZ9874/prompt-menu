@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../04-文章写作.md)
 
-# 文章写作 · 32 项分级菜单
+# 文章写作 · 67 项分级菜单
+
+> [**图解与专业术语 · 35 项**](field.md#zh)　[采访与论证](field.md#zh-g1) · [叙述与场景](field.md#zh-g2) · [修辞与精编](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t04)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[志愿者读者](#zh-11) · [改成只捐赠](#zh-12) · [删首句](#zh-13) · [当天提醒](#zh-14) · [授权引语](#zh-15) · [公共公告](#zh-16) · [结尾单发](#zh-17)
 
 **交付前检查**　[标题审校](#zh-18) · [图注](#zh-19) · [更正说明](#zh-20)
+
+![数字能证明什么](guide.svg)
+
+今天记了80人次。只有补上可比的上期数字，才能检验翻倍的说法。　[归因标记](field.md#zh-p02)
 
 <a id="zh-terms"></a>
 
@@ -1342,7 +1348,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../04-文章写作.md#english)
 
-# Article writing · 32 choices at three levels
+# Article writing · 67 choices at three levels
+
+> [**Illustrated terms · 35**](field.md#english)　[Reporting and argument](field.md#en-g1) · [Narrative craft](field.md#en-g2) · [Rhetoric and line editing](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t04)
 
@@ -1355,6 +1363,10 @@
 **Change a constraint**　[Volunteer audience](#en-11) · [Donation only](#en-12) · [Cut the lead](#en-13) · [Day-of reminder](#en-14) · [Cleared quotation](#en-15) · [Public notice](#en-16) · [Standalone ending](#en-17)
 
 **Check before delivery**　[Headline audit](#en-18) · [Caption](#en-19) · [Correction](#en-20)
+
+![From evidence to claim](guide.svg)
+
+Today’s 80 entries need a comparable baseline before a doubling claim can be tested.　[Attribution](field.md#en-p02)
 
 <a id="en-terms"></a>
 
