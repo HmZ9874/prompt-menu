@@ -106,6 +106,8 @@
 
 **远距可读性 · Distance legibility**　从预定观看距离仍能认清关键字。　[术语表](#zh-terms)
 
+![远距可读性示意图，从预定观看距离仍能认清关键字](figures/02-01.png)
+
 **适合**　写一行街对面能读的标题。
 
 **初阶**
@@ -143,6 +145,8 @@
 
 **裁切安全区 · Crop-safe area**　不同预览比例下都能留下的核心区域。　[术语表](#zh-terms)
 
+![裁切安全区示意图，不同预览比例下都能留下的核心区域](figures/02-02.png)
+
 **适合**　安排竖屏首图。
 
 **初阶**
@@ -179,6 +183,8 @@
 [English](#en-03) · [本页目录](#zh) · [门店远看](#zh-01)
 
 **独立文案 · Self-contained copy**　文字脱离原消息后仍交代何时何地做什么。　[术语表](#zh-terms)
+
+![独立文案示意图，文字脱离原消息后仍交代何时何地做什么](figures/02-03.png)
 
 **适合**　写可单独转发的海报说明。
 
@@ -221,6 +227,8 @@
 
 **信息层级 · Visual hierarchy**　用大小、位置和对比标出先读什么。　[术语表](#zh-terms)
 
+![信息层级示意图，用大小、位置和对比标出先读什么](figures/02-04.png)
+
 **适合**　分清入场和开映。
 
 **初阶**
@@ -257,6 +265,8 @@
 [English](#en-05) · [本页目录](#zh) · [信息层级](02-信息层级.md) · [脱离现场](#zh-12)
 
 **网格系统 · Grid system**　用统一的列和基准线安排图文。　[术语表](#zh-terms)
+
+![网格系统示意图，用统一的列和基准线安排图文](figures/02-05.png)
 
 **适合**　把地点、时间、携带物排成三行。
 
@@ -295,6 +305,8 @@
 
 **视觉隐喻 · Visual metaphor**　用一种可见事物表达另一个概念。　[术语表](#zh-terms)
 
+![视觉隐喻示意图，用一种可见事物表达另一个概念](figures/02-06.png)
+
 **适合**　用一个物件表现户外电影。
 
 **初阶**
@@ -331,6 +343,8 @@
 [English](#en-07) · [本页目录](#zh) · [构图与留白](04-构图与留白.md) · [横幅重排](#zh-14)
 
 **视觉动线 · Visual flow**　视线依次经过标题、主体和行动信息的路径。　[术语表](#zh-terms)
+
+![视觉动线示意图，视线依次经过标题、主体和行动信息的路径](figures/02-07.png)
 
 **适合**　安排观众先后看见的三件事。
 
@@ -369,6 +383,8 @@
 
 **明度对比 · Luminance contrast**　前景文字和背景在亮度上的差异。　[术语表](#zh-terms)
 
+![明度对比示意图，前景文字和背景在亮度上的差异](figures/02-08.png)
+
 **适合**　设计傍晚试读法。
 
 **初阶**
@@ -406,6 +422,8 @@
 
 **行动号召 · Call to action · CTA**　告诉读者下一步做什么的具体指令。　[术语表](#zh-terms)
 
+![行动号召示意图，告诉读者下一步做什么的具体指令](figures/02-09.png)
+
 **适合**　提醒大家带坐垫。
 
 **初阶**
@@ -442,6 +460,8 @@
 [English](#en-10) · [本页目录](#zh) · [印前核对](07-印前核对.md) · [当日指示牌](#zh-17)
 
 **版本控制 · Version control**　区分待定稿与发布稿，记录何时替换。　[术语表](#zh-terms)
+
+![版本控制示意图，区分待定稿与发布稿，记录何时替换](figures/02-10.png)
 
 **适合**　设计天气状态栏。
 
@@ -483,6 +503,8 @@
 [English](#en-11) · [本页目录](#zh) · [远读标题](01-远读标题.md) · [双时间标题](#zh-04)
 
 **受众细分 · Audience segmentation**　依据已有知识等差异划分读者。　[术语表](#zh-terms)
+
+![受众细分示意图，依据已有知识等差异划分读者](figures/02-11.png)
 
 **变化**　把海报移到熟人读书群，试试把时间放到标题里。
 
@@ -531,6 +553,8 @@
 
 **传播语境 · Distribution context**　展示地点和渠道决定读者已有的线索。　[术语表](#zh-terms)
 
+![传播语境示意图，展示地点和渠道决定读者已有的线索](figures/02-12.png)
+
 **变化**　改为群内转发，判断地址是否仍能放最小。
 
 **初阶**
@@ -577,6 +601,8 @@
 [English](#en-13) · [本页目录](#zh) · [主视觉](03-主视觉.md) · [视觉隐喻](#zh-06)
 
 **图形语义 · Pictorial meaning**　人们从形状和动作关系中读出的含义。　[术语表](#zh-terms)
+
+![图形语义示意图，人们从形状和动作关系中读出的含义](figures/02-13.png)
 
 **变化**　拿走其中一本书，看动作还像交换吗？
 
@@ -625,6 +651,8 @@
 
 **版式适配 · Layout adaptation**　在不同画幅中重新安排内容的比例与位置。　[术语表](#zh-terms)
 
+![版式适配示意图，在不同画幅中重新安排内容的比例与位置](figures/02-14.png)
+
 **变化**　改成横幅，试把文字移到左侧。
 
 **初阶**
@@ -671,6 +699,8 @@
 [English](#en-15) · [本页目录](#zh) · [颜色与可读性](05-颜色与可读性.md) · [暗处试读](#zh-08)
 
 **灰度校样 · Grayscale proof**　去掉色相后检查明暗和层级。　[术语表](#zh-terms)
+
+![灰度校样示意图，去掉色相后检查明暗和层级](figures/02-15.png)
 
 **变化**　取消强调色，检查两秒内还能找到规则吗？
 
@@ -719,6 +749,8 @@
 
 **前置条件 · Prerequisite**　参加活动前必须完成的一步。　[术语表](#zh-terms)
 
+![前置条件示意图，参加活动前必须完成的一步](figures/02-16.png)
+
 **变化**　若改成必须预约，第一步该写什么？
 
 **初阶**
@@ -765,6 +797,8 @@
 [English](#en-17) · [本页目录](#zh) · [印前核对](07-印前核对.md) · [雨天改版](#zh-10)
 
 **时效性 · Time sensitivity**　消息的准确性会随阅读日期改变。　[术语表](#zh-terms)
+
+![时效性示意图，消息的准确性会随阅读日期改变](figures/02-17.png)
 
 **变化**　换成店内当天展示，哪些信息仍不能省？
 
@@ -820,6 +854,8 @@
 
 **双语排版 · Bilingual typography**　让两种文字与同一目的地清楚对应。　[术语表](#zh-terms)
 
+![双语排版示意图，让两种文字与同一目的地清楚对应](figures/02-18.png)
+
 **适合**　排中英两行指示。
 
 **初阶**
@@ -857,6 +893,8 @@
 
 **出血与安全边距 · Bleed and safe margin**　背景超出裁切线，文字退入裁切线以内。　[术语表](#zh-terms)
 
+![出血与安全边距示意图，背景超出裁切线，文字退入裁切线以内](figures/02-19.png)
+
 **适合**　标明哪些元素能被裁。
 
 **初阶**
@@ -893,6 +931,8 @@
 [English](#en-20) · [本页目录](#zh) · [双语断行](#zh-18)
 
 **导视测试 · Wayfinding test**　观察陌生人能否凭标志到达目标。　[术语表](#zh-terms)
+
+![导视测试示意图，观察陌生人能否凭标志到达目标](figures/02-20.png)
 
 **适合**　设计陌生人找路测试。
 
@@ -933,6 +973,8 @@
 
 **通俗解释**　一段文字整体的字符间隔。
 
+![字距示意图，一段文字整体的字符间隔](figures/02-21.png)
+
 **初阶**
 
 ```text
@@ -965,6 +1007,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　相邻文字行基线间的距离。
+
+![行距示意图，相邻文字行基线间的距离](figures/02-22.png)
 
 **初阶**
 
@@ -999,6 +1043,8 @@
 
 **通俗解释**　最能代表活动主题的画面。
 
+![主视觉示意图，最能代表活动主题的画面](figures/02-23.png)
+
 **初阶**
 
 ```text
@@ -1031,6 +1077,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　元素之间有意空出的区域。
+
+![留白示意图，元素之间有意空出的区域](figures/02-24.png)
 
 **初阶**
 
@@ -1065,6 +1113,8 @@
 
 **通俗解释**　按前景与背景的相对亮度比较可读性。
 
+![对比度示意图，按前景与背景的相对亮度比较可读性](figures/02-25.png)
+
 **初阶**
 
 ```text
@@ -1097,6 +1147,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　二维码周边避免印刷干扰的空白。
+
+![二维码静区示意图，二维码周边避免印刷干扰的空白](figures/02-26.png)
 
 **初阶**
 
@@ -1131,6 +1183,8 @@
 
 **通俗解释**　成品预定切边的位置。
 
+![裁切线示意图，成品预定切边的位置](figures/02-27.png)
+
 **初阶**
 
 ```text
@@ -1163,6 +1217,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让多行文字落在一组等距水平线上的排版参考。
+
+![基线网格示意图，让多行文字落在一组等距水平线上的排版参考](figures/02-28.png)
 
 **初阶**
 
@@ -1197,6 +1253,8 @@
 
 **通俗解释**　保留下层油墨再印上层颜色。
 
+![叠印示意图，保留下层油墨再印上层颜色](figures/02-29.png)
+
 **初阶**
 
 ```text
@@ -1229,6 +1287,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　图片按最终印刷尺寸排放后每英寸的像素数。
+
+![有效分辨率示意图，图片按最终印刷尺寸排放后每英寸的像素数](figures/02-30.png)
 
 **初阶**
 
@@ -1264,6 +1324,8 @@
 
 **通俗解释**　纸张折叠的位置。
 
+![折口示意图，纸张折叠的位置](figures/02-31.png)
+
 **初阶**
 
 ```text
@@ -1295,6 +1357,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　段落首行单独落在一栏或一页底部。
+
+![孤行示意图，段落首行单独落在一栏或一页底部](figures/02-32.png)
 
 **初阶**
 
@@ -1433,6 +1497,8 @@ Further reading · [Adobe · White overprint](https://helpx.adobe.com/illustrato
 
 **Distance legibility · 远距可读性**　Key letters remain distinguishable from the intended distance.　[Glossary](#en-terms)
 
+![Distance legibility — Key letters remain distinguishable from the intended distance](figures/02-01.png)
+
 **Use for**　Write one headline readable across the street.
 
 **Beginner**
@@ -1476,6 +1542,8 @@ confirmation.
 
 **Crop-safe area · 裁切安全区**　The area retained across preview shapes.　[Glossary](#en-terms)
 
+![Crop-safe area — The area retained across preview shapes](figures/02-02.png)
+
 **Use for**　Lay out a portrait feed card.
 
 **Beginner**
@@ -1518,6 +1586,8 @@ confirmation.
 [简体中文](#zh-03) · [Contents](#english) · [Storefront](#en-01)
 
 **Self-contained copy · 独立文案**　A forwarded message retains action, time and place.　[Glossary](#en-terms)
+
+![Self-contained copy — A forwarded message retains action, time and place](figures/02-03.png)
 
 **Use for**　Write a stand-alone forwarding caption.
 
@@ -1566,6 +1636,8 @@ confirmation.
 
 **Visual hierarchy · 信息层级**　Size, position and contrast establish reading order.　[Glossary](#en-terms)
 
+![Visual hierarchy — Size, position and contrast establish reading order](figures/02-04.png)
+
 **Use for**　Distinguish entry from showtime.
 
 **Beginner**
@@ -1607,6 +1679,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 [简体中文](#zh-05) · [Contents](#english) · [Reading order](02-信息层级.md#english) · [Shared screenshot](#en-12)
 
 **Grid system · 网格系统**　Shared columns and guides align elements.　[Glossary](#en-terms)
+
+![Grid system — Shared columns and guides align elements](figures/02-05.png)
 
 **Use for**　Arrange place, times and essentials in rows.
 
@@ -1650,6 +1724,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 **Visual metaphor · 视觉隐喻**　A visible object stands for another idea.　[Glossary](#en-terms)
 
+![Visual metaphor — A visible object stands for another idea](figures/02-06.png)
+
 **Use for**　Show outdoor cinema through one object.
 
 **Beginner**
@@ -1691,6 +1767,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 [简体中文](#zh-07) · [Contents](#english) · [Composition and space](04-构图与留白.md#english) · [Landscape reflow](#en-14)
 
 **Visual flow · 视觉动线**　The eye's path through headline, subject and action.　[Glossary](#en-terms)
+
+![Visual flow — The eye's path through headline, subject and action](figures/02-07.png)
 
 **Use for**　Plan three visual stops.
 
@@ -1734,6 +1812,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 **Luminance contrast · 明度对比**　The brightness difference between lettering and background.　[Glossary](#en-terms)
 
+![Luminance contrast — The brightness difference between lettering and background](figures/02-08.png)
+
 **Use for**　Plan a twilight reading check.
 
 **Beginner**
@@ -1776,6 +1856,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 **Call to action · CTA · 行动号召**　A specific invitation to act next.　[Glossary](#en-terms)
 
+![Call to action · CTA — A specific invitation to act next](figures/02-09.png)
+
 **Use for**　Remind guests to pack a cushion.
 
 **Beginner**
@@ -1817,6 +1899,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 [简体中文](#zh-10) · [Contents](#english) · [Preflight checks](07-印前核对.md#english) · [Day-of sign](#en-17)
 
 **Version control · 版本控制**　Distinguish drafts from releases and track replacements.　[Glossary](#en-terms)
+
+![Version control — Distinguish drafts from releases and track replacements](figures/02-10.png)
 
 **Use for**　Design a weather strip.
 
@@ -1863,6 +1947,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Headlines from a distance](01-远读标题.md#english) · [Two time cues](#en-04)
 
 **Audience segmentation · 受众细分**　Group readers by differences such as prior knowledge.　[Glossary](#en-terms)
+
+![Audience segmentation — Group readers by differences such as prior knowledge](figures/02-11.png)
 
 **Change**　What if everyone in the reading group knows the rules?
 
@@ -1918,6 +2004,8 @@ Lead with “Saturday at 2 • Book swap.” Newcomers still need the instructio
 
 **Distribution context · 传播语境**　Location and channel determine what context travels with a message.　[Glossary](#en-terms)
 
+![Distribution context — Location and channel determine what context travels with a message](figures/02-12.png)
+
 **Change**　What changes if people share a photo of the poster?
 
 **Beginner**
@@ -1971,6 +2059,8 @@ Move the venue and verified address next to the time. A shared image loses its p
 [简体中文](#zh-13) · [Contents](#english) · [Key visual](03-主视觉.md#english) · [Visual metaphor](#en-06)
 
 **Pictorial meaning · 图形语义**　Meaning inferred from forms and gestures.　[Glossary](#en-terms)
+
+![Pictorial meaning — Meaning inferred from forms and gestures](figures/02-13.png)
 
 **Change**　Remove one book. What does the gesture suggest?
 
@@ -2026,6 +2116,8 @@ A one-way handoff can look like a donation. Restore both directions.
 
 **Layout adaptation · 版式适配**　Reposition and resize content for a different format.　[Glossary](#en-terms)
 
+![Layout adaptation — Reposition and resize content for a different format](figures/02-14.png)
+
 **Change**　How would a wide banner work?
 
 **Beginner**
@@ -2080,6 +2172,8 @@ Move hands and books together toward the right. Use the clear left side for copy
 
 **Grayscale proof · 灰度校样**　Inspect tone and hierarchy without hue.　[Glossary](#en-terms)
 
+![Grayscale proof — Inspect tone and hierarchy without hue](figures/02-15.png)
+
 **Change**　Can someone spot the rule in two seconds without color?
 
 **Beginner**
@@ -2130,6 +2224,8 @@ Show a thumbnail briefly and ask what to bring. If they remember only the event,
 [简体中文](#zh-16) · [Contents](#english) · [Call to action](06-行动指令.md#english) · [Packing reminder](#en-09)
 
 **Prerequisite · 前置条件**　A required step before participation.　[Glossary](#en-terms)
+
+![Prerequisite — A required step before participation](figures/02-16.png)
 
 **Change**　What if booking becomes mandatory?
 
@@ -2184,6 +2280,8 @@ Lead with how and when to book, verify the link, then remind people to bring a b
 [简体中文](#zh-17) · [Contents](#english) · [Preflight checks](07-印前核对.md#english) · [Weather revision](#en-10)
 
 **Time sensitivity · 时效性**　Accuracy depends on when a message is read.　[Glossary](#en-terms)
+
+![Time sensitivity — Accuracy depends on when a message is read](figures/02-17.png)
 
 **Change**　What still matters on an event-day sign?
 
@@ -2243,6 +2341,8 @@ Keep the event name, time, place and rules. Include the date in case someone sha
 
 **Bilingual typography · 双语排版**　Keep both languages associated with the same destination.　[Glossary](#en-terms)
 
+![Bilingual typography — Keep both languages associated with the same destination](figures/02-18.png)
+
 **Use for**　Lay out two languages.
 
 **Beginner**
@@ -2286,6 +2386,8 @@ each side.
 
 **Bleed and safe margin · 出血与安全边距**　Extend artwork past trim and inset critical type.　[Glossary](#en-terms)
 
+![Bleed and safe margin — Extend artwork past trim and inset critical type](figures/02-19.png)
+
 **Use for**　Identify trimmable elements.
 
 **Beginner**
@@ -2328,6 +2430,8 @@ each side.
 [简体中文](#zh-20) · [Contents](#english) · [Bilingual wrapping](#en-18)
 
 **Wayfinding test · 导视测试**　Observe whether newcomers reach a destination using the sign.　[Glossary](#en-terms)
+
+![Wayfinding test — Observe whether newcomers reach a destination using the sign](figures/02-20.png)
 
 **Use for**　Design a stranger navigation test.
 
@@ -2374,6 +2478,8 @@ each side.
 
 **Plain meaning**　Overall spacing across a run of type.
 
+![Tracking — Overall spacing across a run of type](figures/02-21.png)
+
 **Beginner**
 
 ```text
@@ -2408,6 +2514,8 @@ Tracking and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Distance between successive text baselines.
+
+![Leading — Distance between successive text baselines](figures/02-22.png)
 
 **Beginner**
 
@@ -2444,6 +2552,8 @@ Leading and the evidence behind it.
 
 **Plain meaning**　Image carrying the event identity.
 
+![Key visual — Image carrying the event identity](figures/02-23.png)
+
 **Beginner**
 
 ```text
@@ -2478,6 +2588,8 @@ visual and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Deliberate open areas between elements.
+
+![White space — Deliberate open areas between elements](figures/02-24.png)
 
 **Beginner**
 
@@ -2514,6 +2626,8 @@ White space and the evidence behind it.
 
 **Plain meaning**　Compare relative luminance of foreground and background.
 
+![Contrast ratio — Compare relative luminance of foreground and background](figures/02-25.png)
+
 **Beginner**
 
 ```text
@@ -2548,6 +2662,8 @@ one decision about Contrast ratio and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Blank border protecting a QR symbol from interference.
+
+![QR quiet zone — Blank border protecting a QR symbol from interference](figures/02-26.png)
 
 **Beginner**
 
@@ -2584,6 +2700,8 @@ Explain one decision about QR quiet zone and the evidence behind it.
 
 **Plain meaning**　Intended finished edge of printed material.
 
+![Trim line — Intended finished edge of printed material](figures/02-27.png)
+
 **Beginner**
 
 ```text
@@ -2618,6 +2736,8 @@ line and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Regular horizontal guides for aligning lines of type.
+
+![Baseline grid — Regular horizontal guides for aligning lines of type](figures/02-28.png)
 
 **Beginner**
 
@@ -2654,6 +2774,8 @@ Baseline grid and the evidence behind it.
 
 **Plain meaning**　Printing one ink over another without knocking out the lower ink.
 
+![Overprint — Printing one ink over another without knocking out the lower ink](figures/02-29.png)
+
 **Beginner**
 
 ```text
@@ -2688,6 +2810,8 @@ about Overprint and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Pixels per inch at the placed print size.
+
+![Effective PPI — Pixels per inch at the placed print size](figures/02-30.png)
 
 **Beginner**
 
@@ -2724,6 +2848,8 @@ about Effective PPI and the evidence behind it.
 
 **Plain meaning**　Where a printed sheet folds.
 
+![Fold line — Where a printed sheet folds](figures/02-31.png)
+
 **Beginner**
 
 ```text
@@ -2758,6 +2884,8 @@ line and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　The first line of a paragraph left at the foot of a column or page.
+
+![Orphan line — The first line of a paragraph left at the foot of a column or page](figures/02-32.png)
 
 **Beginner**
 

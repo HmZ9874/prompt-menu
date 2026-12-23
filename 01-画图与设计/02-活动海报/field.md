@@ -95,6 +95,8 @@
 
 **通俗解释**　一套风格相同的字形。
 
+![字体家族示意图，一套风格相同的字形](figures/02-33.png)
+
 **初阶**
 
 ```text
@@ -126,6 +128,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　笔画粗细。
+
+![字重示意图，笔画粗细](figures/02-34.png)
 
 **初阶**
 
@@ -159,6 +163,8 @@
 
 **通俗解释**　字形横向占位。
 
+![字宽示意图，字形横向占位](figures/02-35.png)
+
 **初阶**
 
 ```text
@@ -191,6 +197,8 @@
 
 **通俗解释**　字身的标称大小。
 
+![字号示意图，字身的标称大小](figures/02-36.png)
+
 **初阶**
 
 ```text
@@ -222,6 +230,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　小写x的高度。
+
+![小写字高示意图，小写x的高度](figures/02-37.png)
 
 **初阶**
 
@@ -257,6 +267,8 @@
 
 **通俗解释**　每行文字的长度。
 
+![行长示意图，每行文字的长度](figures/02-38.png)
+
 **初阶**
 
 ```text
@@ -288,6 +300,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　段首上方的间隔。
+
+![段前距示意图，段首上方的间隔](figures/02-39.png)
 
 **初阶**
 
@@ -321,6 +335,8 @@
 
 **通俗解释**　文字共享左边线。
 
+![齐左示意图，文字共享左边线](figures/02-40.png)
+
 **初阶**
 
 ```text
@@ -352,6 +368,8 @@
 [English](#en-p09) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　把文字排齐左右两端。
+
+![两端对齐示意图，把文字排齐左右两端](figures/02-41.png)
 
 **初阶**
 
@@ -385,6 +403,8 @@
 
 **通俗解释**　标点略伸出对齐边。
 
+![悬挂标点示意图，标点略伸出对齐边](figures/02-42.png)
+
 **初阶**
 
 ```text
@@ -416,6 +436,8 @@
 [English](#en-p11) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　限制标点出现的行端。
+
+![避头尾示意图，限制标点出现的行端](figures/02-43.png)
 
 **初阶**
 
@@ -449,6 +471,8 @@
 
 **通俗解释**　竖向内容区。
 
+![分栏示意图，竖向内容区](figures/02-44.png)
+
 **初阶**
 
 ```text
@@ -480,6 +504,8 @@
 [English](#en-p13) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　相邻栏的空隙。
+
+![栏间距示意图，相邻栏的空隙](figures/02-45.png)
 
 **初阶**
 
@@ -513,6 +539,8 @@
 
 **通俗解释**　页内主要内容范围。
 
+![版心示意图，页内主要内容范围](figures/02-46.png)
+
 **初阶**
 
 ```text
@@ -544,6 +572,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　横竖划分的单元。
+
+![模块网格示意图，横竖划分的单元](figures/02-47.png)
 
 **初阶**
 
@@ -577,6 +607,8 @@
 
 **通俗解释**　元素横跨多栏。
 
+![跨栏示意图，元素横跨多栏](figures/02-48.png)
+
 **初阶**
 
 ```text
@@ -608,6 +640,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　靠近的内容被看作一组。
+
+![邻近原则示意图，靠近的内容被看作一组](figures/02-49.png)
 
 **初阶**
 
@@ -641,6 +675,8 @@
 
 **通俗解释**　相似外观暗示同类。
 
+![相似原则示意图，相似外观暗示同类](figures/02-50.png)
+
 **初阶**
 
 ```text
@@ -672,6 +708,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　重复与变化形成的顺序感。
+
+![视觉节奏示意图，重复与变化形成的顺序感](figures/02-51.png)
 
 **初阶**
 
@@ -705,6 +743,8 @@
 
 **通俗解释**　暗示阅读方向的元素。
 
+![方向线索示意图，暗示阅读方向的元素](figures/02-52.png)
+
 **初阶**
 
 ```text
@@ -736,6 +776,8 @@
 [English](#en-p21) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用红绿蓝光组合颜色。
+
+![加色混合示意图，用红绿蓝光组合颜色](figures/02-53.png)
 
 **初阶**
 
@@ -769,6 +811,8 @@
 
 **通俗解释**　用青品黄黑叠成颜色。
 
+![四色印刷示意图，用青品黄黑叠成颜色](figures/02-54.png)
+
 **初阶**
 
 ```text
@@ -800,6 +844,8 @@
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　单独调制的指定油墨。
+
+![专色示意图，单独调制的指定油墨](figures/02-55.png)
 
 **初阶**
 
@@ -833,6 +879,8 @@
 
 **通俗解释**　设备可表现的颜色范围。
 
+![色域示意图，设备可表现的颜色范围](figures/02-56.png)
+
 **初阶**
 
 ```text
@@ -864,6 +912,8 @@
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　描述设备色彩特性的数据。
+
+![色彩配置文件示意图，描述设备色彩特性的数据](figures/02-57.png)
 
 **初阶**
 
@@ -897,6 +947,8 @@
 
 **通俗解释**　按油墨拆分版面。
 
+![分色示意图，按油墨拆分版面](figures/02-58.png)
+
 **初阶**
 
 ```text
@@ -928,6 +980,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　各印版位置重合程度。
+
+![套准示意图，各印版位置重合程度](figures/02-59.png)
 
 **初阶**
 
@@ -961,6 +1015,8 @@
 
 **通俗解释**　让相邻色块略有重合。
 
+![陷印示意图，让相邻色块略有重合](figures/02-60.png)
+
 **初阶**
 
 ```text
@@ -992,6 +1048,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　上层形状移除底墨。
+
+![挖空示意图，上层形状移除底墨](figures/02-61.png)
 
 **初阶**
 
@@ -1025,6 +1083,8 @@
 
 **通俗解释**　用细点模拟连续明暗。
 
+![网点示意图，用细点模拟连续明暗](figures/02-62.png)
+
 **初阶**
 
 ```text
@@ -1056,6 +1116,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　印后网点显得更大。
+
+![网点扩大示意图，印后网点显得更大](figures/02-63.png)
 
 **初阶**
 
@@ -1089,6 +1151,8 @@
 
 **通俗解释**　表面覆一层薄膜。
 
+![覆膜示意图，表面覆一层薄膜](figures/02-64.png)
+
 **初阶**
 
 ```text
@@ -1121,6 +1185,8 @@
 
 **通俗解释**　只给选中区域涂光油。
 
+![局部上光示意图，只给选中区域涂光油](figures/02-65.png)
+
 **初阶**
 
 ```text
@@ -1152,6 +1218,8 @@
 [English](#en-p34) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　屏幕模拟最终输出。
+
+![软打样示意图，屏幕模拟最终输出](figures/02-66.png)
 
 **初阶**
 
@@ -1279,6 +1347,8 @@ Further reading　[Adobe · Overprint](https://helpx.adobe.com/indesign/desktop/
 
 **Plain meaning**　Related type styles.
 
+![Typeface family — Related type styles](figures/02-33.png)
+
 **Beginner**
 
 ```text
@@ -1312,6 +1382,8 @@ show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Stroke thickness.
+
+![Font weight — Stroke thickness](figures/02-34.png)
 
 **Beginner**
 
@@ -1347,6 +1419,8 @@ show where this rule could fail.
 
 **Plain meaning**　Horizontal character span.
 
+![Type width — Horizontal character span](figures/02-35.png)
+
 **Beginner**
 
 ```text
@@ -1380,6 +1454,8 @@ where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Nominal type body size.
+
+![Type size — Nominal type body size](figures/02-36.png)
 
 **Beginner**
 
@@ -1415,6 +1491,8 @@ where this rule could fail.
 
 **Plain meaning**　Height of lowercase x.
 
+![x-height — Height of lowercase x](figures/02-37.png)
+
 **Beginner**
 
 ```text
@@ -1448,6 +1526,8 @@ where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Length of a text line.
+
+![Line length — Length of a text line](figures/02-38.png)
 
 **Beginner**
 
@@ -1483,6 +1563,8 @@ where this rule could fail.
 
 **Plain meaning**　Space above a paragraph.
 
+![Space before — Space above a paragraph](figures/02-39.png)
+
 **Beginner**
 
 ```text
@@ -1516,6 +1598,8 @@ this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　A shared left edge.
+
+![Flush left — A shared left edge](figures/02-40.png)
 
 **Beginner**
 
@@ -1551,6 +1635,8 @@ this rule could fail.
 
 **Plain meaning**　Text aligned at both margins.
 
+![Justification — Text aligned at both margins](figures/02-41.png)
+
 **Beginner**
 
 ```text
@@ -1584,6 +1670,8 @@ where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Punctuation outside the margin.
+
+![Hanging punctuation — Punctuation outside the margin](figures/02-42.png)
 
 **Beginner**
 
@@ -1619,6 +1707,8 @@ where this rule could fail.
 
 **Plain meaning**　Restrictions on line-edge punctuation.
 
+![Line breaking rules — Restrictions on line-edge punctuation](figures/02-43.png)
+
 **Beginner**
 
 ```text
@@ -1652,6 +1742,8 @@ and show where this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Vertical content divisions.
+
+![Columns — Vertical content divisions](figures/02-44.png)
 
 **Beginner**
 
@@ -1687,6 +1779,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Gap between columns.
 
+![Gutter — Gap between columns](figures/02-45.png)
+
 **Beginner**
 
 ```text
@@ -1720,6 +1814,8 @@ show where this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Main area occupied by content.
+
+![Type area — Main area occupied by content](figures/02-46.png)
 
 **Beginner**
 
@@ -1755,6 +1851,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Cells formed by rows and columns.
 
+![Modular grid — Cells formed by rows and columns](figures/02-47.png)
+
 **Beginner**
 
 ```text
@@ -1788,6 +1886,8 @@ grid” and show where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　An object covering several columns.
+
+![Column span — An object covering several columns](figures/02-48.png)
 
 **Beginner**
 
@@ -1823,6 +1923,8 @@ span” and show where this rule could fail.
 
 **Plain meaning**　Nearby objects read together.
 
+![Proximity — Nearby objects read together](figures/02-49.png)
+
 **Beginner**
 
 ```text
@@ -1856,6 +1958,8 @@ where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Matching appearance suggests a class.
+
+![Similarity — Matching appearance suggests a class](figures/02-50.png)
 
 **Beginner**
 
@@ -1891,6 +1995,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Pacing from repetition and variation.
 
+![Visual rhythm — Pacing from repetition and variation](figures/02-51.png)
+
 **Beginner**
 
 ```text
@@ -1924,6 +2030,8 @@ change on resizing and check monochrome thumbnails. Explain the choice of
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　A guide to where to look.
+
+![Directional cue — A guide to where to look](figures/02-52.png)
 
 **Beginner**
 
@@ -1959,6 +2067,8 @@ on resizing and check monochrome thumbnails. Explain the choice of
 
 **Plain meaning**　Mixing red, green and blue light.
 
+![RGB — Mixing red, green and blue light](figures/02-53.png)
+
 **Beginner**
 
 ```text
@@ -1992,6 +2102,8 @@ failed-proof correction without inventing values. Explain the choice of
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Printing with four process inks.
+
+![CMYK — Printing with four process inks](figures/02-54.png)
 
 **Beginner**
 
@@ -2027,6 +2139,8 @@ of “CMYK” and show where this rule could fail.
 
 **Plain meaning**　A separately specified ink.
 
+![Spot color — A separately specified ink](figures/02-55.png)
+
 **Beginner**
 
 ```text
@@ -2060,6 +2174,8 @@ failed-proof correction without inventing values. Explain the choice of
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Reproducible color range.
+
+![Color gamut — Reproducible color range](figures/02-56.png)
 
 **Beginner**
 
@@ -2095,6 +2211,8 @@ a failed-proof correction without inventing values. Explain the choice of
 
 **Plain meaning**　Data describing color behavior.
 
+![ICC profile — Data describing color behavior](figures/02-57.png)
+
 **Beginner**
 
 ```text
@@ -2128,6 +2246,8 @@ of “ICC profile” and show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Splitting artwork by ink.
+
+![Color separation — Splitting artwork by ink](figures/02-58.png)
 
 **Beginner**
 
@@ -2163,6 +2283,8 @@ of “Color separation” and show where this rule could fail.
 
 **Plain meaning**　Alignment of printed plates.
 
+![Registration — Alignment of printed plates](figures/02-59.png)
+
 **Beginner**
 
 ```text
@@ -2196,6 +2318,8 @@ failed-proof correction without inventing values. Explain the choice of
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Small overlap between adjacent inks.
+
+![Trapping — Small overlap between adjacent inks](figures/02-60.png)
 
 **Beginner**
 
@@ -2231,6 +2355,8 @@ failed-proof correction without inventing values. Explain the choice of
 
 **Plain meaning**　Removing ink beneath a shape.
 
+![Knockout — Removing ink beneath a shape](figures/02-61.png)
+
 **Beginner**
 
 ```text
@@ -2264,6 +2390,8 @@ of “Knockout” and show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Dots simulating continuous tones.
+
+![Halftone dot — Dots simulating continuous tones](figures/02-62.png)
 
 **Beginner**
 
@@ -2299,6 +2427,8 @@ failed-proof correction without inventing values. Explain the choice of
 
 **Plain meaning**　Apparent growth of printed dots.
 
+![Dot gain — Apparent growth of printed dots](figures/02-63.png)
+
 **Beginner**
 
 ```text
@@ -2332,6 +2462,8 @@ gain” and show where this rule could fail.
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Applying a protective film.
+
+![Lamination — Applying a protective film](figures/02-64.png)
 
 **Beginner**
 
@@ -2367,6 +2499,8 @@ failed-proof correction without inventing values. Explain the choice of
 
 **Plain meaning**　Selective clear coating.
 
+![Spot varnish — Selective clear coating](figures/02-65.png)
+
 **Beginner**
 
 ```text
@@ -2400,6 +2534,8 @@ failed-proof correction without inventing values. Explain the choice of
 [中文](#zh-p34) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　On-screen output simulation.
+
+![Soft proof — On-screen output simulation](figures/02-66.png)
 
 **Beginner**
 
