@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../03-标志设计.md)
 
-# 标志设计 · 32 项分级菜单
+# 标志设计 · 63 项分级菜单
+
+> [**图解与专业术语 · 31 项**](field.md#zh)　[标志类型](field.md#zh-g1) · [路径与字形](field.md#zh-g2) · [品牌交付](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t03)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[赶路识别](#zh-11) · [移除杯耳](#zh-12) · [黑白互换](#zh-13) · [纯字标](#zh-14) · [圆裁保护](#zh-15) · [深杯浅墨](#zh-16) · [撤去样机](#zh-17)
 
 **交付前检查**　[盲认测试](#zh-18) · [轮廓碰撞](#zh-19) · [版本冻结](#zh-20)
+
+![线条如何收尾](guide.svg)
+
+三条线的路径长度相同。看两条虚线，比较平头、圆头和方头各向外伸了多少。　[端帽](field.md#zh-p17)
 
 <a id="zh-terms"></a>
 
@@ -1335,7 +1341,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../03-标志设计.md#english)
 
-# Logo design · 32 choices at three levels
+# Logo design · 63 choices at three levels
+
+> [**Illustrated terms · 31**](field.md#english)　[Mark families](field.md#en-g1) · [Paths and letterforms](field.md#en-g2) · [Identity delivery](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t03)
 
@@ -1348,6 +1356,10 @@
 **Change a constraint**　[In motion](#en-11) · [Handle removal](#en-12) · [Reversed gaps](#en-13) · [Wordmark alone](#en-14) · [Circular mask](#en-15) · [Light ink on dark cups](#en-16) · [No mockup](#en-17)
 
 **Check before delivery**　[Blind recognition](#en-18) · [Shape collision](#en-19) · [Version freeze](#en-20)
+
+![Stroke endings](guide.svg)
+
+All three paths have identical length. Compare butt, round and square caps against the guides.　[Line cap](field.md#en-p17)
 
 <a id="en-terms"></a>
 

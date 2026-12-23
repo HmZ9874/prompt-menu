@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>线条如何收尾 / Stroke endings</title><desc>三条线的路径长度相同。看两条虚线，比较平头、圆头和方头各向外伸了多少。 All three paths have identical length. Compare butt, round and square caps against the guides.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">03</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">线条如何收尾</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Stroke endings</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="139" y="159" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">平头</text>
+<text x="139" y="187" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Butt</text>
+<line x1="320" y1="163" x2="864" y2="163" stroke="#15334A" stroke-width="52" stroke-dasharray="none" stroke-linecap="butt"/>
+<circle cx="320" cy="163" r="5" fill="#FFD775"/>
+<circle cx="864" cy="163" r="5" fill="#FFD775"/>
+<text x="139" y="259" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">圆头</text>
+<text x="139" y="287" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Round</text>
+<line x1="320" y1="263" x2="864" y2="263" stroke="#087D73" stroke-width="52" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="320" cy="263" r="5" fill="#FFD775"/>
+<circle cx="864" cy="263" r="5" fill="#FFD775"/>
+<text x="139" y="359" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">方头</text>
+<text x="139" y="387" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Square</text>
+<line x1="320" y1="363" x2="864" y2="363" stroke="#C04429" stroke-width="52" stroke-dasharray="none" stroke-linecap="square"/>
+<circle cx="320" cy="363" r="5" fill="#FFD775"/>
+<circle cx="864" cy="363" r="5" fill="#FFD775"/>
+<line x1="320" y1="113" x2="320" y2="418" stroke="#52687A" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<line x1="864" y1="113" x2="864" y2="418" stroke="#52687A" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="butt"/>
+</g></svg>
