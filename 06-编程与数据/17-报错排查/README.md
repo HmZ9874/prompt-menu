@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../17-报错排查.md)
 
-# 报错排查 · 32 项分级菜单
+# 报错排查 · 75 项分级菜单
+
+> [**图解与专业术语 · 43 项**](field.md#zh)　[Python 异常速查](field.md#zh-g1) · [诊断手段](field.md#zh-g2) · [复现与修复](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t17)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[两处均失败](#zh-11) · [配置文件报错](#zh-12) · [同名文件](#zh-13) · [路径一致](#zh-14) · [用户选文件](#zh-15) · [缺失不回退](#zh-16) · [仅编辑器通过](#zh-17)
 
 **交付前检查**　[触发序列](#zh-18) · [事件计数](#zh-19) · [修复验收](#zh-20)
+
+![哪一步少了一行](guide.svg)
+
+第二行为空。第一个数量变化出现在筛选步骤，是否应删还要查规则。　[监视表达式](field.md#zh-p28)
 
 <a id="zh-terms"></a>
 
@@ -1464,7 +1470,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../17-报错排查.md#english)
 
-# Debugging · 32 choices at three levels
+# Debugging · 75 choices at three levels
+
+> [**Illustrated terms · 43**](field.md#english)　[Python exceptions](field.md#en-g1) · [Diagnostic techniques](field.md#en-g2) · [Reproduction and repair](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t17)
 
@@ -1477,6 +1485,10 @@
 **Change a constraint**　[Both fail](#en-11) · [Config failure](#en-12) · [Same name](#en-13) · [Paths agree](#en-14) · [User-selected input](#en-15) · [No silent fallback](#en-16) · [Editor only](#en-17)
 
 **Check before delivery**　[Trigger sequence](#en-18) · [Event counts](#en-19) · [Retest](#en-20)
+
+![Where a row disappears](guide.svg)
+
+Row two is blank. The count first falls at filtering. Check the policy before calling it an error.　[Watch expression](field.md#en-p28)
 
 <a id="en-terms"></a>
 
