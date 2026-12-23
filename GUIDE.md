@@ -2,6 +2,10 @@
 
 # 看图选术语 · Visual guide
 
+> **[扩展目录 · 841 个任务与 1,483 张新图](workbook/README.md)**　/　[841 more tasks and 1,483 new illustrations](workbook/README.md#english)
+>
+> 下方保留原有课程索引。The original course index follows.
+
 [提示词菜单 · Home](README.md) · [中英术语索引 · All terms](TERMS.md)
 
 **20 个场景，1,367 张逐词图解。** 每个场景先看总览，再从下方进入具体词条。中文和英文共用同一张示意图，图中的数字和情境供练习。

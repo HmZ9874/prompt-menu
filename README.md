@@ -8,7 +8,19 @@
 
 **从你想做的事出发，学会把要求说清楚。**
 
-这里有 **7 个大分区、21 个小分区、147 节专题课**。每个小分区都能直接复制完整提示词，也能单独学一个细节。
+从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
+
+### [新增 841 个任务 · 双语目录](workbook/README.md)
+
+841 张任务图，从具体问题讲起。另有 321 组易混术语，每个词一张图，共 642 张。相关课程沿用原图和例子，复用不计作新增。
+
+| 想解决的问题 | 直接试一试 |
+| --- | --- |
+| 大合照里，后排怎么站才不会挡脸？ | [错位站位](workbook/12.md#zh-12-04) · [摄影术语辨析](workbook/12.md#compare) |
+| 两张表合并，为什么订单金额翻倍？ | [关联基数](workbook/06.md#zh-06-09) · [左连接与反连接](workbook/06.md#zh-x06-5a) |
+| 看懂一个词，怎么自己用？ | [搜索全部任务、离线复制三档提示词](workbook/README.md#reader) |
+
+**基础课程**　原有 7 区的 21 项完整案例与 147 节专题课保留在下方。
 
 不知道从哪里下手？先看初阶。想让结果更贴合情况？看中阶增加了哪些条件。高阶会把专业人士的选择逐句拆开，解释为什么这样做，以及条件改变后怎么调整。
 
@@ -22,7 +34,7 @@
 
 试读　[立体主义](01-画图与设计/01-AI绘画/atlas/01-art.md#zh-x01) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [辛普森悖论](06-编程与数据/18-表格分析/README.md#zh-x07)
 
-## 按任务找提示词
+## 原有 21 项完整案例
 
 **1,864 个分级条目，逐词配图**　绘画有 437 项，其余 20 个场景共 1,367 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
 
@@ -103,7 +115,19 @@
 
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
-Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an English section. The links below open the English text.
+Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
+
+### [Browse 841 additional tasks in English](workbook/README.md#english)
+
+Explore 841 illustrated task examples and 321 pairs of related terms with 642 individual diagrams. Shared lessons retain their original illustrations and count once.
+
+| Your question | Start here |
+| --- | --- |
+| How can everyone be visible in a group photo? | [Staggered rows](workbook/12.md#en-12-04) · [Photography comparisons](workbook/12.md#compare) |
+| Why did my order totals double after joining two tables? | [Join cardinality](workbook/06.md#en-06-09) · [Left join and anti-join](workbook/06.md#en-x06-5a) |
+| How do I try a term on my own material? | [Search and copy prompts offline](workbook/README.md#reader) |
+
+The original 21 walkthroughs across seven fields and 147 lessons remain available below.
 
 > [**437 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [497 illustrated terms](01-画图与设计/01-AI绘画/atlas/figures/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
 
@@ -115,7 +139,7 @@ Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an Engli
 
 Try an example　[Cubism](01-画图与设计/01-AI绘画/atlas/01-art.md#en-x01) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Simpson’s paradox](06-编程与数据/18-表格分析/README.md#en-x07)
 
-## Browse by task
+## Original walkthroughs
 
 **1,864 illustrated entries at three levels**　Explore 437 illustration choices, 1,367 choices across 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
 
