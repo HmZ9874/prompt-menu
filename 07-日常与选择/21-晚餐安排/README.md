@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../21-晚餐安排.md)
 
-# 晚餐安排 · 20 项分级菜单
+# 晚餐安排 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t21)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t21)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 干湿搭配 | Moisture balance | 控制主食与汤汁的相对湿润程度。 | [确定菜式](01-确定菜式.md#zh) |
-| 出成率 | Yield percentage | 可用成品量与原料量之比。 | [食材分配](02-食材分配.md#zh) |
-| 切丝 | Julienne | 把食材切成细长条。 | [切配顺序](03-切配顺序.md#zh) |
-| 关键路径 | Critical path | 决定总用时的最长依赖工序链。 | [一口锅排程](04-一口锅排程.md#zh) |
-| 余热烹调 | Carryover cooking | 离开热源后食物内部仍因余热继续受热。 | [火候与状态](05-火候与状态.md#zh) |
-| 勾芡 | Starch thickening | 用淀粉浆增稠汤汁，缺原料时改用其他方法。 | [汁水补救](06-汁水补救.md#zh) |
-| 装盘 | Plating | 安排各组成部分在盘中的位置与分量。 | [装盘与复盘](07-装盘与复盘.md#zh) |
+| [干湿搭配](#zh-x01) | Moisture balance | 控制主食与汤汁的相对湿润程度。 | [确定菜式](01-确定菜式.md#zh) |
+| [出成率](#zh-x02) | Yield percentage | 可用成品量与原料量之比。 | [食材分配](02-食材分配.md#zh) |
+| [切丝](#zh-x03) | Julienne | 把食材切成细长条。 | [切配顺序](03-切配顺序.md#zh) |
+| [关键路径](#zh-x04) | Critical path | 决定总用时的最长依赖工序链。 | [一口锅排程](04-一口锅排程.md#zh) |
+| [余热烹调](#zh-x05) | Carryover cooking | 离开热源后食物内部仍因余热继续受热。 | [火候与状态](05-火候与状态.md#zh) |
+| [勾芡](#zh-x06) | Starch thickening | 用淀粉浆增稠汤汁，缺原料时改用其他方法。 | [汁水补救](06-汁水补救.md#zh) |
+| [装盘](#zh-x07) | Plating | 安排各组成部分在盘中的位置与分量。 | [装盘与复盘](07-装盘与复盘.md#zh) |
+| [毛料](#zh-x08) | As-purchased weight | 修整前购入食材的重量。 | [本页示例](#zh-x08) |
+| [沥水](#zh-x09) | Draining | 让多余液体从食材表面流走。 | [本页示例](#zh-x09) |
+| [薄芡](#zh-x10) | Light thickening | 让汤汁轻微挂勺仍能顺畅流动。 | [本页示例](#zh-x10) |
+| [校味](#zh-x11) | Final seasoning check | 接近出锅时再检查并微调味道。 | [本页示例](#zh-x11) |
+| [分量换算](#zh-x12) | Recipe scaling | 按人数或目标产量调整食材用量。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t21)
 
@@ -949,6 +954,407 @@
 
 > **示例或检查点**　同时记原量与剩量。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　干湿搭配 · Moisture balance
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　控制主食与汤汁的相对湿润程度。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排羹与凉菜。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排羹与凉菜。保留黄瓜脆感，控制拌汁用量。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排羹与凉菜。保留黄瓜脆感，控制拌汁用量。给出倒排步骤、
+估计时长和临上桌检查，只把示例重量当实测值。以「干湿搭配」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　两道都带大量汤汁会让口感趋同。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　出成率 · Yield percentage
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　可用成品量与原料量之比。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。计算黄瓜净料比例。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。计算黄瓜净料比例。用净重除毛重，
+再反算需要540克净料时的毛重。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。计算黄瓜净料比例。用净重除毛重，
+再反算需要540克净料时的毛重。给出倒排步骤、估计时长和临上桌检查，
+只把示例重量当实测值。以「出成率」为重点，解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　按毛重分份会高估可吃的量。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　切丝 · Julienne
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把食材切成细长条。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜切丝。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜切丝。先切等厚片再成丝，给出目标粗细。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜切丝。先切等厚片再成丝，给出目标粗细。给出倒排步骤、
+估计时长和临上桌检查，只把示例重量当实测值。以「切丝」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　粗细差异会影响拌后软化速度。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　关键路径 · Critical path
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　决定总用时的最长依赖工序链。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。找决定开饭时间的工序。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。找决定开饭时间的工序。
+列出必须串行的锅内步骤和可穿插的凉菜步骤。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。找决定开饭时间的工序。
+列出必须串行的锅内步骤和可穿插的凉菜步骤。给出倒排步骤、
+估计时长和临上桌检查，只把示例重量当实测值。以「关键路径」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　缩短有空档的步骤未必提前开饭。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　余热烹调 · Carryover cooking
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　离开热源后食物内部仍因余热继续受热。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排离火后的羹。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排离火后的羹。留意豆腐继续受热与羹体变化，再决定盛出时机。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排离火后的羹。留意豆腐继续受热与羹体变化，再决定盛出时机。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。
+以「余热烹调」为重点，解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　离火后锅体仍向食物传热。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　勾芡 · Starch thickening
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用淀粉浆增稠汤汁，缺原料时改用其他方法。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。写羹的勾芡步骤。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。写羹的勾芡步骤。先调匀淀粉水再分次加，观察挂勺程度。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。写羹的勾芡步骤。先调匀淀粉水再分次加，观察挂勺程度。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。以「勾芡」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　分次加入便于控制稠度和减少结团。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　装盘 · Plating
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　安排各组成部分在盘中的位置与分量。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。设计两道菜的摆放。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。设计两道菜的摆放。深碗盛羹、浅盘放黄瓜，擦净盘沿。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。设计两道菜的摆放。深碗盛羹、浅盘放黄瓜，擦净盘沿。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。以「装盘」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　器皿深度影响取用和汁液聚集。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　毛料 · As-purchased weight
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　修整前购入食材的重量。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。认出采购重量。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。认出采购重量。列出修整损耗克数并与净重相加核对。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。认出采购重量。列出修整损耗克数并与净重相加核对。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。以「毛料」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　采购和实际分餐使用不同重量。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　沥水 · Draining
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让多余液体从食材表面流走。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜沥水。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜沥水。在拌汁前查看盘底积水再调整调味。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排黄瓜沥水。在拌汁前查看盘底积水再调整调味。给出倒排步骤、
+估计时长和临上桌检查，只把示例重量当实测值。以「沥水」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　附着水会稀释调味汁。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　薄芡 · Light thickening
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让汤汁轻微挂勺仍能顺畅流动。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。描述薄芡目标。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。描述薄芡目标。以勺背薄膜和倒出流速判断停止点。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。描述薄芡目标。以勺背薄膜和倒出流速判断停止点。给出倒排步骤、
+估计时长和临上桌检查，只把示例重量当实测值。以「薄芡」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　可观察的状态比固定用量更能适应水量变化。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　校味 · Final seasoning check
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　接近出锅时再检查并微调味道。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排最后试味。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排最后试味。在羹达到目标稠度后少量调整，写停止条件。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。安排最后试味。在羹达到目标稠度后少量调整，写停止条件。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。以「校味」为重点，
+解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　收浓后味道可能比开始时更重。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　分量换算 · Recipe scaling
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按人数或目标产量调整食材用量。
+
+**初阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。把两人份改成四人份。
+```
+
+**中阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。把两人份改成四人份。先换算黄瓜，再检查锅容量与分批时间。
+```
+
+**高阶**
+
+```text
+两人晚餐，一口锅做蘑菇豆腐羹和拌黄瓜。黄瓜毛重300克，修整后270克，
+目标19点上桌。把两人份改成四人份。先换算黄瓜，再检查锅容量与分批时间。
+给出倒排步骤、估计时长和临上桌检查，只把示例重量当实测值。
+以「分量换算」为重点，解释一处判断及其依据。
+```
+
+**厨师为什么这样做**　食材能翻倍，锅的容量保持不变。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../21-晚餐安排.md)
 
 ---
@@ -959,9 +1365,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../21-晚餐安排.md#english)
 
-# Dinner planning · 20 choices at three levels
+# Dinner planning · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t21)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t21)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1004,17 +1410,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Moisture balance | 干湿搭配 | Balance moisture in the staple and sauce. | [Choosing a dish](01-确定菜式.md#english) |
-| Yield percentage | 出成率 | Usable output as a share of starting quantity. | [Portions](02-食材分配.md#english) |
-| Julienne | 切丝 | Cut ingredients into fine strips. | [Preparation order](03-切配顺序.md#english) |
-| Critical path | 关键路径 | Longest dependent sequence governing completion time. | [Scheduling one pan](04-一口锅排程.md#english) |
-| Carryover cooking | 余热烹调 | Retained heat continues cooking after removal from heat. | [Heat and texture](05-火候与状态.md#english) |
-| Starch thickening | 勾芡 | Thicken with a starch slurry when available. | [Excess liquid](06-汁水补救.md#english) |
-| Plating | 装盘 | Arrange food components and portions for serving. | [Serving and review](07-装盘与复盘.md#english) |
+| [Moisture balance](#en-x01) | 干湿搭配 | Balance moisture in the staple and sauce. | [Choosing a dish](01-确定菜式.md#english) |
+| [Yield percentage](#en-x02) | 出成率 | Usable output as a share of starting quantity. | [Portions](02-食材分配.md#english) |
+| [Julienne](#en-x03) | 切丝 | Cut ingredients into fine strips. | [Preparation order](03-切配顺序.md#english) |
+| [Critical path](#en-x04) | 关键路径 | Longest dependent sequence governing completion time. | [Scheduling one pan](04-一口锅排程.md#english) |
+| [Carryover cooking](#en-x05) | 余热烹调 | Retained heat continues cooking after removal from heat. | [Heat and texture](05-火候与状态.md#english) |
+| [Starch thickening](#en-x06) | 勾芡 | Thicken with a starch slurry when available. | [Excess liquid](06-汁水补救.md#english) |
+| [Plating](#en-x07) | 装盘 | Arrange food components and portions for serving. | [Serving and review](07-装盘与复盘.md#english) |
+| [As-purchased weight](#en-x08) | 毛料 | Weight of food before trimming. | [Worked example](#en-x08) |
+| [Draining](#en-x09) | 沥水 | Letting excess liquid run off food. | [Worked example](#en-x09) |
+| [Light thickening](#en-x10) | 薄芡 | A light coating that still pours easily. | [Worked example](#en-x10) |
+| [Final seasoning check](#en-x11) | 校味 | A final taste and seasoning adjustment before service. | [Worked example](#en-x11) |
+| [Recipe scaling](#en-x12) | 分量换算 | Adjusting ingredient amounts for servings or target yield. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t21)
 
@@ -1988,5 +2399,451 @@ next time.
 **Professional reasoning · Home cook**　Leftovers also reflect initial portions. Plan preferences before assembly.
 
 > **Example or check**　Log starting and remaining portions.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Moisture balance · 干湿搭配
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Balance moisture in the staple and sauce.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Balance soup and
+salad.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Balance soup and
+salad. Keep cucumber crisp and limit dressing.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Balance soup and
+salad. Keep cucumber crisp and limit dressing. Work backward with estimated
+durations and a final check. Treat only the supplied weights as measured.
+Explain one decision about Moisture balance and the evidence behind it.
+```
+
+**Professional reasoning · Cook**　Excess liquid makes textures less distinct.
+
+<a id="en-x02"></a>
+
+### Extension 02　Yield percentage · 出成率
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Usable output as a share of starting quantity.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Compute cucumber
+yield.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Compute cucumber
+yield. Divide trimmed by raw weight and scale to 540 g usable.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Compute cucumber
+yield. Divide trimmed by raw weight and scale to 540 g usable. Work backward
+with estimated durations and a final check. Treat only the supplied weights as
+measured. Explain one decision about Yield percentage and the evidence behind
+it.
+```
+
+**Professional reasoning · Cook**　Gross weight overstates usable portions.
+
+<a id="en-x03"></a>
+
+### Extension 03　Julienne · 切丝
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Cut ingredients into fine strips.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan cucumber
+strips.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan cucumber
+strips. Slice evenly before cutting strips and specify thickness.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan cucumber
+strips. Slice evenly before cutting strips and specify thickness. Work
+backward with estimated durations and a final check. Treat only the supplied
+weights as measured. Explain one decision about Julienne and the evidence
+behind it.
+```
+
+**Professional reasoning · Cook**　Uneven strips soften at different rates.
+
+<a id="en-x04"></a>
+
+### Extension 04　Critical path · 关键路径
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Longest dependent sequence governing completion time.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Find the steps
+controlling dinner time.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Find the steps
+controlling dinner time. List sequential pot work and salad steps that fit
+around it.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Find the steps
+controlling dinner time. List sequential pot work and salad steps that fit
+around it. Work backward with estimated durations and a final check. Treat
+only the supplied weights as measured. Explain one decision about Critical
+path and the evidence behind it.
+```
+
+**Professional reasoning · Cook**　Saving time on a step with slack may not advance dinner.
+
+<a id="en-x05"></a>
+
+### Extension 05　Carryover cooking · 余热烹调
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Retained heat continues cooking after removal from heat.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan the soup off
+heat.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan the soup off
+heat. Account for retained heat and texture before serving.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan the soup off
+heat. Account for retained heat and texture before serving. Work backward with
+estimated durations and a final check. Treat only the supplied weights as
+measured. Explain one decision about Carryover cooking and the evidence behind
+it.
+```
+
+**Professional reasoning · Cook**　The hot pot continues transferring heat.
+
+<a id="en-x06"></a>
+
+### Extension 06　Starch thickening · 勾芡
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Thicken with a starch slurry when available.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe
+thickening.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe
+thickening. Stir slurry smooth and add in stages while checking spoon coating.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe
+thickening. Stir slurry smooth and add in stages while checking spoon coating.
+Work backward with estimated durations and a final check. Treat only the
+supplied weights as measured. Explain one decision about Starch thickening and
+the evidence behind it.
+```
+
+**Professional reasoning · Cook**　Gradual additions help control thickness and clumping.
+
+<a id="en-x07"></a>
+
+### Extension 07　Plating · 装盘
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Arrange food components and portions for serving.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan serving
+dishes.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan serving
+dishes. Use deep bowls for soup and a shallow plate for cucumber and wipe
+rims.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Plan serving
+dishes. Use deep bowls for soup and a shallow plate for cucumber and wipe
+rims. Work backward with estimated durations and a final check. Treat only the
+supplied weights as measured. Explain one decision about Plating and the
+evidence behind it.
+```
+
+**Professional reasoning · Cook**　Vessel depth affects access and pooling.
+
+<a id="en-x08"></a>
+
+### Extension 08　As-purchased weight · 毛料
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Weight of food before trimming.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Identify purchase
+weight.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Identify purchase
+weight. List trimming loss and add it back to verify.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Identify purchase
+weight. List trimming loss and add it back to verify. Work backward with
+estimated durations and a final check. Treat only the supplied weights as
+measured. Explain one decision about As-purchased weight and the evidence
+behind it.
+```
+
+**Professional reasoning · Cook**　Purchasing and portioning use different weights.
+
+<a id="en-x09"></a>
+
+### Extension 09　Draining · 沥水
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Letting excess liquid run off food.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule
+draining.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule
+draining. Inspect pooling before dressing and adjust seasoning.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule
+draining. Inspect pooling before dressing and adjust seasoning. Work backward
+with estimated durations and a final check. Treat only the supplied weights as
+measured. Explain one decision about Draining and the evidence behind it.
+```
+
+**Professional reasoning · Cook**　Surface moisture dilutes dressing.
+
+<a id="en-x10"></a>
+
+### Extension 10　Light thickening · 薄芡
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A light coating that still pours easily.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe a light
+consistency.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe a light
+consistency. Use spoon film and pouring speed as stopping cues.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Describe a light
+consistency. Use spoon film and pouring speed as stopping cues. Work backward
+with estimated durations and a final check. Treat only the supplied weights as
+measured. Explain one decision about Light thickening and the evidence behind
+it.
+```
+
+**Professional reasoning · Cook**　Visible cues adapt to liquid volume better than a fixed dose.
+
+<a id="en-x11"></a>
+
+### Extension 11　Final seasoning check · 校味
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A final taste and seasoning adjustment before service.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule a final
+taste.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule a final
+taste. Adjust in small steps at final consistency and give a stopping cue.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Schedule a final
+taste. Adjust in small steps at final consistency and give a stopping cue.
+Work backward with estimated durations and a final check. Treat only the
+supplied weights as measured. Explain one decision about Final seasoning check
+and the evidence behind it.
+```
+
+**Professional reasoning · Cook**　Reduction can intensify seasoning.
+
+<a id="en-x12"></a>
+
+### Extension 12　Recipe scaling · 分量换算
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Adjusting ingredient amounts for servings or target yield.
+
+**Beginner**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Scale dinner to
+four.
+```
+
+**Intermediate**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Scale dinner to
+four. Scale cucumber first then check pot capacity and batch timing.
+```
+
+**Advanced**
+
+```text
+Dinner for two with one pot. Mushroom tofu soup and cucumber salad. Cucumber
+weighs 300 g before trimming and 270 g after. Serve at 7 pm. Scale dinner to
+four. Scale cucumber first then check pot capacity and batch timing. Work
+backward with estimated durations and a final check. Treat only the supplied
+weights as measured. Explain one decision about Recipe scaling and the
+evidence behind it.
+```
+
+**Professional reasoning · Cook**　Ingredient quantities can double while pot capacity stays fixed.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../21-晚餐安排.md#english)
