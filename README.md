@@ -10,6 +10,8 @@
 
 从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
 
+[设计学工作室 · 8 所院校课程分析](01-画图与设计/design-studio.md)　·　[15 讲双语图解](01-画图与设计/design-labs.md)　·　[43 篇研究导读](01-画图与设计/design-research.md)　·　[评图与答辩](01-画图与设计/design-review.md)
+
 [**标志设计 · 130 项图解**](01-画图与设计/03-标志设计/README.md)　[从一份书店委托开始](01-画图与设计/03-标志设计/studio.md#start) · [按 10 组专业细节选词](01-画图与设计/03-标志设计/studio.md#menu) · [离线组合提示词](workbook/reader.html)（下载并解压仓库后打开，点“标志设计”）
 
 ### [从论文到高阶提示词 · 60 道推演](workbook/EVIDENCE.md#cases)
@@ -122,6 +124,8 @@
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
 Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
+
+[Design studio · 8 curricula](01-画图与设计/design-studio.md)　·　[15 illustrated labs](01-画图与设计/design-labs.md)　·　[43 annotated readings](01-画图与设计/design-research.md)　·　[Critique and defence](01-画图与设计/design-review.md)
 
 [**Logo design · 130 illustrated choices**](01-画图与设计/03-标志设计/README.md#english)　[Sample brief](01-画图与设计/03-标志设计/studio.md#start) · [10 groups of design decisions](01-画图与设计/03-标志设计/studio.md#menu) · [Offline brief builder](workbook/reader.html) (extract the repository, open the reader and choose Logo design)
 
