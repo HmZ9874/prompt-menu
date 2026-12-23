@@ -14,9 +14,13 @@
 
 > [**248 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
 
+> [**中英专业术语索引**](TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](01-画图与设计/01-AI绘画/atlas/camera.md#zh)
+>
+> 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
+
 ## 按任务找提示词
 
-**648 个分级选项**　绘画有 248 项，其余 20 个场景各有 20 项。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
+**648 个分级选项，另附 60 个机位与运镜示例**　绘画有 248 项，其余 20 个场景各有 20 项。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
 
 | 大分区 | 小分区 |
 | --- | --- |
@@ -99,9 +103,13 @@ Explore 7 areas, 21 tasks and 147 lessons. Every page has a Chinese and an Engli
 
 > [**248 bilingual illustration choices**](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Three visual comparisons](01-画图与设计/01-AI绘画/atlas/gallery.md#english)
 
+> [**Bilingual terminology index**](TERMS.md#english) · [**60 camera terms and examples**](01-画图与设计/01-AI绘画/atlas/camera.md#english)
+>
+> Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
+
 ## Browse by task
 
-**648 choices at three levels**　Explore 248 illustration options and 20 options for each of the other 20 tasks. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
+**648 choices at three levels plus 60 camera examples**　Explore 248 illustration options and 20 options for each of the other 20 tasks. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
 
 | Area | Pick a task |
 | --- | --- |

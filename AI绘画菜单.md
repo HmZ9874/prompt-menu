@@ -200,6 +200,10 @@
 
 ## 04　镜头与视角
 
+> [**中英专业术语索引**](TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](01-画图与设计/01-AI绘画/atlas/camera.md#zh)
+>
+> 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
+
 ### 4.1　画面里要装下多少东西？这叫景别
 
 | 景别 | 看得见什么 |
@@ -548,6 +552,10 @@ D 表示你替我选并说明理由。我说“展开”时再列出这一组的
 <a id="en-camera"></a>
 
 ## 4. Camera and viewpoint
+
+> [**Bilingual terminology index**](TERMS.md#english) · [**60 camera terms and examples**](01-画图与设计/01-AI绘画/atlas/camera.md#english)
+>
+> Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
 ### Shot size
 
