@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../02-活动海报.md)
 
-# 活动海报 · 20 项分级菜单
+# 活动海报 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t02)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t02)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,24 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 字距 | Tracking | 一段文字整体的字符间隔。 | [远读标题](01-远读标题.md#zh) |
-| 行距 | Leading | 相邻文字行基线间的距离。 | [信息层级](02-信息层级.md#zh) |
-| 主视觉 | Key visual | 最能代表活动主题的画面。 | [主视觉](03-主视觉.md#zh) |
-| 留白 | White space | 元素之间有意空出的区域。 | [构图与留白](04-构图与留白.md#zh) |
-| 对比度 | Contrast ratio | 按前景与背景的相对亮度比较可读性。 | [颜色与可读性](05-颜色与可读性.md#zh) |
-| 二维码静区 | QR quiet zone | 二维码周边避免印刷干扰的空白。 | [行动指令](06-行动指令.md#zh) |
-| 裁切线 | Trim line | 成品预定切边的位置。 | [印前核对](07-印前核对.md#zh) |
+| [字距](#zh-x01) | Tracking | 一段文字整体的字符间隔。 | [远读标题](01-远读标题.md#zh) |
+| [行距](#zh-x02) | Leading | 相邻文字行基线间的距离。 | [信息层级](02-信息层级.md#zh) |
+| [主视觉](#zh-x03) | Key visual | 最能代表活动主题的画面。 | [主视觉](03-主视觉.md#zh) |
+| [留白](#zh-x04) | White space | 元素之间有意空出的区域。 | [构图与留白](04-构图与留白.md#zh) |
+| [对比度](#zh-x05) | Contrast ratio | 按前景与背景的相对亮度比较可读性。 | [颜色与可读性](05-颜色与可读性.md#zh) |
+| [二维码静区](#zh-x06) | QR quiet zone | 二维码周边避免印刷干扰的空白。 | [行动指令](06-行动指令.md#zh) |
+| [裁切线](#zh-x07) | Trim line | 成品预定切边的位置。 | [印前核对](07-印前核对.md#zh) |
+| [基线网格](#zh-x08) | Baseline grid | 让多行文字落在一组等距水平线上的排版参考。 | [本页示例](#zh-x08) |
+| [叠印](#zh-x09) | Overprint | 保留下层油墨再印上层颜色。 | [本页示例](#zh-x09) |
+| [有效分辨率](#zh-x10) | Effective PPI | 图片按最终印刷尺寸排放后每英寸的像素数。 | [本页示例](#zh-x10) |
+| [折口](#zh-x11) | Fold line | 纸张折叠的位置。 | [本页示例](#zh-x11) |
+| [孤行](#zh-x12) | Orphan line | 段落首行单独落在一栏或一页底部。 | [本页示例](#zh-x12) |
+
+延伸阅读 · [Adobe · White overprint](https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/white-overprint.html)
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t02)
 
@@ -910,6 +917,404 @@
 
 > **示例或检查点**　读对走反先检查板面朝向。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　字距 · Tracking
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　一段文字整体的字符间隔。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+调标题的整体字距。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+调标题的整体字距。比较默认和略松两版，时间数字单列。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+调标题的整体字距。比较默认和略松两版，时间数字单列。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「字距」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　字太散会把一个活动名读成几个词。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　行距 · Leading
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相邻文字行基线间的距离。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+排两行时间说明。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+排两行时间说明。让两行各自清楚，行间距小于与地址的间隔。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+排两行时间说明。让两行各自清楚，行间距小于与地址的间隔。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「行距」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　距离告诉人哪些内容是一组。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　主视觉 · Key visual
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　最能代表活动主题的画面。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+选一个代表电影夜的图案。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+选一个代表电影夜的图案。用银幕和草地做主体，避开时间区。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+选一个代表电影夜的图案。用银幕和草地做主体，避开时间区。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「主视觉」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　远看能辨出活动才值得人走近读。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　留白 · White space
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　元素之间有意空出的区域。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+给入场信息留空。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+给入场信息留空。挪走装饰星点，让入口与时间独立成块。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+给入场信息留空。挪走装饰星点，让入口与时间独立成块。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「留白」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　空隙能切开相邻信息又不增加线条。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　对比度 · Contrast ratio
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按前景与背景的相对亮度比较可读性。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查时间与底色的对比。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查时间与底色的对比。比较白字压照片与白字压深色块，缺色值不报数。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查时间与底色的对比。比较白字压照片与白字压深色块，缺色值不报数。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「对比度」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　照片局部高光可能吞掉某位数字。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　二维码静区 · QR quiet zone
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　二维码周边避免印刷干扰的空白。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+为报名码留净空。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+为报名码留净空。按供码方要求移开边框，用等大实码试扫。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+为报名码留净空。按供码方要求移开边框，用等大实码试扫。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。
+以「二维码静区」为重点，解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　周围花纹会干扰识别边界。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　裁切线 · Trim line
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　成品预定切边的位置。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出成品边界。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出成品边界。区分纸张外缘、裁后尺寸与满版图边缘。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出成品边界。区分纸张外缘、裁后尺寸与满版图边缘。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「裁切线」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　把纸边当成品边会让整体偏位。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　基线网格 · Baseline grid
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让多行文字落在一组等距水平线上的排版参考。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+对齐时间和说明。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+对齐时间和说明。让数字与同排汉字共用基准，标题可跨行。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+对齐时间和说明。让数字与同排汉字共用基准，标题可跨行。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。
+以「基线网格」为重点，解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　跨栏错行容易把开映看成入场。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　叠印 · Overprint
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　保留下层油墨再印上层颜色。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查文字叠印设置。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查文字叠印设置。在分色预览中检查白字是否消失，列出需要挖空的对象。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+检查文字叠印设置。在分色预览中检查白字是否消失，列出需要挖空的对象。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「叠印」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　普通屏幕预览可能看不出错误叠印。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　有效分辨率 · Effective PPI
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　图片按最终印刷尺寸排放后每英寸的像素数。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+估算主图清晰度。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+估算主图清晰度。宽2400像素排8英寸再放宽到12英寸，
+算两版并对照印厂要求。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+估算主图清晰度。宽2400像素排8英寸再放宽到12英寸，
+算两版并对照印厂要求。给出排版标注和纸样验收方法，
+检查三秒内能否分清两个时间。以「有效分辨率」为重点，解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　放大同一张图会降低每英寸像素数。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　折口 · Fold line
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　纸张折叠的位置。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出对折位置。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出对折位置。给对折派发版移开跨折时间和扫码区。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+标出对折位置。给对折派发版移开跨折时间和扫码区。给出排版标注和纸样验收方法，
+检查三秒内能否分清两个时间。以「折口」为重点，解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　折痕变形会妨碍识读。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　孤行 · Orphan line
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　段落首行单独落在一栏或一页底部。
+
+**初阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+找出栏底孤行。
+```
+
+**中阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+找出栏底孤行。让自带坐垫的说明整段换栏，保持字号。
+```
+
+**高阶**
+
+```text
+社区电影夜海报，周六草坪入口，19点入场，19点半开映，自带坐垫。
+找出栏底孤行。让自带坐垫的说明整段换栏，保持字号。
+给出排版标注和纸样验收方法，检查三秒内能否分清两个时间。以「孤行」为重点，
+解释一处判断及其依据。
+```
+
+**平面设计师为什么这样做**　分开的句子容易让读者错过条件。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../02-活动海报.md)
 
 ---
@@ -920,9 +1325,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../02-活动海报.md#english)
 
-# Event posters · 20 choices at three levels
+# Event posters · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t02)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t02)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -965,17 +1370,24 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Tracking | 字距 | Overall spacing across a run of type. | [Headlines from a distance](01-远读标题.md#english) |
-| Leading | 行距 | Distance between successive text baselines. | [Reading order](02-信息层级.md#english) |
-| Key visual | 主视觉 | Image carrying the event identity. | [Key visual](03-主视觉.md#english) |
-| White space | 留白 | Deliberate open areas between elements. | [Composition and space](04-构图与留白.md#english) |
-| Contrast ratio | 对比度 | Compare relative luminance of foreground and background. | [Color and readability](05-颜色与可读性.md#english) |
-| QR quiet zone | 二维码静区 | Blank border protecting a QR symbol from interference. | [Call to action](06-行动指令.md#english) |
-| Trim line | 裁切线 | Intended finished edge of printed material. | [Preflight checks](07-印前核对.md#english) |
+| [Tracking](#en-x01) | 字距 | Overall spacing across a run of type. | [Headlines from a distance](01-远读标题.md#english) |
+| [Leading](#en-x02) | 行距 | Distance between successive text baselines. | [Reading order](02-信息层级.md#english) |
+| [Key visual](#en-x03) | 主视觉 | Image carrying the event identity. | [Key visual](03-主视觉.md#english) |
+| [White space](#en-x04) | 留白 | Deliberate open areas between elements. | [Composition and space](04-构图与留白.md#english) |
+| [Contrast ratio](#en-x05) | 对比度 | Compare relative luminance of foreground and background. | [Color and readability](05-颜色与可读性.md#english) |
+| [QR quiet zone](#en-x06) | 二维码静区 | Blank border protecting a QR symbol from interference. | [Call to action](06-行动指令.md#english) |
+| [Trim line](#en-x07) | 裁切线 | Intended finished edge of printed material. | [Preflight checks](07-印前核对.md#english) |
+| [Baseline grid](#en-x08) | 基线网格 | Regular horizontal guides for aligning lines of type. | [Worked example](#en-x08) |
+| [Overprint](#en-x09) | 叠印 | Printing one ink over another without knocking out the lower ink. | [Worked example](#en-x09) |
+| [Effective PPI](#en-x10) | 有效分辨率 | Pixels per inch at the placed print size. | [Worked example](#en-x10) |
+| [Fold line](#en-x11) | 折口 | Where a printed sheet folds. | [Worked example](#en-x11) |
+| [Orphan line](#en-x12) | 孤行 | The first line of a paragraph left at the foot of a column or page. | [Worked example](#en-x12) |
+
+Further reading · [Adobe · White overprint](https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/white-overprint.html)
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t02)
 
@@ -1939,5 +2351,427 @@ each side.
 **Professional reasoning · Poster designer**　Orientation can defeat correct reading. Wrong directions misroute real visitors.
 
 > **Example or check**　If people read right and walk wrong check orientation.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Tracking · 字距
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Overall spacing across a run of type.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Space the headline.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Space the headline. Compare normal and loose settings with
+times on a separate line.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Space the headline. Compare normal and loose settings with
+times on a separate line. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about
+Tracking and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Wide spacing can break the event name into fragments.
+
+<a id="en-x02"></a>
+
+### Extension 02　Leading · 行距
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Distance between successive text baselines.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Set the schedule on two lines.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Set the schedule on two lines. Keep lines distinct but closer
+to each other than to the address.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Set the schedule on two lines. Keep lines distinct but closer
+to each other than to the address. Deliver layout notes and a print proof test
+for distinguishing the two times in three seconds. Explain one decision about
+Leading and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Spacing signals which items belong together.
+
+<a id="en-x03"></a>
+
+### Extension 03　Key visual · 主视觉
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Image carrying the event identity.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Choose a motif for movie night.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Choose a motif for movie night. Feature a screen on grass and
+leave the time area clear.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Choose a motif for movie night. Feature a screen on grass and
+leave the time area clear. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about Key
+visual and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　A recognizable event draws people close enough to read.
+
+<a id="en-x04"></a>
+
+### Extension 04　White space · 留白
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Deliberate open areas between elements.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Clear space around entry details.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Clear space around entry details. Move stars away to isolate
+entrance and times.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Clear space around entry details. Move stars away to isolate
+entrance and times. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about
+White space and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Gaps separate information without adding rules.
+
+<a id="en-x05"></a>
+
+### Extension 05　Contrast ratio · 对比度
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Compare relative luminance of foreground and background.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check time against background.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check time against background. Compare white on photo with
+white on dark solid. Require color values for ratios.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check time against background. Compare white on photo with
+white on dark solid. Require color values for ratios. Deliver layout notes and
+a print proof test for distinguishing the two times in three seconds. Explain
+one decision about Contrast ratio and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　A local highlight can hide one digit.
+
+<a id="en-x06"></a>
+
+### Extension 06　QR quiet zone · 二维码静区
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Blank border protecting a QR symbol from interference.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Leave clear space around the sign-up code.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Leave clear space around the sign-up code. Follow supplied
+clearance specs and scan the actual code at print size.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Leave clear space around the sign-up code. Follow supplied
+clearance specs and scan the actual code at print size. Deliver layout notes
+and a print proof test for distinguishing the two times in three seconds.
+Explain one decision about QR quiet zone and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Patterns can interfere with edge detection.
+
+<a id="en-x07"></a>
+
+### Extension 07　Trim line · 裁切线
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Intended finished edge of printed material.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark the trim edge.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark the trim edge. Distinguish sheet edge, final trim and
+extended artwork.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark the trim edge. Distinguish sheet edge, final trim and
+extended artwork. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about Trim
+line and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Using the sheet edge as trim can shift the design.
+
+<a id="en-x08"></a>
+
+### Extension 08　Baseline grid · 基线网格
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Regular horizontal guides for aligning lines of type.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Align times with labels.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Align times with labels. Align each number with its label and
+let the title span rows.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Align times with labels. Align each number with its label and
+let the title span rows. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about
+Baseline grid and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Misalignment can associate a time with the wrong label.
+
+<a id="en-x09"></a>
+
+### Extension 09　Overprint · 叠印
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Printing one ink over another without knocking out the lower ink.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check overprint on text.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check overprint on text. Inspect separations for vanishing
+white type and list needed knockouts.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Check overprint on text. Inspect separations for vanishing
+white type and list needed knockouts. Deliver layout notes and a print proof
+test for distinguishing the two times in three seconds. Explain one decision
+about Overprint and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　A composite preview can hide overprint errors.
+
+<a id="en-x10"></a>
+
+### Extension 10　Effective PPI · 有效分辨率
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Pixels per inch at the placed print size.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Estimate image resolution.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Estimate image resolution. Compare 2400 pixels at 8 and 12
+inches against printer requirements.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Estimate image resolution. Compare 2400 pixels at 8 and 12
+inches against printer requirements. Deliver layout notes and a print proof
+test for distinguishing the two times in three seconds. Explain one decision
+about Effective PPI and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Enlarging the same file reduces pixel density.
+
+<a id="en-x11"></a>
+
+### Extension 11　Fold line · 折口
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Where a printed sheet folds.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark a center fold.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark a center fold. Move times and code off the crease on
+folded handouts.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Mark a center fold. Move times and code off the crease on
+folded handouts. Deliver layout notes and a print proof test for
+distinguishing the two times in three seconds. Explain one decision about Fold
+line and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　Creases distort small details.
+
+<a id="en-x12"></a>
+
+### Extension 12　Orphan line · 孤行
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The first line of a paragraph left at the foot of a column or page.
+
+**Beginner**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Find isolated first lines.
+```
+
+**Intermediate**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Find isolated first lines. Move the whole cushion note
+together without shrinking type.
+```
+
+**Advanced**
+
+```text
+Community movie poster. Lawn gate on Saturday, doors at 7 pm, film at 7.30 pm.
+Bring a cushion. Find isolated first lines. Move the whole cushion note
+together without shrinking type. Deliver layout notes and a print proof test
+for distinguishing the two times in three seconds. Explain one decision about
+Orphan line and the evidence behind it.
+```
+
+**Professional reasoning · Graphic designer**　A split note makes the condition easier to miss.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../02-活动海报.md#english)
