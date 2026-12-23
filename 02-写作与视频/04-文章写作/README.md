@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../04-文章写作.md)
 
-# 文章写作 · 20 项分级菜单
+# 文章写作 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t04)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t04)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 目标读者 | Target audience | 文章优先服务的阅读人群。 | [读者与顾虑](01-读者与顾虑.md#zh) |
-| 论据 | Evidence | 支持中心判断的材料。 | [中心句](02-中心句.md#zh) |
-| 悬念式开头 | Curiosity lead | 先提出待解的问题再展开。 | [开头钩子](03-开头钩子.md#zh) |
-| 主题句 | Topic sentence | 说明本段要讲什么的句子。 | [结构与段落](04-结构与段落.md#zh) |
-| 转述 | Paraphrase | 用自己的话准确复述来源意思。 | [事实与场景](05-事实与场景.md#zh) |
-| 主动语态 | Active voice | 句子主语执行所述动作。 | [语气与节奏](06-语气与节奏.md#zh) |
-| 首尾呼应 | Circular structure | 结尾回应开头的形象或问题。 | [收尾与删改](07-收尾与删改.md#zh) |
+| [目标读者](#zh-x01) | Target audience | 文章优先服务的阅读人群。 | [读者与顾虑](01-读者与顾虑.md#zh) |
+| [论据](#zh-x02) | Evidence | 支持中心判断的材料。 | [中心句](02-中心句.md#zh) |
+| [悬念式开头](#zh-x03) | Curiosity lead | 先提出待解的问题再展开。 | [开头钩子](03-开头钩子.md#zh) |
+| [主题句](#zh-x04) | Topic sentence | 说明本段要讲什么的句子。 | [结构与段落](04-结构与段落.md#zh) |
+| [转述](#zh-x05) | Paraphrase | 用自己的话准确复述来源意思。 | [事实与场景](05-事实与场景.md#zh) |
+| [主动语态](#zh-x06) | Active voice | 句子主语执行所述动作。 | [语气与节奏](06-语气与节奏.md#zh) |
+| [首尾呼应](#zh-x07) | Circular structure | 结尾回应开头的形象或问题。 | [收尾与删改](07-收尾与删改.md#zh) |
+| [让步句](#zh-x08) | Concession | 承认对方说得有道理的部分再限定结论。 | [本页示例](#zh-x08) |
+| [论证桥梁](#zh-x09) | Warrant | 说明证据为什么能支持某个结论。 | [本页示例](#zh-x09) |
+| [限定语](#zh-x10) | Qualifier | 限制一句话成立范围的词。 | [本页示例](#zh-x10) |
+| [平行结构](#zh-x11) | Parallelism | 让同级信息用相似句式表达。 | [本页示例](#zh-x11) |
+| [小标题](#zh-x12) | Subheading | 概括下文的段间标题。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t04)
 
@@ -928,6 +933,405 @@
 
 > **示例或检查点**　其余五天无记录。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　目标读者 · Target audience
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　文章优先服务的阅读人群。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。写给首次来访的人。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。写给首次来访的人。把何时可来放在前面，删去内部会务词。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。写给首次来访的人。把何时可来放在前面，删去内部会务词。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「目标读者」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　读者要先判断自己能否赶上。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　论据 · Evidence
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　支持中心判断的材料。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给试点描述配证据。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给试点描述配证据。把12人次紧接在延长时段之后，注明未知项。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给试点描述配证据。把12人次紧接在延长时段之后，注明未知项。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「论据」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　证据的统计范围限定了结论。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　悬念式开头 · Curiosity lead
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　先提出待解的问题再展开。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用一个问题开篇。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用一个问题开篇。问多开一小时有没有人来，第二句揭晓。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用一个问题开篇。问多开一小时有没有人来，第二句揭晓。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「悬念式开头」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　及时兑现疑问能保留兴趣又避免夸张。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　主题句 · Topic sentence
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　说明本段要讲什么的句子。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。概括段落重点。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。概括段落重点。用一句话限定这段只谈试点使用情况。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。概括段落重点。用一句话限定这段只谈试点使用情况。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「主题句」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　清晰范围能筛掉无关背景。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　转述 · Paraphrase
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用自己的话准确复述来源意思。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用日常话改写记录。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用日常话改写记录。保留时间和计数单位，不加引号或动机。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。用日常话改写记录。保留时间和计数单位，不加引号或动机。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「转述」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　转述不能替来访者编造原因。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　主动语态 · Active voice
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　句子主语执行所述动作。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。把行动者写在前面。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。把行动者写在前面。用图书室作主语写开放安排，未知的决定者留空。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。把行动者写在前面。用图书室作主语写开放安排，未知的决定者留空。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「主动语态」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　明确主体有助追问，也避免猜测责任人。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　首尾呼应 · Circular structure
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　结尾回应开头的形象或问题。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。收尾回到开头的问题。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。收尾回到开头的问题。以多出来的一小时开篇，
+在结尾交代还要观察什么。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。收尾回到开头的问题。以多出来的一小时开篇，
+在结尾交代还要观察什么。交付短文并标注一处容易误读的句子，
+说明怎样避免把人次写成新增读者。以「首尾呼应」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　回到原问题能显示回答到了哪一步。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　让步句 · Concession
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　承认对方说得有道理的部分再限定结论。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。承认单次试点的局限。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。承认单次试点的局限。先承认样本有限，再保留当天观察。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。承认单次试点的局限。先承认样本有限，再保留当天观察。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「让步句」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　承认边界能避免把局部发现全盘抹掉。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　论证桥梁 · Warrant
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　说明证据为什么能支持某个结论。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。解释来访能证明什么。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。解释来访能证明什么。写清有人使用时段与值得长期开放之间缺什么。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。解释来访能证明什么。写清有人使用时段与值得长期开放之间缺什么。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「论证桥梁」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　把隐含前提写出才能检查跳步。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　限定语 · Qualifier
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　限制一句话成立范围的词。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给结论加时间范围。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给结论加时间范围。比较每周六和试点当日两种写法的含义。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。给结论加时间范围。比较每周六和试点当日两种写法的含义。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「限定语」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　一个时间词会改变承诺期限。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　平行结构 · Parallelism
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让同级信息用相似句式表达。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。并列写出已知和待查。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。并列写出已知和待查。用两个对称短句对照来访和借阅记录。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。并列写出已知和待查。用两个对称短句对照来访和借阅记录。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「平行结构」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　统一句法让读者看清差异落在哪里。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　小标题 · Subheading
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　概括下文的段间标题。
+
+**初阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。拟两个小标题。
+```
+
+**中阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。拟两个小标题。区分当天发生了什么和下次需要记什么。
+```
+
+**高阶**
+
+```text
+写给新住户。试点周六图书室延长开放一小时，最后一小时来访12人次，
+未统计借书量。拟两个小标题。区分当天发生了什么和下次需要记什么。
+交付短文并标注一处容易误读的句子，说明怎样避免把人次写成新增读者。
+以「小标题」为重点，解释一处判断及其依据。
+```
+
+**编辑为什么这样做**　扫读者能区分事实和建议。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../04-文章写作.md)
 
 ---
@@ -938,9 +1342,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../04-文章写作.md#english)
 
-# Article writing · 20 choices at three levels
+# Article writing · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t04)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t04)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1387,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Target audience | 目标读者 | The group a text primarily serves. | [Reader concerns](01-读者与顾虑.md#english) |
-| Evidence | 论据 | Material supporting a claim. | [Central claim](02-中心句.md#english) |
-| Curiosity lead | 悬念式开头 | Open with a question to be resolved. | [Opening lines](03-开头钩子.md#english) |
-| Topic sentence | 主题句 | Sentence expressing the paragraph's main point. | [Paragraph order](04-结构与段落.md#english) |
-| Paraphrase | 转述 | Restate a source faithfully in new wording. | [Scenes and facts](05-事实与场景.md#english) |
-| Active voice | 主动语态 | The grammatical subject performs the action. | [Voice and rhythm](06-语气与节奏.md#english) |
-| Circular structure | 首尾呼应 | The ending revisits an opening image or question. | [Closing edit](07-收尾与删改.md#english) |
+| [Target audience](#en-x01) | 目标读者 | The group a text primarily serves. | [Reader concerns](01-读者与顾虑.md#english) |
+| [Evidence](#en-x02) | 论据 | Material supporting a claim. | [Central claim](02-中心句.md#english) |
+| [Curiosity lead](#en-x03) | 悬念式开头 | Open with a question to be resolved. | [Opening lines](03-开头钩子.md#english) |
+| [Topic sentence](#en-x04) | 主题句 | Sentence expressing the paragraph's main point. | [Paragraph order](04-结构与段落.md#english) |
+| [Paraphrase](#en-x05) | 转述 | Restate a source faithfully in new wording. | [Scenes and facts](05-事实与场景.md#english) |
+| [Active voice](#en-x06) | 主动语态 | The grammatical subject performs the action. | [Voice and rhythm](06-语气与节奏.md#english) |
+| [Circular structure](#en-x07) | 首尾呼应 | The ending revisits an opening image or question. | [Closing edit](07-收尾与删改.md#english) |
+| [Concession](#en-x08) | 让步句 | Acknowledging a valid point before qualifying a claim. | [Worked example](#en-x08) |
+| [Warrant](#en-x09) | 论证桥梁 | Reasoning that links evidence to a claim. | [Worked example](#en-x09) |
+| [Qualifier](#en-x10) | 限定语 | Words that narrow the scope of a statement. | [Worked example](#en-x10) |
+| [Parallelism](#en-x11) | 平行结构 | Matching grammatical patterns for related ideas. | [Worked example](#en-x11) |
+| [Subheading](#en-x12) | 小标题 | A heading that previews a section. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t04)
 
@@ -1955,5 +2364,427 @@ remains uncertain.
 **Professional reasoning · Editor**　Visible changes help readers revise beliefs. Logging affects apparent frequency.
 
 > **Example or check**　Five days lack records.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Target audience · 目标读者
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The group a text primarily serves.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Address first-time visitors.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Address first-time visitors. Lead with access times and
+drop committee jargon.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Address first-time visitors. Lead with access times and
+drop committee jargon. Deliver a short piece and annotate one risky sentence
+to keep visits distinct from new readers. Explain one decision about Target
+audience and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Readers first need to know if they can make it.
+
+<a id="en-x02"></a>
+
+### Extension 02　Evidence · 论据
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Material supporting a claim.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Support the trial description.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Support the trial description. Attach visits to the extra
+hour and flag unknowns.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Support the trial description. Attach visits to the extra
+hour and flag unknowns. Deliver a short piece and annotate one risky sentence
+to keep visits distinct from new readers. Explain one decision about Evidence
+and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　The count limits what the claim can cover.
+
+<a id="en-x03"></a>
+
+### Extension 03　Curiosity lead · 悬念式开头
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Open with a question to be resolved.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Open with a question.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Open with a question. Ask if anyone came during the extra
+hour and answer immediately.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Open with a question. Ask if anyone came during the extra
+hour and answer immediately. Deliver a short piece and annotate one risky
+sentence to keep visits distinct from new readers. Explain one decision about
+Curiosity lead and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　A quick payoff builds interest without exaggeration.
+
+<a id="en-x04"></a>
+
+### Extension 04　Topic sentence · 主题句
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Sentence expressing the paragraph's main point.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. State the paragraph focus.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. State the paragraph focus. Limit the opening sentence to
+use during the trial.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. State the paragraph focus. Limit the opening sentence to
+use during the trial. Deliver a short piece and annotate one risky sentence to
+keep visits distinct from new readers. Explain one decision about Topic
+sentence and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　A clear scope helps cut tangents.
+
+<a id="en-x05"></a>
+
+### Extension 05　Paraphrase · 转述
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Restate a source faithfully in new wording.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Paraphrase the record.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Paraphrase the record. Keep time and units without
+inventing quotes or motives.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Paraphrase the record. Keep time and units without
+inventing quotes or motives. Deliver a short piece and annotate one risky
+sentence to keep visits distinct from new readers. Explain one decision about
+Paraphrase and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Paraphrase cannot supply visitor motives.
+
+<a id="en-x06"></a>
+
+### Extension 06　Active voice · 主动语态
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The grammatical subject performs the action.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Name the actor first.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Name the actor first. Make the library the subject and
+leave decision makers unnamed.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Name the actor first. Make the library the subject and
+leave decision makers unnamed. Deliver a short piece and annotate one risky
+sentence to keep visits distinct from new readers. Explain one decision about
+Active voice and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Naming known actors helps follow-up without assigning false responsibility.
+
+<a id="en-x07"></a>
+
+### Extension 07　Circular structure · 首尾呼应
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The ending revisits an opening image or question.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Return to the opening question.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Return to the opening question. Open on the extra hour and
+close with what remains to observe.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Return to the opening question. Open on the extra hour and
+close with what remains to observe. Deliver a short piece and annotate one
+risky sentence to keep visits distinct from new readers. Explain one decision
+about Circular structure and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　The return shows how far the evidence answers the question.
+
+<a id="en-x08"></a>
+
+### Extension 08　Concession · 让步句
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Acknowledging a valid point before qualifying a claim.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Acknowledge the single trial.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Acknowledge the single trial. Concede limited evidence and
+keep the observation.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Acknowledge the single trial. Concede limited evidence and
+keep the observation. Deliver a short piece and annotate one risky sentence to
+keep visits distinct from new readers. Explain one decision about Concession
+and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　A concession keeps a limited finding useful.
+
+<a id="en-x09"></a>
+
+### Extension 09　Warrant · 论证桥梁
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reasoning that links evidence to a claim.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Explain what visits establish.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Explain what visits establish. Identify the gap between use
+and a permanent extension.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Explain what visits establish. Identify the gap between use
+and a permanent extension. Deliver a short piece and annotate one risky
+sentence to keep visits distinct from new readers. Explain one decision about
+Warrant and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Stating assumptions exposes leaps in logic.
+
+<a id="en-x10"></a>
+
+### Extension 10　Qualifier · 限定语
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Words that narrow the scope of a statement.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Limit the claim in time.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Limit the claim in time. Compare every Saturday with the
+trial Saturday.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Limit the claim in time. Compare every Saturday with the
+trial Saturday. Deliver a short piece and annotate one risky sentence to keep
+visits distinct from new readers. Explain one decision about Qualifier and the
+evidence behind it.
+```
+
+**Professional reasoning · Editor**　One time phrase changes the duration of a promise.
+
+<a id="en-x11"></a>
+
+### Extension 11　Parallelism · 平行结构
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Matching grammatical patterns for related ideas.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Pair known and unknown facts.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Pair known and unknown facts. Use matched clauses for
+visits and loan records.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Pair known and unknown facts. Use matched clauses for
+visits and loan records. Deliver a short piece and annotate one risky sentence
+to keep visits distinct from new readers. Explain one decision about
+Parallelism and the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Matching syntax draws attention to the difference.
+
+<a id="en-x12"></a>
+
+### Extension 12　Subheading · 小标题
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A heading that previews a section.
+
+**Beginner**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Write two subheadings.
+```
+
+**Intermediate**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Write two subheadings. Separate what happened from what to
+record next.
+```
+
+**Advanced**
+
+```text
+Write for new residents. A Saturday library trial added an hour with 12 visits
+and no loan count. Write two subheadings. Separate what happened from what to
+record next. Deliver a short piece and annotate one risky sentence to keep
+visits distinct from new readers. Explain one decision about Subheading and
+the evidence behind it.
+```
+
+**Professional reasoning · Editor**　Skimmers can distinguish facts from recommendations.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../04-文章写作.md#english)
