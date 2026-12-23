@@ -1,0 +1,1796 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../16-小工具开发.md)
+
+# 小工具开发 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[重复录入](#zh-01) · [手工整理](#zh-02) · [重复计算](#zh-03)
+
+**拆开做一遍**　[功能切片](#zh-04) · [换行规范](#zh-05) · [状态过期](#zh-06) · [分配逻辑](#zh-07) · [数据最小化](#zh-08) · [错误恢复](#zh-09) · [交付测试](#zh-10)
+
+**换条件再试**　[只统计人数](#zh-11) · [姓名含逗号](#zh-12) · [实时更新](#zh-13) · [三位编号](#zh-14) · [刷新后恢复](#zh-15) · [无法选中](#zh-16) · [撤销后重贴](#zh-17)
+
+**交付前检查**　[整数边界](#zh-18) · [空值处理](#zh-19) · [可访问性](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 把姓名去重再编号。 | 只去空白行，两个同名者分别编号。 | 姓名不一定唯一，去重会少算人。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [最小功能](01-最小功能.md) | [功能切片](#zh-04) | [只统计人数](#zh-11) |
+| [输入规则](02-输入规则.md) | [换行规范](#zh-05) | [姓名含逗号](#zh-12) |
+| [界面状态](03-界面状态.md) | [状态过期](#zh-06) | [实时更新](#zh-13) |
+| [数据处理](04-数据处理.md) | [分配逻辑](#zh-07) | [三位编号](#zh-14) |
+| [数据边界](05-数据边界.md) | [数据最小化](#zh-08) | [刷新后恢复](#zh-15) |
+| [错误与恢复](06-错误与恢复.md) | [错误恢复](#zh-09) | [无法选中](#zh-16) |
+| [交付验收](07-交付验收.md) | [交付测试](#zh-10) | [撤销后重贴](#zh-17) |
+
+## 从用途开始
+
+> **读书记录小工具**　离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+
+<a id="zh-01"></a>
+
+### 01　重复录入
+
+[English](#en-01) · [本页目录](#zh) · [手工整理](#zh-02)
+
+**适合**　减少重复输入书名。
+
+**初阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+减少重复输入书名。
+```
+
+**中阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+减少重复输入书名。提交后只清分钟，显式切换书名，刷新丢失先告知。
+```
+
+**高阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+减少重复输入书名。提交后只清分钟，显式切换书名，刷新丢失先告知。
+给最小实现和一组手工测试，区分预期与实测。
+提供同一本书连续录两次和中途换书的测试，核对分钟归属。
+```
+
+**软件工程师为什么这样做**　保留所有字段会导致误提交。代码生成不表示已通过测试。
+
+> **示例或检查点**　第二次提交前分钟框应为空。
+
+<a id="zh-02"></a>
+
+### 02　手工整理
+
+[English](#en-02) · [本页目录](#zh) · [重复计算](#zh-03)
+
+**适合**　按书名整理记录。
+
+**初阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+按书名整理记录。
+```
+
+**中阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+按书名整理记录。明确仅去首尾空格，保留原始行顺序。
+```
+
+**高阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+按书名整理记录。明确仅去首尾空格，保留原始行顺序。
+给最小实现和一组手工测试，区分预期与实测。
+提供同一本书连续录两次和中途换书的测试，核对分钟归属。
+```
+
+**软件工程师为什么这样做**　自动合并近似书名可能混书。代码生成不表示已通过测试。
+
+> **示例或检查点**　上册与下册分开统计。
+
+<a id="zh-03"></a>
+
+### 03　重复计算
+
+[English](#en-03) · [本页目录](#zh) · [重复录入](#zh-01)
+
+**适合**　自动算每日总分钟。
+
+**初阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+自动算每日总分钟。
+```
+
+**中阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+自动算每日总分钟。限定非负整数，整行校验后再求和。
+```
+
+**高阶**
+
+```text
+读书记录小工具。离线网页，输入书名和当天阅读分钟数，不保存到服务器。
+自动算每日总分钟。限定非负整数，整行校验后再求和。
+给最小实现和一组手工测试，区分预期与实测。
+提供同一本书连续录两次和中途换书的测试，核对分钟归属。
+```
+
+**软件工程师为什么这样做**　字符串拼接会把10和5变成105。代码生成不表示已通过测试。
+
+> **示例或检查点**　预期15分钟。
+
+## 拆开做一遍
+
+> **离线分组器**　名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+
+<a id="zh-04"></a>
+
+### 04　功能切片
+
+[English](#en-04) · [本页目录](#zh) · [最小功能](01-最小功能.md) · [只统计人数](#zh-11)
+
+**适合**　写最小功能清单。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写最小功能清单。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写最小功能清单。从粘贴到两组展示走通，撤掉随机和导出。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写最小功能清单。从粘贴到两组展示走通，撤掉随机和导出。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　固定顺序才能复核结果。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　甲乙丙应分成甲丙和乙。
+
+<a id="zh-05"></a>
+
+### 05　换行规范
+
+[English](#en-05) · [本页目录](#zh) · [输入规则](02-输入规则.md) · [姓名含逗号](#zh-12)
+
+**适合**　处理不同系统的换行。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理不同系统的换行。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理不同系统的换行。覆盖回车换行、空行和只有空格的行。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理不同系统的换行。覆盖回车换行、空行和只有空格的行。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　空行若参与轮换会改变分组。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　先过滤空行再计算序号。
+
+<a id="zh-06"></a>
+
+### 06　状态过期
+
+[English](#en-06) · [本页目录](#zh) · [界面状态](03-界面状态.md) · [实时更新](#zh-13)
+
+**适合**　避免名单改了仍见旧组。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+避免名单改了仍见旧组。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+避免名单改了仍见旧组。画输入变化到重算之间的状态和按钮条件。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+避免名单改了仍见旧组。画输入变化到重算之间的状态和按钮条件。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　旧结果看似有效时易被复制。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　名单一改就标待更新。
+
+<a id="zh-07"></a>
+
+### 07　分配逻辑
+
+[English](#en-07) · [本页目录](#zh) · [数据处理](04-数据处理.md) · [三位编号](#zh-14)
+
+**适合**　写循环分配函数。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写循环分配函数。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写循环分配函数。按有效行从零编号取余，测试奇数人数。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+写循环分配函数。按有效行从零编号取余，测试奇数人数。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　下标起点决定谁进入第一组。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　5人应为3和2。
+
+<a id="zh-08"></a>
+
+### 08　数据最小化
+
+[English](#en-08) · [本页目录](#zh) · [数据边界](05-数据边界.md) · [刷新后恢复](#zh-15)
+
+**适合**　说明姓名留在哪里。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+说明姓名留在哪里。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+说明姓名留在哪里。检查网络请求、浏览器存储和调试输出。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+说明姓名留在哪里。检查网络请求、浏览器存储和调试输出。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　不联网仍可能在本地留痕。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　不把姓名写入日志。
+
+<a id="zh-09"></a>
+
+### 09　错误恢复
+
+[English](#en-09) · [本页目录](#zh) · [错误与恢复](06-错误与恢复.md) · [无法选中](#zh-16)
+
+**适合**　处理空名单与误清空。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理空名单与误清空。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理空名单与误清空。空名单显示提示，非空清除前允许取消。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+处理空名单与误清空。空名单显示提示，非空清除前允许取消。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　取消比事后恢复更少依赖备份。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　取消后保留原文与结果。
+
+<a id="zh-10"></a>
+
+### 10　交付测试
+
+[English](#en-10) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [撤销后重贴](#zh-17)
+
+**适合**　列三组验收用例。
+
+**初阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+列三组验收用例。
+```
+
+**中阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+列三组验收用例。含重名、空白和连续修改，核对总人数守恒。
+```
+
+**高阶**
+
+```text
+离线分组器。名单按行输入，依序循环分到两组，允许重名，不联网，不持久化。
+列三组验收用例。含重名、空白和连续修改，核对总人数守恒。
+给实现片段、输入输出例和失败时保留项。
+用甲、空行、乙、甲四行走一遍，核对两个同名者的实际位置。
+```
+
+**软件工程师为什么这样做**　人数相加可发现漏行但无法验证顺序。可重复的输入让回归检查有基准。
+
+> **示例或检查点**　还要逐组核对成员位置。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　只统计人数
+
+[English](#en-11) · [本页目录](#zh) · [最小功能](01-最小功能.md) · [功能切片](#zh-04)
+
+**变化**　若只要人数，哪些操作可以删去？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　输入小禾、空行、小禾，最终必须有两行，编号 1 和 2。
+按以下新条件处理　若只要人数，哪些操作可以删去？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　输入小禾、空行、小禾，最终必须有两行，编号 1 和 2。
+按以下新条件处理　若只要人数，哪些操作可以删去？
+保留输入清理和重名规则，列出可删界面与回归测试。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　输入小禾、空行、小禾，最终必须有两行，编号 1 和 2。
+按以下新条件处理　若只要人数，哪些操作可以删去？
+保留输入清理和重名规则，列出可删界面与回归测试。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　人数统计仍依赖逐行清理与保留重名。去掉无关操作能缩小测试范围，核心计数规则仍要覆盖。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可去掉编号排版与复制整份名单，仍要处理空行、同名者和总人数。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　姓名含逗号
+
+[English](#en-12) · [本页目录](#zh) · [输入规则](02-输入规则.md) · [换行规范](#zh-05)
+
+**变化**　如果名字里允许逗号，还能按逗号拆分吗？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“ 林 小雨 ”去首尾后仍是“林 小雨”，不改成“林小雨”。
+按以下新条件处理　如果名字里允许逗号，还能按逗号拆分吗？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“ 林 小雨 ”去首尾后仍是“林 小雨”，不改成“林小雨”。
+按以下新条件处理　如果名字里允许逗号，还能按逗号拆分吗？
+给一个含逗号、一个含空格的样本和逐行输出。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“ 林 小雨 ”去首尾后仍是“林 小雨”，不改成“林小雨”。
+按以下新条件处理　如果名字里允许逗号，还能按逗号拆分吗？
+给一个含逗号、一个含空格的样本和逐行输出。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　一行一人的输入约定已经确定分隔符。再按逗号切一次会把同一个人的姓名拆成两条。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+不要额外按逗号拆分。每行一人的约定已经给出边界，逗号应当按姓名内容保留。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　实时更新
+
+[English](#en-13) · [本页目录](#zh) · [界面状态](03-界面状态.md) · [状态过期](#zh-06)
+
+**变化**　若改成输入时自动更新，还需要哪个状态？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　修改输入后显示“请重新整理”，暂时停用复制。
+按以下新条件处理　若改成输入时自动更新，还需要哪个状态？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　修改输入后显示“请重新整理”，暂时停用复制。
+按以下新条件处理　若改成输入时自动更新，还需要哪个状态？
+列空输入、输入中、已更新与清空四个状态。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　修改输入后显示“请重新整理”，暂时停用复制。
+按以下新条件处理　若改成输入时自动更新，还需要哪个状态？
+列空输入、输入中、已更新与清空四个状态。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　实时计算会缩短等待过程，空值和复制失败仍会发生。要让使用者知道当前结果对应哪次输入。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可省去“原文已改且未整理”的等待态，但仍需要没有有效输入、复制成功和复制失败的状态。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　三位编号
+
+[English](#en-14) · [本页目录](#zh) · [数据处理](04-数据处理.md) · [分配逻辑](#zh-07)
+
+**变化**　要把编号改成三位数，哪些测试结果不应变？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　只输入空行会得到空数组、空字符串和人数 0。
+按以下新条件处理　要把编号改成三位数，哪些测试结果不应变？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　只输入空行会得到空数组、空字符串和人数 0。
+按以下新条件处理　要把编号改成三位数，哪些测试结果不应变？
+测试1、99、100和1000，明确不允许截断。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　只输入空行会得到空数组、空字符串和人数 0。
+按以下新条件处理　要把编号改成三位数，哪些测试结果不应变？
+测试1、99、100和1000，明确不允许截断。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　补零只改展示。用第1000项检验实现是否错误截断，也能防止产生看似相同的编号。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+姓名顺序、人数、同名记录和内部空格都不应改变。只更新编号文本的预期值。若规则为至少三位，则1、99、100、1000分别显示001、099、100、1000。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　刷新后恢复
+
+[English](#en-15) · [本页目录](#zh) · [数据边界](05-数据边界.md) · [数据最小化](#zh-08)
+
+**变化**　若需要刷新后恢复，必须重新说明哪项存储约定？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　清空后可撤销一次，选择彻底清除后同时丢弃撤销缓存。
+按以下新条件处理　若需要刷新后恢复，必须重新说明哪项存储约定？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　清空后可撤销一次，选择彻底清除后同时丢弃撤销缓存。
+按以下新条件处理　若需要刷新后恢复，必须重新说明哪项存储约定？
+对照仅内存和本地保存的清除入口、期限和说明。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　清空后可撤销一次，选择彻底清除后同时丢弃撤销缓存。
+按以下新条件处理　若需要刷新后恢复，必须重新说明哪项存储约定？
+对照仅内存和本地保存的清除入口、期限和说明。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　跨刷新恢复意味着数据比当前页面活得更久。使用者需要知道谁还能看到名单以及怎样清除。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+重写保存位置、保留期限和删除方式，并说明刷新后谁还能读取保存的内容。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　无法选中
+
+[English](#en-16) · [本页目录](#zh) · [错误与恢复](06-错误与恢复.md) · [错误恢复](#zh-09)
+
+**变化**　若结果框也不能选中，该怎样提供备用路径？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“未能自动复制。名单仍在下方，请选中后手动复制。”
+按以下新条件处理　若结果框也不能选中，该怎样提供备用路径？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“未能自动复制。名单仍在下方，请选中后手动复制。”
+按以下新条件处理　若结果框也不能选中，该怎样提供备用路径？
+给纯文本备用出口与键盘验证步骤，不引入网络传输。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　“未能自动复制。名单仍在下方，请选中后手动复制。”
+按以下新条件处理　若结果框也不能选中，该怎样提供备用路径？
+给纯文本备用出口与键盘验证步骤，不引入网络传输。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　复制按钮与文本选择若依赖同一故障控件，备用操作也会失败。用可聚焦的独立文本区域复测。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可把结果放到可选中的只读文本框，提供全选操作并保留原始输入，别在失败时清空。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　撤销后重贴
+
+[English](#en-17) · [本页目录](#zh) · [交付验收](07-交付验收.md) · [交付测试](#zh-10)
+
+**变化**　撤销后再粘贴新名单，旧的结果还能被复制吗？
+
+**初阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　依次输入“小安”“A&B”“小安”，核对人数 3、顺序不变、符号原样显示。
+按以下新条件处理　撤销后再粘贴新名单，旧的结果还能被复制吗？
+```
+
+**中阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　依次输入“小安”“A&B”“小安”，核对人数 3、顺序不变、符号原样显示。
+按以下新条件处理　撤销后再粘贴新名单，旧的结果还能被复制吗？
+写按键序列、当前有效内容与复制结果三列验收表。
+```
+
+**高阶**
+
+```text
+原任务　做一个离线单文件网页。粘贴每行一个名字的名单，去首尾空格和空行，按原顺序编号，
+同名者都保留，显示总人数。不要联网。
+参考片段　依次输入“小安”“A&B”“小安”，核对人数 3、顺序不变、符号原样显示。
+按以下新条件处理　撤销后再粘贴新名单，旧的结果还能被复制吗？
+写按键序列、当前有效内容与复制结果三列验收表。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+给一个最小输入、精确预期和一个会使粗糙实现失败的用例。
+```
+
+**软件工程师的判断依据**　撤销和粘贴都会改变当前输入。每次变化后都核对可复制内容，才能发现屏幕和剪贴板的版本差。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+只能复制与当前输入一致的新名单。若旧结果仍显示，应先标记过期并停用复制。
+
+</details>
+
+## 交付前检查
+
+> **时长换算器**　将非负整数分钟转成小时和余下分钟，纯前端。
+
+<a id="zh-18"></a>
+
+### 18　整数边界
+
+[English](#en-18) · [本页目录](#zh) · [空值处理](#zh-19)
+
+**适合**　写换算函数。
+
+**初阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+写换算函数。
+```
+
+**中阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+写换算函数。用59、60、61验证商和余数。
+```
+
+**高阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+写换算函数。用59、60、61验证商和余数。
+给边界输入与明确预期，不声称已经运行。
+把空输入、零、六十与负数分开验收，指出界面应该保留或清掉的旧结果。
+```
+
+**软件工程师为什么这样做**　整点容易出现60分钟余数。示例是规格的一部分。
+
+> **示例或检查点**　60应为1小时0分。
+
+<a id="zh-19"></a>
+
+### 19　空值处理
+
+[English](#en-19) · [本页目录](#zh) · [可访问性](#zh-20)
+
+**适合**　区分空白与零。
+
+**初阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+区分空白与零。
+```
+
+**中阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+区分空白与零。先查原始输入再转数字，保留合法零。
+```
+
+**高阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+区分空白与零。先查原始输入再转数字，保留合法零。
+给边界输入与明确预期，不声称已经运行。
+把空输入、零、六十与负数分开验收，指出界面应该保留或清掉的旧结果。
+```
+
+**软件工程师为什么这样做**　自动转换可能吞掉空值。示例是规格的一部分。
+
+> **示例或检查点**　空白提示输入，零显示0分。
+
+<a id="zh-20"></a>
+
+### 20　可访问性
+
+[English](#en-20) · [本页目录](#zh) · [整数边界](#zh-18)
+
+**适合**　设计键盘操作。
+
+**初阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+设计键盘操作。
+```
+
+**中阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+设计键盘操作。关联输入标签和错误文本，检查焦点与结果通知。
+```
+
+**高阶**
+
+```text
+时长换算器。将非负整数分钟转成小时和余下分钟，纯前端。
+设计键盘操作。关联输入标签和错误文本，检查焦点与结果通知。
+给边界输入与明确预期，不声称已经运行。
+把空输入、零、六十与负数分开验收，指出界面应该保留或清掉的旧结果。
+```
+
+**软件工程师为什么这样做**　只靠红色无法说明错误原因。示例是规格的一部分。
+
+> **示例或检查点**　写明请输入非负整数。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../16-小工具开发.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../16-小工具开发.md#english)
+
+# Building a utility · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Repeated entry](#en-01) · [Manual sorting](#en-02) · [Recalculation](#en-03)
+
+**Work through one case**　[Vertical slice](#en-04) · [Line endings](#en-05) · [Stale output](#en-06) · [Assignment](#en-07) · [Data scope](#en-08) · [Recovery](#en-09) · [Acceptance](#en-10)
+
+**Change a constraint**　[Count only](#en-11) · [Embedded commas](#en-12) · [Live update](#en-13) · [Padded numbering](#en-14) · [Restore on reload](#en-15) · [Unselectable output](#en-16) · [Paste after undo](#en-17)
+
+**Check before delivery**　[Integer boundary](#en-18) · [Empty input](#en-19) · [Accessibility](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| Deduplicate names before numbering. | Remove blank lines and number both entries sharing a name. | Names need not be unique and deduplication may erase people. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Minimum feature set](01-最小功能.md#english) | [Vertical slice](#en-04) | [Count only](#en-11) |
+| [Input rules](02-输入规则.md#english) | [Line endings](#en-05) | [Embedded commas](#en-12) |
+| [Interface states](03-界面状态.md#english) | [Stale output](#en-06) | [Live update](#en-13) |
+| [Processing logic](04-数据处理.md#english) | [Assignment](#en-07) | [Padded numbering](#en-14) |
+| [Data boundaries](05-数据边界.md#english) | [Data scope](#en-08) | [Restore on reload](#en-15) |
+| [Copy recovery](06-错误与恢复.md#english) | [Recovery](#en-09) | [Unselectable output](#en-16) |
+| [Acceptance tests](07-交付验收.md#english) | [Acceptance](#en-10) | [Paste after undo](#en-17) |
+
+## Start with your goal
+
+> **Reading log utility**　Offline page for title and daily reading minutes. No server storage.
+
+<a id="en-01"></a>
+
+### 01　Repeated entry
+
+[简体中文](#zh-01) · [Contents](#english) · [Manual sorting](#en-02)
+
+**Use for**　Avoid retyping the title.
+
+**Beginner**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Avoid retyping the title.
+```
+
+**Intermediate**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Avoid retyping the title. Clear minutes after save, allow title change and warn
+about refresh loss.
+```
+
+**Advanced**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Avoid retyping the title. Clear minutes after save, allow title change and warn
+about refresh loss.
+Provide minimal implementation and one manual test. Separate expected and
+observed.
+Test repeated entry for one book and a midstream title change. Verify which
+minutes belong to which book.
+```
+
+**Professional reasoning · Software engineer**　Keeping all fields invites stale input. Generated code has not necessarily been tested.
+
+> **Example or check**　Minutes should clear before entry two.
+
+<a id="en-02"></a>
+
+### 02　Manual sorting
+
+[简体中文](#zh-02) · [Contents](#english) · [Recalculation](#en-03)
+
+**Use for**　Group entries by title.
+
+**Beginner**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Group entries by title.
+```
+
+**Intermediate**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Group entries by title. Trim outer spaces only and retain source order.
+```
+
+**Advanced**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Group entries by title. Trim outer spaces only and retain source order.
+Provide minimal implementation and one manual test. Separate expected and
+observed.
+Test repeated entry for one book and a midstream title change. Verify which
+minutes belong to which book.
+```
+
+**Professional reasoning · Software engineer**　Fuzzy matching may merge distinct books. Generated code has not necessarily been tested.
+
+> **Example or check**　Keep volume one and two separate.
+
+<a id="en-03"></a>
+
+### 03　Recalculation
+
+[简体中文](#zh-03) · [Contents](#english) · [Repeated entry](#en-01)
+
+**Use for**　Total daily minutes.
+
+**Beginner**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Total daily minutes.
+```
+
+**Intermediate**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Total daily minutes. Require nonnegative integers. Validate each row before
+summing.
+```
+
+**Advanced**
+
+```text
+Reading log utility. Offline page for title and daily reading minutes. No server
+storage.
+Total daily minutes. Require nonnegative integers. Validate each row before
+summing.
+Provide minimal implementation and one manual test. Separate expected and
+observed.
+Test repeated entry for one book and a midstream title change. Verify which
+minutes belong to which book.
+```
+
+**Professional reasoning · Software engineer**　Joining strings makes 10 and 5 into 105. Generated code has not necessarily been tested.
+
+> **Example or check**　Expect 15 minutes.
+
+## Work through one case
+
+> **Offline group maker**　Names by line, alternating into two groups. Allow duplicates. Offline, no persistence.
+
+<a id="en-04"></a>
+
+### 04　Vertical slice
+
+[简体中文](#zh-04) · [Contents](#english) · [Minimum feature set](01-最小功能.md#english) · [Count only](#en-11)
+
+**Use for**　Scope a working slice.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Scope a working slice.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Scope a working slice. Cover paste through display. Exclude randomization and
+export.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Scope a working slice. Cover paste through display. Exclude randomization and
+export.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Deterministic order makes output auditable. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　A B C becomes A C and B.
+
+<a id="en-05"></a>
+
+### 05　Line endings
+
+[简体中文](#zh-05) · [Contents](#english) · [Input rules](02-输入规则.md#english) · [Embedded commas](#en-12)
+
+**Use for**　Handle mixed line endings.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle mixed line endings.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle mixed line endings. Cover CRLF, blank and whitespace-only lines.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle mixed line endings. Cover CRLF, blank and whitespace-only lines.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Empty turns change assignment. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Filter blanks before indexing.
+
+<a id="en-06"></a>
+
+### 06　Stale output
+
+[简体中文](#zh-06) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Live update](#en-13)
+
+**Use for**　Prevent stale groups after edits.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Prevent stale groups after edits.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Prevent stale groups after edits. Map edit to recompute states and button rules.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Prevent stale groups after edits. Map edit to recompute states and button rules.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Stale results look usable. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Mark stale immediately on edit.
+
+<a id="en-07"></a>
+
+### 07　Assignment
+
+[简体中文](#zh-07) · [Contents](#english) · [Processing logic](04-数据处理.md#english) · [Padded numbering](#en-14)
+
+**Use for**　Write alternating assignment.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Write alternating assignment.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Write alternating assignment. Use zero-based parity and test odd counts.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Write alternating assignment. Use zero-based parity and test odd counts.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Index origin determines the first group. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Five should split three and two.
+
+<a id="en-08"></a>
+
+### 08　Data scope
+
+[简体中文](#zh-08) · [Contents](#english) · [Data boundaries](05-数据边界.md#english) · [Restore on reload](#en-15)
+
+**Use for**　Explain where names remain.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Explain where names remain.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Explain where names remain. Review network, browser storage and logs.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Explain where names remain. Review network, browser storage and logs.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Offline use can still leave local traces. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Keep names out of logs.
+
+<a id="en-09"></a>
+
+### 09　Recovery
+
+[简体中文](#zh-09) · [Contents](#english) · [Copy recovery](06-错误与恢复.md#english) · [Unselectable output](#en-16)
+
+**Use for**　Handle empty input and accidental clear.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle empty input and accidental clear.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle empty input and accidental clear. Explain empty input and let users cancel
+clearing.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Handle empty input and accidental clear. Explain empty input and let users cancel
+clearing.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Canceling avoids relying on backups. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Keep input and results after cancellation.
+
+<a id="en-10"></a>
+
+### 10　Acceptance
+
+[简体中文](#zh-10) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Paste after undo](#en-17)
+
+**Use for**　Draft three acceptance cases.
+
+**Beginner**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Draft three acceptance cases.
+```
+
+**Intermediate**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Draft three acceptance cases. Cover duplicates, blanks and edits. Check total
+preservation.
+```
+
+**Advanced**
+
+```text
+Offline group maker. Names by line, alternating into two groups. Allow duplicates.
+Offline, no persistence.
+Draft three acceptance cases. Cover duplicates, blanks and edits. Check total
+preservation.
+Give a snippet, input-output fixture and state to retain on failure.
+Trace four lines containing A, blank, B, A. Verify where both A entries land.
+```
+
+**Professional reasoning · Software engineer**　Totals detect omissions but not order. Repeatable inputs provide a regression baseline.
+
+> **Example or check**　Check member positions too.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Count only
+
+[简体中文](#zh-11) · [Contents](#english) · [Minimum feature set](01-最小功能.md#english) · [Vertical slice](#en-04)
+
+**Change**　What if only the count matters?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Alex, a blank line and Alex yield two numbered entries.
+Apply this change — What if only the count matters?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Alex, a blank line and Alex yield two numbered entries.
+Apply this change — What if only the count matters?
+Retain cleanup and duplicate rules. Identify removable controls and regression
+tests.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Alex, a blank line and Alex yield two numbered entries.
+Apply this change — What if only the count matters?
+Retain cleanup and duplicate rules. Identify removable controls and regression
+tests.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　Counts still depend on blank lines and duplicate names. Dropping unrelated features narrows testing while preserving core checks.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Drop formatted numbering and copying the full list. Keep blank handling, duplicate preservation and total.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Embedded commas
+
+[简体中文](#zh-12) · [Contents](#english) · [Input rules](02-输入规则.md#english) · [Line endings](#en-05)
+
+**Change**　Should commas start new names?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “ Lin Yu ” becomes “Lin Yu,” preserving the space inside.
+Apply this change — Should commas start new names?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “ Lin Yu ” becomes “Lin Yu,” preserving the space inside.
+Apply this change — Should commas start new names?
+Provide comma and space examples and exact row outputs.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “ Lin Yu ” becomes “Lin Yu,” preserving the space inside.
+Apply this change — Should commas start new names?
+Provide comma and space examples and exact row outputs.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　One person per line already defines the delimiter. A second split on commas can turn one name into two records.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+No. One line defines one name. Commas can be part of it.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Live update
+
+[简体中文](#zh-13) · [Contents](#english) · [Interface states](03-界面状态.md#english) · [Stale output](#en-06)
+
+**Change**　What changes with live updates?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — After editing, show “Process again” and disable copy temporarily.
+Apply this change — What changes with live updates?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — After editing, show “Process again” and disable copy temporarily.
+Apply this change — What changes with live updates?
+Cover empty, editing, current and cleared states.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — After editing, show “Process again” and disable copy temporarily.
+Apply this change — What changes with live updates?
+Cover empty, editing, current and cleared states.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　Live computation shortens waiting, while empty input and copy failure remain. Show which input the current output reflects.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+The waiting state can disappear. Empty, copy success and copy failure states remain.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Padded numbering
+
+[简体中文](#zh-14) · [Contents](#english) · [Processing logic](04-数据处理.md#english) · [Assignment](#en-07)
+
+**Change**　What should survive a move to three-digit numbers?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Blank lines alone yield an empty array, empty string and zero.
+Apply this change — What should survive a move to three-digit numbers?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Blank lines alone yield an empty array, empty string and zero.
+Apply this change — What should survive a move to three-digit numbers?
+Test 1, 99, 100 and 1000 without truncation.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Blank lines alone yield an empty array, empty string and zero.
+Apply this change — What should survive a move to three-digit numbers?
+Test 1, 99, 100 and 1000 without truncation.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　Padding affects display. Entry 1000 reveals truncation that could produce indistinguishable labels.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Order, count, duplicates and internal spaces. Update only the expected numbering format. For a minimum width of three, display 1, 99, 100 and 1000 as 001, 099, 100 and 1000.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Restore on reload
+
+[简体中文](#zh-15) · [Contents](#english) · [Data boundaries](05-数据边界.md#english) · [Data scope](#en-08)
+
+**Change**　What if refreshing must restore the list?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — A normal clear can be undone once. A full page purge discards the undo
+buffer too.
+Apply this change — What if refreshing must restore the list?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — A normal clear can be undone once. A full page purge discards the undo
+buffer too.
+Apply this change — What if refreshing must restore the list?
+Compare memory-only and local retention with deletion controls, duration and
+notice.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — A normal clear can be undone once. A full page purge discards the undo
+buffer too.
+Apply this change — What if refreshing must restore the list?
+Compare memory-only and local retention with deletion controls, duration and
+notice.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　Restoration outlives the page. Users need to know who can still see the list and how to clear it.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Specify storage location, retention period, access and deletion behavior.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Unselectable output
+
+[简体中文](#zh-16) · [Contents](#english) · [Copy recovery](06-错误与恢复.md#english) · [Recovery](#en-09)
+
+**Change**　What if the result isn't selectable?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “Automatic copy failed. Select the list below and copy it manually.”
+Apply this change — What if the result isn't selectable?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “Automatic copy failed. Select the list below and copy it manually.”
+Apply this change — What if the result isn't selectable?
+Give a plain-text fallback and keyboard check without network transfer.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — “Automatic copy failed. Select the list below and copy it manually.”
+Apply this change — What if the result isn't selectable?
+Give a plain-text fallback and keyboard check without network transfer.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　If copying and selection rely on the same broken control, the fallback fails too. Test an independently focusable text area.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Provide a selectable read-only text area and select-all action. Preserve the input.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Paste after undo
+
+[简体中文](#zh-17) · [Contents](#english) · [Acceptance tests](07-交付验收.md#english) · [Acceptance](#en-10)
+
+**Change**　After undo and a new paste, can you copy the old result?
+
+**Beginner**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Enter “Ana”, “A&B”, “Ana” on separate lines. Expect three rows in
+order and literal symbols.
+Apply this change — After undo and a new paste, can you copy the old result?
+```
+
+**Intermediate**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Enter “Ana”, “A&B”, “Ana” on separate lines. Expect three rows in
+order and literal symbols.
+Apply this change — After undo and a new paste, can you copy the old result?
+Tabulate actions, active text and expected clipboard content.
+```
+
+**Advanced**
+
+```text
+Original task — Build an offline single-file web page. Paste one name per line.
+Trim outer whitespace, ignore blank lines, number in order, retain identical names
+and show a total. No network calls.
+Reference — Enter “Ana”, “A&B”, “Ana” on separate lines. Expect three rows in
+order and literal symbols.
+Apply this change — After undo and a new paste, can you copy the old result?
+Tabulate actions, active text and expected clipboard content.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give minimal input, exact expected output and a case that would break a naive
+implementation.
+```
+
+**Professional reasoning · Software engineer**　Undo and paste both change input. Check the copy result after each transition to detect stale clipboard output.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Only the current result should be eligible. Mark any older result stale and disable copying it.
+
+</details>
+
+## Check before delivery
+
+> **Duration converter**　Convert nonnegative whole minutes into hours and remainder on device.
+
+<a id="en-18"></a>
+
+### 18　Integer boundary
+
+[简体中文](#zh-18) · [Contents](#english) · [Empty input](#en-19)
+
+**Use for**　Write the conversion.
+
+**Beginner**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Write the conversion.
+```
+
+**Intermediate**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Write the conversion. Check quotient and remainder at 59, 60 and 61.
+```
+
+**Advanced**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Write the conversion. Check quotient and remainder at 59, 60 and 61.
+List boundary inputs and expected results without claiming execution.
+Check blank, zero, sixty and a negative separately. Specify what should happen to
+a prior result.
+```
+
+**Professional reasoning · Software engineer**　Hour boundaries expose incorrect remainders. Examples help define the contract.
+
+> **Example or check**　60 gives one hour and zero minutes.
+
+<a id="en-19"></a>
+
+### 19　Empty input
+
+[简体中文](#zh-19) · [Contents](#english) · [Accessibility](#en-20)
+
+**Use for**　Distinguish blank from zero.
+
+**Beginner**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Distinguish blank from zero.
+```
+
+**Intermediate**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Distinguish blank from zero. Inspect raw input before numeric conversion. Preserve
+zero.
+```
+
+**Advanced**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Distinguish blank from zero. Inspect raw input before numeric conversion. Preserve
+zero.
+List boundary inputs and expected results without claiming execution.
+Check blank, zero, sixty and a negative separately. Specify what should happen to
+a prior result.
+```
+
+**Professional reasoning · Software engineer**　Coercion can erase missing values. Examples help define the contract.
+
+> **Example or check**　Prompt on blank, show zero for zero.
+
+<a id="en-20"></a>
+
+### 20　Accessibility
+
+[简体中文](#zh-20) · [Contents](#english) · [Integer boundary](#en-18)
+
+**Use for**　Design keyboard use.
+
+**Beginner**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Design keyboard use.
+```
+
+**Intermediate**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Design keyboard use. Link labels and errors. Check focus and result announcements.
+```
+
+**Advanced**
+
+```text
+Duration converter. Convert nonnegative whole minutes into hours and remainder on
+device.
+Design keyboard use. Link labels and errors. Check focus and result announcements.
+List boundary inputs and expected results without claiming execution.
+Check blank, zero, sixty and a negative separately. Specify what should happen to
+a prior result.
+```
+
+**Professional reasoning · Software engineer**　Color alone cannot explain failure. Examples help define the contract.
+
+> **Example or check**　Say enter a nonnegative integer.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../16-小工具开发.md#english)
