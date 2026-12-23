@@ -1,0 +1,1818 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../21-晚餐安排.md)
+
+# 晚餐安排 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[省时间](#zh-01) · [少洗碗](#zh-02) · [不添食材](#zh-03)
+
+**拆开做一遍**　[菜式选择](#zh-04) · [分量安排](#zh-05) · [切配厚度](#zh-06) · [占锅顺序](#zh-07) · [状态判断](#zh-08) · [汤量补救](#zh-09) · [出锅顺序](#zh-10)
+
+**换条件再试**　[米饭较干](#zh-11) · [偏好多蛋](#zh-12) · [无备用盘](#zh-13) · [备菜延误](#zh-14) · [大块炒蛋](#zh-15) · [番茄偏干](#zh-16) · [错峰吃饭](#zh-17)
+
+**交付前检查**　[偏好分配](#zh-18) · [色彩摆盘](#zh-19) · [复盘下次用量](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 同时炒蛋和收番茄汁。 | 一口锅先炒蛋暂盛，再炒番茄，最后合并。 | 两个独占锅的动作无法重叠。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [确定菜式](01-确定菜式.md) | [菜式选择](#zh-04) | [米饭较干](#zh-11) |
+| [食材分配](02-食材分配.md) | [分量安排](#zh-05) | [偏好多蛋](#zh-12) |
+| [切配顺序](03-切配顺序.md) | [切配厚度](#zh-06) | [无备用盘](#zh-13) |
+| [一口锅排程](04-一口锅排程.md) | [占锅顺序](#zh-07) | [备菜延误](#zh-14) |
+| [火候与状态](05-火候与状态.md) | [状态判断](#zh-08) | [大块炒蛋](#zh-15) |
+| [汁水补救](06-汁水补救.md) | [汤量补救](#zh-09) | [番茄偏干](#zh-16) |
+| [装盘与复盘](07-装盘与复盘.md) | [出锅顺序](#zh-10) | [错峰吃饭](#zh-17) |
+
+## 从用途开始
+
+> **两人冷面搭配**　两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+
+<a id="zh-01"></a>
+
+### 01　省时间
+
+[English](#en-01) · [本页目录](#zh) · [少洗碗](#zh-02)
+
+**适合**　排最快上桌顺序。
+
+**初阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+排最快上桌顺序。
+```
+
+**中阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+排最快上桌顺序。先松面再切配，不安排额外腌制。
+```
+
+**高阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+排最快上桌顺序。先松面再切配，不安排额外腌制。
+只用现有材料，列拌前与拌后检查。
+留一小份先试，说明什么状态下应停止继续加汁。
+```
+
+**家常菜厨师为什么这样做**　等待步骤不一定改善这顿饭。调味后很难单独撤回某一种配料。
+
+> **示例或检查点**　切好即拌。
+
+<a id="zh-02"></a>
+
+### 02　少洗碗
+
+[English](#en-02) · [本页目录](#zh) · [不添食材](#zh-03)
+
+**适合**　设计一碗拌匀法。
+
+**初阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+设计一碗拌匀法。
+```
+
+**中阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+设计一碗拌匀法。按碗剩余空间判断一次拌还是分两次。
+```
+
+**高阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+设计一碗拌匀法。按碗剩余空间判断一次拌还是分两次。
+只用现有材料，列拌前与拌后检查。
+留一小份先试，说明什么状态下应停止继续加汁。
+```
+
+**家常菜厨师为什么这样做**　过满会增加洒出和清理。调味后很难单独撤回某一种配料。
+
+> **示例或检查点**　装太满先分一半。
+
+<a id="zh-03"></a>
+
+### 03　不添食材
+
+[English](#en-03) · [本页目录](#zh) · [省时间](#zh-01)
+
+**适合**　只改黄瓜切法丰富口感。
+
+**初阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+只改黄瓜切法丰富口感。
+```
+
+**中阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+只改黄瓜切法丰富口感。对比细丝和薄片的挂汁与脆感。
+```
+
+**高阶**
+
+```text
+两人冷面搭配。两份可直接食用的熟面，黄瓜一根，现成调味汁，一只大碗。
+只改黄瓜切法丰富口感。对比细丝和薄片的挂汁与脆感。
+只用现有材料，列拌前与拌后检查。
+留一小份先试，说明什么状态下应停止继续加汁。
+```
+
+**家常菜厨师为什么这样做**　切法改变比表面积和咀嚼感。调味后很难单独撤回某一种配料。
+
+> **示例或检查点**　细丝随面，薄片留脆。
+
+## 拆开做一遍
+
+> **一锅蘑菇青菜面**　两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。面包装建议煮6分钟。
+
+<a id="zh-04"></a>
+
+### 04　菜式选择
+
+[English](#en-04) · [本页目录](#zh) · [确定菜式](01-确定菜式.md) · [米饭较干](#zh-11)
+
+**适合**　比较汤面和拌面。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+比较汤面和拌面。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+比较汤面和拌面。考虑无滤网和只有水盐的限制。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+比较汤面和拌面。考虑无滤网和只有水盐的限制。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　拌面需要分离煮面水。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　汤面可少一道沥水。
+
+<a id="zh-05"></a>
+
+### 05　分量安排
+
+[English](#en-05) · [本页目录](#zh) · [食材分配](02-食材分配.md) · [偏好多蛋](#zh-12)
+
+**适合**　让两碗配料均衡。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+让两碗配料均衡。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+让两碗配料均衡。先确定每人一份面，分配蘑菇再补汤。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+让两碗配料均衡。先确定每人一份面，分配蘑菇再补汤。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　先舀汤会看不清固体分量。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　交替分面与菇。
+
+<a id="zh-06"></a>
+
+### 06　切配厚度
+
+[English](#en-06) · [本页目录](#zh) · [切配顺序](03-切配顺序.md) · [无备用盘](#zh-13)
+
+**适合**　检查蘑菇片与菜梗。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+检查蘑菇片与菜梗。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+检查蘑菇片与菜梗。把厚薄不一的片分开，列需要先下的部分。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+检查蘑菇片与菜梗。把厚薄不一的片分开，列需要先下的部分。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　厚实部分通常比薄叶需要更久。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　厚菇片先煮。
+
+<a id="zh-07"></a>
+
+### 07　占锅顺序
+
+[English](#en-07) · [本页目录](#zh) · [一口锅排程](04-一口锅排程.md) · [备菜延误](#zh-14)
+
+**适合**　写一锅时间轴。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+写一锅时间轴。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+写一锅时间轴。蘑菇预煮，下面后再排梗叶，指出何时按状态延长。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+写一锅时间轴。蘑菇预煮，下面后再排梗叶，指出何时按状态延长。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　面一旦入锅就有口感窗口。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　菇未熟先继续煮菇再下面。
+
+<a id="zh-08"></a>
+
+### 08　状态判断
+
+[English](#en-08) · [本页目录](#zh) · [火候与状态](05-火候与状态.md) · [大块炒蛋](#zh-15)
+
+**适合**　给面条熟度检查法。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+给面条熟度检查法。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+给面条熟度检查法。结合包装时长和面芯状态，不只报秒数。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+给面条熟度检查法。结合包装时长和面芯状态，不只报秒数。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　火力变化影响实际软硬。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　六分钟是检查参考点。
+
+<a id="zh-09"></a>
+
+### 09　汤量补救
+
+[English](#en-09) · [本页目录](#zh) · [汁水补救](06-汁水补救.md) · [番茄偏干](#zh-16)
+
+**适合**　汤偏少时怎样调整。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+汤偏少时怎样调整。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+汤偏少时怎样调整。列加水后回沸与重新调味顺序。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+汤偏少时怎样调整。列加水后回沸与重新调味顺序。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　补水会同时改变温度和盐度。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　少量补水，回沸后再调味。
+
+<a id="zh-10"></a>
+
+### 10　出锅顺序
+
+[English](#en-10) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [错峰吃饭](#zh-17)
+
+**适合**　安排两碗同时端出。
+
+**初阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+安排两碗同时端出。
+```
+
+**中阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+安排两碗同时端出。先分面再配菜，最后补汤，控制两碗等待差。
+```
+
+**高阶**
+
+```text
+一锅蘑菇青菜面。两人，干面两份，已洗切片的食用口蘑和小青菜，水、盐，一口锅。
+面包装建议煮6分钟。
+安排两碗同时端出。先分面再配菜，最后补汤，控制两碗等待差。
+把面条下锅当时间零点，食材充分煮熟，以包装说明和实际状态校正。
+如果面已接近目标口感但配菜还没熟，给不增加第二口锅的调整办法。
+```
+
+**家常菜厨师为什么这样做**　先盛的一碗会继续吸汤。锅大小和回沸速度会改变计时。
+
+> **示例或检查点**　两碗交替装。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　米饭较干
+
+[English](#en-11) · [本页目录](#zh) · [确定菜式](01-确定菜式.md) · [菜式选择](#zh-04)
+
+**变化**　换成干爽的米饭，哪一步可以大胆调整？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　若米饭偏湿且番茄多汁，盖饭更易控制。饭粒干爽时再比较炒饭。
+按以下新条件处理　换成干爽的米饭，哪一步可以大胆调整？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　若米饭偏湿且番茄多汁，盖饭更易控制。饭粒干爽时再比较炒饭。
+按以下新条件处理　换成干爽的米饭，哪一步可以大胆调整？
+比较分开浇汁和短时间拌匀，给停止加汁的状态。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　若米饭偏湿且番茄多汁，盖饭更易控制。饭粒干爽时再比较炒饭。
+按以下新条件处理　换成干爽的米饭，哪一步可以大胆调整？
+比较分开浇汁和短时间拌匀，给停止加汁的状态。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　干爽的米饭能容纳更多水分。保留一小份先试拌，就能判断汁量会不会让其余米饭结团。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可以把炒饭重新列为候选。先观察番茄收汁后的状态，再决定是否把饭倒进锅里翻炒。可先在一勺饭上试拌少量汁，若米粒开始黏成团就分开浇。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　偏好多蛋
+
+[English](#en-12) · [本页目录](#zh) · [食材分配](02-食材分配.md) · [分量安排](#zh-05)
+
+**变化**　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先切两只番茄，第三只根据果肉量和需要的汤汁决定是否加入。
+按以下新条件处理　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先切两只番茄，第三只根据果肉量和需要的汤汁决定是否加入。
+按以下新条件处理　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
+写先分蛋与混合后再分的差别，标出最少容器。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先切两只番茄，第三只根据果肉量和需要的汤汁决定是否加入。
+按以下新条件处理　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
+写先分蛋与混合后再分的差别，标出最少容器。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　混合后再挑蛋会把汁和番茄一起带走。先分配蛋块，就能独立控制每个人拿到多少。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+蛋块先单独分配，喜欢多蛋的一碗多放些，再分别添番茄和汤汁，总量不变。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　无备用盘
+
+[English](#en-13) · [本页目录](#zh) · [切配顺序](03-切配顺序.md) · [切配厚度](#zh-06)
+
+**变化**　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先盛好两碗饭，备好干净的盘子暂放炒蛋，再开始炒番茄。
+按以下新条件处理　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先盛好两碗饭，备好干净的盘子暂放炒蛋，再开始炒番茄。
+按以下新条件处理　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
+列炒蛋暂放位置与接触过生蛋的器具处理要求。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　先盛好两碗饭，备好干净的盘子暂放炒蛋，再开始炒番茄。
+按以下新条件处理　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
+列炒蛋暂放位置与接触过生蛋的器具处理要求。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　饭碗能兼作熟蛋的暂放处，腾出锅给番茄。先确认容器和用具适合盛放熟食。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可以把已经炒熟的鸡蛋分放在饭上，接着炒番茄，最后分浇汤汁，省去一次换盘。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　备菜延误
+
+[English](#en-14) · [本页目录](#zh) · [一口锅排程](04-一口锅排程.md) · [占锅顺序](#zh-07)
+
+**变化**　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　原分配为备料5、炒蛋3、炒番茄6、合并装盘3、余3分钟。
+按以下新条件处理　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　原分配为备料5、炒蛋3、炒番茄6、合并装盘3、余3分钟。
+按以下新条件处理　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
+重排剩余分钟，标出不可并行的占锅步骤。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　原分配为备料5、炒蛋3、炒番茄6、合并装盘3、余3分钟。
+按以下新条件处理　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
+重排剩余分钟，标出不可并行的占锅步骤。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　慢了三分钟刚好用掉原有机动时间。两项都要占锅，压缩排程时先删可省的装饰动作。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+炒蛋和炒番茄都需要同一口锅，不能同时排。优先取消装饰步骤，避免把必要工序硬挤在一起。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　大块炒蛋
+
+[English](#en-15) · [本页目录](#zh) · [火候与状态](05-火候与状态.md) · [状态判断](#zh-08)
+
+**变化**　若想吃较大蛋块，翻动次数怎么变？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　蛋液凝成块后先盛出，番茄汁达到想要的稠度再放回，炒至蛋块熟透。
+按以下新条件处理　若想吃较大蛋块，翻动次数怎么变？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　蛋液凝成块后先盛出，番茄汁达到想要的稠度再放回，炒至蛋块熟透。
+按以下新条件处理　若想吃较大蛋块，翻动次数怎么变？
+按蛋液凝固状态描述推、停和翻，避免只给固定秒数。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　蛋液凝成块后先盛出，番茄汁达到想要的稠度再放回，炒至蛋块熟透。
+按以下新条件处理　若想吃较大蛋块，翻动次数怎么变？
+按蛋液凝固状态描述推、停和翻，避免只给固定秒数。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　频繁搅动会把刚凝结的蛋片打散。观察边缘凝结再成片推动，比规定翻动秒数更能控制大小。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+减少频繁划散，等蛋液开始凝结再用锅铲成片推动，保持较大的蛋块并炒熟。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　番茄偏干
+
+[English](#en-16) · [本页目录](#zh) · [汁水补救](06-汁水补救.md) · [汤量补救](#zh-09)
+
+**变化**　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　盖饭可留少量浓汁，炒饭先处理明显积水再拌入饭，最后调味。
+按以下新条件处理　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　盖饭可留少量浓汁，炒饭先处理明显积水再拌入饭，最后调味。
+按以下新条件处理　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
+标出停止收汁时机与保持湿润的做法，不新增食材。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　盖饭可留少量浓汁，炒饭先处理明显积水再拌入饭，最后调味。
+按以下新条件处理　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
+标出停止收汁时机与保持湿润的做法，不新增食材。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　剩汁少时继续加热会让调味更集中。看锅底剩多少可流动的汁，再决定何时合并。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+可以停止收浓，及时合并。再继续蒸发可能导致汁水不够，调味也会偏重。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　错峰吃饭
+
+[English](#en-17) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [出锅顺序](#zh-10)
+
+**变化**　若第二个人晚几分钟吃，最后哪一步可以推迟？
+
+**初阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　用锅铲把蛋块和番茄分到两碗，再把留在锅底的汁多给喜欢拌饭的人。
+按以下新条件处理　若第二个人晚几分钟吃，最后哪一步可以推迟？
+```
+
+**中阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　用锅铲把蛋块和番茄分到两碗，再把留在锅底的汁多给喜欢拌饭的人。
+按以下新条件处理　若第二个人晚几分钟吃，最后哪一步可以推迟？
+分开可提前完成和最后混合的步骤，说明口感变化。
+```
+
+**高阶**
+
+```text
+原任务　两人晚餐，只有一口炒锅、三个番茄、四个鸡蛋、两碗刚煮好的米饭、油和盐。
+希望二十分钟内吃上，少洗锅碗。
+参考片段　用锅铲把蛋块和番茄分到两碗，再把留在锅底的汁多给喜欢拌饭的人。
+按以下新条件处理　若第二个人晚几分钟吃，最后哪一步可以推迟？
+分开可提前完成和最后混合的步骤，说明口感变化。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+检查器具占用，给一个观察成品状态再决定是否继续的节点。
+```
+
+**家常菜厨师的判断依据**　错峰上桌时，饭与汁接触的时间也不同。推迟第二碗的浇汁动作能让两人吃到相近的口感。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+把第二碗的浇汁放到对方要吃时再做，避免米饭长时间吸汁，第一碗仍可按时上桌。
+
+</details>
+
+## 交付前检查
+
+> **三人水果拼盘**　已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+
+<a id="zh-18"></a>
+
+### 18　偏好分配
+
+[English](#en-18) · [本页目录](#zh) · [色彩摆盘](#zh-19)
+
+**适合**　安排三份拼盘。
+
+**初阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+安排三份拼盘。
+```
+
+**中阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+安排三份拼盘。先留无橙的一份，再分其余水果。
+```
+
+**高阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+安排三份拼盘。先留无橙的一份，再分其余水果。
+只调整分配和摆放，不改变食材。
+检查三份合计有没有超出现有水果，另写一项下次可验证的改法。
+```
+
+**家常菜厨师为什么这样做**　先混合再挑会留下味道。先处理偏好能减少返工。
+
+> **示例或检查点**　橙子单独放两份。
+
+<a id="zh-19"></a>
+
+### 19　色彩摆盘
+
+[English](#en-19) · [本页目录](#zh) · [复盘下次用量](#zh-20)
+
+**适合**　设计摆放顺序。
+
+**初阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计摆放顺序。
+```
+
+**中阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计摆放顺序。让相近颜色用葡萄隔开，说明无橙盘替代。
+```
+
+**高阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计摆放顺序。让相近颜色用葡萄隔开，说明无橙盘替代。
+只调整分配和摆放，不改变食材。
+检查三份合计有没有超出现有水果，另写一项下次可验证的改法。
+```
+
+**家常菜厨师为什么这样做**　色块分组比零散堆放更易辨认。先处理偏好能减少返工。
+
+> **示例或检查点**　无橙盘做两道弧形。
+
+<a id="zh-20"></a>
+
+### 20　复盘下次用量
+
+[English](#en-20) · [本页目录](#zh) · [偏好分配](#zh-18)
+
+**适合**　设计餐后记录。
+
+**初阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计餐后记录。
+```
+
+**中阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计餐后记录。按水果种类记剩余，不把一次偏好当长期规律。
+```
+
+**高阶**
+
+```text
+三人水果拼盘。已洗好并切好的苹果、橙子、葡萄各一份，一人不喜欢橙子。
+设计餐后记录。按水果种类记剩余，不把一次偏好当长期规律。
+只调整分配和摆放，不改变食材。
+检查三份合计有没有超出现有水果，另写一项下次可验证的改法。
+```
+
+**家常菜厨师为什么这样做**　剩余量也可能受初始分量影响。先处理偏好能减少返工。
+
+> **示例或检查点**　同时记原量与剩量。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../21-晚餐安排.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../21-晚餐安排.md#english)
+
+# Dinner planning · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Save time](#en-01) · [Minimize cleanup](#en-02) · [Use what is on hand](#en-03)
+
+**Work through one case**　[Dish format](#en-04) · [Portioning](#en-05) · [Cut size](#en-06) · [Pot sequence](#en-07) · [Texture check](#en-08) · [Liquid adjustment](#en-09) · [Serving order](#en-10)
+
+**Change a constraint**　[Drier rice](#en-11) · [Unequal portions](#en-12) · [No spare plate](#en-13) · [Prep overrun](#en-14) · [Large curds](#en-15) · [Dry tomatoes](#en-16) · [Staggered serving](#en-17)
+
+**Check before delivery**　[Preferences](#en-18) · [Presentation](#en-19) · [Next time](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| Cook eggs and reduce tomatoes at once. | Use one pan sequentially for eggs, then tomatoes. Combine at the end. | Exclusive pan steps cannot overlap. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Choosing a dish](01-确定菜式.md#english) | [Dish format](#en-04) | [Drier rice](#en-11) |
+| [Portions](02-食材分配.md#english) | [Portioning](#en-05) | [Unequal portions](#en-12) |
+| [Preparation order](03-切配顺序.md#english) | [Cut size](#en-06) | [No spare plate](#en-13) |
+| [Scheduling one pan](04-一口锅排程.md#english) | [Pot sequence](#en-07) | [Prep overrun](#en-14) |
+| [Heat and texture](05-火候与状态.md#english) | [Texture check](#en-08) | [Large curds](#en-15) |
+| [Excess liquid](06-汁水补救.md#english) | [Liquid adjustment](#en-09) | [Dry tomatoes](#en-16) |
+| [Serving and review](07-装盘与复盘.md#english) | [Serving order](#en-10) | [Staggered serving](#en-17) |
+
+## Start with your goal
+
+> **Cold noodles for two**　Two ready-to-eat noodle portions, one cucumber, prepared dressing and one large bowl.
+
+<a id="en-01"></a>
+
+### 01　Save time
+
+[简体中文](#zh-01) · [Contents](#english) · [Minimize cleanup](#en-02)
+
+**Use for**　Sequence a quick meal.
+
+**Beginner**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Sequence a quick meal.
+```
+
+**Intermediate**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Sequence a quick meal. Loosen noodles before slicing and skip extra marinating.
+```
+
+**Advanced**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Sequence a quick meal. Loosen noodles before slicing and skip extra marinating.
+Use listed items only. Check before and after mixing.
+Test a small portion and describe the cue for stopping the sauce.
+```
+
+**Professional reasoning · Home cook**　Waiting adds time without assured benefit. It is hard to undo dressing once mixed.
+
+> **Example or check**　Toss after slicing.
+
+<a id="en-02"></a>
+
+### 02　Minimize cleanup
+
+[简体中文](#zh-02) · [Contents](#english) · [Use what is on hand](#en-03)
+
+**Use for**　Plan one-bowl mixing.
+
+**Beginner**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Plan one-bowl mixing.
+```
+
+**Intermediate**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Plan one-bowl mixing. Use bowl headroom to choose one batch or two.
+```
+
+**Advanced**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Plan one-bowl mixing. Use bowl headroom to choose one batch or two.
+Use listed items only. Check before and after mixing.
+Test a small portion and describe the cue for stopping the sauce.
+```
+
+**Professional reasoning · Home cook**　Overfilling creates extra cleanup. It is hard to undo dressing once mixed.
+
+> **Example or check**　Halve the batch if full.
+
+<a id="en-03"></a>
+
+### 03　Use what is on hand
+
+[简体中文](#zh-03) · [Contents](#english) · [Save time](#en-01)
+
+**Use for**　Vary texture with cucumber cuts.
+
+**Beginner**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Vary texture with cucumber cuts.
+```
+
+**Intermediate**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Vary texture with cucumber cuts. Compare dressing pickup and crunch of strips and
+slices.
+```
+
+**Advanced**
+
+```text
+Cold noodles for two. Two ready-to-eat noodle portions, one cucumber, prepared
+dressing and one large bowl.
+Vary texture with cucumber cuts. Compare dressing pickup and crunch of strips and
+slices.
+Use listed items only. Check before and after mixing.
+Test a small portion and describe the cue for stopping the sauce.
+```
+
+**Professional reasoning · Home cook**　Geometry changes surface and bite. It is hard to undo dressing once mixed.
+
+> **Example or check**　Strips follow noodles, slices keep crunch.
+
+## Work through one case
+
+> **One-pot mushroom greens noodles**　Two servings of dry noodles, washed sliced button mushrooms and greens, water, salt and one pot. Pack suggests six minutes for noodles.
+
+<a id="en-04"></a>
+
+### 04　Dish format
+
+[简体中文](#zh-04) · [Contents](#english) · [Choosing a dish](01-确定菜式.md#english) · [Drier rice](#en-11)
+
+**Use for**　Compare soup and drained noodles.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Compare soup and drained noodles.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Compare soup and drained noodles. Consider lack of a strainer or extra seasonings.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Compare soup and drained noodles. Consider lack of a strainer or extra seasonings.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Drained noodles require separating liquid. Pot size and return to boil affect timing.
+
+> **Example or check**　Soup avoids a draining step.
+
+<a id="en-05"></a>
+
+### 05　Portioning
+
+[简体中文](#zh-05) · [Contents](#english) · [Portions](02-食材分配.md#english) · [Unequal portions](#en-12)
+
+**Use for**　Balance both servings.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Balance both servings.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Balance both servings. Plan one portion each and share mushrooms before broth.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Balance both servings. Plan one portion each and share mushrooms before broth.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Broth obscures portion sizes. Pot size and return to boil affect timing.
+
+> **Example or check**　Alternate noodles and mushrooms.
+
+<a id="en-06"></a>
+
+### 06　Cut size
+
+[简体中文](#zh-06) · [Contents](#english) · [Preparation order](03-切配顺序.md#english) · [No spare plate](#en-13)
+
+**Use for**　Check slices and stems.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Check slices and stems.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Check slices and stems. Separate uneven slices and identify early additions.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Check slices and stems. Separate uneven slices and identify early additions.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Thick pieces generally need longer than leaves. Pot size and return to boil affect timing.
+
+> **Example or check**　Start thick mushroom slices first.
+
+<a id="en-07"></a>
+
+### 07　Pot sequence
+
+[简体中文](#zh-07) · [Contents](#english) · [Scheduling one pan](04-一口锅排程.md#english) · [Prep overrun](#en-14)
+
+**Use for**　Build a one-pot timeline.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Build a one-pot timeline.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Build a one-pot timeline. Start mushrooms, add noodles, sequence stems and leaves
+and allow adjustment.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Build a one-pot timeline. Start mushrooms, add noodles, sequence stems and leaves
+and allow adjustment.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Noodle texture sets a timing window. Pot size and return to boil affect timing.
+
+> **Example or check**　Finish mushrooms before noodles if needed.
+
+<a id="en-08"></a>
+
+### 08　Texture check
+
+[简体中文](#zh-08) · [Contents](#english) · [Heat and texture](05-火候与状态.md#english) · [Large curds](#en-15)
+
+**Use for**　Describe noodle doneness checks.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Describe noodle doneness checks.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Describe noodle doneness checks. Combine package time with core texture rather
+than seconds alone.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Describe noodle doneness checks. Combine package time with core texture rather
+than seconds alone.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Heat affects final texture. Pot size and return to boil affect timing.
+
+> **Example or check**　Use six minutes as a checkpoint.
+
+<a id="en-09"></a>
+
+### 09　Liquid adjustment
+
+[简体中文](#zh-09) · [Contents](#english) · [Excess liquid](06-汁水补救.md#english) · [Dry tomatoes](#en-16)
+
+**Use for**　Adjust low broth.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Adjust low broth.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Adjust low broth. Sequence returning to boil and reseasoning after water.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Adjust low broth. Sequence returning to boil and reseasoning after water.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　Water changes temperature and salinity. Pot size and return to boil affect timing.
+
+> **Example or check**　Add gradually and reseason after reboiling.
+
+<a id="en-10"></a>
+
+### 10　Serving order
+
+[简体中文](#zh-10) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Staggered serving](#en-17)
+
+**Use for**　Serve both bowls together.
+
+**Beginner**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Serve both bowls together.
+```
+
+**Intermediate**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Serve both bowls together. Divide noodles, toppings then broth with little waiting
+between bowls.
+```
+
+**Advanced**
+
+```text
+One-pot mushroom greens noodles. Two servings of dry noodles, washed sliced button
+mushrooms and greens, water, salt and one pot. Pack suggests six minutes for
+noodles.
+Serve both bowls together. Divide noodles, toppings then broth with little waiting
+between bowls.
+Time from adding noodles. Cook ingredients through and check package guidance and
+actual texture.
+If the noodles are nearly ready but the vegetables need more time, adjust using
+just the same pot.
+```
+
+**Professional reasoning · Home cook**　The earlier bowl keeps absorbing broth. Pot size and return to boil affect timing.
+
+> **Example or check**　Alternate between bowls.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Drier rice
+
+[简体中文](#zh-11) · [Contents](#english) · [Choosing a dish](01-确定菜式.md#english) · [Dish format](#en-04)
+
+**Change**　What changes if the rice is dry?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Wet rice and juicy tomatoes favor a topping. Separate, dry grains
+invite a different comparison.
+Apply this change — What changes if the rice is dry?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Wet rice and juicy tomatoes favor a topping. Separate, dry grains
+invite a different comparison.
+Apply this change — What changes if the rice is dry?
+Compare separate sauce with brief mixing and name a stop cue.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Wet rice and juicy tomatoes favor a topping. Separate, dry grains
+invite a different comparison.
+Apply this change — What changes if the rice is dry?
+Compare separate sauce with brief mixing and name a stop cue.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Drier rice can take more moisture. Mix a small portion first to check whether the sauce will make the rest clump.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Reconsider fried rice. Check how much liquid remains before adding rice. Mix a little sauce into a spoonful first. If the grains start clumping, serve the sauce separately.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Unequal portions
+
+[简体中文](#zh-12) · [Contents](#english) · [Portions](02-食材分配.md#english) · [Portioning](#en-05)
+
+**Change**　One person wants more egg. Do you need another pan?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Cut two first. Add the third according to pulp and sauce needs.
+Apply this change — One person wants more egg. Do you need another pan?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Cut two first. Add the third according to pulp and sauce needs.
+Apply this change — One person wants more egg. Do you need another pan?
+Compare portioning eggs before and after combining and count dishes.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Cut two first. Add the third according to pulp and sauce needs.
+Apply this change — One person wants more egg. Do you need another pan?
+Compare portioning eggs before and after combining and count dishes.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Picking eggs out later moves sauce and tomatoes too. Portion eggs first to control each serving independently.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Divide the egg pieces unevenly before topping with tomatoes. Total ingredients stay the same.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　No spare plate
+
+[简体中文](#zh-13) · [Contents](#english) · [Preparation order](03-切配顺序.md#english) · [Cut size](#en-06)
+
+**Change**　What if there's no spare plate?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Portion the rice and ready a clean plate for eggs before starting.
+Apply this change — What if there's no spare plate?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Portion the rice and ready a clean plate for eggs before starting.
+Apply this change — What if there's no spare plate?
+Distinguish cooked egg holding from utensils that touched raw egg.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Portion the rice and ready a clean plate for eggs before starting.
+Apply this change — What if there's no spare plate?
+Distinguish cooked egg holding from utensils that touched raw egg.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Rice bowls can hold cooked eggs while the pan is used for tomatoes. Check that the dishes and utensils are ready for cooked food.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Put cooked eggs on the rice and finish with tomatoes from the same pan.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Prep overrun
+
+[简体中文](#zh-14) · [Contents](#english) · [Scheduling one pan](04-一口锅排程.md#english) · [Pot sequence](#en-07)
+
+**Change**　Preparation ran three minutes late. What cannot overlap?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Plan in minutes: prep 5, eggs 3, tomatoes 6, finish 3 and buffer 3.
+Apply this change — Preparation ran three minutes late. What cannot overlap?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Plan in minutes: prep 5, eggs 3, tomatoes 6, finish 3 and buffer 3.
+Apply this change — Preparation ran three minutes late. What cannot overlap?
+Rebudget remaining minutes and mark exclusive pan steps.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Plan in minutes: prep 5, eggs 3, tomatoes 6, finish 3 and buffer 3.
+Apply this change — Preparation ran three minutes late. What cannot overlap?
+Rebudget remaining minutes and mark exclusive pan steps.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　A three-minute delay consumes the planned slack. Both cooking steps need the pan, so cut optional garnishing first.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Eggs and tomato cooking both need the pan. Drop garnish rather than overlap exclusive steps.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Large curds
+
+[简体中文](#zh-15) · [Contents](#english) · [Heat and texture](05-火候与状态.md#english) · [Texture check](#en-08)
+
+**Change**　How do you get larger curds?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Set the curds aside, reduce the sauce, return the eggs and finish
+cooking them through.
+Apply this change — How do you get larger curds?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Set the curds aside, reduce the sauce, return the eggs and finish
+cooking them through.
+Apply this change — How do you get larger curds?
+Describe push, pause and fold by set rather than fixed seconds.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Set the curds aside, reduce the sauce, return the eggs and finish
+cooking them through.
+Apply this change — How do you get larger curds?
+Describe push, pause and fold by set rather than fixed seconds.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Frequent stirring breaks newly set sheets. Watch for set edges before pushing broad pieces to control size across different heat levels.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Let the mixture start setting, then push it in broad sections with fewer strokes.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Dry tomatoes
+
+[简体中文](#zh-16) · [Contents](#english) · [Excess liquid](06-汁水补救.md#english) · [Liquid adjustment](#en-09)
+
+**Change**　What if only a thin layer of sauce remains?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Keep some thick sauce for a topping. Reduce standing water before
+frying rice. Season at the end.
+Apply this change — What if only a thin layer of sauce remains?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Keep some thick sauce for a topping. Reduce standing water before
+frying rice. Season at the end.
+Apply this change — What if only a thin layer of sauce remains?
+Identify when to stop reducing and retain moisture within listed ingredients.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Keep some thick sauce for a topping. Reduce standing water before
+frying rice. Season at the end.
+Apply this change — What if only a thin layer of sauce remains?
+Identify when to stop reducing and retain moisture within listed ingredients.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Further reduction concentrates seasoning. Check the liquid still moving in the pan before combining.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Stop reducing and combine promptly. Further evaporation could leave too little sauce.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Staggered serving
+
+[简体中文](#zh-17) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Serving order](#en-10)
+
+**Change**　What if one person is a few minutes late?
+
+**Beginner**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Divide egg and tomato using a spatula. Add most remaining sauce to the
+bowl that wants it.
+Apply this change — What if one person is a few minutes late?
+```
+
+**Intermediate**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Divide egg and tomato using a spatula. Add most remaining sauce to the
+bowl that wants it.
+Apply this change — What if one person is a few minutes late?
+Separate early tasks from last-minute mixing and explain texture impact.
+```
+
+**Advanced**
+
+```text
+Original task — Dinner for two in 20 minutes. One pan, three tomatoes, four eggs,
+two bowls of freshly cooked rice, oil and salt. Minimize cleanup.
+Reference — Divide egg and tomato using a spatula. Add most remaining sauce to the
+bowl that wants it.
+Apply this change — What if one person is a few minutes late?
+Separate early tasks from last-minute mixing and explain texture impact.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Check equipment conflicts and give one observable cue for continuing or stopping.
+```
+
+**Professional reasoning · Home cook**　Staggered servings give rice different soaking times. Saucing the second bowl later keeps its texture closer to the first.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Delay the last pour for their bowl so the rice absorbs less. Serve the other portion on schedule.
+
+</details>
+
+## Check before delivery
+
+> **Fruit plate for three**　Prepared apple, orange and grape portions. One diner dislikes orange.
+
+<a id="en-18"></a>
+
+### 18　Preferences
+
+[简体中文](#zh-18) · [Contents](#english) · [Presentation](#en-19)
+
+**Use for**　Plan three portions.
+
+**Beginner**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan three portions.
+```
+
+**Intermediate**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan three portions. Set aside an orange-free portion before dividing the rest.
+```
+
+**Advanced**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan three portions. Set aside an orange-free portion before dividing the rest.
+Vary allocation and arrangement only.
+Reconcile all three portions to the fruit available and suggest one change to test
+next time.
+```
+
+**Professional reasoning · Home cook**　Mixing first leaves flavor behind. Plan preferences before assembly.
+
+> **Example or check**　Give orange to two portions only.
+
+<a id="en-19"></a>
+
+### 19　Presentation
+
+[简体中文](#zh-19) · [Contents](#english) · [Next time](#en-20)
+
+**Use for**　Arrange the fruit.
+
+**Beginner**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Arrange the fruit.
+```
+
+**Intermediate**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Arrange the fruit. Use grapes between similar colors and adapt the plate without
+orange.
+```
+
+**Advanced**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Arrange the fruit. Use grapes between similar colors and adapt the plate without
+orange.
+Vary allocation and arrangement only.
+Reconcile all three portions to the fruit available and suggest one change to test
+next time.
+```
+
+**Professional reasoning · Home cook**　Grouped colors improve recognition. Plan preferences before assembly.
+
+> **Example or check**　Use two arcs for the orange-free plate.
+
+<a id="en-20"></a>
+
+### 20　Next time
+
+[简体中文](#zh-20) · [Contents](#english) · [Preferences](#en-18)
+
+**Use for**　Plan a post-meal note.
+
+**Beginner**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan a post-meal note.
+```
+
+**Intermediate**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan a post-meal note. Track leftovers by fruit without generalizing one meal.
+```
+
+**Advanced**
+
+```text
+Fruit plate for three. Prepared apple, orange and grape portions. One diner
+dislikes orange.
+Plan a post-meal note. Track leftovers by fruit without generalizing one meal.
+Vary allocation and arrangement only.
+Reconcile all three portions to the fruit available and suggest one change to test
+next time.
+```
+
+**Professional reasoning · Home cook**　Leftovers also reflect initial portions. Plan preferences before assembly.
+
+> **Example or check**　Log starting and remaining portions.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../21-晚餐安排.md#english)
