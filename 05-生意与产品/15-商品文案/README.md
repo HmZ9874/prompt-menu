@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../15-商品文案.md)
 
-# 商品文案 · 32 项分级菜单
+# 商品文案 · 62 项分级菜单
+
+> [**图解与专业术语 · 30 项**](field.md#zh)　[产品数据](field.md#zh-g1) · [说服结构](field.md#zh-g2) · [交易与展示](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t15)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[严格配比](#zh-11) · [建议装量](#zh-12) · [只见标题](#zh-13) · [热饮用途](#zh-14) · [俯视读数](#zh-15) · [厂商资料](#zh-16) · [一周销量](#zh-17)
 
 **交付前检查**　[单位校验](#zh-18) · [颜色变体](#zh-19) · [证据补拍](#zh-20)
+
+![同款的四种组合](guide.svg)
+
+只有蓝色小号量过净重。三个问号是待测值，不可直接复制180克。　[商品变体](field.md#zh-p01)
 
 <a id="zh-terms"></a>
 
@@ -1372,7 +1378,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../15-商品文案.md#english)
 
-# Product copy · 32 choices at three levels
+# Product copy · 62 choices at three levels
+
+> [**Illustrated terms · 30**](field.md#english)　[Product data](field.md#en-g1) · [Copy frameworks](field.md#en-g2) · [Offer clarity](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t15)
 
@@ -1385,6 +1393,10 @@
 **Change a constraint**　[Precise ratios](#en-11) · [Suggested fill](#en-12) · [Headline alone](#en-13) · [Hot drink question](#en-14) · [Overhead view](#en-15) · [Manufacturer file](#en-16) · [One week of sales](#en-17)
 
 **Check before delivery**　[Unit audit](#en-18) · [Variants](#en-19) · [Test evidence](#en-20)
+
+![Four variants](guide.svg)
+
+Only small blue has been weighed. The other three values remain unknown. Do not copy 180 g across.　[Product variant](field.md#en-p01)
 
 <a id="en-terms"></a>
 

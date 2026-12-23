@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>同款的四种组合 / Four variants</title><desc>只有蓝色小号量过净重。三个问号是待测值，不可直接复制180克。 Only small blue has been weighed. The other three values remain unknown. Do not copy 180 g across.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">15</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">同款的四种组合</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Four variants</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="424" y="136" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">小号</text>
+<text x="424" y="164" fill="#15334A" font-size="18" font-weight="500" text-anchor="middle">Small</text>
+<rect x="262" y="185" width="315" height="100" rx="10" fill="#D4EBE6"/>
+<text x="131" y="226" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">蓝色</text>
+<text x="131" y="254" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Blue</text>
+<rect x="305.0" y="219.5" width="50" height="42.5" rx="6" fill="#346493"/>
+<path d="M315 231 v-13 a15 15 0 0 1 30 0 v13" fill="none" stroke="#346493" stroke-width="5"/>
+<text x="468" y="247" fill="#15334A" font-size="33" font-weight="650" text-anchor="middle">180 g</text>
+<rect x="262" y="301" width="315" height="100" rx="10" fill="#FFFFFF"/>
+<text x="131" y="342" fill="#15334A" font-size="26" font-weight="650" text-anchor="middle">灰色</text>
+<text x="131" y="370" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Gray</text>
+<rect x="305.0" y="335.5" width="50" height="42.5" rx="6" fill="#758188"/>
+<path d="M315 347 v-13 a15 15 0 0 1 30 0 v13" fill="none" stroke="#758188" stroke-width="5"/>
+<text x="468" y="363" fill="#15334A" font-size="33" font-weight="650" text-anchor="middle">?</text>
+<text x="766" y="136" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">大号</text>
+<text x="766" y="164" fill="#15334A" font-size="18" font-weight="500" text-anchor="middle">Large</text>
+<rect x="604" y="185" width="315" height="100" rx="10" fill="#FFFFFF"/>
+<rect x="638.0" y="213.2" width="68" height="57.8" rx="6" fill="#346493"/>
+<path d="M657 231 v-13 a15 15 0 0 1 30 0 v13" fill="none" stroke="#346493" stroke-width="5"/>
+<text x="810" y="247" fill="#15334A" font-size="33" font-weight="650" text-anchor="middle">?</text>
+<rect x="604" y="301" width="315" height="100" rx="10" fill="#FFFFFF"/>
+<rect x="638.0" y="329.2" width="68" height="57.8" rx="6" fill="#758188"/>
+<path d="M657 347 v-13 a15 15 0 0 1 30 0 v13" fill="none" stroke="#758188" stroke-width="5"/>
+<text x="810" y="363" fill="#15334A" font-size="33" font-weight="650" text-anchor="middle">?</text>
+</g></svg>
