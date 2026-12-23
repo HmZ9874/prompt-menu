@@ -6,6 +6,8 @@
 
 # 活动海报 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t02)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[门店远看](#zh-01) · [手机滑动](#zh-02) · [群内转发](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[熟人群标题](#zh-11) · [脱离现场](#zh-12) · [动作歧义](#zh-13) · [横幅重排](#zh-14) · [去色验收](#zh-15) · [预约前置](#zh-16) · [当日指示牌](#zh-17)
 
 **交付前检查**　[双语断行](#zh-18) · [出血与净边](#zh-19) · [现场验收](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [远距可读性](#zh-01) | Distance legibility | 从预定观看距离仍能认清关键字。 | 门店远看 |
+| [裁切安全区](#zh-02) | Crop-safe area | 不同预览比例下都能留下的核心区域。 | 手机滑动 |
+| [独立文案](#zh-03) | Self-contained copy | 文字脱离原消息后仍交代何时何地做什么。 | 群内转发 |
+| [信息层级](#zh-04) | Visual hierarchy | 用大小、位置和对比标出先读什么。 | 双时间标题 |
+| [网格系统](#zh-05) | Grid system | 用统一的列和基准线安排图文。 | 网格对齐 |
+| [视觉隐喻](#zh-06) | Visual metaphor | 用一种可见事物表达另一个概念。 | 视觉隐喻 |
+| [视觉动线](#zh-07) | Visual flow | 视线依次经过标题、主体和行动信息的路径。 | 视线落点 |
+| [明度对比](#zh-08) | Luminance contrast | 前景文字和背景在亮度上的差异。 | 暗处试读 |
+| [行动号召](#zh-09) | Call to action · CTA | 告诉读者下一步做什么的具体指令。 | 携带提醒 |
+| [版本控制](#zh-10) | Version control | 区分待定稿与发布稿，记录何时替换。 | 雨天改版 |
+| [受众细分](#zh-11) | Audience segmentation | 依据已有知识等差异划分读者。 | 熟人群标题 |
+| [传播语境](#zh-12) | Distribution context | 展示地点和渠道决定读者已有的线索。 | 脱离现场 |
+| [图形语义](#zh-13) | Pictorial meaning | 人们从形状和动作关系中读出的含义。 | 动作歧义 |
+| [版式适配](#zh-14) | Layout adaptation | 在不同画幅中重新安排内容的比例与位置。 | 横幅重排 |
+| [灰度校样](#zh-15) | Grayscale proof | 去掉色相后检查明暗和层级。 | 去色验收 |
+| [前置条件](#zh-16) | Prerequisite | 参加活动前必须完成的一步。 | 预约前置 |
+| [时效性](#zh-17) | Time sensitivity | 消息的准确性会随阅读日期改变。 | 当日指示牌 |
+| [双语排版](#zh-18) | Bilingual typography | 让两种文字与同一目的地清楚对应。 | 双语断行 |
+| [出血与安全边距](#zh-19) | Bleed and safe margin | 背景超出裁切线，文字退入裁切线以内。 | 出血与净边 |
+| [导视测试](#zh-20) | Wayfinding test | 观察陌生人能否凭标志到达目标。 | 现场验收 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 字距 | Tracking | 一段文字整体的字符间隔。 | [远读标题](01-远读标题.md#zh) |
+| 行距 | Leading | 相邻文字行基线间的距离。 | [信息层级](02-信息层级.md#zh) |
+| 主视觉 | Key visual | 最能代表活动主题的画面。 | [主视觉](03-主视觉.md#zh) |
+| 留白 | White space | 元素之间有意空出的区域。 | [构图与留白](04-构图与留白.md#zh) |
+| 对比度 | Contrast ratio | 按前景与背景的相对亮度比较可读性。 | [颜色与可读性](05-颜色与可读性.md#zh) |
+| 二维码静区 | QR quiet zone | 二维码周边避免印刷干扰的空白。 | [行动指令](06-行动指令.md#zh) |
+| 裁切线 | Trim line | 成品预定切边的位置。 | [印前核对](07-印前核对.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t02)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　门店远看
 
 [English](#en-01) · [本页目录](#zh) · [手机滑动](#zh-02)
+
+**远距可读性 · Distance legibility**　从预定观看距离仍能认清关键字。　[术语表](#zh-terms)
 
 **适合**　写一行街对面能读的标题。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [群内转发](#zh-03)
 
+**裁切安全区 · Crop-safe area**　不同预览比例下都能留下的核心区域。　[术语表](#zh-terms)
+
 **适合**　安排竖屏首图。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　群内转发
 
 [English](#en-03) · [本页目录](#zh) · [门店远看](#zh-01)
+
+**独立文案 · Self-contained copy**　文字脱离原消息后仍交代何时何地做什么。　[术语表](#zh-terms)
 
 **适合**　写可单独转发的海报说明。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [远读标题](01-远读标题.md) · [熟人群标题](#zh-11)
 
+**信息层级 · Visual hierarchy**　用大小、位置和对比标出先读什么。　[术语表](#zh-terms)
+
 **适合**　分清入场和开映。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　网格对齐
 
 [English](#en-05) · [本页目录](#zh) · [信息层级](02-信息层级.md) · [脱离现场](#zh-12)
+
+**网格系统 · Grid system**　用统一的列和基准线安排图文。　[术语表](#zh-terms)
 
 **适合**　把地点、时间、携带物排成三行。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [主视觉](03-主视觉.md) · [动作歧义](#zh-13)
 
+**视觉隐喻 · Visual metaphor**　用一种可见事物表达另一个概念。　[术语表](#zh-terms)
+
 **适合**　用一个物件表现户外电影。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　视线落点
 
 [English](#en-07) · [本页目录](#zh) · [构图与留白](04-构图与留白.md) · [横幅重排](#zh-14)
+
+**视觉动线 · Visual flow**　视线依次经过标题、主体和行动信息的路径。　[术语表](#zh-terms)
 
 **适合**　安排观众先后看见的三件事。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [颜色与可读性](05-颜色与可读性.md) · [去色验收](#zh-15)
 
+**明度对比 · Luminance contrast**　前景文字和背景在亮度上的差异。　[术语表](#zh-terms)
+
 **适合**　设计傍晚试读法。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [行动指令](06-行动指令.md) · [预约前置](#zh-16)
 
+**行动号召 · Call to action · CTA**　告诉读者下一步做什么的具体指令。　[术语表](#zh-terms)
+
 **适合**　提醒大家带坐垫。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　雨天改版
 
 [English](#en-10) · [本页目录](#zh) · [印前核对](07-印前核对.md) · [当日指示牌](#zh-17)
+
+**版本控制 · Version control**　区分待定稿与发布稿，记录何时替换。　[术语表](#zh-terms)
 
 **适合**　设计天气状态栏。
 
@@ -401,6 +468,8 @@
 ### 11　熟人群标题
 
 [English](#en-11) · [本页目录](#zh) · [远读标题](01-远读标题.md) · [双时间标题](#zh-04)
+
+**受众细分 · Audience segmentation**　依据已有知识等差异划分读者。　[术语表](#zh-terms)
 
 **变化**　把海报移到熟人读书群，试试把时间放到标题里。
 
@@ -447,6 +516,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [信息层级](02-信息层级.md) · [网格对齐](#zh-05)
 
+**传播语境 · Distribution context**　展示地点和渠道决定读者已有的线索。　[术语表](#zh-terms)
+
 **变化**　改为群内转发，判断地址是否仍能放最小。
 
 **初阶**
@@ -491,6 +562,8 @@
 ### 13　动作歧义
 
 [English](#en-13) · [本页目录](#zh) · [主视觉](03-主视觉.md) · [视觉隐喻](#zh-06)
+
+**图形语义 · Pictorial meaning**　人们从形状和动作关系中读出的含义。　[术语表](#zh-terms)
 
 **变化**　拿走其中一本书，看动作还像交换吗？
 
@@ -537,6 +610,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [构图与留白](04-构图与留白.md) · [视线落点](#zh-07)
 
+**版式适配 · Layout adaptation**　在不同画幅中重新安排内容的比例与位置。　[术语表](#zh-terms)
+
 **变化**　改成横幅，试把文字移到左侧。
 
 **初阶**
@@ -581,6 +656,8 @@
 ### 15　去色验收
 
 [English](#en-15) · [本页目录](#zh) · [颜色与可读性](05-颜色与可读性.md) · [暗处试读](#zh-08)
+
+**灰度校样 · Grayscale proof**　去掉色相后检查明暗和层级。　[术语表](#zh-terms)
 
 **变化**　取消强调色，检查两秒内还能找到规则吗？
 
@@ -627,6 +704,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [行动指令](06-行动指令.md) · [携带提醒](#zh-09)
 
+**前置条件 · Prerequisite**　参加活动前必须完成的一步。　[术语表](#zh-terms)
+
 **变化**　若改成必须预约，第一步该写什么？
 
 **初阶**
@@ -671,6 +750,8 @@
 ### 17　当日指示牌
 
 [English](#en-17) · [本页目录](#zh) · [印前核对](07-印前核对.md) · [雨天改版](#zh-10)
+
+**时效性 · Time sensitivity**　消息的准确性会随阅读日期改变。　[术语表](#zh-terms)
 
 **变化**　换成店内当天展示，哪些信息仍不能省？
 
@@ -724,6 +805,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [出血与净边](#zh-19)
 
+**双语排版 · Bilingual typography**　让两种文字与同一目的地清楚对应。　[术语表](#zh-terms)
+
 **适合**　排中英两行指示。
 
 **初阶**
@@ -759,6 +842,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [现场验收](#zh-20)
 
+**出血与安全边距 · Bleed and safe margin**　背景超出裁切线，文字退入裁切线以内。　[术语表](#zh-terms)
+
 **适合**　标明哪些元素能被裁。
 
 **初阶**
@@ -793,6 +878,8 @@
 ### 20　现场验收
 
 [English](#en-20) · [本页目录](#zh) · [双语断行](#zh-18)
+
+**导视测试 · Wayfinding test**　观察陌生人能否凭标志到达目标。　[术语表](#zh-terms)
 
 **适合**　设计陌生人找路测试。
 
@@ -835,6 +922,8 @@
 
 # Event posters · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t02)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Storefront](#en-01) · [Phone feed](#en-02) · [Group chat](#en-03)
@@ -844,6 +933,51 @@
 **Change a constraint**　[Returning members](#en-11) · [Shared screenshot](#en-12) · [Ambiguous handoff](#en-13) · [Landscape reflow](#en-14) · [Color removal](#en-15) · [Mandatory booking](#en-16) · [Day-of sign](#en-17)
 
 **Check before delivery**　[Bilingual wrapping](#en-18) · [Trim allowance](#en-19) · [On-site acceptance](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Distance legibility](#en-01) | 远距可读性 | Key letters remain distinguishable from the intended distance. | Storefront |
+| [Crop-safe area](#en-02) | 裁切安全区 | The area retained across preview shapes. | Phone feed |
+| [Self-contained copy](#en-03) | 独立文案 | A forwarded message retains action, time and place. | Group chat |
+| [Visual hierarchy](#en-04) | 信息层级 | Size, position and contrast establish reading order. | Two time cues |
+| [Grid system](#en-05) | 网格系统 | Shared columns and guides align elements. | Grid alignment |
+| [Visual metaphor](#en-06) | 视觉隐喻 | A visible object stands for another idea. | Visual metaphor |
+| [Visual flow](#en-07) | 视觉动线 | The eye's path through headline, subject and action. | Eye path |
+| [Luminance contrast](#en-08) | 明度对比 | The brightness difference between lettering and background. | Low-light test |
+| [Call to action · CTA](#en-09) | 行动号召 | A specific invitation to act next. | Packing reminder |
+| [Version control](#en-10) | 版本控制 | Distinguish drafts from releases and track replacements. | Weather revision |
+| [Audience segmentation](#en-11) | 受众细分 | Group readers by differences such as prior knowledge. | Returning members |
+| [Distribution context](#en-12) | 传播语境 | Location and channel determine what context travels with a message. | Shared screenshot |
+| [Pictorial meaning](#en-13) | 图形语义 | Meaning inferred from forms and gestures. | Ambiguous handoff |
+| [Layout adaptation](#en-14) | 版式适配 | Reposition and resize content for a different format. | Landscape reflow |
+| [Grayscale proof](#en-15) | 灰度校样 | Inspect tone and hierarchy without hue. | Color removal |
+| [Prerequisite](#en-16) | 前置条件 | A required step before participation. | Mandatory booking |
+| [Time sensitivity](#en-17) | 时效性 | Accuracy depends on when a message is read. | Day-of sign |
+| [Bilingual typography](#en-18) | 双语排版 | Keep both languages associated with the same destination. | Bilingual wrapping |
+| [Bleed and safe margin](#en-19) | 出血与安全边距 | Extend artwork past trim and inset critical type. | Trim allowance |
+| [Wayfinding test](#en-20) | 导视测试 | Observe whether newcomers reach a destination using the sign. | On-site acceptance |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Tracking | 字距 | Overall spacing across a run of type. | [Headlines from a distance](01-远读标题.md#english) |
+| Leading | 行距 | Distance between successive text baselines. | [Reading order](02-信息层级.md#english) |
+| Key visual | 主视觉 | Image carrying the event identity. | [Key visual](03-主视觉.md#english) |
+| White space | 留白 | Deliberate open areas between elements. | [Composition and space](04-构图与留白.md#english) |
+| Contrast ratio | 对比度 | Compare relative luminance of foreground and background. | [Color and readability](05-颜色与可读性.md#english) |
+| QR quiet zone | 二维码静区 | Blank border protecting a QR symbol from interference. | [Call to action](06-行动指令.md#english) |
+| Trim line | 裁切线 | Intended finished edge of printed material. | [Preflight checks](07-印前核对.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t02)
 
 ## One edit that matters
 
@@ -872,6 +1006,8 @@
 ### 01　Storefront
 
 [简体中文](#zh-01) · [Contents](#english) · [Phone feed](#en-02)
+
+**Distance legibility · 远距可读性**　Key letters remain distinguishable from the intended distance.　[Glossary](#en-terms)
 
 **Use for**　Write one headline readable across the street.
 
@@ -914,6 +1050,8 @@ confirmation.
 
 [简体中文](#zh-02) · [Contents](#english) · [Group chat](#en-03)
 
+**Crop-safe area · 裁切安全区**　The area retained across preview shapes.　[Glossary](#en-terms)
+
 **Use for**　Lay out a portrait feed card.
 
 **Beginner**
@@ -954,6 +1092,8 @@ confirmation.
 ### 03　Group chat
 
 [简体中文](#zh-03) · [Contents](#english) · [Storefront](#en-01)
+
+**Self-contained copy · 独立文案**　A forwarded message retains action, time and place.　[Glossary](#en-terms)
 
 **Use for**　Write a stand-alone forwarding caption.
 
@@ -1000,6 +1140,8 @@ confirmation.
 
 [简体中文](#zh-04) · [Contents](#english) · [Headlines from a distance](01-远读标题.md#english) · [Returning members](#en-11)
 
+**Visual hierarchy · 信息层级**　Size, position and contrast establish reading order.　[Glossary](#en-terms)
+
 **Use for**　Distinguish entry from showtime.
 
 **Beginner**
@@ -1039,6 +1181,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 ### 05　Grid alignment
 
 [简体中文](#zh-05) · [Contents](#english) · [Reading order](02-信息层级.md#english) · [Shared screenshot](#en-12)
+
+**Grid system · 网格系统**　Shared columns and guides align elements.　[Glossary](#en-terms)
 
 **Use for**　Arrange place, times and essentials in rows.
 
@@ -1080,6 +1224,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 [简体中文](#zh-06) · [Contents](#english) · [Key visual](03-主视觉.md#english) · [Ambiguous handoff](#en-13)
 
+**Visual metaphor · 视觉隐喻**　A visible object stands for another idea.　[Glossary](#en-terms)
+
 **Use for**　Show outdoor cinema through one object.
 
 **Beginner**
@@ -1119,6 +1265,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 ### 07　Eye path
 
 [简体中文](#zh-07) · [Contents](#english) · [Composition and space](04-构图与留白.md#english) · [Landscape reflow](#en-14)
+
+**Visual flow · 视觉动线**　The eye's path through headline, subject and action.　[Glossary](#en-terms)
 
 **Use for**　Plan three visual stops.
 
@@ -1160,6 +1308,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 [简体中文](#zh-08) · [Contents](#english) · [Color and readability](05-颜色与可读性.md#english) · [Color removal](#en-15)
 
+**Luminance contrast · 明度对比**　The brightness difference between lettering and background.　[Glossary](#en-terms)
+
 **Use for**　Plan a twilight reading check.
 
 **Beginner**
@@ -1200,6 +1350,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 
 [简体中文](#zh-09) · [Contents](#english) · [Call to action](06-行动指令.md#english) · [Mandatory booking](#en-16)
 
+**Call to action · CTA · 行动号召**　A specific invitation to act next.　[Glossary](#en-terms)
+
 **Use for**　Remind guests to pack a cushion.
 
 **Beginner**
@@ -1239,6 +1391,8 @@ Test whether a passerby can repeat both times correctly and propose one fix.
 ### 10　Weather revision
 
 [简体中文](#zh-10) · [Contents](#english) · [Preflight checks](07-印前核对.md#english) · [Day-of sign](#en-17)
+
+**Version control · 版本控制**　Distinguish drafts from releases and track replacements.　[Glossary](#en-terms)
 
 **Use for**　Design a weather strip.
 
@@ -1283,6 +1437,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Returning members
 
 [简体中文](#zh-11) · [Contents](#english) · [Headlines from a distance](01-远读标题.md#english) · [Two time cues](#en-04)
+
+**Audience segmentation · 受众细分**　Group readers by differences such as prior knowledge.　[Glossary](#en-terms)
 
 **Change**　What if everyone in the reading group knows the rules?
 
@@ -1336,6 +1492,8 @@ Lead with “Saturday at 2 • Book swap.” Newcomers still need the instructio
 
 [简体中文](#zh-12) · [Contents](#english) · [Reading order](02-信息层级.md#english) · [Grid alignment](#en-05)
 
+**Distribution context · 传播语境**　Location and channel determine what context travels with a message.　[Glossary](#en-terms)
+
 **Change**　What changes if people share a photo of the poster?
 
 **Beginner**
@@ -1387,6 +1545,8 @@ Move the venue and verified address next to the time. A shared image loses its p
 ### 13　Ambiguous handoff
 
 [简体中文](#zh-13) · [Contents](#english) · [Key visual](03-主视觉.md#english) · [Visual metaphor](#en-06)
+
+**Pictorial meaning · 图形语义**　Meaning inferred from forms and gestures.　[Glossary](#en-terms)
 
 **Change**　Remove one book. What does the gesture suggest?
 
@@ -1440,6 +1600,8 @@ A one-way handoff can look like a donation. Restore both directions.
 
 [简体中文](#zh-14) · [Contents](#english) · [Composition and space](04-构图与留白.md#english) · [Eye path](#en-07)
 
+**Layout adaptation · 版式适配**　Reposition and resize content for a different format.　[Glossary](#en-terms)
+
 **Change**　How would a wide banner work?
 
 **Beginner**
@@ -1492,6 +1654,8 @@ Move hands and books together toward the right. Use the clear left side for copy
 
 [简体中文](#zh-15) · [Contents](#english) · [Color and readability](05-颜色与可读性.md#english) · [Low-light test](#en-08)
 
+**Grayscale proof · 灰度校样**　Inspect tone and hierarchy without hue.　[Glossary](#en-terms)
+
 **Change**　Can someone spot the rule in two seconds without color?
 
 **Beginner**
@@ -1540,6 +1704,8 @@ Show a thumbnail briefly and ask what to bring. If they remember only the event,
 ### 16　Mandatory booking
 
 [简体中文](#zh-16) · [Contents](#english) · [Call to action](06-行动指令.md#english) · [Packing reminder](#en-09)
+
+**Prerequisite · 前置条件**　A required step before participation.　[Glossary](#en-terms)
 
 **Change**　What if booking becomes mandatory?
 
@@ -1592,6 +1758,8 @@ Lead with how and when to book, verify the link, then remind people to bring a b
 ### 17　Day-of sign
 
 [简体中文](#zh-17) · [Contents](#english) · [Preflight checks](07-印前核对.md#english) · [Weather revision](#en-10)
+
+**Time sensitivity · 时效性**　Accuracy depends on when a message is read.　[Glossary](#en-terms)
 
 **Change**　What still matters on an event-day sign?
 
@@ -1649,6 +1817,8 @@ Keep the event name, time, place and rules. Include the date in case someone sha
 
 [简体中文](#zh-18) · [Contents](#english) · [Trim allowance](#en-19)
 
+**Bilingual typography · 双语排版**　Keep both languages associated with the same destination.　[Glossary](#en-terms)
+
 **Use for**　Lay out two languages.
 
 **Beginner**
@@ -1690,6 +1860,8 @@ each side.
 
 [简体中文](#zh-19) · [Contents](#english) · [On-site acceptance](#en-20)
 
+**Bleed and safe margin · 出血与安全边距**　Extend artwork past trim and inset critical type.　[Glossary](#en-terms)
+
 **Use for**　Identify trimmable elements.
 
 **Beginner**
@@ -1730,6 +1902,8 @@ each side.
 ### 20　On-site acceptance
 
 [简体中文](#zh-20) · [Contents](#english) · [Bilingual wrapping](#en-18)
+
+**Wayfinding test · 导视测试**　Observe whether newcomers reach a destination using the sign.　[Glossary](#en-terms)
 
 **Use for**　Design a stranger navigation test.
 
