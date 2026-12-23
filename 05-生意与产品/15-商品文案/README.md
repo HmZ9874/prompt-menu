@@ -6,6 +6,8 @@
 
 # 商品文案 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t15)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[是否适合](#zh-01) · [差异比较](#zh-02) · [使用难度](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[严格配比](#zh-11) · [建议装量](#zh-12) · [只见标题](#zh-13) · [热饮用途](#zh-14) · [俯视读数](#zh-15) · [厂商资料](#zh-16) · [一周销量](#zh-17)
 
 **交付前检查**　[单位校验](#zh-18) · [颜色变体](#zh-19) · [证据补拍](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [适配性](#zh-01) | Fit | 产品尺寸和结构能否满足实际任务。 | 是否适合 |
+| [差异化](#zh-02) | Differentiation | 说明同类选项在使用上的具体差别。 | 差异比较 |
+| [使用说明](#zh-03) | Usage instructions | 按操作顺序说明如何正确使用。 | 使用难度 |
+| [使用场景](#zh-04) | Use case | 交代谁在什么条件下要完成什么。 | 场景锚定 |
+| [净尺寸](#zh-05) | Clear dimension | 扣除框架、板材等占用后能使用的空间。 | 尺寸翻译 |
+| [品类词](#zh-06) | Product category keyword | 让人直接认出商品类别的词语。 | 搜索标题 |
+| [信息架构](#zh-07) | Information architecture | 按用户需要组织页面信息顺序和层级。 | 详情顺序 |
+| [视差误差](#zh-08) | Parallax error | 观察角度偏斜使刻度与目标看似错位。 | 实拍证据 |
+| [规格限制](#zh-09) | Specification limit | 现有证据能够支持的适用范围。 | 问答边界 |
+| [主张佐证](#zh-10) | Claim substantiation | 为每项宣传说法匹配可核实证据。 | 夸张词排查 |
+| [测量误差](#zh-11) | Measurement error | 测得值与参照值之间的差。 | 严格配比 |
+| [标称容量](#zh-12) | Nominal capacity | 产品标示的容量，实际建议装量需另核。 | 建议装量 |
+| [描述性标题](#zh-13) | Descriptive title | 只看标题便能知道商品种类和关键规格。 | 只见标题 |
+| [使用限制](#zh-14) | Use limitations | 需在读者选择前明确的适用边界。 | 热饮用途 |
+| [正对取景](#zh-15) | Straight-on view | 正对被测平面取景，减少斜看造成的变形。 | 俯视读数 |
+| [型号核对](#zh-16) | Model identification | 确认资料对应确切型号和版本。 | 厂商资料 |
+| [统计范围](#zh-17) | Reporting scope | 限定数字对应的门店、时间与商品。 | 一周销量 |
+| [计量单位换算](#zh-18) | Unit conversion | 明确张、面、页等单位的换算条件。 | 单位校验 |
+| [库存单位](#zh-19) | Stock keeping unit · SKU | 用于区分颜色、规格等可售变体的标识。 | 颜色变体 |
+| [测试条件](#zh-20) | Test conditions | 记录测试材料、方法和观察时间。 | 证据补拍 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 目标人群 | Target segment | 对某项使用任务有共同需求的人群。 | [使用场景](01-使用场景.md#zh) |
+| 公差 | Tolerance | 规格允许尺寸或数值偏移的范围。 | [规格翻译](02-规格翻译.md#zh) |
+| 利益点 | Benefit | 产品特性给使用者带来的具体帮助。 | [首屏标题](03-首屏标题.md#zh) |
+| 购买障碍 | Purchase barrier | 使用户暂缓购买的具体顾虑。 | [详情顺序](04-详情顺序.md#zh) |
+| 参照物 | Scale reference | 通过已知尺寸帮助判断大小的物件。 | [拍摄证据](05-拍摄证据.md#zh) |
+| 常见问题 | Frequently asked questions · FAQ | 高频购买疑问及对应答复。 | [常见问题](06-常见问题.md#zh) |
+| 证据链 | Evidence trail | 从文案主张追溯到资料和具体型号。 | [发布检查](07-发布检查.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t15)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　是否适合
 
 [English](#en-01) · [本页目录](#zh) · [差异比较](#zh-02)
+
+**适配性 · Fit**　产品尺寸和结构能否满足实际任务。　[术语表](#zh-terms)
 
 **适合**　回复带20厘米直尺的买家。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [使用难度](#zh-03)
 
+**差异化 · Differentiation**　说明同类选项在使用上的具体差别。　[术语表](#zh-terms)
+
 **适合**　给单层和有隔层的选择建议。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　使用难度
 
 [English](#en-03) · [本页目录](#zh) · [是否适合](#zh-01)
+
+**使用说明 · Usage instructions**　按操作顺序说明如何正确使用。　[术语表](#zh-terms)
 
 **适合**　写拉链使用说明。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [使用场景](01-使用场景.md) · [严格配比](#zh-11)
 
+**使用场景 · Use case**　交代谁在什么条件下要完成什么。　[术语表](#zh-terms)
+
 **适合**　给小书桌写一句定位。
 
 **初阶**
@@ -190,6 +245,8 @@
 ### 05　尺寸翻译
 
 [English](#en-05) · [本页目录](#zh) · [规格翻译](02-规格翻译.md) · [建议装量](#zh-12)
+
+**净尺寸 · Clear dimension**　扣除框架、板材等占用后能使用的空间。　[术语表](#zh-terms)
 
 **适合**　解释高18与净高12。
 
@@ -229,6 +286,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [首屏标题](03-首屏标题.md) · [只见标题](#zh-13)
 
+**品类词 · Product category keyword**　让人直接认出商品类别的词语。　[术语表](#zh-terms)
+
 **适合**　写三条短标题。
 
 **初阶**
@@ -266,6 +325,8 @@
 ### 07　详情顺序
 
 [English](#en-07) · [本页目录](#zh) · [详情顺序](04-详情顺序.md) · [热饮用途](#zh-14)
+
+**信息架构 · Information architecture**　按用户需要组织页面信息顺序和层级。　[术语表](#zh-terms)
 
 **适合**　排四屏信息。
 
@@ -305,6 +366,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [拍摄证据](05-拍摄证据.md) · [俯视读数](#zh-15)
 
+**视差误差 · Parallax error**　观察角度偏斜使刻度与目标看似错位。　[术语表](#zh-terms)
+
 **适合**　写量尺拍摄单。
 
 **初阶**
@@ -343,6 +406,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [常见问题](06-常见问题.md) · [厂商资料](#zh-16)
 
+**规格限制 · Specification limit**　现有证据能够支持的适用范围。　[术语表](#zh-terms)
+
 **适合**　回答能放重型打印机吗？
 
 **初阶**
@@ -380,6 +445,8 @@
 ### 10　夸张词排查
 
 [English](#en-10) · [本页目录](#zh) · [发布检查](07-发布检查.md) · [一周销量](#zh-17)
+
+**主张佐证 · Claim substantiation**　为每项宣传说法匹配可核实证据。　[术语表](#zh-terms)
 
 **适合**　检查实木超强承重。
 
@@ -422,6 +489,8 @@
 ### 11　严格配比
 
 [English](#en-11) · [本页目录](#zh) · [使用场景](01-使用场景.md) · [场景锚定](#zh-04)
+
+**测量误差 · Measurement error**　测得值与参照值之间的差。　[术语表](#zh-terms)
 
 **变化**　把读者换成需要严格配比的烘焙新手，哪些词应撤掉？
 
@@ -471,6 +540,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [规格翻译](02-规格翻译.md) · [尺寸翻译](#zh-05)
 
+**标称容量 · Nominal capacity**　产品标示的容量，实际建议装量需另核。　[术语表](#zh-terms)
+
 **变化**　若实测建议装量已知，应该放在规格表的哪一行？
 
 **初阶**
@@ -518,6 +589,8 @@
 ### 13　只见标题
 
 [English](#en-13) · [本页目录](#zh) · [首屏标题](03-首屏标题.md) · [搜索标题](#zh-06)
+
+**描述性标题 · Descriptive title**　只看标题便能知道商品种类和关键规格。　[术语表](#zh-terms)
 
 **变化**　若买家只能看到标题，能认出是什么商品吗？
 
@@ -567,6 +640,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [详情顺序](04-详情顺序.md) · [详情顺序](#zh-07)
 
+**使用限制 · Use limitations**　需在读者选择前明确的适用边界。　[术语表](#zh-terms)
+
 **变化**　如果买家主要想装热饮，哪个问题应提到第一屏？
 
 **初阶**
@@ -614,6 +689,8 @@
 ### 15　俯视读数
 
 [English](#en-15) · [本页目录](#zh) · [拍摄证据](05-拍摄证据.md) · [实拍证据](#zh-08)
+
+**正对取景 · Straight-on view**　正对被测平面取景，减少斜看造成的变形。　[术语表](#zh-terms)
 
 **变化**　换成俯拍，哪些尺寸和读数更难判断？
 
@@ -663,6 +740,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [常见问题](06-常见问题.md) · [问答边界](#zh-09)
 
+**型号核对 · Model identification**　确认资料对应确切型号和版本。　[术语表](#zh-terms)
+
 **变化**　拿到厂商文件后，先核对什么才能更新问答？
 
 **初阶**
@@ -710,6 +789,8 @@
 ### 17　一周销量
 
 [English](#en-17) · [本页目录](#zh) · [发布检查](07-发布检查.md) · [夸张词排查](#zh-10)
+
+**统计范围 · Reporting scope**　限定数字对应的门店、时间与商品。　[术语表](#zh-terms)
 
 **变化**　如果只有一周店内销量，可以支持多大范围的销量描述？
 
@@ -763,6 +844,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [颜色变体](#zh-19)
 
+**计量单位换算 · Unit conversion**　明确张、面、页等单位的换算条件。　[术语表](#zh-terms)
+
 **适合**　解释张和页。
 
 **初阶**
@@ -798,6 +881,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [证据补拍](#zh-20)
 
+**库存单位 · Stock keeping unit · SKU**　用于区分颜色、规格等可售变体的标识。　[术语表](#zh-terms)
+
 **适合**　设计两个规格名。
 
 **初阶**
@@ -832,6 +917,8 @@
 ### 20　证据补拍
 
 [English](#en-20) · [本页目录](#zh) · [单位校验](#zh-18)
+
+**测试条件 · Test conditions**　记录测试材料、方法和观察时间。　[术语表](#zh-terms)
 
 **适合**　设计钢笔试写记录。
 
@@ -874,6 +961,8 @@
 
 # Product copy · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t15)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Fit](#en-01) · [Compare](#en-02) · [Ease](#en-03)
@@ -883,6 +972,51 @@
 **Change a constraint**　[Precise ratios](#en-11) · [Suggested fill](#en-12) · [Headline alone](#en-13) · [Hot drink question](#en-14) · [Overhead view](#en-15) · [Manufacturer file](#en-16) · [One week of sales](#en-17)
 
 **Check before delivery**　[Unit audit](#en-18) · [Variants](#en-19) · [Test evidence](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Fit](#en-01) | 适配性 | Whether dimensions and construction suit the task. | Fit |
+| [Differentiation](#en-02) | 差异化 | Identify concrete differences between similar offers. | Compare |
+| [Usage instructions](#en-03) | 使用说明 | Describe correct use in action order. | Ease |
+| [Use case](#en-04) | 使用场景 | Identify the user, conditions and task. | Use setting |
+| [Clear dimension](#en-05) | 净尺寸 | Usable space after structural parts are excluded. | Dimension mapping |
+| [Product category keyword](#en-06) | 品类词 | A term naming the type of product. | Search title |
+| [Information architecture](#en-07) | 信息架构 | Arrange content hierarchy around user needs. | Detail order |
+| [Parallax error](#en-08) | 视差误差 | An angled view misaligns a measured edge and scale. | Photo proof |
+| [Specification limit](#en-09) | 规格限制 | The supported range of a documented specification. | FAQ limits |
+| [Claim substantiation](#en-10) | 主张佐证 | Match each marketing claim to verifiable evidence. | Claim audit |
+| [Measurement error](#en-11) | 测量误差 | Difference between a measured and reference value. | Precise ratios |
+| [Nominal capacity](#en-12) | 标称容量 | Labeled capacity. Verify working volume separately. | Suggested fill |
+| [Descriptive title](#en-13) | 描述性标题 | Identify product type and essential specifications in the title. | Headline alone |
+| [Use limitations](#en-14) | 使用限制 | Constraints readers should know before choosing. | Hot drink question |
+| [Straight-on view](#en-15) | 正对取景 | Face the measured plane directly to reduce perspective distortion. | Overhead view |
+| [Model identification](#en-16) | 型号核对 | Match documentation to an exact model and revision. | Manufacturer file |
+| [Reporting scope](#en-17) | 统计范围 | Limit reported numbers to specified stores, dates and products. | One week of sales |
+| [Unit conversion](#en-18) | 计量单位换算 | Specify when sheets, sides and pages can be converted. | Unit audit |
+| [Stock keeping unit · SKU](#en-19) | 库存单位 | An identifier distinguishing stocked product variants. | Variants |
+| [Test conditions](#en-20) | 测试条件 | Document materials, procedure and observation time. | Test evidence |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Target segment | 目标人群 | People sharing a need in a usage context. | [Use cases](01-使用场景.md#english) |
+| Tolerance | 公差 | Allowed variation in a specification. | [Capacity in practice](02-规格翻译.md#english) |
+| Benefit | 利益点 | Practical gain from a product feature. | [Lead headline](03-首屏标题.md#english) |
+| Purchase barrier | 购买障碍 | A concern that delays purchase. | [Detail page order](04-详情顺序.md#english) |
+| Scale reference | 参照物 | A known object indicating physical size. | [Photo evidence](05-拍摄证据.md#english) |
+| Frequently asked questions · FAQ | 常见问题 | Common buyer questions and their answers. | [Buyer questions](06-常见问题.md#english) |
+| Evidence trail | 证据链 | Trace a claim to records for the exact model. | [Publication check](07-发布检查.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t15)
 
 ## One edit that matters
 
@@ -911,6 +1045,8 @@
 ### 01　Fit
 
 [简体中文](#zh-01) · [Contents](#english) · [Compare](#en-02)
+
+**Fit · 适配性**　Whether dimensions and construction suit the task.　[Glossary](#en-terms)
 
 **Use for**　Answer a buyer with a 20 cm ruler.
 
@@ -953,6 +1089,8 @@ fit photo.
 
 [简体中文](#zh-02) · [Contents](#english) · [Ease](#en-03)
 
+**Differentiation · 差异化**　Identify concrete differences between similar offers.　[Glossary](#en-terms)
+
 **Use for**　Compare single and divided layouts.
 
 **Beginner**
@@ -993,6 +1131,8 @@ fit photo.
 ### 03　Ease
 
 [简体中文](#zh-03) · [Contents](#english) · [Fit](#en-01)
+
+**Usage instructions · 使用说明**　Describe correct use in action order.　[Glossary](#en-terms)
 
 **Use for**　Explain zipper use.
 
@@ -1037,6 +1177,8 @@ fit photo.
 
 [简体中文](#zh-04) · [Contents](#english) · [Use cases](01-使用场景.md#english) · [Precise ratios](#en-11)
 
+**Use case · 使用场景**　Identify the user, conditions and task.　[Glossary](#en-terms)
+
 **Use for**　Position for a small desk.
 
 **Beginner**
@@ -1076,6 +1218,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 ### 05　Dimension mapping
 
 [简体中文](#zh-05) · [Contents](#english) · [Capacity in practice](02-规格翻译.md#english) · [Suggested fill](#en-12)
+
+**Clear dimension · 净尺寸**　Usable space after structural parts are excluded.　[Glossary](#en-terms)
 
 **Use for**　Distinguish height from clearance.
 
@@ -1117,6 +1261,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 [简体中文](#zh-06) · [Contents](#english) · [Lead headline](03-首屏标题.md#english) · [Headline alone](#en-13)
 
+**Product category keyword · 品类词**　A term naming the type of product.　[Glossary](#en-terms)
+
 **Use for**　Write three short titles.
 
 **Beginner**
@@ -1154,6 +1300,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 ### 07　Detail order
 
 [简体中文](#zh-07) · [Contents](#english) · [Detail page order](04-详情顺序.md#english) · [Hot drink question](#en-14)
+
+**Information architecture · 信息架构**　Arrange content hierarchy around user needs.　[Glossary](#en-terms)
 
 **Use for**　Order four screens.
 
@@ -1193,6 +1341,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 [简体中文](#zh-08) · [Contents](#english) · [Photo evidence](05-拍摄证据.md#english) · [Overhead view](#en-15)
 
+**Parallax error · 视差误差**　An angled view misaligns a measured edge and scale.　[Glossary](#en-terms)
+
 **Use for**　Plan ruler photography.
 
 **Beginner**
@@ -1231,6 +1381,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 
 [简体中文](#zh-09) · [Contents](#english) · [Buyer questions](06-常见问题.md#english) · [Manufacturer file](#en-16)
 
+**Specification limit · 规格限制**　The supported range of a documented specification.　[Glossary](#en-terms)
+
 **Use for**　Answer a heavy printer question.
 
 **Beginner**
@@ -1268,6 +1420,8 @@ Handle an appliance question by separating fit, load support and missing evidenc
 ### 10　Claim audit
 
 [简体中文](#zh-10) · [Contents](#english) · [Publication check](07-发布检查.md#english) · [One week of sales](#en-17)
+
+**Claim substantiation · 主张佐证**　Match each marketing claim to verifiable evidence.　[Glossary](#en-terms)
 
 **Use for**　Audit solid wood and heavy duty.
 
@@ -1310,6 +1464,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Precise ratios
 
 [简体中文](#zh-11) · [Contents](#english) · [Use cases](01-使用场景.md#english) · [Use setting](#en-04)
+
+**Measurement error · 测量误差**　Difference between a measured and reference value.　[Glossary](#en-terms)
 
 **Change**　What would you cut for precise baking?
 
@@ -1367,6 +1523,8 @@ Remove claims of precision or professional calibration. Describe the visible lev
 
 [简体中文](#zh-12) · [Contents](#english) · [Capacity in practice](02-规格翻译.md#english) · [Dimension mapping](#en-05)
 
+**Nominal capacity · 标称容量**　Labeled capacity. Verify working volume separately.　[Glossary](#en-terms)
+
 **Change**　Where should tested usable capacity go?
 
 **Beginner**
@@ -1423,6 +1581,8 @@ Give a separate line alongside rated capacity with measurement conditions and so
 
 [简体中文](#zh-13) · [Contents](#english) · [Lead headline](03-首屏标题.md#english) · [Search title](#en-06)
 
+**Descriptive title · 描述性标题**　Identify product type and essential specifications in the title.　[Glossary](#en-terms)
+
 **Change**　Can readers identify the product from the title alone?
 
 **Beginner**
@@ -1478,6 +1638,8 @@ If not, add the category “clear graduated drinking glass.”
 
 [简体中文](#zh-14) · [Contents](#english) · [Detail page order](04-详情顺序.md#english) · [Detail order](#en-07)
 
+**Use limitations · 使用限制**　Constraints readers should know before choosing.　[Glossary](#en-terms)
+
 **Change**　What if most buyers want hot drinks?
 
 **Beginner**
@@ -1530,6 +1692,8 @@ Put the unverified temperature rating beside the lead benefit. Don't recommend i
 ### 15　Overhead view
 
 [简体中文](#zh-15) · [Contents](#english) · [Photo evidence](05-拍摄证据.md#english) · [Photo proof](#en-08)
+
+**Straight-on view · 正对取景**　Face the measured plane directly to reduce perspective distortion.　[Glossary](#en-terms)
 
 **Change**　What does an overhead view obscure?
 
@@ -1587,6 +1751,8 @@ It shows the opening but obscures height and side markings. Add a level view.
 
 [简体中文](#zh-16) · [Contents](#english) · [Buyer questions](06-常见问题.md#english) · [FAQ limits](#en-09)
 
+**Model identification · 型号核对**　Match documentation to an exact model and revision.　[Glossary](#en-terms)
+
 **Change**　What comes first when a supplier sends a document?
 
 **Beginner**
@@ -1642,6 +1808,8 @@ Match model, size and version, then inspect the conditions behind the specific s
 ### 17　One week of sales
 
 [简体中文](#zh-17) · [Contents](#english) · [Publication check](07-发布检查.md#english) · [Claim audit](#en-10)
+
+**Reporting scope · 统计范围**　Limit reported numbers to specified stores, dates and products.　[Glossary](#en-terms)
 
 **Change**　What can one week's store sales support?
 
@@ -1703,6 +1871,8 @@ Report the store, dates, model and counting unit. Wider rankings need wider evid
 
 [简体中文](#zh-18) · [Contents](#english) · [Variants](#en-19)
 
+**Unit conversion · 计量单位换算**　Specify when sheets, sides and pages can be converted.　[Glossary](#en-terms)
+
 **Use for**　Explain sheets and pages.
 
 **Beginner**
@@ -1741,6 +1911,8 @@ Identify the line to withhold if the packaging and listing disagree.
 
 [简体中文](#zh-19) · [Contents](#english) · [Test evidence](#en-20)
 
+**Stock keeping unit · SKU · 库存单位**　An identifier distinguishing stocked product variants.　[Glossary](#en-terms)
+
 **Use for**　Name two variants.
 
 **Beginner**
@@ -1778,6 +1950,8 @@ Identify the line to withhold if the packaging and listing disagree.
 ### 20　Test evidence
 
 [简体中文](#zh-20) · [Contents](#english) · [Unit audit](#en-18)
+
+**Test conditions · 测试条件**　Document materials, procedure and observation time.　[Glossary](#en-terms)
 
 **Use for**　Plan a fountain pen trial.
 
