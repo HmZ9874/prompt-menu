@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../02-活动海报.md)
 
-# 活动海报 · 32 项分级菜单
+# 活动海报 · 66 项分级菜单
+
+> [**图解与专业术语 · 34 项**](field.md#zh)　[文字排印](field.md#zh-g1) · [版面组织](field.md#zh-g2) · [印前与工艺](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t02)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[熟人群标题](#zh-11) · [脱离现场](#zh-12) · [动作歧义](#zh-13) · [横幅重排](#zh-14) · [去色验收](#zh-15) · [预约前置](#zh-16) · [当日指示牌](#zh-17)
 
 **交付前检查**　[双语断行](#zh-18) · [出血与净边](#zh-19) · [现场验收](#zh-20)
+
+![排版的第一眼](guide.svg)
+
+同一场书市，右边先读到标题，再找到时间和入口。　[字重](field.md#zh-p02)
 
 <a id="zh-terms"></a>
 
@@ -1325,7 +1331,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../02-活动海报.md#english)
 
-# Event posters · 32 choices at three levels
+# Event posters · 66 choices at three levels
+
+> [**Illustrated terms · 34**](field.md#english)　[Typography](field.md#en-g1) · [Page layout](field.md#en-g2) · [Prepress and finishing](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t02)
 
@@ -1338,6 +1346,10 @@
 **Change a constraint**　[Returning members](#en-11) · [Shared screenshot](#en-12) · [Ambiguous handoff](#en-13) · [Landscape reflow](#en-14) · [Color removal](#en-15) · [Mandatory booking](#en-16) · [Day-of sign](#en-17)
 
 **Check before delivery**　[Bilingual wrapping](#en-18) · [Trim allowance](#en-19) · [On-site acceptance](#en-20)
+
+![Reading hierarchy](guide.svg)
+
+Same fair, different scan order. The right side leads with the title before time and gate.　[Font weight](field.md#en-p02)
 
 <a id="en-terms"></a>
 
