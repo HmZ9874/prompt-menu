@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../16-小工具开发.md)
 
-# 小工具开发 · 32 项分级菜单
+# 小工具开发 · 72 项分级菜单
+
+> [**图解与专业术语 · 40 项**](field.md#zh)　[界面与交互](field.md#zh-g1) · [数据与事件](field.md#zh-g2) · [异步与工程验证](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t16)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[只统计人数](#zh-11) · [姓名含逗号](#zh-12) · [实时更新](#zh-13) · [三位编号](#zh-14) · [刷新后恢复](#zh-15) · [无法选中](#zh-16) · [撤销后重贴](#zh-17)
 
 **交付前检查**　[整数边界](#zh-18) · [空值处理](#zh-19) · [可访问性](#zh-20)
+
+![后选的先读完](guide.svg)
+
+先选A再选B。B先完成并显示，迟到的A不能覆盖它。　[竞态条件](field.md#zh-p30)
 
 <a id="zh-terms"></a>
 
@@ -1343,7 +1349,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../16-小工具开发.md#english)
 
-# Building a utility · 32 choices at three levels
+# Building a utility · 72 choices at three levels
+
+> [**Illustrated terms · 40**](field.md#english)　[UI and interaction](field.md#en-g1) · [Data and events](field.md#en-g2) · [Async and testing](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t16)
 
@@ -1356,6 +1364,10 @@
 **Change a constraint**　[Count only](#en-11) · [Embedded commas](#en-12) · [Live update](#en-13) · [Padded numbering](#en-14) · [Restore on reload](#en-15) · [Unselectable output](#en-16) · [Paste after undo](#en-17)
 
 **Check before delivery**　[Integer boundary](#en-18) · [Empty input](#en-19) · [Accessibility](#en-20)
+
+![Out-of-order results](guide.svg)
+
+A starts before B. B finishes first and is displayed. Discard the late result from A.　[Race condition](field.md#en-p30)
 
 <a id="en-terms"></a>
 
