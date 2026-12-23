@@ -6,6 +6,8 @@
 
 # 选购比较 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t20)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[闲置功能](#zh-01) · [基础不够](#zh-02) · [维护顾虑](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[步行缩短](#zh-11) · [带保护套](#zh-12) · [重量口径](#zh-13) · [都不合格](#zh-14) · [只试五分钟](#zh-15) · [可选附件](#zh-16) · [都能装下](#zh-17)
 
 **交付前检查**　[首年总价](#zh-18) · [使用频率](#zh-19) · [持平点](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [增量成本](#zh-01) | Incremental cost | 从现有选项换到另一个方案多付的金额。 | 闲置功能 |
+| [最低要求](#zh-02) | Minimum requirement | 产品能承担基本任务的最低条件。 | 基础不够 |
+| [可维护性](#zh-03) | Maintainability | 维护、替换部件和恢复使用的难易程度。 | 维护顾虑 |
+| [需求规格](#zh-04) | Requirements specification | 把使用目的转成可验证的条件。 | 任务清单 |
+| [净空](#zh-05) | Clearance | 容纳或展开物件所需的无阻空间。 | 净空测量 |
+| [可比性](#zh-06) | Comparability | 被比较的数值使用一致单位、状态与定义。 | 单位对齐 |
+| [非补偿性规则](#zh-07) | Noncompensatory rule | 未达到必要条件时其他优势不能抵消。 | 排序规则 |
+| [可用性测试](#zh-08) | Usability test | 在真实或模拟任务中观察使用是否顺利。 | 试用方案 |
+| [到手总价](#zh-09) | Total purchase cost | 货价加购买时必付的其他费用。 | 到手成本 |
+| [条件推荐](#zh-10) | Conditional recommendation | 说明结论在什么前提下成立或改变。 | 条件推荐 |
+| [权重](#zh-11) | Criterion weight | 某项指标在整体判断中的相对重要性。 | 步行缩短 |
+| [外廓尺寸](#zh-12) | Overall dimensions | 包含保护套等突出部分的最大外部尺寸。 | 带保护套 |
+| [净重](#zh-13) | Net weight | 按指定范围扣除包装等部分后的重量。 | 重量口径 |
+| [否决条件](#zh-14) | Veto criterion | 不满足就直接排除该选项的条件。 | 都不合格 |
+| [观察期](#zh-15) | Observation period | 实际收集使用表现的时长。 | 只试五分钟 |
+| [可选费用](#zh-16) | Optional cost | 只有选择额外配置时才产生的费用。 | 可选附件 |
+| [配对比较](#zh-17) | Paired comparison | 同一测试者在可比条件下依次体验两款。 | 都能装下 |
+| [总拥有成本](#zh-18) | Total cost of ownership · TCO | 指定周期内购置和使用的相关支出总和。 | 首年总价 |
+| [情景分析](#zh-19) | Scenario analysis | 代入不同使用量重算结果。 | 使用频率 |
+| [成本交叉点](#zh-20) | Cost crossover point | 两个方案累计费用相等时的使用量。 | 持平点 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 使用频率 | Usage frequency | 单位时间内实际用到某功能的次数。 | [使用任务](01-使用任务.md#zh) |
+| 兼容性 | Compatibility | 能否与已有设备或条件共同使用。 | [尺寸与兼容](02-尺寸与兼容.md#zh) |
+| 标准化比较 | Like-for-like comparison | 统一单位、配置与测试条件后再比较。 | [统一比较](03-统一比较.md#zh) |
+| 优先级排序 | Prioritization | 确定各项要求先后顺序。 | [取舍顺序](04-取舍顺序.md#zh) |
+| 交叉试验 | Crossover design | 同一人分阶段试用多种方案。 | [对照试背](05-对照试背.md#zh) |
+| 耗材成本 | Consumable cost | 使用期间需要更换的物料费用。 | [总成本](06-总成本.md#zh) |
+| 决策反转 | Preference reversal | 条件改变后首选方案发生变化。 | [条件结论](07-条件结论.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t20)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　闲置功能
 
 [English](#en-01) · [本页目录](#zh) · [基础不够](#zh-02)
+
+**增量成本 · Incremental cost**　从现有选项换到另一个方案多付的金额。　[术语表](#zh-terms)
 
 **适合**　判断定时功能值多少。
 
@@ -82,6 +131,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [维护顾虑](#zh-03)
 
+**最低要求 · Minimum requirement**　产品能承担基本任务的最低条件。　[术语表](#zh-terms)
+
 **适合**　检查是否够用。
 
 **初阶**
@@ -119,6 +170,8 @@
 ### 03　维护顾虑
 
 [English](#en-03) · [本页目录](#zh) · [闲置功能](#zh-01)
+
+**可维护性 · Maintainability**　维护、替换部件和恢复使用的难易程度。　[术语表](#zh-terms)
 
 **适合**　列购买前要问的事。
 
@@ -162,6 +215,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [使用任务](01-使用任务.md) · [步行缩短](#zh-11)
 
+**需求规格 · Requirements specification**　把使用目的转成可验证的条件。　[术语表](#zh-terms)
+
 **适合**　分每天办公与周末搬动。
 
 **初阶**
@@ -199,6 +254,8 @@
 ### 05　净空测量
 
 [English](#en-05) · [本页目录](#zh) · [尺寸与兼容](02-尺寸与兼容.md) · [带保护套](#zh-12)
+
+**净空 · Clearance**　容纳或展开物件所需的无阻空间。　[术语表](#zh-terms)
 
 **适合**　检查两张桌是否容得下。
 
@@ -238,6 +295,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [统一比较](03-统一比较.md) · [重量口径](#zh-13)
 
+**可比性 · Comparability**　被比较的数值使用一致单位、状态与定义。　[术语表](#zh-terms)
+
 **适合**　做可比规格表。
 
 **初阶**
@@ -275,6 +334,8 @@
 ### 07　排序规则
 
 [English](#en-07) · [本页目录](#zh) · [取舍顺序](04-取舍顺序.md) · [都不合格](#zh-14)
+
+**非补偿性规则 · Noncompensatory rule**　未达到必要条件时其他优势不能抵消。　[术语表](#zh-terms)
 
 **适合**　定义筛选顺序。
 
@@ -314,6 +375,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [对照试背](05-对照试背.md) · [只试五分钟](#zh-15)
 
+**可用性测试 · Usability test**　在真实或模拟任务中观察使用是否顺利。　[术语表](#zh-terms)
+
 **适合**　写实物试用步骤。
 
 **初阶**
@@ -352,6 +415,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [总成本](06-总成本.md) · [可选附件](#zh-16)
 
+**到手总价 · Total purchase cost**　货价加购买时必付的其他费用。　[术语表](#zh-terms)
+
 **适合**　若甲运费另收45怎么算。
 
 **初阶**
@@ -389,6 +454,8 @@
 ### 10　条件推荐
 
 [English](#en-10) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [都能装下](#zh-17)
+
+**条件推荐 · Conditional recommendation**　说明结论在什么前提下成立或改变。　[术语表](#zh-terms)
 
 **适合**　给暂定结论。
 
@@ -431,6 +498,8 @@
 ### 11　步行缩短
 
 [English](#en-11) · [本页目录](#zh) · [使用任务](01-使用任务.md) · [任务清单](#zh-04)
+
+**权重 · Criterion weight**　某项指标在整体判断中的相对重要性。　[术语表](#zh-terms)
 
 **变化**　若改成地铁通勤只走五分钟，哪项权重会下降？
 
@@ -483,6 +552,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [English](#en-12) · [本页目录](#zh) · [尺寸与兼容](02-尺寸与兼容.md) · [净空测量](#zh-05)
 
+**外廓尺寸 · Overall dimensions**　包含保护套等突出部分的最大外部尺寸。　[术语表](#zh-terms)
+
 **变化**　如果还带硬壳保护套，应该重新测哪个尺寸？
 
 **初阶**
@@ -533,6 +604,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 ### 13　重量口径
 
 [English](#en-13) · [本页目录](#zh) · [统一比较](03-统一比较.md) · [单位对齐](#zh-06)
+
+**净重 · Net weight**　按指定范围扣除包装等部分后的重量。　[术语表](#zh-terms)
 
 **变化**　如果一个重量含配件另一个不含，还能直接比吗？
 
@@ -585,6 +658,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [English](#en-14) · [本页目录](#zh) · [取舍顺序](04-取舍顺序.md) · [排序规则](#zh-07)
 
+**否决条件 · Veto criterion**　不满足就直接排除该选项的条件。　[术语表](#zh-terms)
+
 **变化**　若两款都放不下长伞，应该硬选一款吗？
 
 **初阶**
@@ -636,6 +711,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [English](#en-15) · [本页目录](#zh) · [对照试背](05-对照试背.md) · [试用方案](#zh-08)
 
+**观察期 · Observation period**　实际收集使用表现的时长。　[术语表](#zh-terms)
+
 **变化**　若只能试背五分钟，四十分钟的体验如何标记？
 
 **初阶**
@@ -686,6 +763,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 ### 16　可选附件
 
 [English](#en-16) · [本页目录](#zh) · [总成本](06-总成本.md) · [到手成本](#zh-09)
+
+**可选费用 · Optional cost**　只有选择额外配置时才产生的费用。　[术语表](#zh-terms)
 
 **变化**　若配件是可选的，能因此判定 B 不合格吗？
 
@@ -740,6 +819,8 @@ B 会超预算。
 ### 17　都能装下
 
 [English](#en-17) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [条件推荐](#zh-10)
+
+**配对比较 · Paired comparison**　同一测试者在可比条件下依次体验两款。　[术语表](#zh-terms)
 
 **变化**　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
 
@@ -796,6 +877,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [English](#en-18) · [本页目录](#zh) · [使用频率](#zh-19)
 
+**总拥有成本 · Total cost of ownership · TCO**　指定周期内购置和使用的相关支出总和。　[术语表](#zh-terms)
+
 **适合**　算首年支出。
 
 **初阶**
@@ -834,6 +917,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [English](#en-19) · [本页目录](#zh) · [持平点](#zh-20)
 
+**情景分析 · Scenario analysis**　代入不同使用量重算结果。　[术语表](#zh-terms)
+
 **适合**　改为一年三芯。
 
 **初阶**
@@ -871,6 +956,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 ### 20　持平点
 
 [English](#en-20) · [本页目录](#zh) · [首年总价](#zh-18)
+
+**成本交叉点 · Cost crossover point**　两个方案累计费用相等时的使用量。　[术语表](#zh-terms)
 
 **适合**　找何时总支出相同。
 
@@ -916,6 +1003,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 # Product comparisons · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t20)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Unused extras](#en-01) · [Insufficient basics](#en-02) · [Maintenance](#en-03)
@@ -925,6 +1014,51 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 **Change a constraint**　[Short walk](#en-11) · [Laptop sleeve](#en-12) · [Weight basis](#en-13) · [Both fail](#en-14) · [Brief fitting](#en-15) · [Optional add-on](#en-16) · [Both fit](#en-17)
 
 **Check before delivery**　[First year](#en-18) · [Usage sensitivity](#en-19) · [Break-even](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Incremental cost](#en-01) | 增量成本 | Additional cost of moving to another option. | Unused extras |
+| [Minimum requirement](#en-02) | 最低要求 | The minimum needed to perform the core task. | Insufficient basics |
+| [Maintainability](#en-03) | 可维护性 | Ease of service, replacement and restoration. | Maintenance |
+| [Requirements specification](#en-04) | 需求规格 | Translate intended use into verifiable criteria. | Use tasks |
+| [Clearance](#en-05) | 净空 | Unobstructed room for an object or its deployment. | Clearances |
+| [Comparability](#en-06) | 可比性 | Values share units, conditions and definitions. | Normalize units |
+| [Noncompensatory rule](#en-07) | 非补偿性规则 | Other benefits cannot offset failure of a requirement. | Decision order |
+| [Usability test](#en-08) | 可用性测试 | Observe task performance under realistic conditions. | Trial |
+| [Total purchase cost](#en-09) | 到手总价 | Item price plus mandatory purchase charges. | Landed cost |
+| [Conditional recommendation](#en-10) | 条件推荐 | State which conditions support or reverse the choice. | Conditional pick |
+| [Criterion weight](#en-11) | 权重 | Relative importance of one criterion in a decision. | Short walk |
+| [Overall dimensions](#en-12) | 外廓尺寸 | Maximum external size including cases and protrusions. | Laptop sleeve |
+| [Net weight](#en-13) | 净重 | Weight excluding packaging under a stated convention. | Weight basis |
+| [Veto criterion](#en-14) | 否决条件 | A failed criterion that rules out an option. | Both fail |
+| [Observation period](#en-15) | 观察期 | Duration over which performance was observed. | Brief fitting |
+| [Optional cost](#en-16) | 可选费用 | A charge incurred only for a selected extra. | Optional add-on |
+| [Paired comparison](#en-17) | 配对比较 | The same tester compares two alternatives under matched conditions. | Both fit |
+| [Total cost of ownership · TCO](#en-18) | 总拥有成本 | Acquisition and operating costs over a defined period. | First year |
+| [Scenario analysis](#en-19) | 情景分析 | Recalculate outcomes at different usage levels. | Usage sensitivity |
+| [Cost crossover point](#en-20) | 成本交叉点 | Usage level where two cumulative costs coincide. | Break-even |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Usage frequency | 使用频率 | How often a feature is used per period. | [Daily use](01-使用任务.md#english) |
+| Compatibility | 兼容性 | Ability to work with existing equipment or constraints. | [Fit and compatibility](02-尺寸与兼容.md#english) |
+| Like-for-like comparison | 标准化比较 | Align units, configurations and test conditions. | [Comparable specifications](03-统一比较.md#english) |
+| Prioritization | 优先级排序 | Order requirements by importance. | [Trade-offs](04-取舍顺序.md#english) |
+| Crossover design | 交叉试验 | Each person tries alternatives in successive periods. | [Controlled try-on](05-对照试背.md#english) |
+| Consumable cost | 耗材成本 | Cost of replacement supplies during use. | [Total cost](06-总成本.md#english) |
+| Preference reversal | 决策反转 | A change in conditions reverses the preferred choice. | [Conditional recommendation](07-条件结论.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t20)
 
 ## One edit that matters
 
@@ -953,6 +1087,8 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 ### 01　Unused extras
 
 [简体中文](#zh-01) · [Contents](#english) · [Insufficient basics](#en-02)
+
+**Incremental cost · 增量成本**　Additional cost of moving to another option.　[Glossary](#en-terms)
 
 **Use for**　Assess the timer.
 
@@ -995,6 +1131,8 @@ the decision.
 
 [简体中文](#zh-02) · [Contents](#english) · [Maintenance](#en-03)
 
+**Minimum requirement · 最低要求**　The minimum needed to perform the core task.　[Glossary](#en-terms)
+
 **Use for**　Check adequacy.
 
 **Beginner**
@@ -1033,6 +1171,8 @@ the decision.
 ### 03　Maintenance
 
 [简体中文](#zh-03) · [Contents](#english) · [Unused extras](#en-01)
+
+**Maintainability · 可维护性**　Ease of service, replacement and restoration.　[Glossary](#en-terms)
 
 **Use for**　List presale questions.
 
@@ -1077,6 +1217,8 @@ the decision.
 
 [简体中文](#zh-04) · [Contents](#english) · [Daily use](01-使用任务.md#english) · [Short walk](#en-11)
 
+**Requirements specification · 需求规格**　Translate intended use into verifiable criteria.　[Glossary](#en-terms)
+
 **Use for**　Distinguish daily work from weekend moves.
 
 **Beginner**
@@ -1117,6 +1259,8 @@ dimensions.
 ### 05　Clearances
 
 [简体中文](#zh-05) · [Contents](#english) · [Fit and compatibility](02-尺寸与兼容.md#english) · [Laptop sleeve](#en-12)
+
+**Clearance · 净空**　Unobstructed room for an object or its deployment.　[Glossary](#en-terms)
 
 **Use for**　Check both footprints.
 
@@ -1159,6 +1303,8 @@ dimensions.
 
 [简体中文](#zh-06) · [Contents](#english) · [Comparable specifications](03-统一比较.md#english) · [Weight basis](#en-13)
 
+**Comparability · 可比性**　Values share units, conditions and definitions.　[Glossary](#en-terms)
+
 **Use for**　Make a comparable table.
 
 **Beginner**
@@ -1197,6 +1343,8 @@ dimensions.
 ### 07　Decision order
 
 [简体中文](#zh-07) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Both fail](#en-14)
+
+**Noncompensatory rule · 非补偿性规则**　Other benefits cannot offset failure of a requirement.　[Glossary](#en-terms)
 
 **Use for**　Set decision order.
 
@@ -1237,6 +1385,8 @@ dimensions.
 
 [简体中文](#zh-08) · [Contents](#english) · [Controlled try-on](05-对照试背.md#english) · [Brief fitting](#en-15)
 
+**Usability test · 可用性测试**　Observe task performance under realistic conditions.　[Glossary](#en-terms)
+
 **Use for**　Design a trial.
 
 **Beginner**
@@ -1276,6 +1426,8 @@ dimensions.
 
 [简体中文](#zh-09) · [Contents](#english) · [Total cost](06-总成本.md#english) · [Optional add-on](#en-16)
 
+**Total purchase cost · 到手总价**　Item price plus mandatory purchase charges.　[Glossary](#en-terms)
+
 **Use for**　Include 45 shipping for A.
 
 **Beginner**
@@ -1314,6 +1466,8 @@ dimensions.
 ### 10　Conditional pick
 
 [简体中文](#zh-10) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Both fit](#en-17)
+
+**Conditional recommendation · 条件推荐**　State which conditions support or reverse the choice.　[Glossary](#en-terms)
 
 **Use for**　Offer a provisional choice.
 
@@ -1357,6 +1511,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Short walk
 
 [简体中文](#zh-11) · [Contents](#english) · [Daily use](01-使用任务.md#english) · [Use tasks](#en-04)
+
+**Criterion weight · 权重**　Relative importance of one criterion in a decision.　[Glossary](#en-terms)
 
 **Change**　What if you walk only five minutes to the train?
 
@@ -1414,6 +1570,8 @@ Lower the emphasis on long-walk comfort. Keep fit, cost and access on the train.
 
 [简体中文](#zh-12) · [Contents](#english) · [Fit and compatibility](02-尺寸与兼容.md#english) · [Clearances](#en-05)
 
+**Overall dimensions · 外廓尺寸**　Maximum external size including cases and protrusions.　[Glossary](#en-terms)
+
 **Change**　What if you add a hard shell?
 
 **Beginner**
@@ -1467,6 +1625,8 @@ Recheck overall dimensions, corners and thickest point against the opening and z
 
 [简体中文](#zh-13) · [Contents](#english) · [Comparable specifications](03-统一比较.md#english) · [Normalize units](#en-06)
 
+**Net weight · 净重**　Weight excluding packaging under a stated convention.　[Glossary](#en-terms)
+
 **Change**　What if one weight includes accessories?
 
 **Beginner**
@@ -1519,6 +1679,8 @@ Compare weights with the accessories you will actually carry. Otherwise keep the
 ### 14　Both fail
 
 [简体中文](#zh-14) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Decision order](#en-07)
+
+**Veto criterion · 否决条件**　A failed criterion that rules out an option.　[Glossary](#en-terms)
 
 **Change**　What if neither holds the umbrella?
 
@@ -1576,6 +1738,8 @@ Reject both if internal storage is essential. Otherwise assess the cost and stab
 
 [简体中文](#zh-15) · [Contents](#english) · [Controlled try-on](05-对照试背.md#english) · [Trial](#en-08)
 
+**Observation period · 观察期**　Duration over which performance was observed.　[Glossary](#en-terms)
+
 **Change**　How should you report a five-minute test?
 
 **Beginner**
@@ -1629,6 +1793,8 @@ Record short-test results and flag 40-minute comfort as unknown.
 
 [简体中文](#zh-16) · [Contents](#english) · [Total cost](06-总成本.md#english) · [Landed cost](#en-09)
 
+**Optional cost · 可选费用**　A charge incurred only for a selected extra.　[Glossary](#en-terms)
+
 **Change**　What if the accessory is optional?
 
 **Beginner**
@@ -1681,6 +1847,8 @@ Show a second total. The base bag still meets the limit. With a 40 yuan add-on, 
 ### 17　Both fit
 
 [简体中文](#zh-17) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Conditional pick](#en-10)
+
+**Paired comparison · 配对比较**　The same tester compares two alternatives under matched conditions.　[Glossary](#en-terms)
 
 **Change**　Both bags fit. What next?
 
@@ -1739,6 +1907,8 @@ Compare slippage and pressure under the same load. Similar performance preserves
 
 [简体中文](#zh-18) · [Contents](#english) · [Usage sensitivity](#en-19)
 
+**Total cost of ownership · TCO · 总拥有成本**　Acquisition and operating costs over a defined period.　[Glossary](#en-terms)
+
 **Use for**　Compute year-one costs.
 
 **Beginner**
@@ -1778,6 +1948,8 @@ purchases.
 
 [简体中文](#zh-19) · [Contents](#english) · [Break-even](#en-20)
 
+**Scenario analysis · 情景分析**　Recalculate outcomes at different usage levels.　[Glossary](#en-terms)
+
 **Use for**　Test three per year.
 
 **Beginner**
@@ -1816,6 +1988,8 @@ purchases.
 ### 20　Break-even
 
 [简体中文](#zh-20) · [Contents](#english) · [First year](#en-18)
+
+**Cost crossover point · 成本交叉点**　Usage level where two cumulative costs coincide.　[Glossary](#en-terms)
 
 **Use for**　Find equal spend.
 
