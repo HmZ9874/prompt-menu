@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../06-短视频脚本.md)
 
-# 短视频脚本 · 20 项分级菜单
+# 短视频脚本 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t06)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t06)
 
 > [**摄影机位与运镜 · 60 个术语**](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh)
 >
@@ -53,17 +53,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 开场钩子 | Hook | 开头迅速建立期待的动作或问题。 | [前三秒](01-前三秒.md#zh) |
-| 动作节拍 | Action beat | 改变动作或信息状态的最小叙事段落。 | [节拍分配](02-节拍分配.md#zh) |
-| 辅助画面 | B-roll | 补充主叙述的环境或细节镜头。 | [景别组合](03-景别组合.md#zh) |
-| 动作匹配剪辑 | Match on action | 在同一动作中换角度而保持运动连贯。 | [动作连续性](04-动作连续性.md#zh) |
-| 字幕时长 | Caption duration | 一条字幕从出现到消失的时间。 | [口播与字幕](05-口播与字幕.md#zh) |
-| 拟音 | Foley | 后期配合画面重现的动作声音。 | [声音设计](06-声音设计.md#zh) |
-| 分镜图 | Storyboard | 按镜头顺序画出的构图和动作草图。 | [拍摄计划](07-拍摄计划.md#zh) |
+| [开场钩子](#zh-x01) | Hook | 开头迅速建立期待的动作或问题。 | [前三秒](01-前三秒.md#zh) |
+| [动作节拍](#zh-x02) | Action beat | 改变动作或信息状态的最小叙事段落。 | [节拍分配](02-节拍分配.md#zh) |
+| [辅助画面](#zh-x03) | B-roll | 补充主叙述的环境或细节镜头。 | [景别组合](03-景别组合.md#zh) |
+| [动作匹配剪辑](#zh-x04) | Match on action | 在同一动作中换角度而保持运动连贯。 | [动作连续性](04-动作连续性.md#zh) |
+| [字幕时长](#zh-x05) | Caption duration | 一条字幕从出现到消失的时间。 | [口播与字幕](05-口播与字幕.md#zh) |
+| [拟音](#zh-x06) | Foley | 后期配合画面重现的动作声音。 | [声音设计](06-声音设计.md#zh) |
+| [分镜图](#zh-x07) | Storyboard | 按镜头顺序画出的构图和动作草图。 | [拍摄计划](07-拍摄计划.md#zh) |
+| [跳切](#zh-x08) | Jump cut | 相近机位下让动作或时间突然跳跃的剪接。 | [本页示例](#zh-x08) |
+| [剪辑余量](#zh-x09) | Handles | 剪点两侧保留的备用素材。 | [本页示例](#zh-x09) |
+| [视线引导](#zh-x10) | Eye trace | 控制切镜前后观众注视的位置。 | [本页示例](#zh-x10) |
+| [定格](#zh-x11) | Freeze frame | 让某一帧停留一段时间。 | [本页示例](#zh-x11) |
+| [场记板信息](#zh-x12) | Slate metadata | 对应场次、镜号和条次的识别信息。 | [本页示例](#zh-x12) |
 
 **延伸阅读**　[Learn About Film · Eyeline and axis](https://learnaboutfilm.com/film-language/sequence/180-degree-rule/)
 
@@ -934,6 +939,401 @@
 
 > **示例或检查点**　缺边素材用边栏，别拉宽人手。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　开场钩子 · Hook
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　开头迅速建立期待的动作或问题。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+第一秒亮出结果。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+第一秒亮出结果。用纸船切回平纸，写一句关于折痕的问题。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+第一秒亮出结果。用纸船切回平纸，写一句关于折痕的问题。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「开场钩子」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　结果让观众知道接下来该留意什么。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　动作节拍 · Action beat
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　改变动作或信息状态的最小叙事段落。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+按手部动作分段。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+按手部动作分段。把落手、压实、松开分成三拍。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+按手部动作分段。把落手、压实、松开分成三拍。交付起止秒数和画面指令，
+核对合计12秒，明确省略的步骤，只写脚本。以「动作节拍」为重点，
+解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　按动作分拍能给关键变化留时间。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　辅助画面 · B-roll
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　补充主叙述的环境或细节镜头。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。选过渡画面。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。选过渡画面。
+用已有成品细节遮住省略处，加跳步说明。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。选过渡画面。
+用已有成品细节遮住省略处，加跳步说明。交付起止秒数和画面指令，
+核对合计12秒，明确省略的步骤，只写脚本。以「辅助画面」为重点，
+解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　切走能压缩过程，标注能避免误教。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　动作匹配剪辑 · Match on action
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在同一动作中换角度而保持运动连贯。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+设计一次动作接剪。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+设计一次动作接剪。同一压痕素材从全画面切到裁放局部，按手指位置接续。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+设计一次动作接剪。同一压痕素材从全画面切到裁放局部，按手指位置接续。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「动作匹配剪辑」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　动作相位衔接可减少重复感。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　字幕时长 · Caption duration
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　一条字幕从出现到消失的时间。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+安排字幕停留。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+安排字幕停留。按句长分配秒数，压痕瞬间避免换字。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+安排字幕停留。按句长分配秒数，压痕瞬间避免换字。交付起止秒数和画面指令，
+核对合计12秒，明确省略的步骤，只写脚本。以「字幕时长」为重点，
+解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　读字幕和看手势会争夺注意力。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　拟音 · Foley
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　后期配合画面重现的动作声音。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写拟音提示单。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写拟音提示单。标出指腹擦纸与纸沿弹起的对应动作，没拍到的删掉。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写拟音提示单。标出指腹擦纸与纸沿弹起的对应动作，没拍到的删掉。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「拟音」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　拟音跟接触点对齐才能传达材质。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　分镜图 · Storyboard
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按镜头顺序画出的构图和动作草图。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写三格分镜说明。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写三格分镜说明。每格列纸的位置、手势和出画方向。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+写三格分镜说明。每格列纸的位置、手势和出画方向。交付起止秒数和画面指令，
+核对合计12秒，明确省略的步骤，只写脚本。以「分镜图」为重点，
+解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　提前排清位置能发现跳轴和遮挡。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　跳切 · Jump cut
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相近机位下让动作或时间突然跳跃的剪接。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+压缩重复按压。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+压缩重复按压。在同景别省略中段，保留开始和完成。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+压缩重复按压。在同景别省略中段，保留开始和完成。交付起止秒数和画面指令，
+核对合计12秒，明确省略的步骤，只写脚本。以「跳切」为重点，
+解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　明显跳跃能提示时间经过。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　剪辑余量 · Handles
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　剪点两侧保留的备用素材。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+标出需要留余量的剪点。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+标出需要留余量的剪点。列出压痕前后应检查的帧，不假设一定拍到。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+标出需要留余量的剪点。列出压痕前后应检查的帧，不假设一定拍到。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「剪辑余量」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　余量让剪点能顺应手势微调。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　视线引导 · Eye trace
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　控制切镜前后观众注视的位置。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+跟踪折痕在屏幕上的位置。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+跟踪折痕在屏幕上的位置。让下一镜的船脊靠近上一镜手指落点。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+跟踪折痕在屏幕上的位置。让下一镜的船脊靠近上一镜手指落点。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「视线引导」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　缩短寻找时间能让短镜头更好读。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　定格 · Freeze frame
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让某一帧停留一段时间。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。定格折痕。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。定格折痕。
+选手离开后最清楚的一帧，标停留时间。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。定格折痕。
+选手离开后最清楚的一帧，标停留时间。交付起止秒数和画面指令，核对合计12秒，
+明确省略的步骤，只写脚本。以「定格」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　静止让观众看清容易错过的细节。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　场记板信息 · Slate metadata
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对应场次、镜号和条次的识别信息。
+
+**初阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+给三段素材编号。
+```
+
+**中阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+给三段素材编号。区分原片与裁切副本，未记录条次写未知。
+```
+
+**高阶**
+
+```text
+写12秒竖屏折纸演示脚本。素材只有纸张展开、手压折痕、纸船成形。
+给三段素材编号。区分原片与裁切副本，未记录条次写未知。
+交付起止秒数和画面指令，核对合计12秒，明确省略的步骤，只写脚本。
+以「场记板信息」为重点，解释一处判断及其依据。
+```
+
+**剪辑师为什么这样做**　清楚的来源便于换镜后找回原片。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../06-短视频脚本.md)
 
 ---
@@ -944,9 +1344,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../06-短视频脚本.md#english)
 
-# Short video scripts · 20 choices at three levels
+# Short video scripts · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t06)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t06)
 
 > [**Camera placement and movement · 60 terms**](../../01-画图与设计/01-AI绘画/atlas/camera.md#english)
 >
@@ -993,17 +1393,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Hook | 开场钩子 | Opening action or question that creates anticipation. | [Opening hook](01-前三秒.md#english) |
-| Action beat | 动作节拍 | A small unit marking a change in action. | [Timing](02-节拍分配.md#english) |
-| B-roll | 辅助画面 | Supplementary visuals supporting the main account. | [Shot sizes](03-景别组合.md#english) |
-| Match on action | 动作匹配剪辑 | Cut between views during a continuous action. | [Continuity](04-动作连续性.md#english) |
-| Caption duration | 字幕时长 | Time a caption stays visible. | [Narration and captions](05-口播与字幕.md#english) |
-| Foley | 拟音 | Performed sound effects synchronized in postproduction. | [Sound design](06-声音设计.md#english) |
-| Storyboard | 分镜图 | Ordered sketches showing framing and action. | [Shoot order](07-拍摄计划.md#english) |
+| [Hook](#en-x01) | 开场钩子 | Opening action or question that creates anticipation. | [Opening hook](01-前三秒.md#english) |
+| [Action beat](#en-x02) | 动作节拍 | A small unit marking a change in action. | [Timing](02-节拍分配.md#english) |
+| [B-roll](#en-x03) | 辅助画面 | Supplementary visuals supporting the main account. | [Shot sizes](03-景别组合.md#english) |
+| [Match on action](#en-x04) | 动作匹配剪辑 | Cut between views during a continuous action. | [Continuity](04-动作连续性.md#english) |
+| [Caption duration](#en-x05) | 字幕时长 | Time a caption stays visible. | [Narration and captions](05-口播与字幕.md#english) |
+| [Foley](#en-x06) | 拟音 | Performed sound effects synchronized in postproduction. | [Sound design](06-声音设计.md#english) |
+| [Storyboard](#en-x07) | 分镜图 | Ordered sketches showing framing and action. | [Shoot order](07-拍摄计划.md#english) |
+| [Jump cut](#en-x08) | 跳切 | A cut that jumps in time within similar framing. | [Worked example](#en-x08) |
+| [Handles](#en-x09) | 剪辑余量 | Spare frames before and after an edit point. | [Worked example](#en-x09) |
+| [Eye trace](#en-x10) | 视线引导 | Managing attention across a cut. | [Worked example](#en-x10) |
+| [Freeze frame](#en-x11) | 定格 | Holding one frame on screen. | [Worked example](#en-x11) |
+| [Slate metadata](#en-x12) | 场记板信息 | Scene, shot and take identifiers for recorded material. | [Worked example](#en-x12) |
 
 **Further reading**　[Learn About Film · Eyeline and axis](https://learnaboutfilm.com/film-language/sequence/180-degree-rule/)
 
@@ -1961,5 +2366,427 @@ already open.
 **Professional reasoning · Video director**　Cropping can lose the sign turn. Teasers can drive visits.
 
 > **Example or check**　Use side panels instead of stretching hands.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Hook · 开场钩子
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Opening action or question that creates anticipation.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Show the result in the first second.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Show the result in the first second. Cut from boat to
+sheet with a question about the crease.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Show the result in the first second. Cut from boat to
+sheet with a question about the crease. Give time ranges and visual directions
+totaling 12 seconds. Mark skipped steps and deliver script only. Explain one
+decision about Hook and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　The result directs attention to relevant details.
+
+<a id="en-x02"></a>
+
+### Extension 02　Action beat · 动作节拍
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A small unit marking a change in action.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Divide by hand action.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Divide by hand action. Separate touch, press and
+release.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Divide by hand action. Separate touch, press and
+release. Give time ranges and visual directions totaling 12 seconds. Mark
+skipped steps and deliver script only. Explain one decision about Action beat
+and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Action beats give important changes time to register.
+
+<a id="en-x03"></a>
+
+### Extension 03　B-roll · 辅助画面
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Supplementary visuals supporting the main account.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Choose a cutaway.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Choose a cutaway. Use a crop of the finished boat to
+bridge a gap and label the skip.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Choose a cutaway. Use a crop of the finished boat to
+bridge a gap and label the skip. Give time ranges and visual directions
+totaling 12 seconds. Mark skipped steps and deliver script only. Explain one
+decision about B-roll and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　A labeled cutaway compresses time without teaching a false step.
+
+<a id="en-x04"></a>
+
+### Extension 04　Match on action · 动作匹配剪辑
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Cut between views during a continuous action.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Plan a match on action.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Plan a match on action. Cut from full frame to a crop
+during the press with matching finger positions.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Plan a match on action. Cut from full frame to a crop
+during the press with matching finger positions. Give time ranges and visual
+directions totaling 12 seconds. Mark skipped steps and deliver script only.
+Explain one decision about Match on action and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Matching action phase prevents a repeated gesture.
+
+<a id="en-x05"></a>
+
+### Extension 05　Caption duration · 字幕时长
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Time a caption stays visible.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Time the captions.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Time the captions. Vary duration by length and hold
+text through the crease.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Time the captions. Vary duration by length and hold
+text through the crease. Give time ranges and visual directions totaling 12
+seconds. Mark skipped steps and deliver script only. Explain one decision
+about Caption duration and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Text and hand movement compete for attention.
+
+<a id="en-x06"></a>
+
+### Extension 06　Foley · 拟音
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Performed sound effects synchronized in postproduction.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Write a Foley cue sheet.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Write a Foley cue sheet. Map paper rub and edge release
+to visible gestures and omit unseen actions.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Write a Foley cue sheet. Map paper rub and edge release
+to visible gestures and omit unseen actions. Give time ranges and visual
+directions totaling 12 seconds. Mark skipped steps and deliver script only.
+Explain one decision about Foley and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Contact timing links texture to the visible object.
+
+<a id="en-x07"></a>
+
+### Extension 07　Storyboard · 分镜图
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ordered sketches showing framing and action.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Describe three storyboard panels.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Describe three storyboard panels. Specify paper
+position, gesture and exit direction in each.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Describe three storyboard panels. Specify paper
+position, gesture and exit direction in each. Give time ranges and visual
+directions totaling 12 seconds. Mark skipped steps and deliver script only.
+Explain one decision about Storyboard and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Planning positions reveals reversals and obstructions.
+
+<a id="en-x08"></a>
+
+### Extension 08　Jump cut · 跳切
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A cut that jumps in time within similar framing.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Compress repeated presses.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Compress repeated presses. Skip the middle within one
+framing and retain start and finish.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Compress repeated presses. Skip the middle within one
+framing and retain start and finish. Give time ranges and visual directions
+totaling 12 seconds. Mark skipped steps and deliver script only. Explain one
+decision about Jump cut and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　A visible jump signals elapsed time.
+
+<a id="en-x09"></a>
+
+### Extension 09　Handles · 剪辑余量
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Spare frames before and after an edit point.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Identify cuts needing spare frames.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Identify cuts needing spare frames. List frames to
+check around the press without assuming availability.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Identify cuts needing spare frames. List frames to
+check around the press without assuming availability. Give time ranges and
+visual directions totaling 12 seconds. Mark skipped steps and deliver script
+only. Explain one decision about Handles and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Spare frames allow fine adjustment to gestures.
+
+<a id="en-x10"></a>
+
+### Extension 10　Eye trace · 视线引导
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Managing attention across a cut.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Trace the crease on screen.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Trace the crease on screen. Place the boat ridge near
+the previous fingertip position.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Trace the crease on screen. Place the boat ridge near
+the previous fingertip position. Give time ranges and visual directions
+totaling 12 seconds. Mark skipped steps and deliver script only. Explain one
+decision about Eye trace and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Less visual searching helps short shots read.
+
+<a id="en-x11"></a>
+
+### Extension 11　Freeze frame · 定格
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Holding one frame on screen.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Freeze the crease.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Freeze the crease. Select a clear frame after the hand
+lifts and specify hold duration.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Freeze the crease. Select a clear frame after the hand
+lifts and specify hold duration. Give time ranges and visual directions
+totaling 12 seconds. Mark skipped steps and deliver script only. Explain one
+decision about Freeze frame and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　A hold makes a fleeting detail inspectable.
+
+<a id="en-x12"></a>
+
+### Extension 12　Slate metadata · 场记板信息
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Scene, shot and take identifiers for recorded material.
+
+**Beginner**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Assign clip IDs.
+```
+
+**Intermediate**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Assign clip IDs. Separate source clips from crops and
+mark missing takes unknown.
+```
+
+**Advanced**
+
+```text
+Script a 12-second vertical demo using only flat paper, hands creasing it and
+a finished paper boat. Assign clip IDs. Separate source clips from crops and
+mark missing takes unknown. Give time ranges and visual directions totaling 12
+seconds. Mark skipped steps and deliver script only. Explain one decision
+about Slate metadata and the evidence behind it.
+```
+
+**Professional reasoning · Video editor**　Source IDs make a shot replacement reversible.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../06-短视频脚本.md#english)
