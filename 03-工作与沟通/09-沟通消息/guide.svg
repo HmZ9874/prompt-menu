@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>三步反馈 / SBI feedback</title><desc>左边给时间场合，中间写可观察行为，右边说清对准备工作的影响。 Start with context, name observable behavior and finish with the effect on preparation.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">09</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">三步反馈</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">SBI feedback</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="181" y="161" fill="#52687A" font-size="23" font-weight="650" text-anchor="middle">情境 · Situation</text>
+<line x1="326" y1="275" x2="345" y2="275" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<path d="M 340 268 L 353 275 L 340 282 Z" fill="#52687A"/>
+<rect x="40" y="192" width="280" height="162" rx="12" fill="#D4EBE6"/>
+<text x="180.0" y="269.0" fill="#15334A" font-size="25" font-weight="650" text-anchor="middle">两次周会</text>
+<text x="180.0" y="297.0" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Two meetings</text>
+<text x="500" y="161" fill="#52687A" font-size="23" font-weight="650" text-anchor="middle">行为 · Behavior</text>
+<line x1="645" y1="275" x2="664" y2="275" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<path d="M 659 268 L 672 275 L 659 282 Z" fill="#52687A"/>
+<rect x="359" y="192" width="280" height="162" rx="12" fill="#F9DDC6"/>
+<text x="499.0" y="269.0" fill="#15334A" font-size="25" font-weight="650" text-anchor="middle">开会后才发资料</text>
+<text x="499.0" y="297.0" fill="#15334A" font-size="19" font-weight="500" text-anchor="middle">Notes after start</text>
+<text x="819" y="161" fill="#52687A" font-size="23" font-weight="650" text-anchor="middle">影响 · Impact</text>
+<rect x="678" y="192" width="280" height="162" rx="12" fill="#15334A"/>
+<text x="818.0" y="269.0" fill="#FFFFFF" font-size="25" font-weight="650" text-anchor="middle">没有预读时间</text>
+<text x="818.0" y="297.0" fill="#FFFFFF" font-size="19" font-weight="500" text-anchor="middle">No time to prepare</text>
+</g></svg>

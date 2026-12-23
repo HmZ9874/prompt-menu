@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../09-沟通消息.md)
 
-# 沟通消息 · 32 项分级菜单
+# 沟通消息 · 60 项分级菜单
+
+> [**图解与专业术语 · 28 项**](field.md#zh)　[请求与反馈](field.md#zh-g1) · [分歧与协商](field.md#zh-g2) · [交接与跟进](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t09)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[尚未确定](#zh-11) · [经理收件](#zh-12) · [仅确认时段](#zh-13) · [额外询问一人](#zh-14) · [不公开求助](#zh-15) · [改问周日](#zh-16) · [省掉问句](#zh-17)
 
 **交付前检查**　[公开通知](#zh-18) · [私下核对](#zh-19) · [结案更新](#zh-20)
+
+![三步反馈](guide.svg)
+
+左边给时间场合，中间写可观察行为，右边说清对准备工作的影响。　[情境行为影响](field.md#zh-p03)
 
 <a id="zh-terms"></a>
 
@@ -1302,7 +1308,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../09-沟通消息.md#english)
 
-# Difficult messages · 32 choices at three levels
+# Difficult messages · 60 choices at three levels
+
+> [**Illustrated terms · 28**](field.md#english)　[Requests and feedback](field.md#en-g1) · [Negotiation](field.md#en-g2) · [Handoffs](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t09)
 
@@ -1315,6 +1323,10 @@
 **Change a constraint**　[Availability pending](#en-11) · [Manager audience](#en-12) · [Time window only](#en-13) · [One more inquiry](#en-14) · [Private handling](#en-15) · [Sunday instead](#en-16) · [Missing permission](#en-17)
 
 **Check before delivery**　[Public notice](#en-18) · [Private check](#en-19) · [Closure](#en-20)
+
+![SBI feedback](guide.svg)
+
+Start with context, name observable behavior and finish with the effect on preparation.　[SBI feedback](field.md#en-p03)
 
 <a id="en-terms"></a>
 
