@@ -18,7 +18,7 @@ Pick a term in the original menu. Append the exercise to its advanced prompt and
 
 ## 01　AI 绘画 · AI illustration
 
-[原课程](../01-画图与设计/01-AI绘画/README.md)　·　[Original lesson](../01-画图与设计/01-AI绘画/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../01-画图与设计/01-AI绘画/README.md)　·　[Original lesson](../01-画图与设计/01-AI绘画/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C01](studio-01.md#tc01)
 
 **高阶加练**
 
@@ -73,7 +73,7 @@ The diagram shows **a pinch** with two contact points. A handlebar grip uses a d
 
 ## 02　活动海报 · Event posters
 
-[原课程](../01-画图与设计/02-活动海报/README.md)　·　[Original lesson](../01-画图与设计/02-活动海报/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../01-画图与设计/02-活动海报/README.md)　·　[Original lesson](../01-画图与设计/02-活动海报/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C02](studio-01.md#tc02)
 
 **高阶加练**
 
@@ -99,7 +99,7 @@ Use identical poster copy and change only date placement. Show each at actual ph
 
 ## 03　标志设计 · Logo design
 
-[标志设计工作室 · Logo studio](../01-画图与设计/03-标志设计/studio.md#menu)　/　[从简报开始 · Start from a brief](../01-画图与设计/03-标志设计/studio.md#start)
+[标志设计工作室 · Logo studio](../01-画图与设计/03-标志设计/studio.md#menu)　/　[从简报开始 · Start from a brief](../01-画图与设计/03-标志设计/studio.md#start)　·　[工作室 · Studio C03](studio-01.md#tc03)
 
 [原课程](../01-画图与设计/03-标志设计/README.md)　·　[Original lesson](../01-画图与设计/03-标志设计/README.md#english)　·　[目录 · Contents](#top)
 
@@ -127,7 +127,7 @@ Identify essential negative space. Cross full and small size with color and mono
 
 ## 04　文章写作 · Article writing
 
-[原课程](../02-写作与视频/04-文章写作/README.md)　·　[Original lesson](../02-写作与视频/04-文章写作/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../02-写作与视频/04-文章写作/README.md)　·　[Original lesson](../02-写作与视频/04-文章写作/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C04](studio-02.md#tc04)
 
 **高阶加练**
 
@@ -153,7 +153,7 @@ Break the article’s strongest sentence into number, population, comparator and
 
 ## 05　小红书笔记 · Xiaohongshu posts
 
-[原课程](../02-写作与视频/05-小红书笔记/README.md)　·　[Original lesson](../02-写作与视频/05-小红书笔记/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../02-写作与视频/05-小红书笔记/README.md)　·　[Original lesson](../02-写作与视频/05-小红书笔记/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C05](studio-02.md#tc05)
 
 **高阶加练**
 
@@ -179,7 +179,7 @@ Tag first-hand observations, brand claims and reader advice separately. Check wh
 
 ## 06　短视频脚本 · Short video scripts
 
-[原课程](../02-写作与视频/06-短视频脚本/README.md)　·　[Original lesson](../02-写作与视频/06-短视频脚本/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../02-写作与视频/06-短视频脚本/README.md)　·　[Original lesson](../02-写作与视频/06-短视频脚本/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C06](studio-02.md#tc06)
 
 **高阶加练**
 
@@ -205,7 +205,7 @@ Split a cup push into approach, contact and release. Track hand relative to cup,
 
 ## 07　工作周报 · Weekly updates
 
-[原课程](../03-工作与沟通/07-工作周报/README.md)　·　[Original lesson](../03-工作与沟通/07-工作周报/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../03-工作与沟通/07-工作周报/README.md)　·　[Original lesson](../03-工作与沟通/07-工作周报/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C07](studio-03.md#tc07)
 
 **高阶加练**
 
@@ -231,7 +231,7 @@ Replace each “in progress” with an observable state, next owner, trigger and
 
 ## 08　汇报 PPT · Presentation planning
 
-[原课程](../03-工作与沟通/08-汇报PPT/README.md)　·　[Original lesson](../03-工作与沟通/08-汇报PPT/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../03-工作与沟通/08-汇报PPT/README.md)　·　[Original lesson](../03-工作与沟通/08-汇报PPT/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C08](studio-03.md#tc08)
 
 **高阶加练**
 
@@ -257,7 +257,7 @@ For two slide averages, check whether the observations are paired. If so, show i
 
 ## 09　沟通消息 · Difficult messages
 
-[原课程](../03-工作与沟通/09-沟通消息/README.md)　·　[Original lesson](../03-工作与沟通/09-沟通消息/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../03-工作与沟通/09-沟通消息/README.md)　·　[Original lesson](../03-工作与沟通/09-沟通消息/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C09](studio-03.md#tc09)
 
 **高阶加练**
 
@@ -283,7 +283,7 @@ Separate a disputed message into observable event, unverified interpretation and
 
 ## 10　概念理解 · Understanding concepts
 
-[原课程](../04-学习与研究/10-概念理解/README.md)　·　[Original lesson](../04-学习与研究/10-概念理解/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../04-学习与研究/10-概念理解/README.md)　·　[Original lesson](../04-学习与研究/10-概念理解/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C10](studio-04.md#tc10)
 
 **高阶加练**
 
@@ -309,7 +309,7 @@ Write a positive example, a near miss and a transfer item for one concept. Show 
 
 ## 11　技能学习 · Learning a skill
 
-[原课程](../04-学习与研究/11-技能学习/README.md)　·　[Original lesson](../04-学习与研究/11-技能学习/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../04-学习与研究/11-技能学习/README.md)　·　[Original lesson](../04-学习与研究/11-技能学习/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C11](studio-04.md#tc11)
 
 **高阶加练**
 
@@ -335,7 +335,7 @@ Separate recalling a procedure from performing it. Plan unaided recall and delay
 
 ## 12　论文阅读 · Reading papers
 
-[原课程](../04-学习与研究/12-论文阅读/README.md)　·　[Original lesson](../04-学习与研究/12-论文阅读/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../04-学习与研究/12-论文阅读/README.md)　·　[Original lesson](../04-学习与研究/12-论文阅读/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C12](studio-04.md#tc12)
 
 **高阶加练**
 
@@ -361,7 +361,7 @@ List whether the abstract, paper or supplement was supplied. Map population, com
 
 ## 13　需求验证 · Testing demand
 
-[原课程](../05-生意与产品/13-需求验证/README.md)　·　[Original lesson](../05-生意与产品/13-需求验证/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../05-生意与产品/13-需求验证/README.md)　·　[Original lesson](../05-生意与产品/13-需求验证/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C13](studio-05.md#tc13)
 
 **高阶加练**
 
@@ -387,7 +387,7 @@ Define one observable behavior, an observation window and a result that would ch
 
 ## 14　顾客访谈 · Customer interviews
 
-[原课程](../05-生意与产品/14-顾客访谈/README.md)　·　[Original lesson](../05-生意与产品/14-顾客访谈/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../05-生意与产品/14-顾客访谈/README.md)　·　[Original lesson](../05-生意与产品/14-顾客访谈/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C14](studio-05.md#tc14)
 
 **高阶加练**
 
@@ -413,7 +413,7 @@ Replace “Would you use this?” with questions about the latest incident. Log 
 
 ## 15　商品文案 · Product copy
 
-[原课程](../05-生意与产品/15-商品文案/README.md)　·　[Original lesson](../05-生意与产品/15-商品文案/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../05-生意与产品/15-商品文案/README.md)　·　[Original lesson](../05-生意与产品/15-商品文案/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C15](studio-05.md#tc15)
 
 **高阶加练**
 
@@ -439,7 +439,7 @@ Match each product claim to model, test conditions, data source and applicable v
 
 ## 16　小工具开发 · Building a utility
 
-[原课程](../06-编程与数据/16-小工具开发/README.md)　·　[Original lesson](../06-编程与数据/16-小工具开发/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../06-编程与数据/16-小工具开发/README.md)　·　[Original lesson](../06-编程与数据/16-小工具开发/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C16](studio-06.md#tc16)
 
 **高阶加练**
 
@@ -465,7 +465,7 @@ Design a preview-only test for a batch renamer with collisions, blank names and 
 
 ## 17　报错排查 · Debugging
 
-[原课程](../06-编程与数据/17-报错排查/README.md)　·　[Original lesson](../06-编程与数据/17-报错排查/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../06-编程与数据/17-报错排查/README.md)　·　[Original lesson](../06-编程与数据/17-报错排查/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C17](studio-06.md#tc17)
 
 **高阶加练**
 
@@ -491,7 +491,7 @@ Reduce the failure to minimal input, environment, expected and actual results. R
 
 ## 18　表格分析 · Table analysis
 
-[原课程](../06-编程与数据/18-表格分析/README.md)　·　[Original lesson](../06-编程与数据/18-表格分析/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../06-编程与数据/18-表格分析/README.md)　·　[Original lesson](../06-编程与数据/18-表格分析/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C18](studio-06.md#tc18)
 
 **高阶加练**
 
@@ -517,7 +517,7 @@ Report numerator, denominator and group weights for rates. Compare pooled and eq
 
 ## 19　旅行规划 · Trip planning
 
-[原课程](../07-日常与选择/19-旅行规划/README.md)　·　[Original lesson](../07-日常与选择/19-旅行规划/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../07-日常与选择/19-旅行规划/README.md)　·　[Original lesson](../07-日常与选择/19-旅行规划/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C19](studio-07.md#tc19)
 
 **高阶加练**
 
@@ -543,7 +543,7 @@ Separate fixed deadlines from optional stops. Vary queues and travel together an
 
 ## 20　选购比较 · Product comparisons
 
-[原课程](../07-日常与选择/20-选购比较/README.md)　·　[Original lesson](../07-日常与选择/20-选购比较/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../07-日常与选择/20-选购比较/README.md)　·　[Original lesson](../07-日常与选择/20-选购比较/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C20](studio-07.md#tc20)
 
 **高阶加练**
 
@@ -569,7 +569,7 @@ Hide brand and price. Set disqualifiers for the same use case. Reverse product o
 
 ## 21　晚餐安排 · Dinner planning
 
-[原课程](../07-日常与选择/21-晚餐安排/README.md)　·　[Original lesson](../07-日常与选择/21-晚餐安排/README.md#english)　·　[目录 · Contents](#top)
+[原课程](../07-日常与选择/21-晚餐安排/README.md)　·　[Original lesson](../07-日常与选择/21-晚餐安排/README.md#english)　·　[目录 · Contents](#top)　·　[工作室 · Studio C21](studio-07.md#tc21)
 
 **高阶加练**
 
