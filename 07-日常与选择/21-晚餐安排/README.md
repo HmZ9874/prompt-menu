@@ -104,6 +104,8 @@
 
 **备料 · Mise en place**　动手烹调前把材料和工具准备就绪。　[术语表](#zh-terms)
 
+![备料示意图，动手烹调前把材料和工具准备就绪](figures/21-01.png)
+
 **适合**　排最快上桌顺序。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **分批拌制 · Batch mixing**　按容器容量分次拌匀。　[术语表](#zh-terms)
 
+![分批拌制示意图，按容器容量分次拌匀](figures/21-02.png)
+
 **适合**　设计一碗拌匀法。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [省时间](#zh-01)
 
 **刀工 · Knife cuts**　通过切法控制形状、口感和受热。　[术语表](#zh-terms)
+
+![刀工示意图，通过切法控制形状、口感和受热](figures/21-03.png)
 
 **适合**　只改黄瓜切法丰富口感。
 
@@ -219,6 +225,8 @@
 
 **烹调方法 · Cooking method**　结合器具和材料决定如何传热与处理食物。　[术语表](#zh-terms)
 
+![烹调方法示意图，结合器具和材料决定如何传热与处理食物](figures/21-04.png)
+
 **适合**　比较汤面和拌面。
 
 **初阶**
@@ -258,6 +266,8 @@
 [English](#en-05) · [本页目录](#zh) · [食材分配](02-食材分配.md) · [偏好多蛋](#zh-12)
 
 **份量控制 · Portion control**　按用餐人数分配固体食材和汤汁。　[术语表](#zh-terms)
+
+![份量控制示意图，按用餐人数分配固体食材和汤汁](figures/21-05.png)
 
 **适合**　让两碗配料均衡。
 
@@ -299,6 +309,8 @@
 
 **切片厚度 · Slice thickness**　切片两面间的距离，会影响受热时间。　[术语表](#zh-terms)
 
+![切片厚度示意图，切片两面间的距离，会影响受热时间](figures/21-06.png)
+
 **适合**　检查蘑菇片与菜梗。
 
 **初阶**
@@ -338,6 +350,8 @@
 [English](#en-07) · [本页目录](#zh) · [一口锅排程](04-一口锅排程.md) · [备菜延误](#zh-14)
 
 **下锅顺序 · Cooking sequence**　按所需时间和目标口感安排先后。　[术语表](#zh-terms)
+
+![下锅顺序示意图，按所需时间和目标口感安排先后](figures/21-07.png)
 
 **适合**　写一锅时间轴。
 
@@ -379,6 +393,8 @@
 
 **熟度 · Doneness**　食材烹调后达到的内部状态与质地。　[术语表](#zh-terms)
 
+![熟度示意图，食材烹调后达到的内部状态与质地](figures/21-08.png)
+
 **适合**　给面条熟度检查法。
 
 **初阶**
@@ -419,6 +435,8 @@
 
 **调味浓度 · Seasoning concentration**　调味料相对于汤汁量的比例。　[术语表](#zh-terms)
 
+![调味浓度示意图，调味料相对于汤汁量的比例](figures/21-09.png)
+
 **适合**　汤偏少时怎样调整。
 
 **初阶**
@@ -458,6 +476,8 @@
 [English](#en-10) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [错峰吃饭](#zh-17)
 
 **出餐顺序 · Service sequence**　把完成、分装和上桌的时点排好。　[术语表](#zh-terms)
+
+![出餐顺序示意图，把完成、分装和上桌的时点排好](figures/21-10.png)
 
 **适合**　安排两碗同时端出。
 
@@ -502,6 +522,8 @@
 [English](#en-11) · [本页目录](#zh) · [确定菜式](01-确定菜式.md) · [菜式选择](#zh-04)
 
 **吸水性 · Absorption**　米粒等材料吸收周围液体的能力。　[术语表](#zh-terms)
+
+![吸水性示意图，米粒等材料吸收周围液体的能力](figures/21-11.png)
 
 **变化**　换成干爽的米饭，哪一步可以大胆调整？
 
@@ -553,6 +575,8 @@
 
 **分餐 · Individual portioning**　混合前按每人偏好分配不同成分。　[术语表](#zh-terms)
 
+![分餐示意图，混合前按每人偏好分配不同成分](figures/21-12.png)
+
 **变化**　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
 
 **初阶**
@@ -602,6 +626,8 @@
 [English](#en-13) · [本页目录](#zh) · [切配顺序](03-切配顺序.md) · [切配厚度](#zh-06)
 
 **暂盛 · Setting aside**　把完成的部分暂时移出烹调器具。　[术语表](#zh-terms)
+
+![暂盛示意图，把完成的部分暂时移出烹调器具](figures/21-13.png)
 
 **变化**　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
 
@@ -653,6 +679,8 @@
 
 **并行工序 · Parallel tasks**　资源不冲突时能同时进行的操作。　[术语表](#zh-terms)
 
+![并行工序示意图，资源不冲突时能同时进行的操作](figures/21-14.png)
+
 **变化**　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
 
 **初阶**
@@ -702,6 +730,8 @@
 [English](#en-15) · [本页目录](#zh) · [火候与状态](05-火候与状态.md) · [状态判断](#zh-08)
 
 **凝固 · Coagulation**　鸡蛋受热时蛋白质聚集，蛋液逐渐成块。　[术语表](#zh-terms)
+
+![凝固示意图，鸡蛋受热时蛋白质聚集，蛋液逐渐成块](figures/21-15.png)
 
 **变化**　若想吃较大蛋块，翻动次数怎么变？
 
@@ -753,6 +783,8 @@
 
 **收汁 · Reduction**　蒸发部分水分，使剩余汁液更浓。　[术语表](#zh-terms)
 
+![收汁示意图，蒸发部分水分，使剩余汁液更浓](figures/21-16.png)
+
 **变化**　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
 
 **初阶**
@@ -802,6 +834,8 @@
 [English](#en-17) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [出锅顺序](#zh-10)
 
 **临上桌组合 · Final assembly**　接近食用时再把各部分合到一起。　[术语表](#zh-terms)
+
+![临上桌组合示意图，接近食用时再把各部分合到一起](figures/21-17.png)
 
 **变化**　若第二个人晚几分钟吃，最后哪一步可以推迟？
 
@@ -857,6 +891,8 @@
 
 **分开摆放 · Component separation**　在摆盘时保持各食材独立可选。　[术语表](#zh-terms)
 
+![分开摆放示意图，在摆盘时保持各食材独立可选](figures/21-18.png)
+
 **适合**　安排三份拼盘。
 
 **初阶**
@@ -894,6 +930,8 @@
 
 **色彩分区 · Color blocking**　将相近颜色集中成清楚可辨的色块。　[术语表](#zh-terms)
 
+![色彩分区示意图，将相近颜色集中成清楚可辨的色块](figures/21-19.png)
+
 **适合**　设计摆放顺序。
 
 **初阶**
@@ -930,6 +968,8 @@
 [English](#en-20) · [本页目录](#zh) · [偏好分配](#zh-18)
 
 **剩余量记录 · Plate waste tracking**　按食材记录原份量与未吃完的量。　[术语表](#zh-terms)
+
+![剩余量记录示意图，按食材记录原份量与未吃完的量](figures/21-20.png)
 
 **适合**　设计餐后记录。
 
@@ -970,6 +1010,8 @@
 
 **通俗解释**　控制主食与汤汁的相对湿润程度。
 
+![干湿搭配示意图，控制主食与汤汁的相对湿润程度](figures/21-21.png)
+
 **初阶**
 
 ```text
@@ -1002,6 +1044,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　可用成品量与原料量之比。
+
+![出成率示意图，可用成品量与原料量之比](figures/21-22.png)
 
 **初阶**
 
@@ -1037,6 +1081,8 @@
 
 **通俗解释**　把食材切成细长条。
 
+![切丝示意图，把食材切成细长条](figures/21-23.png)
+
 **初阶**
 
 ```text
@@ -1069,6 +1115,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　决定总用时的最长依赖工序链。
+
+![关键路径示意图，决定总用时的最长依赖工序链](figures/21-24.png)
 
 **初阶**
 
@@ -1105,6 +1153,8 @@
 
 **通俗解释**　离开热源后食物内部仍因余热继续受热。
 
+![余热烹调示意图，离开热源后食物内部仍因余热继续受热](figures/21-25.png)
+
 **初阶**
 
 ```text
@@ -1137,6 +1187,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用淀粉浆增稠汤汁，缺原料时改用其他方法。
+
+![勾芡示意图，用淀粉浆增稠汤汁，缺原料时改用其他方法](figures/21-26.png)
 
 **初阶**
 
@@ -1171,6 +1223,8 @@
 
 **通俗解释**　安排各组成部分在盘中的位置与分量。
 
+![装盘示意图，安排各组成部分在盘中的位置与分量](figures/21-27.png)
+
 **初阶**
 
 ```text
@@ -1203,6 +1257,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　修整前购入食材的重量。
+
+![毛料示意图，修整前购入食材的重量](figures/21-28.png)
 
 **初阶**
 
@@ -1237,6 +1293,8 @@
 
 **通俗解释**　让多余液体从食材表面流走。
 
+![沥水示意图，让多余液体从食材表面流走](figures/21-29.png)
+
 **初阶**
 
 ```text
@@ -1269,6 +1327,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让汤汁轻微挂勺仍能顺畅流动。
+
+![薄芡示意图，让汤汁轻微挂勺仍能顺畅流动](figures/21-30.png)
 
 **初阶**
 
@@ -1303,6 +1363,8 @@
 
 **通俗解释**　接近出锅时再检查并微调味道。
 
+![校味示意图，接近出锅时再检查并微调味道](figures/21-31.png)
+
 **初阶**
 
 ```text
@@ -1335,6 +1397,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　按人数或目标产量调整食材用量。
+
+![分量换算示意图，按人数或目标产量调整食材用量](figures/21-32.png)
 
 **初阶**
 
@@ -1471,6 +1535,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Mise en place · 备料**　Have ingredients and tools ready before cooking.　[Glossary](#en-terms)
 
+![Mise en place — Have ingredients and tools ready before cooking](figures/21-01.png)
+
 **Use for**　Sequence a quick meal.
 
 **Beginner**
@@ -1511,6 +1577,8 @@ Test a small portion and describe the cue for stopping the sauce.
 
 **Batch mixing · 分批拌制**　Mix portions separately to suit vessel capacity.　[Glossary](#en-terms)
 
+![Batch mixing — Mix portions separately to suit vessel capacity](figures/21-02.png)
+
 **Use for**　Plan one-bowl mixing.
 
 **Beginner**
@@ -1550,6 +1618,8 @@ Test a small portion and describe the cue for stopping the sauce.
 [简体中文](#zh-03) · [Contents](#english) · [Save time](#en-01)
 
 **Knife cuts · 刀工**　Cut size and shape affect texture and cooking.　[Glossary](#en-terms)
+
+![Knife cuts — Cut size and shape affect texture and cooking](figures/21-03.png)
 
 **Use for**　Vary texture with cucumber cuts.
 
@@ -1597,6 +1667,8 @@ Test a small portion and describe the cue for stopping the sauce.
 
 **Cooking method · 烹调方法**　Choose how to cook food with available tools and ingredients.　[Glossary](#en-terms)
 
+![Cooking method — Choose how to cook food with available tools and ingredients](figures/21-04.png)
+
 **Use for**　Compare soup and drained noodles.
 
 **Beginner**
@@ -1641,6 +1713,8 @@ just the same pot.
 [简体中文](#zh-05) · [Contents](#english) · [Portions](02-食材分配.md#english) · [Unequal portions](#en-12)
 
 **Portion control · 份量控制**　Divide solids and liquid among diners.　[Glossary](#en-terms)
+
+![Portion control — Divide solids and liquid among diners](figures/21-05.png)
 
 **Use for**　Balance both servings.
 
@@ -1687,6 +1761,8 @@ just the same pot.
 
 **Slice thickness · 切片厚度**　Distance between cut faces affects heating time.　[Glossary](#en-terms)
 
+![Slice thickness — Distance between cut faces affects heating time](figures/21-06.png)
+
 **Use for**　Check slices and stems.
 
 **Beginner**
@@ -1731,6 +1807,8 @@ just the same pot.
 [简体中文](#zh-07) · [Contents](#english) · [Scheduling one pan](04-一口锅排程.md#english) · [Prep overrun](#en-14)
 
 **Cooking sequence · 下锅顺序**　Order ingredients by cooking needs and desired texture.　[Glossary](#en-terms)
+
+![Cooking sequence — Order ingredients by cooking needs and desired texture](figures/21-07.png)
 
 **Use for**　Build a one-pot timeline.
 
@@ -1779,6 +1857,8 @@ just the same pot.
 
 **Doneness · 熟度**　Internal state and texture achieved by cooking.　[Glossary](#en-terms)
 
+![Doneness — Internal state and texture achieved by cooking](figures/21-08.png)
+
 **Use for**　Describe noodle doneness checks.
 
 **Beginner**
@@ -1826,6 +1906,8 @@ just the same pot.
 
 **Seasoning concentration · 调味浓度**　Amount of seasoning relative to liquid.　[Glossary](#en-terms)
 
+![Seasoning concentration — Amount of seasoning relative to liquid](figures/21-09.png)
+
 **Use for**　Adjust low broth.
 
 **Beginner**
@@ -1870,6 +1952,8 @@ just the same pot.
 [简体中文](#zh-10) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Staggered serving](#en-17)
 
 **Service sequence · 出餐顺序**　Coordinate finishing, portioning and serving.　[Glossary](#en-terms)
+
+![Service sequence — Coordinate finishing, portioning and serving](figures/21-10.png)
 
 **Use for**　Serve both bowls together.
 
@@ -1921,6 +2005,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Choosing a dish](01-确定菜式.md#english) · [Dish format](#en-04)
 
 **Absorption · 吸水性**　Capacity of food such as rice to take up liquid.　[Glossary](#en-terms)
+
+![Absorption — Capacity of food such as rice to take up liquid](figures/21-11.png)
 
 **Change**　What changes if the rice is dry?
 
@@ -1976,6 +2062,8 @@ Reconsider fried rice. Check how much liquid remains before adding rice. Mix a l
 
 **Individual portioning · 分餐**　Allocate ingredients to individual preferences before mixing.　[Glossary](#en-terms)
 
+![Individual portioning — Allocate ingredients to individual preferences before mixing](figures/21-12.png)
+
 **Change**　One person wants more egg. Do you need another pan?
 
 **Beginner**
@@ -2026,6 +2114,8 @@ Divide the egg pieces unevenly before topping with tomatoes. Total ingredients s
 [简体中文](#zh-13) · [Contents](#english) · [Preparation order](03-切配顺序.md#english) · [Cut size](#en-06)
 
 **Setting aside · 暂盛**　Temporarily transfer a finished component out of the pan.　[Glossary](#en-terms)
+
+![Setting aside — Temporarily transfer a finished component out of the pan](figures/21-13.png)
 
 **Change**　What if there's no spare plate?
 
@@ -2078,6 +2168,8 @@ Put cooked eggs on the rice and finish with tomatoes from the same pan.
 
 **Parallel tasks · 并行工序**　Steps that can overlap without competing for equipment.　[Glossary](#en-terms)
 
+![Parallel tasks — Steps that can overlap without competing for equipment](figures/21-14.png)
+
 **Change**　Preparation ran three minutes late. What cannot overlap?
 
 **Beginner**
@@ -2128,6 +2220,8 @@ Eggs and tomato cooking both need the pan. Drop garnish rather than overlap excl
 [简体中文](#zh-15) · [Contents](#english) · [Heat and texture](05-火候与状态.md#english) · [Texture check](#en-08)
 
 **Coagulation · 凝固**　Egg proteins aggregate during heating and form curds.　[Glossary](#en-terms)
+
+![Coagulation — Egg proteins aggregate during heating and form curds](figures/21-15.png)
 
 **Change**　How do you get larger curds?
 
@@ -2183,6 +2277,8 @@ Let the mixture start setting, then push it in broad sections with fewer strokes
 
 **Reduction · 收汁**　Evaporate water to concentrate the remaining liquid.　[Glossary](#en-terms)
 
+![Reduction — Evaporate water to concentrate the remaining liquid](figures/21-16.png)
+
 **Change**　What if only a thin layer of sauce remains?
 
 **Beginner**
@@ -2236,6 +2332,8 @@ Stop reducing and combine promptly. Further evaporation could leave too little s
 [简体中文](#zh-17) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Serving order](#en-10)
 
 **Final assembly · 临上桌组合**　Combine components close to serving time.　[Glossary](#en-terms)
+
+![Final assembly — Combine components close to serving time](figures/21-17.png)
 
 **Change**　What if one person is a few minutes late?
 
@@ -2295,6 +2393,8 @@ Delay the last pour for their bowl so the rice absorbs less. Serve the other por
 
 **Component separation · 分开摆放**　Keep components separately selectable on the plate.　[Glossary](#en-terms)
 
+![Component separation — Keep components separately selectable on the plate](figures/21-18.png)
+
 **Use for**　Plan three portions.
 
 **Beginner**
@@ -2335,6 +2435,8 @@ next time.
 [简体中文](#zh-19) · [Contents](#english) · [Next time](#en-20)
 
 **Color blocking · 色彩分区**　Group colors into distinct visible areas.　[Glossary](#en-terms)
+
+![Color blocking — Group colors into distinct visible areas](figures/21-19.png)
 
 **Use for**　Arrange the fruit.
 
@@ -2379,6 +2481,8 @@ next time.
 
 **Plate waste tracking · 剩余量记录**　Track starting portions and leftovers by ingredient.　[Glossary](#en-terms)
 
+![Plate waste tracking — Track starting portions and leftovers by ingredient](figures/21-20.png)
+
 **Use for**　Plan a post-meal note.
 
 **Beginner**
@@ -2422,6 +2526,8 @@ next time.
 
 **Plain meaning**　Balance moisture in the staple and sauce.
 
+![Moisture balance — Balance moisture in the staple and sauce](figures/21-21.png)
+
 **Beginner**
 
 ```text
@@ -2457,6 +2563,8 @@ Explain one decision about Moisture balance and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Usable output as a share of starting quantity.
+
+![Yield percentage — Usable output as a share of starting quantity](figures/21-22.png)
 
 **Beginner**
 
@@ -2495,6 +2603,8 @@ it.
 
 **Plain meaning**　Cut ingredients into fine strips.
 
+![Julienne — Cut ingredients into fine strips](figures/21-23.png)
+
 **Beginner**
 
 ```text
@@ -2531,6 +2641,8 @@ behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Longest dependent sequence governing completion time.
+
+![Critical path — Longest dependent sequence governing completion time](figures/21-24.png)
 
 **Beginner**
 
@@ -2570,6 +2682,8 @@ path and the evidence behind it.
 
 **Plain meaning**　Retained heat continues cooking after removal from heat.
 
+![Carryover cooking — Retained heat continues cooking after removal from heat](figures/21-25.png)
+
 **Beginner**
 
 ```text
@@ -2607,6 +2721,8 @@ it.
 
 **Plain meaning**　Thicken with a starch slurry when available.
 
+![Starch thickening — Thicken with a starch slurry when available](figures/21-26.png)
+
 **Beginner**
 
 ```text
@@ -2643,6 +2759,8 @@ the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Arrange food components and portions for serving.
+
+![Plating — Arrange food components and portions for serving](figures/21-27.png)
 
 **Beginner**
 
@@ -2682,6 +2800,8 @@ evidence behind it.
 
 **Plain meaning**　Weight of food before trimming.
 
+![As-purchased weight — Weight of food before trimming](figures/21-28.png)
+
 **Beginner**
 
 ```text
@@ -2719,6 +2839,8 @@ behind it.
 
 **Plain meaning**　Letting excess liquid run off food.
 
+![Draining — Letting excess liquid run off food](figures/21-29.png)
+
 **Beginner**
 
 ```text
@@ -2754,6 +2876,8 @@ measured. Explain one decision about Draining and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A light coating that still pours easily.
+
+![Light thickening — A light coating that still pours easily](figures/21-30.png)
 
 **Beginner**
 
@@ -2792,6 +2916,8 @@ it.
 
 **Plain meaning**　A final taste and seasoning adjustment before service.
 
+![Final seasoning check — A final taste and seasoning adjustment before service](figures/21-31.png)
+
 **Beginner**
 
 ```text
@@ -2828,6 +2954,8 @@ and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Adjusting ingredient amounts for servings or target yield.
+
+![Recipe scaling — Adjusting ingredient amounts for servings or target yield](figures/21-32.png)
 
 **Beginner**
 

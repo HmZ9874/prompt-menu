@@ -122,6 +122,8 @@
 
 **通俗解释**　切成小方块。
 
+![切丁示意图，切成小方块](figures/21-33.png)
+
 **初阶**
 
 ```text
@@ -152,6 +154,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　由细条改切的小方丁。
+
+![细丁示意图，由细条改切的小方丁](figures/21-34.png)
 
 **初阶**
 
@@ -184,6 +188,8 @@
 
 **通俗解释**　截面接近方形的条。
 
+![粗条示意图，截面接近方形的条](figures/21-35.png)
+
 **初阶**
 
 ```text
@@ -214,6 +220,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　转动食材斜切成块。
+
+![滚刀块示意图，转动食材斜切成块](figures/21-36.png)
 
 **初阶**
 
@@ -246,6 +254,8 @@
 
 **通俗解释**　倾斜切出长圆片。
 
+![斜切片示意图，倾斜切出长圆片](figures/21-37.png)
+
 **初阶**
 
 ```text
@@ -276,6 +286,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　对半后切成半圆。
+
+![半月片示意图，对半后切成半圆](figures/21-38.png)
 
 **初阶**
 
@@ -308,6 +320,8 @@
 
 **通俗解释**　切成细碎颗粒。
 
+![切末示意图，切成细碎颗粒](figures/21-39.png)
+
 **初阶**
 
 ```text
@@ -338,6 +352,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　把叶片叠卷切成细带。
+
+![叶菜切带示意图，把叶片叠卷切成细带](figures/21-40.png)
 
 **初阶**
 
@@ -370,6 +386,8 @@
 
 **通俗解释**　通过刨孔擦出细丝。
 
+![刨丝示意图，通过刨孔擦出细丝](figures/21-41.png)
+
 **初阶**
 
 ```text
@@ -401,6 +419,8 @@
 
 **通俗解释**　去掉不需部分。
 
+![修整示意图，去掉不需部分](figures/21-42.png)
+
 **初阶**
 
 ```text
@@ -431,6 +451,8 @@
 [English](#en-p11) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　短时热水处理。
+
+![焯水示意图，短时热水处理](figures/21-43.png)
 
 **初阶**
 
@@ -464,6 +486,8 @@
 
 **通俗解释**　快速冷却阻止继续受热。
 
+![过凉示意图，快速冷却阻止继续受热](figures/21-44.png)
+
 **初阶**
 
 ```text
@@ -495,6 +519,8 @@
 [English](#en-p13) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　利用蒸汽传热。
+
+![蒸示意图，利用蒸汽传热](figures/21-45.png)
 
 **初阶**
 
@@ -528,6 +554,8 @@
 
 **通俗解释**　液体持续大量冒泡。
 
+![煮沸示意图，液体持续大量冒泡](figures/21-46.png)
+
 **初阶**
 
 ```text
@@ -559,6 +587,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　小气泡温和上升。
+
+![微沸示意图，小气泡温和上升](figures/21-47.png)
 
 **初阶**
 
@@ -592,6 +622,8 @@
 
 **通俗解释**　少液体加盖慢熟。
 
+![焖示意图，少液体加盖慢熟](figures/21-48.png)
+
 **初阶**
 
 ```text
@@ -623,6 +655,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　食材在液体中慢煮。
+
+![炖示意图，食材在液体中慢煮](figures/21-49.png)
 
 **初阶**
 
@@ -656,6 +690,8 @@
 
 **通俗解释**　低火持续温和加热。
 
+![煨示意图，低火持续温和加热](figures/21-50.png)
+
 **初阶**
 
 ```text
@@ -687,6 +723,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　少量油翻动加热。
+
+![煸炒示意图，少量油翻动加热](figures/21-51.png)
 
 **初阶**
 
@@ -720,6 +758,8 @@
 
 **通俗解释**　旺火短时快速翻炒。
 
+![爆炒示意图，旺火短时快速翻炒](figures/21-52.png)
+
 **初阶**
 
 ```text
@@ -751,6 +791,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　食材接触锅面上色。
+
+![煎示意图，食材接触锅面上色](figures/21-53.png)
 
 **初阶**
 
@@ -785,6 +827,8 @@
 
 **通俗解释**　翻炒带走较多水分。
 
+![干煸示意图，翻炒带走较多水分](figures/21-54.png)
+
 **初阶**
 
 ```text
@@ -816,6 +860,8 @@
 [English](#en-p23) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用干热加热表面。
+
+![烘烤示意图，用干热加热表面](figures/21-55.png)
 
 **初阶**
 
@@ -849,6 +895,8 @@
 
 **通俗解释**　近距离从上方强热上色。
 
+![上火炙烤示意图，近距离从上方强热上色](figures/21-56.png)
+
 **初阶**
 
 ```text
@@ -880,6 +928,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　轻火软化少上色。
+
+![炒软示意图，轻火软化少上色](figures/21-57.png)
 
 **初阶**
 
@@ -913,6 +963,8 @@
 
 **通俗解释**　还原糖和氨基化合物参与的褐变。
 
+![美拉德反应示意图，还原糖和氨基化合物参与的褐变](figures/21-58.png)
+
 **初阶**
 
 ```text
@@ -944,6 +996,8 @@
 [English](#en-p27) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　糖受热产生色香变化。
+
+![焦糖化示意图，糖受热产生色香变化](figures/21-59.png)
 
 **初阶**
 
@@ -978,6 +1032,8 @@
 
 **通俗解释**　一种液体细散在另一种中。
 
+![乳化示意图，一种液体细散在另一种中](figures/21-60.png)
+
 **初阶**
 
 ```text
@@ -1009,6 +1065,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　液滴聚并出现分层。
+
+![破乳示意图，液滴聚并出现分层](figures/21-61.png)
 
 **初阶**
 
@@ -1042,6 +1100,8 @@
 
 **通俗解释**　帮助油水稳定分散的成分。
 
+![乳化剂示意图，帮助油水稳定分散的成分](figures/21-62.png)
+
 **初阶**
 
 ```text
@@ -1073,6 +1133,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　油与酸性汁液调成的酱。
+
+![油醋汁示意图，油与酸性汁液调成的酱](figures/21-63.png)
 
 **初阶**
 
@@ -1106,6 +1168,8 @@
 
 **通俗解释**　调节酸味与整体风味。
 
+![酸度平衡示意图，调节酸味与整体风味](figures/21-64.png)
+
 **初阶**
 
 ```text
@@ -1137,6 +1201,8 @@
 [English](#en-p33) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　类似蘑菇汤的鲜醇味。
+
+![鲜味示意图，类似蘑菇汤的鲜醇味](figures/21-65.png)
 
 **初阶**
 
@@ -1170,6 +1236,8 @@
 
 **通俗解释**　先释放香气的原料。
 
+![香味底料示意图，先释放香气的原料](figures/21-66.png)
+
 **初阶**
 
 ```text
@@ -1201,6 +1269,8 @@
 [English](#en-p35) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用液体溶起锅底焦香物。
+
+![刮锅溶汁示意图，用液体溶起锅底焦香物](figures/21-67.png)
 
 **初阶**
 
@@ -1234,6 +1304,8 @@
 
 **通俗解释**　淀粉在水和热中膨胀增稠。
 
+![糊化示意图，淀粉在水和热中膨胀增稠](figures/21-68.png)
+
 **初阶**
 
 ```text
@@ -1265,6 +1337,8 @@
 [English](#en-p37) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　汤汁能在勺背留层。
+
+![挂勺示意图，汤汁能在勺背留层](figures/21-69.png)
 
 **初阶**
 
@@ -1298,6 +1372,8 @@
 
 **通俗解释**　用筛网隔开较大颗粒。
 
+![过筛示意图，用筛网隔开较大颗粒](figures/21-70.png)
+
 **初阶**
 
 ```text
@@ -1329,6 +1405,8 @@
 [English](#en-p39) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　把食材打成细泥。
+
+![打泥示意图，把食材打成细泥](figures/21-71.png)
 
 **初阶**
 
@@ -1362,6 +1440,8 @@
 
 **通俗解释**　提前让食材接触调味液。
 
+![腌渍示意图，提前让食材接触调味液](figures/21-72.png)
+
 **初阶**
 
 ```text
@@ -1393,6 +1473,8 @@
 [English](#en-p41) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　收尾添加的小量配料。
+
+![点缀示意图，收尾添加的小量配料](figures/21-73.png)
 
 **初阶**
 
@@ -1426,6 +1508,8 @@
 
 **通俗解释**　需要动手的时间。
 
+![主动工时示意图，需要动手的时间](figures/21-74.png)
+
 **初阶**
 
 ```text
@@ -1457,6 +1541,8 @@
 [English](#en-p43) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　等待且可安排其他事的时段。
+
+![被动工时示意图，等待且可安排其他事的时段](figures/21-75.png)
 
 **初阶**
 
@@ -1490,6 +1576,8 @@
 
 **通俗解释**　必须先完成的步骤。
 
+![工序依赖示意图，必须先完成的步骤](figures/21-76.png)
+
 **初阶**
 
 ```text
@@ -1521,6 +1609,8 @@
 [English](#en-p45) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　集中完成共用步骤。
+
+![批量备餐示意图，集中完成共用步骤](figures/21-77.png)
 
 **初阶**
 
@@ -1554,6 +1644,8 @@
 
 **通俗解释**　状态合适的上桌时段。
 
+![出菜窗口示意图，状态合适的上桌时段](figures/21-78.png)
+
 **初阶**
 
 ```text
@@ -1586,6 +1678,8 @@
 
 **通俗解释**　分时使用共用设备。
 
+![错峰用具示意图，分时使用共用设备](figures/21-79.png)
+
 **初阶**
 
 ```text
@@ -1617,6 +1711,8 @@
 [English](#en-p48) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　目标人份除原人份。
+
+![份量系数示意图，目标人份除原人份](figures/21-80.png)
 
 **初阶**
 
@@ -1770,6 +1866,8 @@ Further reading　[ICE · Knife cuts](https://www.ice.edu/blog/5-essential-knife
 
 **Plain meaning**　Small cubes.
 
+![Dice — Small cubes](figures/21-33.png)
+
 **Beginner**
 
 ```text
@@ -1801,6 +1899,8 @@ size. Explain the choice of “Dice” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Tiny dice from thin strips.
+
+![Brunoise — Tiny dice from thin strips](figures/21-34.png)
 
 **Beginner**
 
@@ -1835,6 +1935,8 @@ could fail.
 
 **Plain meaning**　Thick square sticks.
 
+![Batonnet — Thick square sticks](figures/21-35.png)
+
 **Beginner**
 
 ```text
@@ -1868,6 +1970,8 @@ could fail.
 
 **Plain meaning**　Angled chunks made while rotating.
 
+![Roll cut — Angled chunks made while rotating](figures/21-36.png)
+
 **Beginner**
 
 ```text
@@ -1899,6 +2003,8 @@ size. Explain the choice of “Roll cut” and show where this rule could fail.
 [中文](#zh-p05) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Oblique oval slices.
+
+![Bias slice — Oblique oval slices](figures/21-37.png)
 
 **Beginner**
 
@@ -1933,6 +2039,8 @@ could fail.
 
 **Plain meaning**　Semicircles from halved produce.
 
+![Half-moon slice — Semicircles from halved produce](figures/21-38.png)
+
 **Beginner**
 
 ```text
@@ -1965,6 +2073,8 @@ where this rule could fail.
 [中文](#zh-p07) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Very fine fragments.
+
+![Mince — Very fine fragments](figures/21-39.png)
 
 **Beginner**
 
@@ -1999,6 +2109,8 @@ rule could fail.
 
 **Plain meaning**　Rolled leaves sliced into ribbons.
 
+![Chiffonade — Rolled leaves sliced into ribbons](figures/21-40.png)
+
 **Beginner**
 
 ```text
@@ -2031,6 +2143,8 @@ could fail.
 [中文](#zh-p09) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Shreds produced by a grater.
+
+![Grating — Shreds produced by a grater](figures/21-41.png)
 
 **Beginner**
 
@@ -2065,6 +2179,8 @@ could fail.
 
 **Plain meaning**　Removing unwanted portions.
 
+![Trimming — Removing unwanted portions](figures/21-42.png)
+
 **Beginner**
 
 ```text
@@ -2097,6 +2213,8 @@ could fail.
 [中文](#zh-p11) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Brief boiling-water treatment.
+
+![Blanching — Brief boiling-water treatment](figures/21-43.png)
 
 **Beginner**
 
@@ -2132,6 +2250,8 @@ stopping point and recovery with approximate timing. Explain the choice of
 
 **Plain meaning**　Rapid cooling to slow cooking.
 
+![Shocking — Rapid cooling to slow cooking](figures/21-44.png)
+
 **Beginner**
 
 ```text
@@ -2165,6 +2285,8 @@ the choice of “Shocking” and show where this rule could fail.
 [中文](#zh-p13) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Cooking with steam.
+
+![Steaming — Cooking with steam](figures/21-45.png)
 
 **Beginner**
 
@@ -2200,6 +2322,8 @@ choice of “Steaming” and show where this rule could fail.
 
 **Plain meaning**　Rapid bubbling in liquid.
 
+![Boiling — Rapid bubbling in liquid](figures/21-46.png)
+
 **Beginner**
 
 ```text
@@ -2233,6 +2357,8 @@ choice of “Boiling” and show where this rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Gentle bubbling.
+
+![Simmering — Gentle bubbling](figures/21-47.png)
 
 **Beginner**
 
@@ -2268,6 +2394,8 @@ choice of “Simmering” and show where this rule could fail.
 
 **Plain meaning**　Covered cooking with little liquid.
 
+![Covered low-heat cooking — Covered cooking with little liquid](figures/21-48.png)
+
 **Beginner**
 
 ```text
@@ -2301,6 +2429,8 @@ choice of “Covered low-heat cooking” and show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Slow cooking in liquid.
+
+![Stewing — Slow cooking in liquid](figures/21-49.png)
 
 **Beginner**
 
@@ -2336,6 +2466,8 @@ the choice of “Stewing” and show where this rule could fail.
 
 **Plain meaning**　Prolonged gentle heat.
 
+![Gentle slow cooking — Prolonged gentle heat](figures/21-50.png)
+
 **Beginner**
 
 ```text
@@ -2369,6 +2501,8 @@ stopping point and recovery with approximate timing. Explain the choice of
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Quick cooking in a little fat.
+
+![Sautéing — Quick cooking in a little fat](figures/21-51.png)
 
 **Beginner**
 
@@ -2404,6 +2538,8 @@ the choice of “Sautéing” and show where this rule could fail.
 
 **Plain meaning**　Brief intense tossing.
 
+![High-heat stir-frying — Brief intense tossing](figures/21-52.png)
+
 **Beginner**
 
 ```text
@@ -2437,6 +2573,8 @@ choice of “High-heat stir-frying” and show where this rule could fail.
 [中文](#zh-p21) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Browning by pan contact.
+
+![Pan-frying — Browning by pan contact](figures/21-53.png)
 
 **Beginner**
 
@@ -2472,6 +2610,8 @@ Explain the choice of “Pan-frying” and show where this rule could fail.
 
 **Plain meaning**　Stir-frying to drive off moisture.
 
+![Dry-frying — Stir-frying to drive off moisture](figures/21-54.png)
+
 **Beginner**
 
 ```text
@@ -2505,6 +2645,8 @@ the choice of “Dry-frying” and show where this rule could fail.
 [中文](#zh-p23) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Cooking with dry heat.
+
+![Roasting — Cooking with dry heat](figures/21-55.png)
 
 **Beginner**
 
@@ -2540,6 +2682,8 @@ choice of “Roasting” and show where this rule could fail.
 
 **Plain meaning**　Intense heat from above.
 
+![Broiling — Intense heat from above](figures/21-56.png)
+
 **Beginner**
 
 ```text
@@ -2574,6 +2718,8 @@ the choice of “Broiling” and show where this rule could fail.
 
 **Plain meaning**　Softening without much browning.
 
+![Sweating — Softening without much browning](figures/21-57.png)
+
 **Beginner**
 
 ```text
@@ -2607,6 +2753,8 @@ the choice of “Sweating” and show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Browning involving reducing sugars and amino compounds.
+
+![Maillard reaction — Browning involving reducing sugars and amino compounds](figures/21-58.png)
 
 **Beginner**
 
@@ -2643,6 +2791,8 @@ fail.
 
 **Plain meaning**　Sugar browning under heat.
 
+![Caramelization — Sugar browning under heat](figures/21-59.png)
+
 **Beginner**
 
 ```text
@@ -2676,6 +2826,8 @@ Explain the choice of “Caramelization” and show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Dispersing liquid droplets in another liquid.
+
+![Emulsification — Dispersing liquid droplets in another liquid](figures/21-60.png)
 
 **Beginner**
 
@@ -2711,6 +2863,8 @@ correction order changing one variable at a time. Explain the choice of
 
 **Plain meaning**　Droplets coalesce and separate.
 
+![Emulsion breaking — Droplets coalesce and separate](figures/21-61.png)
+
 **Beginner**
 
 ```text
@@ -2744,6 +2898,8 @@ the choice of “Emulsion breaking” and show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Ingredient helping maintain dispersion.
+
+![Emulsifier — Ingredient helping maintain dispersion](figures/21-62.png)
 
 **Beginner**
 
@@ -2779,6 +2935,8 @@ of “Emulsifier” and show where this rule could fail.
 
 **Plain meaning**　Oil and acid dressing.
 
+![Vinaigrette — Oil and acid dressing](figures/21-63.png)
+
 **Beginner**
 
 ```text
@@ -2812,6 +2970,8 @@ correction order changing one variable at a time. Explain the choice of
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Balancing tartness with other flavors.
+
+![Acid balance — Balancing tartness with other flavors](figures/21-64.png)
 
 **Beginner**
 
@@ -2847,6 +3007,8 @@ correction order changing one variable at a time. Explain the choice of
 
 **Plain meaning**　Savory taste found in mushrooms.
 
+![Umami — Savory taste found in mushrooms](figures/21-65.png)
+
 **Beginner**
 
 ```text
@@ -2880,6 +3042,8 @@ of “Umami” and show where this rule could fail.
 [中文](#zh-p34) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Ingredients building a fragrant base.
+
+![Aromatics — Ingredients building a fragrant base](figures/21-66.png)
 
 **Beginner**
 
@@ -2915,6 +3079,8 @@ of “Aromatics” and show where this rule could fail.
 
 **Plain meaning**　Loosening browned residue with liquid.
 
+![Deglazing — Loosening browned residue with liquid](figures/21-67.png)
+
 **Beginner**
 
 ```text
@@ -2948,6 +3114,8 @@ the choice of “Deglazing” and show where this rule could fail.
 [中文](#zh-p36) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Starch swelling and thickening in heated liquid.
+
+![Gelatinization — Starch swelling and thickening in heated liquid](figures/21-68.png)
 
 **Beginner**
 
@@ -2983,6 +3151,8 @@ the choice of “Gelatinization” and show where this rule could fail.
 
 **Plain meaning**　Liquid leaving a coat on a spoon.
 
+![Coating consistency — Liquid leaving a coat on a spoon](figures/21-69.png)
+
 **Beginner**
 
 ```text
@@ -3016,6 +3186,8 @@ a correction order changing one variable at a time. Explain the choice of
 [中文](#zh-p38) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Removing particles with a sieve.
+
+![Straining — Removing particles with a sieve](figures/21-70.png)
 
 **Beginner**
 
@@ -3051,6 +3223,8 @@ of “Straining” and show where this rule could fail.
 
 **Plain meaning**　Processing into a smooth mash.
 
+![Puréeing — Processing into a smooth mash](figures/21-71.png)
+
 **Beginner**
 
 ```text
@@ -3084,6 +3258,8 @@ of “Puréeing” and show where this rule could fail.
 [中文](#zh-p40) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Resting food in seasoning.
+
+![Marinating — Resting food in seasoning](figures/21-72.png)
 
 **Beginner**
 
@@ -3119,6 +3295,8 @@ the choice of “Marinating” and show where this rule could fail.
 
 **Plain meaning**　Small finishing element.
 
+![Garnish — Small finishing element](figures/21-73.png)
+
 **Beginner**
 
 ```text
@@ -3152,6 +3330,8 @@ of “Garnish” and show where this rule could fail.
 [中文](#zh-p42) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Time requiring hands-on work.
+
+![Active time — Time requiring hands-on work](figures/21-74.png)
 
 **Beginner**
 
@@ -3187,6 +3367,8 @@ where this rule could fail.
 
 **Plain meaning**　Waiting time available for other tasks.
 
+![Passive time — Waiting time available for other tasks](figures/21-75.png)
+
 **Beginner**
 
 ```text
@@ -3220,6 +3402,8 @@ where this rule could fail.
 [中文](#zh-p44) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Required predecessor.
+
+![Task dependency — Required predecessor](figures/21-76.png)
 
 **Beginner**
 
@@ -3255,6 +3439,8 @@ show where this rule could fail.
 
 **Plain meaning**　Preparing shared components together.
 
+![Batch preparation — Preparing shared components together](figures/21-77.png)
+
 **Beginner**
 
 ```text
@@ -3288,6 +3474,8 @@ show where this rule could fail.
 [中文](#zh-p46) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Interval of desired serving quality.
+
+![Serving window — Interval of desired serving quality](figures/21-78.png)
 
 **Beginner**
 
@@ -3323,6 +3511,8 @@ where this rule could fail.
 
 **Plain meaning**　Scheduling shared equipment.
 
+![Equipment scheduling — Scheduling shared equipment](figures/21-79.png)
+
 **Beginner**
 
 ```text
@@ -3356,6 +3546,8 @@ and show where this rule could fail.
 [中文](#zh-p48) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Target servings divided by original servings.
+
+![Portion factor — Target servings divided by original servings](figures/21-80.png)
 
 **Beginner**
 
