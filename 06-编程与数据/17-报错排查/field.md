@@ -104,6 +104,8 @@
 
 **通俗解释**　代码无法按语法解析。
 
+![语法错误示意图，代码无法按语法解析](figures/17-33.png)
+
 **初阶**
 
 ```text
@@ -137,6 +139,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　代码块缩进不合法。
+
+![缩进错误示意图，代码块缩进不合法](figures/17-34.png)
 
 **初阶**
 
@@ -173,6 +177,8 @@
 
 **通俗解释**　混用制表符和空格导致缩进歧义。
 
+![制表符错误示意图，混用制表符和空格导致缩进歧义](figures/17-35.png)
+
 **初阶**
 
 ```text
@@ -207,6 +213,8 @@
 
 **通俗解释**　找不到指定名称。
 
+![名称错误示意图，找不到指定名称](figures/17-36.png)
+
 **初阶**
 
 ```text
@@ -240,6 +248,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　局部变量赋值前被读。
+
+![局部变量未绑定示意图，局部变量赋值前被读](figures/17-37.png)
 
 **初阶**
 
@@ -276,6 +286,8 @@
 
 **通俗解释**　操作与对象类型不合。
 
+![类型错误示意图，操作与对象类型不合](figures/17-38.png)
+
 **初阶**
 
 ```text
@@ -309,6 +321,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　类型合适但值不合要求。
+
+![值错误示意图，类型合适但值不合要求](figures/17-39.png)
 
 **初阶**
 
@@ -344,6 +358,8 @@
 
 **通俗解释**　序列位置越界。
 
+![索引错误示意图，序列位置越界](figures/17-40.png)
+
 **初阶**
 
 ```text
@@ -377,6 +393,8 @@
 [English](#en-p09) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　映射中缺键。
+
+![键错误示意图，映射中缺键](figures/17-41.png)
 
 **初阶**
 
@@ -412,6 +430,8 @@
 
 **通俗解释**　对象没有所需属性。
 
+![属性错误示意图，对象没有所需属性](figures/17-42.png)
+
 **初阶**
 
 ```text
@@ -445,6 +465,8 @@
 [English](#en-p11) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　除数为零。
+
+![零除错误示意图，除数为零](figures/17-43.png)
 
 **初阶**
 
@@ -481,6 +503,8 @@
 
 **通俗解释**　请求的文件或目录不存在。
 
+![文件未找到示意图，请求的文件或目录不存在](figures/17-44.png)
+
 **初阶**
 
 ```text
@@ -515,6 +539,8 @@
 [English](#en-p13) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　对目录执行文件操作。
+
+![目录误作文件示意图，对目录执行文件操作](figures/17-45.png)
 
 **初阶**
 
@@ -551,6 +577,8 @@
 
 **通俗解释**　路径中应为目录的部分是文件。
 
+![非目录错误示意图，路径中应为目录的部分是文件](figures/17-46.png)
+
 **初阶**
 
 ```text
@@ -585,6 +613,8 @@
 [English](#en-p15) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　系统拒绝操作。
+
+![权限错误示意图，系统拒绝操作](figures/17-47.png)
 
 **初阶**
 
@@ -621,6 +651,8 @@
 
 **通俗解释**　字节不能按指定编码读取。
 
+![解码错误示意图，字节不能按指定编码读取](figures/17-48.png)
+
 **初阶**
 
 ```text
@@ -655,6 +687,8 @@
 [English](#en-p17) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　目标编码无法表示字符。
+
+![编码错误示意图，目标编码无法表示字符](figures/17-49.png)
 
 **初阶**
 
@@ -691,6 +725,8 @@
 
 **通俗解释**　导入过程失败。
 
+![导入错误示意图，导入过程失败](figures/17-50.png)
+
 **初阶**
 
 ```text
@@ -724,6 +760,8 @@
 [English](#en-p19) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　无法定位指定模块。
+
+![模块未找到示意图，无法定位指定模块](figures/17-51.png)
 
 **初阶**
 
@@ -760,6 +798,8 @@
 
 **通俗解释**　启用的断言条件为假。
 
+![断言错误示意图，启用的断言条件为假](figures/17-52.png)
+
 **初阶**
 
 ```text
@@ -794,6 +834,8 @@
 
 **通俗解释**　迭代器没有下一项。
 
+![迭代结束示意图，迭代器没有下一项](figures/17-53.png)
+
 **初阶**
 
 ```text
@@ -827,6 +869,8 @@
 [English](#en-p22) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　超出递归限制。
+
+![递归深度错误示意图，超出递归限制](figures/17-54.png)
 
 **初阶**
 
@@ -863,6 +907,8 @@
 
 **通俗解释**　请求输入时已无可读内容。
 
+![输入结束示意图，请求输入时已无可读内容](figures/17-55.png)
+
 **初阶**
 
 ```text
@@ -897,6 +943,8 @@
 
 **通俗解释**　运行暂停位置。
 
+![断点示意图，运行暂停位置](figures/17-56.png)
+
 **初阶**
 
 ```text
@@ -928,6 +976,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　条件成立才暂停。
+
+![条件断点示意图，条件成立才暂停](figures/17-57.png)
 
 **初阶**
 
@@ -961,6 +1011,8 @@
 
 **通俗解释**　进入被调函数执行。
 
+![单步进入示意图，进入被调函数执行](figures/17-58.png)
+
 **初阶**
 
 ```text
@@ -992,6 +1044,8 @@
 [English](#en-p27) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　执行调用后停在下一行。
+
+![单步跳过示意图，执行调用后停在下一行](figures/17-59.png)
 
 **初阶**
 
@@ -1025,6 +1079,8 @@
 
 **通俗解释**　持续查看指定值。
 
+![监视表达式示意图，持续查看指定值](figures/17-60.png)
+
 **初阶**
 
 ```text
@@ -1056,6 +1112,8 @@
 [English](#en-p29) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按用途或严重性区分记录。
+
+![日志级别示意图，按用途或严重性区分记录](figures/17-61.png)
 
 **初阶**
 
@@ -1089,6 +1147,8 @@
 
 **通俗解释**　固定字段的事件记录。
 
+![结构化日志示意图，固定字段的事件记录](figures/17-62.png)
+
 **初阶**
 
 ```text
@@ -1120,6 +1180,8 @@
 [English](#en-p31) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　逐次缩小问题范围。
+
+![二分定位示意图，逐次缩小问题范围](figures/17-63.png)
 
 **初阶**
 
@@ -1153,6 +1215,8 @@
 
 **通俗解释**　比较两实现同输入输出。
 
+![差分测试示意图，比较两实现同输入输出](figures/17-64.png)
+
 **初阶**
 
 ```text
@@ -1185,6 +1249,8 @@
 
 **通俗解释**　仍能暴露问题的最小样本。
 
+![最小失败输入示意图，仍能暴露问题的最小样本](figures/17-65.png)
+
 **初阶**
 
 ```text
@@ -1216,6 +1282,8 @@
 [English](#en-p34) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　边界多或少一步。
+
+![偏一错误示意图，边界多或少一步](figures/17-66.png)
 
 **初阶**
 
@@ -1250,6 +1318,8 @@
 
 **通俗解释**　逐句解释代码找矛盾。
 
+![橡皮鸭调试示意图，逐句解释代码找矛盾](figures/17-67.png)
+
 **初阶**
 
 ```text
@@ -1281,6 +1351,8 @@
 [English](#en-p36) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　同一版本结果不稳定。
+
+![偶发失败示意图，同一版本结果不稳定](figures/17-68.png)
 
 **初阶**
 
@@ -1314,6 +1386,8 @@
 
 **通俗解释**　多处能修改同一对象。
 
+![共享可变状态示意图，多处能修改同一对象](figures/17-69.png)
+
 **初阶**
 
 ```text
@@ -1345,6 +1419,8 @@
 [English](#en-p38) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　不同用例互不影响。
+
+![测试隔离示意图，不同用例互不影响](figures/17-70.png)
 
 **初阶**
 
@@ -1378,6 +1454,8 @@
 
 **通俗解释**　测试结束释放资源。
 
+![清理阶段示意图，测试结束释放资源](figures/17-71.png)
+
 **初阶**
 
 ```text
@@ -1409,6 +1487,8 @@
 [English](#en-p40) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　固定依赖版本。
+
+![版本锁定示意图，固定依赖版本](figures/17-72.png)
 
 **初阶**
 
@@ -1442,6 +1522,8 @@
 
 **通俗解释**　可复现伪随机序列的起点。
 
+![随机种子示意图，可复现伪随机序列的起点](figures/17-73.png)
+
 **初阶**
 
 ```text
@@ -1474,6 +1556,8 @@
 
 **通俗解释**　等待超过设定期限。
 
+![超时示意图，等待超过设定期限](figures/17-74.png)
+
 **初阶**
 
 ```text
@@ -1505,6 +1589,8 @@
 [English](#en-p43) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　追查导致现象的机制。
+
+![根因分析示意图，追查导致现象的机制](figures/17-75.png)
 
 **初阶**
 
@@ -1640,6 +1726,8 @@ Further reading　[Python · Built-in exceptions](https://docs.python.org/3.11/l
 
 **Plain meaning**　Source cannot be parsed.
 
+![SyntaxError — Source cannot be parsed](figures/17-33.png)
+
 **Beginner**
 
 ```text
@@ -1674,6 +1762,8 @@ Distinguish it from one similar failure.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Invalid indentation.
+
+![IndentationError — Invalid indentation](figures/17-34.png)
 
 **Beginner**
 
@@ -1710,6 +1800,8 @@ original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Inconsistent tabs and spaces.
 
+![TabError — Inconsistent tabs and spaces](figures/17-35.png)
+
 **Beginner**
 
 ```text
@@ -1744,6 +1836,8 @@ Distinguish it from one similar failure.
 
 **Plain meaning**　Unresolved name.
 
+![NameError — Unresolved name](figures/17-36.png)
+
 **Beginner**
 
 ```text
@@ -1777,6 +1871,8 @@ files. Distinguish it from one similar failure.
 [中文](#zh-p05) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Local read before assignment.
+
+![UnboundLocalError — Local read before assignment](figures/17-37.png)
 
 **Beginner**
 
@@ -1813,6 +1909,8 @@ original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Operation incompatible with type.
 
+![TypeError — Operation incompatible with type](figures/17-38.png)
+
 **Beginner**
 
 ```text
@@ -1846,6 +1944,8 @@ files. Distinguish it from one similar failure.
 [中文](#zh-p07) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Right type, unsuitable value.
+
+![ValueError — Right type, unsuitable value](figures/17-39.png)
 
 **Beginner**
 
@@ -1881,6 +1981,8 @@ files. Distinguish it from one similar failure.
 
 **Plain meaning**　Sequence index out of range.
 
+![IndexError — Sequence index out of range](figures/17-40.png)
+
 **Beginner**
 
 ```text
@@ -1915,6 +2017,8 @@ files. Distinguish it from one similar failure.
 
 **Plain meaning**　Missing mapping key.
 
+![KeyError — Missing mapping key](figures/17-41.png)
+
 **Beginner**
 
 ```text
@@ -1948,6 +2052,8 @@ Distinguish it from one similar failure.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Object lacks requested attribute.
+
+![AttributeError — Object lacks requested attribute](figures/17-42.png)
 
 **Beginner**
 
@@ -1984,6 +2090,8 @@ files. Distinguish it from one similar failure.
 
 **Plain meaning**　Division by zero.
 
+![ZeroDivisionError — Division by zero](figures/17-43.png)
+
 **Beginner**
 
 ```text
@@ -2018,6 +2126,8 @@ files. Distinguish it from one similar failure.
 [中文](#zh-p12) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Path component cannot be found.
+
+![FileNotFoundError — Path component cannot be found](figures/17-44.png)
 
 **Beginner**
 
@@ -2054,6 +2164,8 @@ files. Distinguish it from one similar failure.
 
 **Plain meaning**　File operation on directory.
 
+![IsADirectoryError — File operation on directory](figures/17-45.png)
+
 **Beginner**
 
 ```text
@@ -2088,6 +2200,8 @@ original files. Distinguish it from one similar failure.
 [中文](#zh-p14) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　File where directory required.
+
+![NotADirectoryError — File where directory required](figures/17-46.png)
 
 **Beginner**
 
@@ -2124,6 +2238,8 @@ touching original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Operation denied.
 
+![PermissionError — Operation denied](figures/17-47.png)
+
 **Beginner**
 
 ```text
@@ -2158,6 +2274,8 @@ original files. Distinguish it from one similar failure.
 [中文](#zh-p16) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Bytes invalid for selected decoding.
+
+![UnicodeDecodeError — Bytes invalid for selected decoding](figures/17-48.png)
 
 **Beginner**
 
@@ -2194,6 +2312,8 @@ original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Character unavailable in encoding.
 
+![UnicodeEncodeError — Character unavailable in encoding](figures/17-49.png)
+
 **Beginner**
 
 ```text
@@ -2228,6 +2348,8 @@ touching original files. Distinguish it from one similar failure.
 [中文](#zh-p18) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Import operation failed.
+
+![ImportError — Import operation failed](figures/17-50.png)
 
 **Beginner**
 
@@ -2264,6 +2386,8 @@ files. Distinguish it from one similar failure.
 
 **Plain meaning**　Module cannot be located.
 
+![ModuleNotFoundError — Module cannot be located](figures/17-51.png)
+
 **Beginner**
 
 ```text
@@ -2298,6 +2422,8 @@ without touching original files. Distinguish it from one similar failure.
 [中文](#zh-p20) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Enabled assertion failed.
+
+![AssertionError — Enabled assertion failed](figures/17-52.png)
 
 **Beginner**
 
@@ -2334,6 +2460,8 @@ touching original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Iterator exhausted.
 
+![StopIteration — Iterator exhausted](figures/17-53.png)
+
 **Beginner**
 
 ```text
@@ -2368,6 +2496,8 @@ original files. Distinguish it from one similar failure.
 [中文](#zh-p22) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Exceeded recursion limit.
+
+![RecursionError — Exceeded recursion limit](figures/17-54.png)
 
 **Beginner**
 
@@ -2404,6 +2534,8 @@ original files. Distinguish it from one similar failure.
 
 **Plain meaning**　Input requested past end.
 
+![EOFError — Input requested past end](figures/17-55.png)
+
 **Beginner**
 
 ```text
@@ -2437,6 +2569,8 @@ Distinguish it from one similar failure.
 [中文](#zh-p24) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Execution pause location.
+
+![Breakpoint — Execution pause location](figures/17-56.png)
 
 **Beginner**
 
@@ -2472,6 +2606,8 @@ Explain the choice of “Breakpoint” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Pause when condition holds.
+
+![Conditional breakpoint — Pause when condition holds](figures/17-57.png)
 
 **Beginner**
 
@@ -2509,6 +2645,8 @@ could fail.
 
 **Plain meaning**　Follow a function call.
 
+![Step into — Follow a function call](figures/17-58.png)
+
 **Beginner**
 
 ```text
@@ -2543,6 +2681,8 @@ Explain the choice of “Step into” and show where this rule could fail.
 [中文](#zh-p27) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Run past a call.
+
+![Step over — Run past a call](figures/17-59.png)
 
 **Beginner**
 
@@ -2580,6 +2720,8 @@ could fail.
 
 **Plain meaning**　Expression inspected across stops.
 
+![Watch expression — Expression inspected across stops](figures/17-60.png)
+
 **Beginner**
 
 ```text
@@ -2615,6 +2757,8 @@ fail.
 [中文](#zh-p29) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Message severity or purpose.
+
+![Log level — Message severity or purpose](figures/17-61.png)
 
 **Beginner**
 
@@ -2652,6 +2796,8 @@ could fail.
 
 **Plain meaning**　Events with stable fields.
 
+![Structured logging — Events with stable fields](figures/17-62.png)
+
 **Beginner**
 
 ```text
@@ -2688,6 +2834,8 @@ rule could fail.
 
 **Plain meaning**　Halving the search interval.
 
+![Bisection — Halving the search interval](figures/17-63.png)
+
 **Beginner**
 
 ```text
@@ -2722,6 +2870,8 @@ Explain the choice of “Bisection” and show where this rule could fail.
 [中文](#zh-p32) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Compare implementations on shared input.
+
+![Differential testing — Compare implementations on shared input](figures/17-64.png)
 
 **Beginner**
 
@@ -2759,6 +2909,8 @@ this rule could fail.
 
 **Plain meaning**　Smallest case exhibiting failure.
 
+![Minimal failing input — Smallest case exhibiting failure](figures/17-65.png)
+
 **Beginner**
 
 ```text
@@ -2794,6 +2946,8 @@ fail.
 [中文](#zh-p34) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Boundary shifted by one.
+
+![Off-by-one error — Boundary shifted by one](figures/17-66.png)
 
 **Beginner**
 
@@ -2831,6 +2985,8 @@ rule could fail.
 
 **Plain meaning**　Explaining code to uncover contradictions.
 
+![Rubber duck debugging — Explaining code to uncover contradictions](figures/17-67.png)
+
 **Beginner**
 
 ```text
@@ -2867,6 +3023,8 @@ this rule could fail.
 
 **Plain meaning**　Inconsistent outcome without code changes.
 
+![Flaky test — Inconsistent outcome without code changes](figures/17-68.png)
+
 **Beginner**
 
 ```text
@@ -2900,6 +3058,8 @@ isolated directories and record order and failures. Explain the choice of
 [中文](#zh-p37) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　State writable from multiple places.
+
+![Shared mutable state — State writable from multiple places](figures/17-69.png)
 
 **Beginner**
 
@@ -2935,6 +3095,8 @@ isolated directories and record order and failures. Explain the choice of
 
 **Plain meaning**　Independent test state.
 
+![Test isolation — Independent test state](figures/17-70.png)
+
 **Beginner**
 
 ```text
@@ -2968,6 +3130,8 @@ in isolated directories and record order and failures. Explain the choice of
 [中文](#zh-p39) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Post-test cleanup.
+
+![Teardown — Post-test cleanup](figures/17-71.png)
 
 **Beginner**
 
@@ -3003,6 +3167,8 @@ choice of “Teardown” and show where this rule could fail.
 
 **Plain meaning**　Fixing dependency versions.
 
+![Version pinning — Fixing dependency versions](figures/17-72.png)
+
 **Beginner**
 
 ```text
@@ -3036,6 +3202,8 @@ in isolated directories and record order and failures. Explain the choice of
 [中文](#zh-p41) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Starting value for pseudorandom sequence.
+
+![Random seed — Starting value for pseudorandom sequence](figures/17-73.png)
 
 **Beginner**
 
@@ -3071,6 +3239,8 @@ isolated directories and record order and failures. Explain the choice of
 
 **Plain meaning**　Wait exceeded a limit.
 
+![Timeout — Wait exceeded a limit](figures/17-74.png)
+
 **Beginner**
 
 ```text
@@ -3104,6 +3274,8 @@ isolated directories and record order and failures. Explain the choice of
 [中文](#zh-p43) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Tracing the mechanism behind failure.
+
+![Root cause analysis — Tracing the mechanism behind failure](figures/17-75.png)
 
 **Beginner**
 

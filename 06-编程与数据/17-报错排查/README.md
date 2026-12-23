@@ -104,6 +104,8 @@
 
 **运行环境 · Runtime environment**　程序实际使用的解释器、依赖和启动设置。　[术语表](#zh-terms)
 
+![运行环境示意图，程序实际使用的解释器、依赖和启动设置](figures/17-01.png)
+
 **适合**　处理启动时找不到模块。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **异常 · Exception**　打断正常执行流程并交给错误处理逻辑的事件。　[术语表](#zh-terms)
 
+![异常示意图，打断正常执行流程并交给错误处理逻辑的事件](figures/17-02.png)
+
 **适合**　定位金额转换失败。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [无法启动](#zh-01)
 
 **逻辑错误 · Logic error**　程序能执行却产生不符合要求的结果。　[术语表](#zh-terms)
+
+![逻辑错误示意图，程序能执行却产生不符合要求的结果](figures/17-03.png)
 
 **适合**　排查合计重复。
 
@@ -219,6 +225,8 @@
 
 **实际行为 · Actual behavior**　指定输入下真正观察到的结果。　[术语表](#zh-terms)
 
+![实际行为示意图，指定输入下真正观察到的结果](figures/17-04.png)
+
 **适合**　写一条报错工单。
 
 **初阶**
@@ -258,6 +266,8 @@
 [English](#en-05) · [本页目录](#zh) · [阅读堆栈](02-阅读堆栈.md) · [配置文件报错](#zh-12)
 
 **调用栈 · Call stack**　当前操作所经过的嵌套函数调用。　[术语表](#zh-terms)
+
+![调用栈示意图，当前操作所经过的嵌套函数调用](figures/17-05.png)
 
 **适合**　说明该找哪一行。
 
@@ -299,6 +309,8 @@
 
 **最小可复现示例 · Minimal reproducible example · MRE**　仍能稳定触发同一问题的精简样例。　[术语表](#zh-terms)
 
+![最小可复现示例示意图，仍能稳定触发同一问题的精简样例](figures/17-06.png)
+
 **适合**　设计两轮测试。
 
 **初阶**
@@ -338,6 +350,8 @@
 [English](#en-07) · [本页目录](#zh) · [验证假设](04-验证假设.md) · [路径一致](#zh-14)
 
 **输入歧义 · Ambiguous input**　同一段输入可能对应多种解释。　[术语表](#zh-terms)
+
+![输入歧义示意图，同一段输入可能对应多种解释](figures/17-07.png)
 
 **适合**　用新日期判断日月顺序。
 
@@ -379,6 +393,8 @@
 
 **输入校验 · Input validation**　检查数据是否符合约定格式与取值。　[术语表](#zh-terms)
 
+![输入校验示意图，检查数据是否符合约定格式与取值](figures/17-08.png)
+
 **适合**　给校验错误文案。
 
 **初阶**
@@ -419,6 +435,8 @@
 
 **回归测试 · Regression testing**　改动后复查已有行为是否仍然正确。　[术语表](#zh-terms)
 
+![回归测试示意图，改动后复查已有行为是否仍然正确](figures/17-09.png)
+
 **适合**　覆盖闰年和非法日期。
 
 **初阶**
@@ -458,6 +476,8 @@
 [English](#en-10) · [本页目录](#zh) · [交接记录](07-交接记录.md) · [仅编辑器通过](#zh-17)
 
 **复现步骤 · Steps to reproduce**　他人从初始状态重现现象的操作顺序。　[术语表](#zh-terms)
+
+![复现步骤示意图，他人从初始状态重现现象的操作顺序](figures/17-10.png)
 
 **适合**　总结排查结果。
 
@@ -502,6 +522,8 @@
 [English](#en-11) · [本页目录](#zh) · [描述现象](01-描述现象.md) · [现象记录](#zh-04)
 
 **假设检验 · Hypothesis testing in debugging**　设计能支持或推翻原因猜想的检查。　[术语表](#zh-terms)
+
+![假设检验示意图，设计能支持或推翻原因猜想的检查](figures/17-11.png)
 
 **变化**　如果两个位置都失败，哪条线索会变弱？
 
@@ -555,6 +577,8 @@
 [English](#en-12) · [本页目录](#zh) · [阅读堆栈](02-阅读堆栈.md) · [堆栈定位](#zh-05)
 
 **堆栈回溯 · Traceback**　异常发生时记录下来的调用路径。　[术语表](#zh-terms)
+
+![堆栈回溯示意图，异常发生时记录下来的调用路径](figures/17-12.png)
 
 **变化**　若错误来自另一个配置文件，应优先检查哪条调用？
 
@@ -612,6 +636,8 @@
 
 **路径解析 · Path resolution**　按基准目录等规则确定实际目标。　[术语表](#zh-terms)
 
+![路径解析示意图，按基准目录等规则确定实际目标](figures/17-13.png)
+
 **变化**　如果上级目录也有同名文件，成功运行能证明读对了吗？
 
 **初阶**
@@ -667,6 +693,8 @@
 [English](#en-14) · [本页目录](#zh) · [验证假设](04-验证假设.md) · [歧义验证](#zh-07)
 
 **文件扩展名 · File extension**　文件名末尾常用于标识格式的部分。　[术语表](#zh-terms)
+
+![文件扩展名示意图，文件名末尾常用于标识格式的部分](figures/17-14.png)
 
 **变化**　若两个候选位置完全相同，接下来检查文件名的哪处差异？
 
@@ -724,6 +752,8 @@
 
 **显式参数 · Explicit argument**　由调用方直接传入的值。　[术语表](#zh-terms)
 
+![显式参数示意图，由调用方直接传入的值](figures/17-15.png)
+
 **变化**　如果文件是用户每次选择的输入，路径应由谁提供？
 
 **初阶**
@@ -780,6 +810,8 @@
 
 **快速失败 · Fail fast**　必要条件不满足时立即给出明确错误。　[术语表](#zh-terms)
 
+![快速失败示意图，必要条件不满足时立即给出明确错误](figures/17-16.png)
+
 **变化**　若目标文件不存在，是否应该悄悄使用上层同名文件？
 
 **初阶**
@@ -832,6 +864,8 @@
 [English](#en-17) · [本页目录](#zh) · [交接记录](07-交接记录.md) · [交接说明](#zh-10)
 
 **工作目录 · Working directory**　进程解释许多相对路径时的起点。　[术语表](#zh-terms)
+
+![工作目录示意图，进程解释许多相对路径时的起点](figures/17-17.png)
 
 **变化**　如果只有编辑器内验证通过，记录里还要留哪项？
 
@@ -890,6 +924,8 @@
 
 **生命周期 · Lifecycle**　组件从创建、打开到关闭或销毁的过程。　[术语表](#zh-terms)
 
+![生命周期示意图，组件从创建、打开到关闭或销毁的过程](figures/17-18.png)
+
 **适合**　写最短重现步骤。
 
 **初阶**
@@ -927,6 +963,8 @@
 
 **事件监听器 · Event listener**　事件发生时被通知执行的函数或对象。　[术语表](#zh-terms)
 
+![事件监听器示意图，事件发生时被通知执行的函数或对象](figures/17-19.png)
+
 **适合**　检查监听与更新次数。
 
 **初阶**
@@ -963,6 +1001,8 @@
 [English](#en-20) · [本页目录](#zh) · [触发序列](#zh-18)
 
 **不变量 · Invariant**　操作前后必须始终成立的规则。　[术语表](#zh-terms)
+
+![不变量示意图，操作前后必须始终成立的规则](figures/17-20.png)
 
 **适合**　制定多次重开测试。
 
@@ -1003,6 +1043,8 @@
 
 **通俗解释**　程序对失败情况给出的可见说明。
 
+![错误消息示意图，程序对失败情况给出的可见说明](figures/17-21.png)
+
 **初阶**
 
 ```text
@@ -1040,6 +1082,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　代码中发起某次函数调用的位置。
+
+![调用点示意图，代码中发起某次函数调用的位置](figures/17-22.png)
 
 **初阶**
 
@@ -1080,6 +1124,8 @@
 
 **通俗解释**　需结合基准目录才能解释的路径。
 
+![相对路径示意图，需结合基准目录才能解释的路径](figures/17-23.png)
+
 **初阶**
 
 ```text
@@ -1118,6 +1164,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从文件系统根位置指定的完整路径。
+
+![绝对路径示意图，从文件系统根位置指定的完整路径](figures/17-24.png)
 
 **初阶**
 
@@ -1158,6 +1206,8 @@
 
 **通俗解释**　发生异常后报告、恢复或中止的逻辑。
 
+![异常处理示意图，发生异常后报告、恢复或中止的逻辑](figures/17-25.png)
+
 **初阶**
 
 ```text
@@ -1196,6 +1246,8 @@
 
 **通俗解释**　复测需要的已知数据和环境。
 
+![测试夹具示意图，复测需要的已知数据和环境](figures/17-26.png)
+
 **初阶**
 
 ```text
@@ -1233,6 +1285,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把改动恢复到之前可用的版本或状态。
+
+![回滚示意图，把改动恢复到之前可用的版本或状态](figures/17-27.png)
 
 **初阶**
 
@@ -1273,6 +1327,8 @@
 
 **通俗解释**　运行某一步之前必须满足的条件。
 
+![前置条件示意图，运行某一步之前必须满足的条件](figures/17-28.png)
+
 **初阶**
 
 ```text
@@ -1310,6 +1366,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　按目录层级组合文件位置。
+
+![路径拼接示意图，按目录层级组合文件位置](figures/17-29.png)
 
 **初阶**
 
@@ -1352,6 +1410,8 @@
 
 **通俗解释**　文本字符与存储字节之间的对应规则。
 
+![文件编码示意图，文本字符与存储字节之间的对应规则](figures/17-30.png)
+
 **初阶**
 
 ```text
@@ -1391,6 +1451,8 @@
 
 **通俗解释**　把预期条件写成可自动检查的表达式。
 
+![断言示意图，把预期条件写成可自动检查的表达式](figures/17-31.png)
+
 **初阶**
 
 ```text
@@ -1429,6 +1491,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用完后关闭文件等资源。
+
+![资源释放示意图，用完后关闭文件等资源](figures/17-32.png)
 
 **初阶**
 
@@ -1570,6 +1634,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Runtime environment · 运行环境**　Interpreter, dependencies and settings actually in use.　[Glossary](#en-terms)
 
+![Runtime environment — Interpreter, dependencies and settings actually in use](figures/17-01.png)
+
 **Use for**　Investigate missing module at startup.
 
 **Beginner**
@@ -1613,6 +1679,8 @@ next.
 
 **Exception · 异常**　An event interrupting normal execution for error handling.　[Glossary](#en-terms)
 
+![Exception — An event interrupting normal execution for error handling](figures/17-02.png)
+
 **Use for**　Locate a failed amount conversion.
 
 **Beginner**
@@ -1655,6 +1723,8 @@ next.
 [简体中文](#zh-03) · [Contents](#english) · [Will not start](#en-01)
 
 **Logic error · 逻辑错误**　The program runs but produces the wrong result.　[Glossary](#en-terms)
+
+![Logic error — The program runs but produces the wrong result](figures/17-03.png)
 
 **Use for**　Investigate a doubled total.
 
@@ -1701,6 +1771,8 @@ next.
 
 **Actual behavior · 实际行为**　What was observed for a given input.　[Glossary](#en-terms)
 
+![Actual behavior — What was observed for a given input](figures/17-04.png)
+
 **Use for**　Draft a bug ticket.
 
 **Beginner**
@@ -1741,6 +1813,8 @@ guesses.
 [简体中文](#zh-05) · [Contents](#english) · [Reading the traceback](02-阅读堆栈.md#english) · [Config failure](#en-12)
 
 **Call stack · 调用栈**　The nested calls leading to the current operation.　[Glossary](#en-terms)
+
+![Call stack — The nested calls leading to the current operation](figures/17-05.png)
 
 **Use for**　Explain which frame matters.
 
@@ -1785,6 +1859,8 @@ guesses.
 
 **Minimal reproducible example · MRE · 最小可复现示例**　A reduced example that still triggers the issue.　[Glossary](#en-terms)
 
+![Minimal reproducible example · MRE — A reduced example that still triggers the issue](figures/17-06.png)
+
 **Use for**　Design two test rounds.
 
 **Beginner**
@@ -1825,6 +1901,8 @@ guesses.
 [简体中文](#zh-07) · [Contents](#english) · [Testing a hypothesis](04-验证假设.md#english) · [Paths agree](#en-14)
 
 **Ambiguous input · 输入歧义**　One input admits multiple interpretations.　[Glossary](#en-terms)
+
+![Ambiguous input — One input admits multiple interpretations](figures/17-07.png)
 
 **Use for**　Probe day order with another date.
 
@@ -1869,6 +1947,8 @@ guesses.
 
 **Input validation · 输入校验**　Check values against the agreed format and range.　[Glossary](#en-terms)
 
+![Input validation — Check values against the agreed format and range](figures/17-08.png)
+
 **Use for**　Write validation feedback.
 
 **Beginner**
@@ -1912,6 +1992,8 @@ guesses.
 
 **Regression testing · 回归测试**　Recheck existing behavior after a change.　[Glossary](#en-terms)
 
+![Regression testing — Recheck existing behavior after a change](figures/17-09.png)
+
 **Use for**　Cover leap and invalid dates.
 
 **Beginner**
@@ -1954,6 +2036,8 @@ guesses.
 [简体中文](#zh-10) · [Contents](#english) · [Handoff notes](07-交接记录.md#english) · [Editor only](#en-17)
 
 **Steps to reproduce · 复现步骤**　Actions that recreate the behavior from a known state.　[Glossary](#en-terms)
+
+![Steps to reproduce — Actions that recreate the behavior from a known state](figures/17-10.png)
 
 **Use for**　Summarize findings.
 
@@ -1999,6 +2083,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Describe the symptom](01-描述现象.md#english) · [Symptom log](#en-04)
 
 **Hypothesis testing in debugging · 假设检验**　Design a check that can support or refute a suspected cause.　[Glossary](#en-terms)
+
+![Hypothesis testing in debugging — Design a check that can support or refute a suspected cause](figures/17-11.png)
 
 **Change**　What if both launch locations fail?
 
@@ -2054,6 +2140,8 @@ A purely location-dependent explanation weakens. Check the full filename, extens
 [简体中文](#zh-12) · [Contents](#english) · [Reading the traceback](02-阅读堆栈.md#english) · [Trace location](#en-05)
 
 **Traceback · 堆栈回溯**　A recorded path of calls leading to an exception.　[Glossary](#en-terms)
+
+![Traceback — A recorded path of calls leading to an exception](figures/17-12.png)
 
 **Change**　What if the exception names a configuration file?
 
@@ -2113,6 +2201,8 @@ Trace the call that opens that configuration file before editing the CSV reader.
 
 **Path resolution · 路径解析**　Determine the actual target from a path and its base.　[Glossary](#en-terms)
 
+![Path resolution — Determine the actual target from a path and its base](figures/17-13.png)
+
 **Change**　What if both directories contain a data.csv?
 
 **Beginner**
@@ -2167,6 +2257,8 @@ Success may conceal the wrong file. Check the resolved path and distinct sample 
 [简体中文](#zh-14) · [Contents](#english) · [Testing a hypothesis](04-验证假设.md#english) · [Ambiguity](#en-07)
 
 **File extension · 文件扩展名**　A filename suffix often indicating format.　[Glossary](#en-terms)
+
+![File extension — A filename suffix often indicating format](figures/17-14.png)
 
 **Change**　What if both paths coincide?
 
@@ -2226,6 +2318,8 @@ Check full extension, case, trailing spaces and whether the target is a regular 
 
 **Explicit argument · 显式参数**　A value supplied directly by the caller.　[Glossary](#en-terms)
 
+![Explicit argument — A value supplied directly by the caller](figures/17-15.png)
+
 **Change**　Who specifies an input that changes every run?
 
 **Beginner**
@@ -2284,6 +2378,8 @@ Let the caller supply a path via argument or file picker. Document how relative 
 
 **Fail fast · 快速失败**　Report a missing prerequisite immediately.　[Glossary](#en-terms)
 
+![Fail fast — Report a missing prerequisite immediately](figures/17-16.png)
+
 **Change**　Should missing input trigger an automatic parent fallback?
 
 **Beginner**
@@ -2341,6 +2437,8 @@ For a fixed script resource, report it missing. A fallback could silently use st
 [简体中文](#zh-17) · [Contents](#english) · [Handoff notes](07-交接记录.md#english) · [Handoff](#en-10)
 
 **Working directory · 工作目录**　The process location used to resolve many relative paths.　[Glossary](#en-terms)
+
+![Working directory — The process location used to resolve many relative paths](figures/17-17.png)
 
 **Change**　What if only the editor run passed?
 
@@ -2401,6 +2499,8 @@ Record the outstanding parent-directory test and actual path check. Editors can 
 
 **Lifecycle · 生命周期**　Stages from creation and opening to closure or disposal.　[Glossary](#en-terms)
 
+![Lifecycle — Stages from creation and opening to closure or disposal](figures/17-18.png)
+
 **Use for**　Write minimal repro steps.
 
 **Beginner**
@@ -2442,6 +2542,8 @@ explanation.
 
 **Event listener · 事件监听器**　A function or object notified when an event occurs.　[Glossary](#en-terms)
 
+![Event listener — A function or object notified when an event occurs](figures/17-19.png)
+
 **Use for**　Count callbacks and updates.
 
 **Beginner**
@@ -2482,6 +2584,8 @@ explanation.
 [简体中文](#zh-20) · [Contents](#english) · [Trigger sequence](#en-18)
 
 **Invariant · 不变量**　A property that must hold across operations.　[Glossary](#en-terms)
+
+![Invariant — A property that must hold across operations](figures/17-20.png)
 
 **Use for**　Plan repeated reopening tests.
 
@@ -2528,6 +2632,8 @@ explanation.
 
 **Plain meaning**　A program's visible description of a failure.
 
+![Error message — A program's visible description of a failure](figures/17-21.png)
+
 **Beginner**
 
 ```text
@@ -2566,6 +2672,8 @@ about Error message and the evidence behind it.
 
 **Plain meaning**　Location in code where a function is invoked.
 
+![Call site — Location in code where a function is invoked](figures/17-22.png)
+
 **Beginner**
 
 ```text
@@ -2603,6 +2711,8 @@ about Call site and the evidence behind it.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A path interpreted from a base directory.
+
+![Relative path — A path interpreted from a base directory](figures/17-23.png)
 
 **Beginner**
 
@@ -2643,6 +2753,8 @@ it.
 
 **Plain meaning**　A complete path starting from a filesystem root.
 
+![Absolute path — A complete path starting from a filesystem root](figures/17-24.png)
+
 **Beginner**
 
 ```text
@@ -2681,6 +2793,8 @@ it.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Logic for reporting, recovering or stopping after exceptions.
+
+![Exception handling — Logic for reporting, recovering or stopping after exceptions](figures/17-25.png)
 
 **Beginner**
 
@@ -2721,6 +2835,8 @@ behind it.
 
 **Plain meaning**　Known data and environment for repeated tests.
 
+![Test fixture — Known data and environment for repeated tests](figures/17-26.png)
+
 **Beginner**
 
 ```text
@@ -2758,6 +2874,8 @@ untouched. Explain one decision about Test fixture and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Restore a prior working state or version.
+
+![Rollback — Restore a prior working state or version](figures/17-27.png)
 
 **Beginner**
 
@@ -2797,6 +2915,8 @@ untouched. Explain one decision about Rollback and the evidence behind it.
 
 **Plain meaning**　A condition required before a step runs.
 
+![Precondition — A condition required before a step runs](figures/17-28.png)
+
 **Beginner**
 
 ```text
@@ -2835,6 +2955,8 @@ decision about Precondition and the evidence behind it.
 
 **Plain meaning**　Combining directory and file components.
 
+![Path joining — Combining directory and file components](figures/17-29.png)
+
 **Beginner**
 
 ```text
@@ -2872,6 +2994,8 @@ untouched. Explain one decision about Path joining and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A mapping between text and bytes.
+
+![File encoding — A mapping between text and bytes](figures/17-30.png)
 
 **Beginner**
 
@@ -2912,6 +3036,8 @@ evidence behind it.
 
 **Plain meaning**　An automatically checked expectation.
 
+![Assertion — An automatically checked expectation](figures/17-31.png)
+
 **Beginner**
 
 ```text
@@ -2949,6 +3075,8 @@ decision about Assertion and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Releasing resources such as open files after use.
+
+![Resource cleanup — Releasing resources such as open files after use](figures/17-32.png)
 
 **Beginner**
 
