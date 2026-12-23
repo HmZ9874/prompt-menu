@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../11-技能学习.md)
 
-# 技能学习 · 32 项分级菜单
+# 技能学习 · 62 项分级菜单
+
+> [**图解与专业术语 · 30 项**](field.md#zh)　[分解与示范](field.md#zh-g1) · [记忆与反馈](field.md#zh-g2) · [评估与迁移](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t11)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[只做签到](#zh-11) · [整行错位](#zh-12) · [时间并列](#zh-13) · [练习减半](#zh-14) · [状态为空](#zh-15) · [复测失败](#zh-16) · [同事复做](#zh-17)
 
 **交付前检查**　[示范撤除](#zh-18) · [找错练习](#zh-19) · [跨题复做](#zh-20)
+
+![撤去提示再测](guide.svg)
+
+同为5题，有模板答对5题，去模板只答对2题。再测时还要控制难度和次序。　[元认知](field.md#zh-p26)
 
 <a id="zh-terms"></a>
 
@@ -1338,7 +1344,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../11-技能学习.md#english)
 
-# Learning a skill · 32 choices at three levels
+# Learning a skill · 62 choices at three levels
+
+> [**Illustrated terms · 30**](field.md#english)　[Modeling and practice](field.md#en-g1) · [Memory and feedback](field.md#en-g2) · [Assessment and transfer](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t11)
 
@@ -1351,6 +1359,10 @@
 **Change a constraint**　[Print only](#en-11) · [Row misalignment](#en-12) · [Tied timestamps](#en-13) · [Half session](#en-14) · [Missing status](#en-15) · [Repeated failure](#en-16) · [Peer reproduction](#en-17)
 
 **Check before delivery**　[Fade support](#en-18) · [Error spotting](#en-19) · [Rebuild](#en-20)
+
+![Retest without cues](guide.svg)
+
+With a template, 5 of 5 are correct. Without it, 2 of 5. Match difficulty and order on the next test.　[Metacognition](field.md#en-p26)
 
 <a id="en-terms"></a>
 
