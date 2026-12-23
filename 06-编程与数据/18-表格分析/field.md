@@ -180,6 +180,8 @@
 
 **通俗解释**　合计数值。
 
+![求和示意图，合计数值](figures/18-33.png)
+
 **初阶**
 
 ```text
@@ -213,6 +215,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　数值之和除数值个数。
+
+![均值示意图，数值之和除数值个数](figures/18-34.png)
 
 **初阶**
 
@@ -249,6 +253,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　统计数值单元格。
 
+![计数示意图，统计数值单元格](figures/18-35.png)
+
 **初阶**
 
 ```text
@@ -283,6 +289,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　统计不为空的值。
+
+![非空计数示意图，统计不为空的值](figures/18-36.png)
 
 **初阶**
 
@@ -320,6 +328,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　计空格子及空串结果。
 
+![空白计数示意图，计空格子及空串结果](figures/18-37.png)
+
 **初阶**
 
 ```text
@@ -356,6 +366,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　最大数字。
 
+![最大值示意图，最大数字](figures/18-38.png)
+
 **初阶**
 
 ```text
@@ -390,6 +402,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　最小数字。
 
+![最小值示意图，最小数字](figures/18-39.png)
+
 **初阶**
 
 ```text
@@ -423,6 +437,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按降序取指定位置。
+
+![第K大值示意图，按降序取指定位置](figures/18-40.png)
 
 **初阶**
 
@@ -459,6 +475,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　按升序取指定位置。
 
+![第K小值示意图，按升序取指定位置](figures/18-41.png)
+
 **初阶**
 
 ```text
@@ -494,6 +512,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　返回中间值。
 
+![中位数函数示意图，返回中间值](figures/18-42.png)
+
 **初阶**
 
 ```text
@@ -528,6 +548,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p11) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　返回一个最常见数。
+
+![单众数示意图，返回一个最常见数](figures/18-43.png)
 
 **初阶**
 
@@ -565,6 +587,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　用样本估计离散程度。
 
+![样本标准差示意图，用样本估计离散程度](figures/18-44.png)
+
 **初阶**
 
 ```text
@@ -599,6 +623,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p13) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　完整总体的离散尺度。
+
+![总体标准差示意图，完整总体的离散尺度](figures/18-45.png)
 
 **初阶**
 
@@ -635,6 +661,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p14) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　允许0与1的分位算法。
+
+![包含端点的分位数示意图，允许0与1的分位算法](figures/18-46.png)
 
 **初阶**
 
@@ -673,6 +701,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　按含端点规则分四份。
 
+![包含端点的四分位数示意图，按含端点规则分四份](figures/18-47.png)
+
 **初阶**
 
 ```text
@@ -710,6 +740,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　相同值取相同名次。
 
+![并列排名示意图，相同值取相同名次](figures/18-48.png)
+
 **初阶**
 
 ```text
@@ -745,6 +777,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p17) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　对应相乘再求和。
+
+![乘积求和示意图，对应相乘再求和](figures/18-49.png)
 
 **初阶**
 
@@ -782,6 +816,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　按一项条件数格子。
 
+![条件计数示意图，按一项条件数格子](figures/18-50.png)
+
 **初阶**
 
 ```text
@@ -816,6 +852,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p19) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　同时满足条件的行数。
+
+![多条件计数示意图，同时满足条件的行数](figures/18-51.png)
 
 **初阶**
 
@@ -853,6 +891,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　合计符合条件的行。
 
+![条件求和示意图，合计符合条件的行](figures/18-52.png)
+
 **初阶**
 
 ```text
@@ -887,6 +927,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p21) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按多项条件合计。
+
+![多条件求和示意图，按多项条件合计](figures/18-53.png)
 
 **初阶**
 
@@ -924,6 +966,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　匹配项的均值。
 
+![条件平均示意图，匹配项的均值](figures/18-54.png)
+
 **初阶**
 
 ```text
@@ -959,6 +1003,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p23) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按多条件求均值。
+
+![多条件平均示意图，按多条件求均值](figures/18-55.png)
 
 **初阶**
 
@@ -996,6 +1042,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　匹配项最大数字。
 
+![条件最大值示意图，匹配项最大数字](figures/18-56.png)
+
 **初阶**
 
 ```text
@@ -1031,6 +1079,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 [English](#en-p25) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　匹配项最小数字。
+
+![条件最小值示意图，匹配项最小数字](figures/18-57.png)
 
 **初阶**
 
@@ -1068,6 +1118,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　按指定算法汇总可见记录。
 
+![分类汇总示意图，按指定算法汇总可见记录](figures/18-58.png)
+
 **初阶**
 
 ```text
@@ -1104,6 +1156,8 @@ Excel示例B2至B6依次为2、3、3、4、8，C2至C6为1、2、1、
 
 **通俗解释**　按匹配位置返回值。
 
+![横向或纵向查找示意图，按匹配位置返回值](figures/18-59.png)
+
 **初阶**
 
 ```text
@@ -1138,6 +1192,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p28) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　查首列后按列号返回。
+
+![纵向查找示意图，查首列后按列号返回](figures/18-60.png)
 
 **初阶**
 
@@ -1174,6 +1230,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　按行列位置取值。
 
+![索引取值示意图，按行列位置取值](figures/18-61.png)
+
 **初阶**
 
 ```text
@@ -1208,6 +1266,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p30) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　查值在范围中的位置。
+
+![位置匹配示意图，查值在范围中的位置](figures/18-62.png)
 
 **初阶**
 
@@ -1244,6 +1304,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　可改变搜索方向的定位。
 
+![扩展位置匹配示意图，可改变搜索方向的定位](figures/18-63.png)
+
 **初阶**
 
 ```text
@@ -1277,6 +1339,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p32) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　返回满足条件的记录。
+
+![筛选函数示意图，返回满足条件的记录](figures/18-64.png)
 
 **初阶**
 
@@ -1313,6 +1377,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　返回不同值或只出现一次的值。
 
+![去重函数示意图，返回不同值或只出现一次的值](figures/18-65.png)
+
 **初阶**
 
 ```text
@@ -1347,6 +1413,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p34) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按指定列排序。
+
+![排序函数示意图，按指定列排序](figures/18-66.png)
 
 **初阶**
 
@@ -1383,6 +1451,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　按对应数组排序。
 
+![按数组排序示意图，按对应数组排序](figures/18-67.png)
+
 **初阶**
 
 ```text
@@ -1417,6 +1487,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p36) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按顺序提取列。
+
+![选列示意图，按顺序提取列](figures/18-68.png)
 
 **初阶**
 
@@ -1453,6 +1525,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　从一端取若干行列。
 
+![取行示意图，从一端取若干行列](figures/18-69.png)
+
 **初阶**
 
 ```text
@@ -1487,6 +1561,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　从一端跳过行列。
 
+![舍弃行列示意图，从一端跳过行列](figures/18-70.png)
+
 **初阶**
 
 ```text
@@ -1520,6 +1596,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p39) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　将区域上下拼接。
+
+![纵向堆叠示意图，将区域上下拼接](figures/18-71.png)
 
 **初阶**
 
@@ -1556,6 +1634,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　将区域并排拼接。
 
+![横向堆叠示意图，将区域并排拼接](figures/18-72.png)
+
 **初阶**
 
 ```text
@@ -1591,6 +1671,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 
 **通俗解释**　返回区域行数。
 
+![计行示意图，返回区域行数](figures/18-73.png)
+
 **初阶**
 
 ```text
@@ -1624,6 +1706,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p42) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　只处理缺值错误。
+
+![查无匹配处理示意图，只处理缺值错误](figures/18-74.png)
 
 **初阶**
 
@@ -1659,6 +1743,8 @@ Excel A2:B5四行为K1蓝、K2绿、K2灰、K4白。
 [English](#en-p43) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　处理首尾和多余普通空格。
+
+![去除多余空格示意图，处理首尾和多余普通空格](figures/18-75.png)
 
 **初阶**
 
@@ -1696,6 +1782,8 @@ B2为3.456。用 TRIM 完成任务。清理A2。给可下拉公式、
 
 **通俗解释**　移除部分不可打印字符。
 
+![清除控制字符示意图，移除部分不可打印字符](figures/18-76.png)
+
 **初阶**
 
 ```text
@@ -1731,6 +1819,8 @@ B2为3.456。用 CLEAN 完成任务。模拟制表符。给可下拉公式、
 [English](#en-p45) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　字符计数。
+
+![文本长度示意图，字符计数](figures/18-77.png)
 
 **初阶**
 
@@ -1768,6 +1858,8 @@ B2为3.456。用 LEN 完成任务。比较去空格前后。给可下拉公式�
 
 **通俗解释**　从左取字符。
 
+![左侧截取示意图，从左取字符](figures/18-78.png)
+
 **初阶**
 
 ```text
@@ -1803,6 +1895,8 @@ B2为3.456。用 LEFT 完成任务。取清洗后前两位。给可下拉公式�
 [English](#en-p47) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　从右取字符。
+
+![右侧截取示意图，从右取字符](figures/18-79.png)
 
 **初阶**
 
@@ -1840,6 +1934,8 @@ B2为3.456。用 RIGHT 完成任务。取清洗后末三位。给可下拉公式
 
 **通俗解释**　从指定位置取字符。
 
+![中段截取示意图，从指定位置取字符](figures/18-80.png)
+
 **初阶**
 
 ```text
@@ -1876,6 +1972,8 @@ B2为3.456。用 MID 完成任务。取清洗后第4位起三位。
 
 **通俗解释**　区分大小写找位置。
 
+![区分大小写定位示意图，区分大小写找位置](figures/18-81.png)
+
 **初阶**
 
 ```text
@@ -1911,6 +2009,8 @@ B2为3.456。用 FIND 完成任务。在A2找大写A。给可下拉公式、
 [English](#en-p50) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　不分大小写找位置。
+
+![忽略大小写定位示意图，不分大小写找位置](figures/18-82.png)
 
 **初阶**
 
@@ -1949,6 +2049,8 @@ B2为3.456。用 SEARCH 完成任务。查大写AB。给可下拉公式、
 
 **通俗解释**　替换匹配文本。
 
+![按内容替换示意图，替换匹配文本](figures/18-83.png)
+
 **初阶**
 
 ```text
@@ -1986,6 +2088,8 @@ B2为3.456。用 SUBSTITUTE 完成任务。把短横换斜杠。
 
 **通俗解释**　按分隔符拆文本。
 
+![分列示意图，按分隔符拆文本](figures/18-84.png)
+
 **初阶**
 
 ```text
@@ -2021,6 +2125,8 @@ B2为3.456。用 TEXTSPLIT 完成任务。按短横拆两列。
 [English](#en-p53) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　带分隔符合并。
+
+![文本合并示意图，带分隔符合并](figures/18-85.png)
 
 **初阶**
 
@@ -2059,6 +2165,8 @@ B2为3.456。用 TEXTJOIN 完成任务。用竖线拼两格。
 
 **通俗解释**　字母转大写。
 
+![统一大写示意图，字母转大写](figures/18-86.png)
+
 **初阶**
 
 ```text
@@ -2094,6 +2202,8 @@ B2为3.456。用 UPPER 完成任务。规范前缀。给可下拉公式、
 [English](#en-p55) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　区分大小写比较文本。
+
+![精确文本比较示意图，区分大小写比较文本](figures/18-87.png)
 
 **初阶**
 
@@ -2131,6 +2241,8 @@ B2为3.456。用 EXACT 完成任务。比较原始与清洗值。
 
 **通俗解释**　把数字文本变成数。
 
+![文本转数值示意图，把数字文本变成数](figures/18-88.png)
+
 **初阶**
 
 ```text
@@ -2166,6 +2278,8 @@ B2为3.456。用 VALUE 完成任务。演示007转7。给可下拉公式、
 [English](#en-p57) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　按格式输出字符串。
+
+![数字格式化示意图，按格式输出字符串](figures/18-89.png)
 
 **初阶**
 
@@ -2203,6 +2317,8 @@ B2为3.456。用 TEXT 完成任务。把B2显示两位小数。
 
 **通俗解释**　按指定位数舍入。
 
+![四舍五入示意图，按指定位数舍入](figures/18-90.png)
+
 **初阶**
 
 ```text
@@ -2239,6 +2355,8 @@ B2为3.456。用 ROUND 完成任务。B2保留两位。给可下拉公式、
 
 **通俗解释**　远离零舍入。
 
+![向外舍入示意图，远离零舍入](figures/18-91.png)
+
 **初阶**
 
 ```text
@@ -2274,6 +2392,8 @@ B2为3.456。用 ROUNDUP 完成任务。比较正负B2。
 [English](#en-p60) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　朝零舍入。
+
+![向内舍入示意图，朝零舍入](figures/18-92.png)
 
 **初阶**
 
@@ -2312,6 +2432,8 @@ B2为3.456。用 ROUNDDOWN 完成任务。比较负数截断。
 
 **通俗解释**　按真假分支。
 
+![条件判断示意图，按真假分支](figures/18-93.png)
+
 **初阶**
 
 ```text
@@ -2347,6 +2469,8 @@ B2为3.456。用 IF 完成任务。B2超过3时标记。给可下拉公式、
 [English](#en-p62) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　返回首个真条件的结果。
+
+![多分支判断示意图，返回首个真条件的结果](figures/18-94.png)
 
 **初阶**
 
@@ -2384,6 +2508,8 @@ B2为3.456。用 IFS 完成任务。先测大于4再测大于3。
 
 **通俗解释**　所有条件均成立。
 
+![逻辑与示意图，所有条件均成立](figures/18-95.png)
+
 **初阶**
 
 ```text
@@ -2419,6 +2545,8 @@ B2为3.456。用 AND 完成任务。要求A非空且B正。给可下拉公式、
 [English](#en-p64) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　至少一个条件成立。
+
+![逻辑或示意图，至少一个条件成立](figures/18-96.png)
 
 **初阶**
 
@@ -2456,6 +2584,8 @@ B2为3.456。用 OR 完成任务。任一缺失就提示。给可下拉公式、
 
 **通俗解释**　公式错误时给替代结果。
 
+![错误处理示意图，公式错误时给替代结果](figures/18-97.png)
+
 **初阶**
 
 ```text
@@ -2491,6 +2621,8 @@ B2为3.456。用 IFERROR 完成任务。区分错误和合法零。
 [English](#en-p66) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　命名公式中间值。
+
+![局部命名示意图，命名公式中间值](figures/18-98.png)
 
 **初阶**
 
@@ -2528,6 +2660,8 @@ B2为3.456。用 LET 完成任务。只清洗一次再复用。给可下拉公�
 
 **通俗解释**　把公式封成有参数的函数。
 
+![自定义函数示意图，把公式封成有参数的函数](figures/18-99.png)
+
 **初阶**
 
 ```text
@@ -2563,6 +2697,8 @@ B2为3.456。用 LAMBDA 完成任务。封装提取后三位。
 [English](#en-p68) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　按年月日生成日期。
+
+![构造日期示意图，按年月日生成日期](figures/18-100.png)
 
 **初阶**
 
@@ -2600,6 +2736,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　日期所属年份。
 
+![提取年份示意图，日期所属年份](figures/18-101.png)
+
 **初阶**
 
 ```text
@@ -2635,6 +2773,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p70) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　日期月份数字。
+
+![提取月份示意图，日期月份数字](figures/18-102.png)
 
 **初阶**
 
@@ -2672,6 +2812,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　当月第几日。
 
+![提取日号示意图，当月第几日](figures/18-103.png)
+
 **初阶**
 
 ```text
@@ -2707,6 +2849,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p72) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　按规则返回周几。
+
+![星期序号示意图，按规则返回周几](figures/18-104.png)
 
 **初阶**
 
@@ -2744,6 +2888,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　偏移后月份末日。
 
+![月末日期示意图，偏移后月份末日](figures/18-105.png)
+
 **初阶**
 
 ```text
@@ -2780,6 +2926,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　移动指定月份。
 
+![整月偏移示意图，移动指定月份](figures/18-106.png)
+
 **初阶**
 
 ```text
@@ -2815,6 +2963,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p75) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　含两端的工作日数。
+
+![工作日计数示意图，含两端的工作日数](figures/18-107.png)
 
 **初阶**
 
@@ -2853,6 +3003,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　从起点偏移工作日。
 
+![工作日平移示意图，从起点偏移工作日](figures/18-108.png)
+
 **初阶**
 
 ```text
@@ -2889,6 +3041,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p77) · [本组速查](#zh-g4) · [图解目录](#zh)
 
 **通俗解释**　复制后地址随位置变化。
+
+![相对引用示意图，复制后地址随位置变化](figures/18-109.png)
 
 **初阶**
 
@@ -2928,6 +3082,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　行列均锁定。
 
+![绝对引用示意图，行列均锁定](figures/18-110.png)
+
 **初阶**
 
 ```text
@@ -2966,6 +3122,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　只锁行或列。
 
+![混合引用示意图，只锁行或列](figures/18-111.png)
+
 **初阶**
 
 ```text
@@ -3003,6 +3161,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　仅保留匹配组合。
 
+![内连接示意图，仅保留匹配组合](figures/18-112.png)
+
 **初阶**
 
 ```text
@@ -3034,6 +3194,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p81) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　保留左表所有记录。
+
+![左连接示意图，保留左表所有记录](figures/18-113.png)
 
 **初阶**
 
@@ -3067,6 +3229,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　两侧未匹配项都保留。
 
+![全外连接示意图，两侧未匹配项都保留](figures/18-114.png)
+
 **初阶**
 
 ```text
@@ -3098,6 +3262,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p83) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　仅留没有匹配的记录。
+
+![反连接示意图，仅留没有匹配的记录](figures/18-115.png)
 
 **初阶**
 
@@ -3131,6 +3297,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　一个键对应多条明细。
 
+![一对多示意图，一个键对应多条明细](figures/18-116.png)
+
 **初阶**
 
 ```text
@@ -3162,6 +3330,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p85) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　两边同键均重复。
+
+![多对多示意图，两边同键均重复](figures/18-117.png)
 
 **初阶**
 
@@ -3195,6 +3365,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　多个字段联合识别。
 
+![复合键示意图，多个字段联合识别](figures/18-118.png)
+
 **初阶**
 
 ```text
@@ -3226,6 +3398,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p87) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　字段定义和取值规则。
+
+![数据字典示意图，字段定义和取值规则](figures/18-119.png)
 
 **初阶**
 
@@ -3259,6 +3433,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　用估计值补空缺。
 
+![缺失值填补示意图，用估计值补空缺](figures/18-120.png)
+
 **初阶**
 
 ```text
@@ -3290,6 +3466,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p89) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　来源到结果的转换路径。
+
+![数据血缘示意图，来源到结果的转换路径](figures/18-121.png)
 
 **初阶**
 
@@ -3323,6 +3501,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 
 **通俗解释**　把相关观测分放多列。
 
+![宽表示意图，把相关观测分放多列](figures/18-122.png)
+
 **初阶**
 
 ```text
@@ -3354,6 +3534,8 @@ Excel A2为2026年1月30日，B2为2月3日，E1为每天8件，
 [English](#en-p91) · [本组速查](#zh-g5) · [图解目录](#zh)
 
 **通俗解释**　把多列展开为属性和值。
+
+![逆透视示意图，把多列展开为属性和值](figures/18-123.png)
 
 **初阶**
 
@@ -3565,6 +3747,8 @@ Further reading　[Microsoft · Excel functions](https://support.microsoft.com/e
 
 **Plain meaning**　Sum numeric values.
 
+![SUM — Sum numeric values](figures/18-33.png)
+
 **Beginner**
 
 ```text
@@ -3600,6 +3784,8 @@ misleading.
 
 **Plain meaning**　Mean of numeric cells.
 
+![AVERAGE — Mean of numeric cells](figures/18-34.png)
+
 **Beginner**
 
 ```text
@@ -3634,6 +3820,8 @@ result misleading.
 [中文](#zh-p03) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Count numeric cells.
+
+![COUNT — Count numeric cells](figures/18-35.png)
 
 **Beginner**
 
@@ -3671,6 +3859,8 @@ make the result misleading.
 
 **Plain meaning**　Count nonempty values.
 
+![COUNTA — Count nonempty values](figures/18-36.png)
+
 **Beginner**
 
 ```text
@@ -3707,6 +3897,8 @@ would make the result misleading.
 
 **Plain meaning**　Count blanks and empty-string results.
 
+![COUNTBLANK — Count blanks and empty-string results](figures/18-37.png)
+
 **Beginner**
 
 ```text
@@ -3741,6 +3933,8 @@ make the result misleading.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Largest value.
+
+![MAX — Largest value](figures/18-38.png)
 
 **Beginner**
 
@@ -3777,6 +3971,8 @@ misleading.
 
 **Plain meaning**　Smallest value.
 
+![MIN — Smallest value](figures/18-39.png)
+
 **Beginner**
 
 ```text
@@ -3811,6 +4007,8 @@ misleading.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Kth largest value.
+
+![LARGE — Kth largest value](figures/18-40.png)
 
 **Beginner**
 
@@ -3847,6 +4045,8 @@ make the result misleading.
 
 **Plain meaning**　Kth smallest value.
 
+![SMALL — Kth smallest value](figures/18-41.png)
+
 **Beginner**
 
 ```text
@@ -3881,6 +4081,8 @@ make the result misleading.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Compute middle value.
+
+![MEDIAN — Compute middle value](figures/18-42.png)
 
 **Beginner**
 
@@ -3917,6 +4119,8 @@ result misleading.
 
 **Plain meaning**　Return one mode.
 
+![MODE.SNGL — Return one mode](figures/18-43.png)
+
 **Beginner**
 
 ```text
@@ -3952,6 +4156,8 @@ result misleading.
 
 **Plain meaning**　Sample spread estimate.
 
+![STDEV.S — Sample spread estimate](figures/18-44.png)
+
 **Beginner**
 
 ```text
@@ -3986,6 +4192,8 @@ make the result misleading.
 [中文](#zh-p13) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Population spread.
+
+![STDEV.P — Population spread](figures/18-45.png)
 
 **Beginner**
 
@@ -4023,6 +4231,8 @@ make the result misleading.
 
 **Plain meaning**　Percentile including endpoints.
 
+![PERCENTILE.INC — Percentile including endpoints](figures/18-46.png)
+
 **Beginner**
 
 ```text
@@ -4058,6 +4268,8 @@ that would make the result misleading.
 [中文](#zh-p15) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Quartiles including endpoints.
+
+![QUARTILE.INC — Quartiles including endpoints](figures/18-47.png)
 
 **Beginner**
 
@@ -4095,6 +4307,8 @@ would make the result misleading.
 
 **Plain meaning**　Equal rank for ties.
 
+![RANK.EQ — Equal rank for ties](figures/18-48.png)
+
 **Beginner**
 
 ```text
@@ -4129,6 +4343,8 @@ make the result misleading.
 [中文](#zh-p17) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Sum paired products.
+
+![SUMPRODUCT — Sum paired products](figures/18-49.png)
 
 **Beginner**
 
@@ -4165,6 +4381,8 @@ make the result misleading.
 
 **Plain meaning**　Count matches to one test.
 
+![COUNTIF — Count matches to one test](figures/18-50.png)
+
 **Beginner**
 
 ```text
@@ -4199,6 +4417,8 @@ make the result misleading.
 [中文](#zh-p19) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Count rows meeting all tests.
+
+![COUNTIFS — Count rows meeting all tests](figures/18-51.png)
 
 **Beginner**
 
@@ -4236,6 +4456,8 @@ condition that would make the result misleading.
 
 **Plain meaning**　Sum rows passing one test.
 
+![SUMIF — Sum rows passing one test](figures/18-52.png)
+
 **Beginner**
 
 ```text
@@ -4271,6 +4493,8 @@ would make the result misleading.
 [中文](#zh-p21) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Conditional sum across tests.
+
+![SUMIFS — Conditional sum across tests](figures/18-53.png)
 
 **Beginner**
 
@@ -4308,6 +4532,8 @@ condition that would make the result misleading.
 
 **Plain meaning**　Mean of matching rows.
 
+![AVERAGEIF — Mean of matching rows](figures/18-54.png)
+
 **Beginner**
 
 ```text
@@ -4343,6 +4569,8 @@ would make the result misleading.
 [中文](#zh-p23) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Mean across multiple tests.
+
+![AVERAGEIFS — Mean across multiple tests](figures/18-55.png)
 
 **Beginner**
 
@@ -4380,6 +4608,8 @@ condition that would make the result misleading.
 
 **Plain meaning**　Maximum across matching rows.
 
+![MAXIFS — Maximum across matching rows](figures/18-56.png)
+
 **Beginner**
 
 ```text
@@ -4414,6 +4644,8 @@ make the result misleading.
 [中文](#zh-p25) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Minimum across matching rows.
+
+![MINIFS — Minimum across matching rows](figures/18-57.png)
 
 **Beginner**
 
@@ -4451,6 +4683,8 @@ would make the result misleading.
 
 **Plain meaning**　Summarize filtered records.
 
+![SUBTOTAL — Summarize filtered records](figures/18-58.png)
+
 **Beginner**
 
 ```text
@@ -4487,6 +4721,8 @@ condition that would make the result misleading.
 
 **Plain meaning**　Return values at a match.
 
+![XLOOKUP — Return values at a match](figures/18-59.png)
+
 **Beginner**
 
 ```text
@@ -4522,6 +4758,8 @@ result misleading.
 
 **Plain meaning**　Search first column and return by index.
 
+![VLOOKUP — Search first column and return by index](figures/18-60.png)
+
 **Beginner**
 
 ```text
@@ -4555,6 +4793,8 @@ version needs. Explain one condition that would make the result misleading.
 [中文](#zh-p29) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Retrieve by position.
+
+![INDEX — Retrieve by position](figures/18-61.png)
 
 **Beginner**
 
@@ -4591,6 +4831,8 @@ result misleading.
 
 **Plain meaning**　Locate value in range.
 
+![MATCH — Locate value in range](figures/18-62.png)
+
 **Beginner**
 
 ```text
@@ -4625,6 +4867,8 @@ misleading.
 [中文](#zh-p31) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Position lookup with direction.
+
+![XMATCH — Position lookup with direction](figures/18-63.png)
 
 **Beginner**
 
@@ -4661,6 +4905,8 @@ misleading.
 
 **Plain meaning**　Return matching records.
 
+![FILTER — Return matching records](figures/18-64.png)
+
 **Beginner**
 
 ```text
@@ -4695,6 +4941,8 @@ misleading.
 [中文](#zh-p33) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Return distinct or singleton values.
+
+![UNIQUE — Return distinct or singleton values](figures/18-65.png)
 
 **Beginner**
 
@@ -4731,6 +4979,8 @@ result misleading.
 
 **Plain meaning**　Sort on a field.
 
+![SORT — Sort on a field](figures/18-66.png)
+
 **Beginner**
 
 ```text
@@ -4766,6 +5016,8 @@ result misleading.
 
 **Plain meaning**　Sort using aligned keys.
 
+![SORTBY — Sort using aligned keys](figures/18-67.png)
+
 **Beginner**
 
 ```text
@@ -4799,6 +5051,8 @@ version needs. Explain one condition that would make the result misleading.
 [中文](#zh-p36) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Select and reorder columns.
+
+![CHOOSECOLS — Select and reorder columns](figures/18-68.png)
 
 **Beginner**
 
@@ -4835,6 +5089,8 @@ misleading.
 
 **Plain meaning**　Keep rows or columns from one end.
 
+![TAKE — Keep rows or columns from one end](figures/18-69.png)
+
 **Beginner**
 
 ```text
@@ -4868,6 +5124,8 @@ version needs. Explain one condition that would make the result misleading.
 [中文](#zh-p38) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Exclude edge rows or columns.
+
+![DROP — Exclude edge rows or columns](figures/18-70.png)
 
 **Beginner**
 
@@ -4903,6 +5161,8 @@ version needs. Explain one condition that would make the result misleading.
 
 **Plain meaning**　Stack arrays vertically.
 
+![VSTACK — Stack arrays vertically](figures/18-71.png)
+
 **Beginner**
 
 ```text
@@ -4936,6 +5196,8 @@ version needs. Explain one condition that would make the result misleading.
 [中文](#zh-p40) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Join arrays side by side.
+
+![HSTACK — Join arrays side by side](figures/18-72.png)
 
 **Beginner**
 
@@ -4972,6 +5234,8 @@ result misleading.
 
 **Plain meaning**　Count rows in a range.
 
+![ROWS — Count rows in a range](figures/18-73.png)
+
 **Beginner**
 
 ```text
@@ -5005,6 +5269,8 @@ version needs. Explain one condition that would make the result misleading.
 [中文](#zh-p42) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Catch only #N/A.
+
+![IFNA — Catch only #N/A](figures/18-74.png)
 
 **Beginner**
 
@@ -5040,6 +5306,8 @@ version needs. Explain one condition that would make the result misleading.
 
 **Plain meaning**　Trim and collapse ordinary spaces.
 
+![TRIM — Trim and collapse ordinary spaces](figures/18-75.png)
+
 **Beginner**
 
 ```text
@@ -5073,6 +5341,8 @@ leading zeros. Explain one condition that would make the result misleading.
 [中文](#zh-p44) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Remove some nonprinting characters.
+
+![CLEAN — Remove some nonprinting characters](figures/18-76.png)
 
 **Beginner**
 
@@ -5109,6 +5379,8 @@ misleading.
 
 **Plain meaning**　Count characters.
 
+![LEN — Count characters](figures/18-77.png)
+
 **Beginner**
 
 ```text
@@ -5143,6 +5415,8 @@ the result misleading.
 [中文](#zh-p46) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Extract leading text.
+
+![LEFT — Extract leading text](figures/18-78.png)
 
 **Beginner**
 
@@ -5180,6 +5454,8 @@ make the result misleading.
 
 **Plain meaning**　Extract trailing text.
 
+![RIGHT — Extract trailing text](figures/18-79.png)
+
 **Beginner**
 
 ```text
@@ -5215,6 +5491,8 @@ make the result misleading.
 [中文](#zh-p48) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Extract from a position.
+
+![MID — Extract from a position](figures/18-80.png)
 
 **Beginner**
 
@@ -5252,6 +5530,8 @@ would make the result misleading.
 
 **Plain meaning**　Locate with case sensitivity.
 
+![FIND — Locate with case sensitivity](figures/18-81.png)
+
 **Beginner**
 
 ```text
@@ -5287,6 +5567,8 @@ result misleading.
 
 **Plain meaning**　Case-insensitive location.
 
+![SEARCH — Case-insensitive location](figures/18-82.png)
+
 **Beginner**
 
 ```text
@@ -5321,6 +5603,8 @@ result misleading.
 [中文](#zh-p51) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Replace matching text.
+
+![SUBSTITUTE — Replace matching text](figures/18-83.png)
 
 **Beginner**
 
@@ -5358,6 +5642,8 @@ would make the result misleading.
 
 **Plain meaning**　Split by delimiter.
 
+![TEXTSPLIT — Split by delimiter](figures/18-84.png)
+
 **Beginner**
 
 ```text
@@ -5392,6 +5678,8 @@ the result misleading.
 [中文](#zh-p53) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Join with delimiter.
+
+![TEXTJOIN — Join with delimiter](figures/18-85.png)
 
 **Beginner**
 
@@ -5429,6 +5717,8 @@ would make the result misleading.
 
 **Plain meaning**　Convert letters to capitals.
 
+![UPPER — Convert letters to capitals](figures/18-86.png)
+
 **Beginner**
 
 ```text
@@ -5463,6 +5753,8 @@ misleading.
 [中文](#zh-p55) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Case-sensitive text equality.
+
+![EXACT — Case-sensitive text equality](figures/18-87.png)
 
 **Beginner**
 
@@ -5499,6 +5791,8 @@ result misleading.
 
 **Plain meaning**　Parse numeric text.
 
+![VALUE — Parse numeric text](figures/18-88.png)
+
 **Beginner**
 
 ```text
@@ -5533,6 +5827,8 @@ result misleading.
 [中文](#zh-p57) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Format a number as text.
+
+![TEXT — Format a number as text](figures/18-89.png)
 
 **Beginner**
 
@@ -5569,6 +5865,8 @@ the result misleading.
 
 **Plain meaning**　Round to chosen digits.
 
+![ROUND — Round to chosen digits](figures/18-90.png)
+
 **Beginner**
 
 ```text
@@ -5604,6 +5902,8 @@ result misleading.
 
 **Plain meaning**　Round away from zero.
 
+![ROUNDUP — Round away from zero](figures/18-91.png)
+
 **Beginner**
 
 ```text
@@ -5638,6 +5938,8 @@ the result misleading.
 [中文](#zh-p60) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Round toward zero.
+
+![ROUNDDOWN — Round toward zero](figures/18-92.png)
 
 **Beginner**
 
@@ -5675,6 +5977,8 @@ would make the result misleading.
 
 **Plain meaning**　Choose by a condition.
 
+![IF — Choose by a condition](figures/18-93.png)
+
 **Beginner**
 
 ```text
@@ -5710,6 +6014,8 @@ misleading.
 
 **Plain meaning**　Use first true condition.
 
+![IFS — Use first true condition](figures/18-94.png)
+
 **Beginner**
 
 ```text
@@ -5744,6 +6050,8 @@ the result misleading.
 [中文](#zh-p63) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　All tests true.
+
+![AND — All tests true](figures/18-95.png)
 
 **Beginner**
 
@@ -5781,6 +6089,8 @@ make the result misleading.
 
 **Plain meaning**　Any test true.
 
+![OR — Any test true](figures/18-96.png)
+
 **Beginner**
 
 ```text
@@ -5815,6 +6125,8 @@ misleading.
 [中文](#zh-p65) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Fallback on formula error.
+
+![IFERROR — Fallback on formula error](figures/18-97.png)
 
 **Beginner**
 
@@ -5852,6 +6164,8 @@ make the result misleading.
 
 **Plain meaning**　Name intermediate results.
 
+![LET — Name intermediate results](figures/18-98.png)
+
 **Beginner**
 
 ```text
@@ -5886,6 +6200,8 @@ result misleading.
 [中文](#zh-p67) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Parameterized reusable formula.
+
+![LAMBDA — Parameterized reusable formula](figures/18-99.png)
 
 **Beginner**
 
@@ -5922,6 +6238,8 @@ result misleading.
 
 **Plain meaning**　Construct a calendar date.
 
+![DATE — Construct a calendar date](figures/18-100.png)
+
 **Beginner**
 
 ```text
@@ -5956,6 +6274,8 @@ misleading.
 [中文](#zh-p69) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Year of a date.
+
+![YEAR — Year of a date](figures/18-101.png)
 
 **Beginner**
 
@@ -5992,6 +6312,8 @@ the result misleading.
 
 **Plain meaning**　Month number.
 
+![MONTH — Month number](figures/18-102.png)
+
 **Beginner**
 
 ```text
@@ -6026,6 +6348,8 @@ make the result misleading.
 [中文](#zh-p71) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Day of month.
+
+![DAY — Day of month](figures/18-103.png)
 
 **Beginner**
 
@@ -6062,6 +6386,8 @@ the result misleading.
 
 **Plain meaning**　Weekday using specified convention.
 
+![WEEKDAY — Weekday using specified convention](figures/18-104.png)
+
 **Beginner**
 
 ```text
@@ -6096,6 +6422,8 @@ that would make the result misleading.
 [中文](#zh-p73) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Last day of a shifted month.
+
+![EOMONTH — Last day of a shifted month](figures/18-105.png)
 
 **Beginner**
 
@@ -6132,6 +6460,8 @@ that would make the result misleading.
 
 **Plain meaning**　Shift by whole months.
 
+![EDATE — Shift by whole months](figures/18-106.png)
+
 **Beginner**
 
 ```text
@@ -6166,6 +6496,8 @@ make the result misleading.
 [中文](#zh-p75) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Inclusive workday count.
+
+![NETWORKDAYS — Inclusive workday count](figures/18-107.png)
 
 **Beginner**
 
@@ -6203,6 +6535,8 @@ that would make the result misleading.
 
 **Plain meaning**　Offset by business days.
 
+![WORKDAY — Offset by business days](figures/18-108.png)
+
 **Beginner**
 
 ```text
@@ -6238,6 +6572,8 @@ that would make the result misleading.
 [中文](#zh-p77) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　References shift when copied.
+
+![Relative reference — References shift when copied](figures/18-109.png)
 
 **Beginner**
 
@@ -6275,6 +6611,8 @@ reference” and show where this rule could fail.
 
 **Plain meaning**　Fixed row and column.
 
+![Absolute reference — Fixed row and column](figures/18-110.png)
+
 **Beginner**
 
 ```text
@@ -6309,6 +6647,8 @@ reference” and show where this rule could fail.
 [中文](#zh-p79) · [Group index](#en-g4) · [Visual guide](#english)
 
 **Plain meaning**　Fix one coordinate.
+
+![Mixed reference — Fix one coordinate](figures/18-111.png)
 
 **Beginner**
 
@@ -6346,6 +6686,8 @@ the choice of “Mixed reference” and show where this rule could fail.
 
 **Plain meaning**　Matching pairs only.
 
+![Inner join — Matching pairs only](figures/18-112.png)
+
 **Beginner**
 
 ```text
@@ -6379,6 +6721,8 @@ where this rule could fail.
 [中文](#zh-p81) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Retain every left row.
+
+![Left join — Retain every left row](figures/18-113.png)
 
 **Beginner**
 
@@ -6414,6 +6758,8 @@ this rule could fail.
 
 **Plain meaning**　Also retain unmatched rows on both sides.
 
+![Full outer join — Also retain unmatched rows on both sides](figures/18-114.png)
+
 **Beginner**
 
 ```text
@@ -6447,6 +6793,8 @@ and show where this rule could fail.
 [中文](#zh-p83) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Keep unmatched rows only.
+
+![Anti join — Keep unmatched rows only](figures/18-115.png)
 
 **Beginner**
 
@@ -6482,6 +6830,8 @@ show where this rule could fail.
 
 **Plain meaning**　One key links to several rows.
 
+![One-to-many — One key links to several rows](figures/18-116.png)
+
 **Beginner**
 
 ```text
@@ -6515,6 +6865,8 @@ show where this rule could fail.
 [中文](#zh-p85) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Matches repeated on both sides.
+
+![Many-to-many — Matches repeated on both sides](figures/18-117.png)
 
 **Beginner**
 
@@ -6550,6 +6902,8 @@ show where this rule could fail.
 
 **Plain meaning**　Combined identifying fields.
 
+![Composite key — Combined identifying fields](figures/18-118.png)
+
 **Beginner**
 
 ```text
@@ -6583,6 +6937,8 @@ Preserve sources and audit repeated amounts. Explain the choice of
 [中文](#zh-p87) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Field definitions and allowed values.
+
+![Data dictionary — Field definitions and allowed values](figures/18-119.png)
 
 **Beginner**
 
@@ -6618,6 +6974,8 @@ where this rule could fail.
 
 **Plain meaning**　Replacing missing values with estimates.
 
+![Imputation — Replacing missing values with estimates](figures/18-120.png)
+
 **Beginner**
 
 ```text
@@ -6651,6 +7009,8 @@ Preserve sources and audit repeated amounts. Explain the choice of
 [中文](#zh-p89) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Path from source to result.
+
+![Data lineage — Path from source to result](figures/18-121.png)
 
 **Beginner**
 
@@ -6686,6 +7046,8 @@ show where this rule could fail.
 
 **Plain meaning**　Related measurements in separate columns.
 
+![Wide format — Related measurements in separate columns](figures/18-122.png)
+
 **Beginner**
 
 ```text
@@ -6719,6 +7081,8 @@ format” and show where this rule could fail.
 [中文](#zh-p91) · [Group index](#en-g5) · [Visual guide](#english)
 
 **Plain meaning**　Convert columns to attribute-value rows.
+
+![Unpivot — Convert columns to attribute-value rows](figures/18-123.png)
 
 **Beginner**
 

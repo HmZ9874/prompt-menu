@@ -106,6 +106,8 @@
 
 **绝对变化量 · Absolute change**　本期数减基期数，保留正负方向和原单位。　[术语表](#zh-terms)
 
+![绝对变化量示意图，本期数减基期数，保留正负方向和原单位](figures/18-01.png)
+
 **适合**　找出变化方向相反的指标。
 
 **初阶**
@@ -143,6 +145,8 @@
 
 **贡献分解 · Contribution analysis**　把总变化拆到各个组成部分。　[术语表](#zh-terms)
 
+![贡献分解示意图，把总变化拆到各个组成部分](figures/18-02.png)
+
 **适合**　拆出净增长来自哪里。
 
 **初阶**
@@ -179,6 +183,8 @@
 [English](#en-03) · [本页目录](#zh) · [异常变化](#zh-01)
 
 **对账 · Reconciliation**　按同一标识和时间范围核对两组记录。　[术语表](#zh-terms)
+
+![对账示意图，按同一标识和时间范围核对两组记录](figures/18-03.png)
 
 **适合**　若收款表只有58单如何排查。
 
@@ -221,6 +227,8 @@
 
 **转化率 · Conversion rate**　目标行为数占符合条件基数的比例。　[术语表](#zh-terms)
 
+![转化率示意图，目标行为数占符合条件基数的比例](figures/18-04.png)
+
 **适合**　比较发送和送达两种口径。
 
 **初阶**
@@ -260,6 +268,8 @@
 [English](#en-05) · [本页目录](#zh) · [数据核对](02-数据核对.md) · [跨日归因](#zh-12)
 
 **包含关系 · Subset relationship**　每个下游对象都应属于指定上游集合。　[术语表](#zh-terms)
+
+![包含关系示意图，每个下游对象都应属于指定上游集合](figures/18-05.png)
 
 **适合**　列逐行校验条件。
 
@@ -301,6 +311,8 @@
 
 **零分母 · Zero denominator**　分母为零时比率没有定义。　[术语表](#zh-terms)
 
+![零分母示意图，分母为零时比率没有定义](figures/18-06.png)
+
 **适合**　写送达为零时的处理。
 
 **初阶**
@@ -340,6 +352,8 @@
 [English](#en-07) · [本页目录](#zh) · [变化幅度](04-变化幅度.md) · [基期为零](#zh-14)
 
 **百分点 · Percentage point · pp**　两个百分率直接相减所得差值的单位。　[术语表](#zh-terms)
+
+![百分点示意图，两个百分率直接相减所得差值的单位](figures/18-07.png)
 
 **适合**　比较两个渠道按送达人数计算的报名率。
 
@@ -381,6 +395,8 @@
 
 **加权合并率 · Pooled rate**　同口径下合计分子除以合计分母。　[术语表](#zh-terms)
 
+![加权合并率示意图，同口径下合计分子除以合计分母](figures/18-08.png)
+
 **适合**　合并两渠道送达人次。
 
 **初阶**
@@ -421,6 +437,8 @@
 
 **坐标轴基线 · Axis baseline**　柱形长度开始计算的参照数值。　[术语表](#zh-terms)
 
+![坐标轴基线示意图，柱形长度开始计算的参照数值](figures/18-09.png)
+
 **适合**　做并列柱图说明。
 
 **初阶**
@@ -460,6 +478,8 @@
 [English](#en-10) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [渠道同降](#zh-17)
 
 **因果归因 · Causal attribution**　判断某因素是否真正造成观察到的变化。　[术语表](#zh-terms)
+
+![因果归因示意图，判断某因素是否真正造成观察到的变化](figures/18-10.png)
 
 **适合**　判断乙文案是否更好。
 
@@ -504,6 +524,8 @@
 [English](#en-11) · [本页目录](#zh) · [问题与口径](01-问题与口径.md) · [口径切换](#zh-04)
 
 **并发量 · Concurrency**　同一时刻同时需要处理的对象数量。　[术语表](#zh-terms)
+
+![并发量示意图，同一时刻同时需要处理的对象数量](figures/18-11.png)
 
 **变化**　若目标是减少工作人员的接待压力，还需要哪列？
 
@@ -555,6 +577,8 @@
 
 **归因窗口 · Attribution window**　允许把后续行为归入某次接触的时间范围。　[术语表](#zh-terms)
 
+![归因窗口示意图，允许把后续行为归入某次接触的时间范围](figures/18-12.png)
+
 **变化**　若报名允许跨日归因，原有哪条检查不能照搬？
 
 **初阶**
@@ -604,6 +628,8 @@
 [English](#en-13) · [本页目录](#zh) · [报名率](03-报名率.md) · [零分母](#zh-06)
 
 **浏览量 · Page views · PV**　页面被浏览的总次数，可含重复访问。　[术语表](#zh-terms)
+
+![浏览量示意图，页面被浏览的总次数，可含重复访问](figures/18-13.png)
 
 **变化**　若把访问改为浏览次数，指标名称应怎样调整？
 
@@ -658,6 +684,8 @@
 
 **相对变化率 · Relative change**　差额除以非零基期值。　[术语表](#zh-terms)
 
+![相对变化率示意图，差额除以非零基期值](figures/18-14.png)
+
 **变化**　若周一报名率为零，哪一种相对变化不能算？
 
 **初阶**
@@ -707,6 +735,8 @@
 [English](#en-15) · [本页目录](#zh) · [跨日汇总](05-跨日汇总.md) · [加权合并](#zh-08)
 
 **简单平均 · Simple mean**　各项相加后除以项数，每项权重相同。　[术语表](#zh-terms)
+
+![简单平均示意图，各项相加后除以项数，每项权重相同](figures/18-15.png)
 
 **变化**　若两天访问人数一样，两个平均值还会不同吗？
 
@@ -758,6 +788,8 @@
 
 **时间趋势 · Time trend**　跨多个观察时点呈现的方向性变化。　[术语表](#zh-terms)
 
+![时间趋势示意图，跨多个观察时点呈现的方向性变化](figures/18-16.png)
+
 **变化**　只有两个日期时，哪些长期趋势词不该用？
 
 **初阶**
@@ -807,6 +839,8 @@
 [English](#en-17) · [本页目录](#zh) · [原因排查](07-原因排查.md) · [归因限制](#zh-10)
 
 **分层分析 · Stratified analysis**　按渠道等维度分组后比较组内结果。　[术语表](#zh-terms)
+
+![分层分析示意图，按渠道等维度分组后比较组内结果](figures/18-17.png)
 
 **变化**　若每个渠道的比例也都下降，接着检查什么共同变化？
 
@@ -862,6 +896,8 @@
 
 **账面结存 · Book inventory**　期初加流入减流出所得的记录余额。　[术语表](#zh-terms)
 
+![账面结存示意图，期初加流入减流出所得的记录余额](figures/18-18.png)
+
 **适合**　推算应有数量。
 
 **初阶**
@@ -899,6 +935,8 @@
 
 **盘点差异 · Inventory variance**　此处按实盘数量减账面数量计算。　[术语表](#zh-terms)
 
+![盘点差异示意图，此处按实盘数量减账面数量计算](figures/18-19.png)
+
 **适合**　列出差额方向。
 
 **初阶**
@@ -935,6 +973,8 @@
 [English](#en-20) · [本页目录](#zh) · [账面结存](#zh-18)
 
 **截止测试 · Cutoff testing**　核对临近截止时刻的业务是否计入正确期间。　[术语表](#zh-terms)
+
+![截止测试示意图，核对临近截止时刻的业务是否计入正确期间](figures/18-20.png)
 
 **适合**　排查在途记录。
 
@@ -975,6 +1015,8 @@
 
 **通俗解释**　每条记录所代表的最小观察单位。
 
+![统计粒度示意图，每条记录所代表的最小观察单位](figures/18-21.png)
+
 **初阶**
 
 ```text
@@ -1009,6 +1051,8 @@ B组简单题80/100、难题2/10。说明每格代表什么。
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　能唯一区分记录的字段或字段组合。
+
+![唯一键示意图，能唯一区分记录的字段或字段组合](figures/18-22.png)
 
 **初阶**
 
@@ -1045,6 +1089,8 @@ B组简单题80/100、难题2/10。选择汇总表的键。
 
 **通俗解释**　指定时段按同一身份规则去重的访客。
 
+![独立访客示意图，指定时段按同一身份规则去重的访客](figures/18-23.png)
+
 **初阶**
 
 ```text
@@ -1079,6 +1125,8 @@ B组简单题80/100、难题2/10。判断能否算独立访客。
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　基期大小使相同增量对应不同相对变化。
+
+![基数效应示意图，基期大小使相同增量对应不同相对变化](figures/18-24.png)
 
 **初阶**
 
@@ -1115,6 +1163,8 @@ B组简单题80/100、难题2/10。比较多答对一题的影响。总题数固
 
 **通俗解释**　按各自权重合并数值并除以权重总和。
 
+![加权平均示意图，按各自权重合并数值并除以权重总和](figures/18-25.png)
+
 **初阶**
 
 ```text
@@ -1149,6 +1199,8 @@ B组简单题80/100、难题2/10。算两组总体正确率。
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　同一图上使用两套尺度，视觉相关需谨慎解释。
+
+![双轴图示意图，同一图上使用两套尺度，视觉相关需谨慎解释](figures/18-26.png)
 
 **初阶**
 
@@ -1185,6 +1237,8 @@ B组简单题80/100、难题2/10。草拟次数和正确率图。
 
 **通俗解释**　分组内关系在合并后可能反转。
 
+![辛普森悖论示意图，分组内关系在合并后可能反转](figures/18-27.png)
+
 **初阶**
 
 ```text
@@ -1219,6 +1273,8 @@ B组简单题80/100、难题2/10。比较分层和总体排名。先分难度比
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把各组分层率套到同一套权重下比较。
+
+![直接标准化示意图，把各组分层率套到同一套权重下比较](figures/18-28.png)
 
 **初阶**
 
@@ -1255,6 +1311,8 @@ B组简单题80/100、难题2/10。用相同比例重算。两类题各占一半
 
 **通俗解释**　按多个分类交叉统计频数的表。
 
+![列联表示意图，按多个分类交叉统计频数的表](figures/18-29.png)
+
 **初阶**
 
 ```text
@@ -1289,6 +1347,8 @@ B组简单题80/100、难题2/10。列出对错次数表。
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　沿某个维度汇总其他类别得到的合计。
+
+![边际合计示意图，沿某个维度汇总其他类别得到的合计](figures/18-30.png)
 
 **初阶**
 
@@ -1325,6 +1385,8 @@ B组简单题80/100、难题2/10。计算行列合计。
 
 **通俗解释**　按指定字段重排并汇总数据的表。
 
+![透视表示意图，按指定字段重排并汇总数据的表](figures/18-31.png)
+
 **初阶**
 
 ```text
@@ -1359,6 +1421,8 @@ B组简单题80/100、难题2/10。写透视表配置。组别放行、难度放
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把同类的不同观测放在多行中的结构。
+
+![长表示意图，把同类的不同观测放在多行中的结构](figures/18-32.png)
 
 **初阶**
 
@@ -1499,6 +1563,8 @@ Further reading · [Berkeley Math Circle · Simpson’s paradox](https://mathcir
 
 **Absolute change · 绝对变化量**　Current minus prior value in the original unit, retaining sign.　[Glossary](#en-terms)
 
+![Absolute change — Current minus prior value in the original unit, retaining sign](figures/18-01.png)
+
 **Use for**　Find opposing movements.
 
 **Beginner**
@@ -1540,6 +1606,8 @@ records.
 
 **Contribution analysis · 贡献分解**　Break total change into component contributions.　[Glossary](#en-terms)
 
+![Contribution analysis — Break total change into component contributions](figures/18-02.png)
+
 **Use for**　Decompose net growth.
 
 **Beginner**
@@ -1580,6 +1648,8 @@ records.
 [简体中文](#zh-03) · [Contents](#english) · [Unusual movement](#en-01)
 
 **Reconciliation · 对账**　Match records by common keys and time window.　[Glossary](#en-terms)
+
+![Reconciliation — Match records by common keys and time window](figures/18-03.png)
 
 **Use for**　Investigate a payment report with 58 orders.
 
@@ -1628,6 +1698,8 @@ records.
 
 **Conversion rate · 转化率**　Share of an eligible base completing a target action.　[Glossary](#en-terms)
 
+![Conversion rate — Share of an eligible base completing a target action](figures/18-04.png)
+
 **Use for**　Compare sent and delivered bases.
 
 **Beginner**
@@ -1674,6 +1746,8 @@ cross-channel identities.
 
 **Subset relationship · 包含关系**　Every downstream member belongs to the defined upstream set.　[Glossary](#en-terms)
 
+![Subset relationship — Every downstream member belongs to the defined upstream set](figures/18-05.png)
+
 **Use for**　Define row checks.
 
 **Beginner**
@@ -1717,6 +1791,8 @@ cross-channel identities.
 [简体中文](#zh-06) · [Contents](#english) · [Registration rate](03-报名率.md#english) · [Page views](#en-13)
 
 **Zero denominator · 零分母**　A ratio is undefined when its denominator is zero.　[Glossary](#en-terms)
+
+![Zero denominator — A ratio is undefined when its denominator is zero](figures/18-06.png)
 
 **Use for**　Handle zero deliveries.
 
@@ -1762,6 +1838,8 @@ cross-channel identities.
 
 **Percentage point · pp · 百分点**　Unit of the arithmetic difference between percentages.　[Glossary](#en-terms)
 
+![Percentage point · pp — Unit of the arithmetic difference between percentages](figures/18-07.png)
+
 **Use for**　Compare response among deliveries.
 
 **Beginner**
@@ -1805,6 +1883,8 @@ cross-channel identities.
 [简体中文](#zh-08) · [Contents](#english) · [Combining days](05-跨日汇总.md#english) · [Equal traffic](#en-15)
 
 **Pooled rate · 加权合并率**　Divide summed numerators by summed denominators on a consistent basis.　[Glossary](#en-terms)
+
+![Pooled rate — Divide summed numerators by summed denominators on a consistent basis](figures/18-08.png)
 
 **Use for**　Pool channel deliveries.
 
@@ -1852,6 +1932,8 @@ cross-channel identities.
 
 **Axis baseline · 坐标轴基线**　The reference value from which bar lengths start.　[Glossary](#en-terms)
 
+![Axis baseline — The reference value from which bar lengths start](figures/18-09.png)
+
 **Use for**　Specify paired bars.
 
 **Beginner**
@@ -1895,6 +1977,8 @@ cross-channel identities.
 [简体中文](#zh-10) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [All channels down](#en-17)
 
 **Causal attribution · 因果归因**　Assess whether a factor caused the observed change.　[Glossary](#en-terms)
+
+![Causal attribution — Assess whether a factor caused the observed change](figures/18-10.png)
 
 **Use for**　Evaluate B copy.
 
@@ -1943,6 +2027,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Defining success](01-问题与口径.md#english) · [Rate bases](#en-04)
 
 **Concurrency · 并发量**　Number of cases requiring service at the same time.　[Glossary](#en-terms)
+
+![Concurrency — Number of cases requiring service at the same time](figures/18-11.png)
 
 **Change**　What else would help plan staffing?
 
@@ -2001,6 +2087,8 @@ Collect session, actual arrival time and concurrent attendance. Daily registrati
 
 **Attribution window · 归因窗口**　Time within which an action may count toward a prior contact.　[Glossary](#en-terms)
 
+![Attribution window — Time within which an action may count toward a prior contact](figures/18-12.png)
+
 **Change**　What if later sign-ups credit an earlier visit?
 
 **Beginner**
@@ -2055,6 +2143,8 @@ Align attribution windows before applying a same-day upper bound.
 
 **Page views · PV · 浏览量**　Total page views including repeat visits.　[Glossary](#en-terms)
 
+![Page views · PV — Total page views including repeat visits](figures/18-13.png)
+
 **Change**　What if you count page views instead?
 
 **Beginner**
@@ -2108,6 +2198,8 @@ Report sign-ups per 100 page views. One person can generate several views.
 [简体中文](#zh-14) · [Contents](#english) · [Measuring change](04-变化幅度.md#english) · [Percentage points](#en-07)
 
 **Relative change · 相对变化率**　Difference divided by a nonzero baseline.　[Glossary](#en-terms)
+
+![Relative change — Difference divided by a nonzero baseline](figures/18-14.png)
 
 **Change**　What if Monday's rate were zero?
 
@@ -2166,6 +2258,8 @@ A relative rate change would lack a nonzero baseline. The percentage-point chang
 
 **Simple mean · 简单平均**　Sum divided by count with equal weights.　[Glossary](#en-terms)
 
+![Simple mean — Sum divided by count with equal weights](figures/18-15.png)
+
 **Change**　What if both days had equal visitors?
 
 **Beginner**
@@ -2220,6 +2314,8 @@ With equal positive counts the two averages match. Unique people still require d
 
 **Time trend · 时间趋势**　A directional pattern across repeated observations.　[Glossary](#en-terms)
 
+![Time trend — A directional pattern across repeated observations](figures/18-16.png)
+
 **Change**　What claims can't two days establish?
 
 **Beginner**
@@ -2273,6 +2369,8 @@ Avoid a persistent decline, seasonal pattern or definite long-term turning point
 [简体中文](#zh-17) · [Contents](#english) · [Investigating causes](07-原因排查.md#english) · [Attribution](#en-10)
 
 **Stratified analysis · 分层分析**　Compare outcomes within groups such as channels.　[Glossary](#en-terms)
+
+![Stratified analysis — Compare outcomes within groups such as channels](figures/18-17.png)
 
 **Change**　What if all channels declined too?
 
@@ -2335,6 +2433,8 @@ Check shared registration pages, metric definitions, missing events and scheduli
 
 **Book inventory · 账面结存**　Opening balance plus inflows less outflows.　[Glossary](#en-terms)
 
+![Book inventory — Opening balance plus inflows less outflows](figures/18-18.png)
+
 **Use for**　Compute expected stock.
 
 **Beginner**
@@ -2373,6 +2473,8 @@ the difference.
 
 **Inventory variance · 盘点差异**　Here, physical count minus book quantity.　[Glossary](#en-terms)
 
+![Inventory variance — Here, physical count minus book quantity](figures/18-19.png)
+
 **Use for**　Identify variance direction.
 
 **Beginner**
@@ -2410,6 +2512,8 @@ the difference.
 [简体中文](#zh-20) · [Contents](#english) · [Book balance](#en-18)
 
 **Cutoff testing · 截止测试**　Check whether transactions near a boundary enter the proper period.　[Glossary](#en-terms)
+
+![Cutoff testing — Check whether transactions near a boundary enter the proper period](figures/18-20.png)
 
 **Use for**　Check timing differences.
 
@@ -2453,6 +2557,8 @@ the difference.
 
 **Plain meaning**　The observation level represented by each row.
 
+![Granularity — The observation level represented by each row](figures/18-21.png)
+
 **Beginner**
 
 ```text
@@ -2486,6 +2592,8 @@ and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A field or combination identifying a record uniquely.
+
+![Unique key — A field or combination identifying a record uniquely](figures/18-22.png)
 
 **Beginner**
 
@@ -2521,6 +2629,8 @@ ability. Explain one decision about Unique key and the evidence behind it.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Visitors deduplicated within a period by one identity rule.
+
+![Unique visitors · UV — Visitors deduplicated within a period by one identity rule](figures/18-23.png)
 
 **Beginner**
 
@@ -2558,6 +2668,8 @@ evidence behind it.
 
 **Plain meaning**　Equal changes produce different rates on different bases.
 
+![Base effect — Equal changes produce different rates on different bases](figures/18-24.png)
+
 **Beginner**
 
 ```text
@@ -2594,6 +2706,8 @@ behind it.
 
 **Plain meaning**　Sum weighted values and divide by total weight.
 
+![Weighted average — Sum weighted values and divide by total weight](figures/18-25.png)
+
 **Beginner**
 
 ```text
@@ -2628,6 +2742,8 @@ Explain one decision about Weighted average and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Two scales share a chart and may suggest misleading associations.
+
+![Dual-axis chart — Two scales share a chart and may suggest misleading associations](figures/18-26.png)
 
 **Beginner**
 
@@ -2665,6 +2781,8 @@ evidence behind it.
 
 **Plain meaning**　An association within groups can reverse after aggregation.
 
+![Simpson’s paradox — An association within groups can reverse after aggregation](figures/18-27.png)
+
 **Beginner**
 
 ```text
@@ -2701,6 +2819,8 @@ it.
 
 **Plain meaning**　Applying each group’s stratum rates to common weights.
 
+![Direct standardization — Applying each group’s stratum rates to common weights](figures/18-28.png)
+
 **Beginner**
 
 ```text
@@ -2735,6 +2855,8 @@ Explain one decision about Direct standardization and the evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A table of counts cross-classified by categories.
+
+![Contingency table — A table of counts cross-classified by categories](figures/18-29.png)
 
 **Beginner**
 
@@ -2772,6 +2894,8 @@ the evidence behind it.
 
 **Plain meaning**　A total across the categories of another dimension.
 
+![Marginal total — A total across the categories of another dimension](figures/18-30.png)
+
 **Beginner**
 
 ```text
@@ -2807,6 +2931,8 @@ Explain one decision about Marginal total and the evidence behind it.
 
 **Plain meaning**　A table regrouping and aggregating data by chosen fields.
 
+![Pivot table — A table regrouping and aggregating data by chosen fields](figures/18-31.png)
+
 **Beginner**
 
 ```text
@@ -2841,6 +2967,8 @@ ability. Explain one decision about Pivot table and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A layout storing related observations in separate rows.
+
+![Long format — A layout storing related observations in separate rows](figures/18-32.png)
 
 **Beginner**
 
