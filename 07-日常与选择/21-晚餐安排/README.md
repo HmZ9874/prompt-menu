@@ -6,6 +6,8 @@
 
 # 晚餐安排 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t21)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[省时间](#zh-01) · [少洗碗](#zh-02) · [不添食材](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[米饭较干](#zh-11) · [偏好多蛋](#zh-12) · [无备用盘](#zh-13) · [备菜延误](#zh-14) · [大块炒蛋](#zh-15) · [番茄偏干](#zh-16) · [错峰吃饭](#zh-17)
 
 **交付前检查**　[偏好分配](#zh-18) · [色彩摆盘](#zh-19) · [复盘下次用量](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [备料](#zh-01) | Mise en place | 动手烹调前把材料和工具准备就绪。 | 省时间 |
+| [分批拌制](#zh-02) | Batch mixing | 按容器容量分次拌匀。 | 少洗碗 |
+| [刀工](#zh-03) | Knife cuts | 通过切法控制形状、口感和受热。 | 不添食材 |
+| [烹调方法](#zh-04) | Cooking method | 结合器具和材料决定如何传热与处理食物。 | 菜式选择 |
+| [份量控制](#zh-05) | Portion control | 按用餐人数分配固体食材和汤汁。 | 分量安排 |
+| [切片厚度](#zh-06) | Slice thickness | 切片两面间的距离，会影响受热时间。 | 切配厚度 |
+| [下锅顺序](#zh-07) | Cooking sequence | 按所需时间和目标口感安排先后。 | 占锅顺序 |
+| [熟度](#zh-08) | Doneness | 食材烹调后达到的内部状态与质地。 | 状态判断 |
+| [调味浓度](#zh-09) | Seasoning concentration | 调味料相对于汤汁量的比例。 | 汤量补救 |
+| [出餐顺序](#zh-10) | Service sequence | 把完成、分装和上桌的时点排好。 | 出锅顺序 |
+| [吸水性](#zh-11) | Absorption | 米粒等材料吸收周围液体的能力。 | 米饭较干 |
+| [分餐](#zh-12) | Individual portioning | 混合前按每人偏好分配不同成分。 | 偏好多蛋 |
+| [暂盛](#zh-13) | Setting aside | 把完成的部分暂时移出烹调器具。 | 无备用盘 |
+| [并行工序](#zh-14) | Parallel tasks | 资源不冲突时能同时进行的操作。 | 备菜延误 |
+| [凝固](#zh-15) | Coagulation | 鸡蛋受热时蛋白质聚集，蛋液逐渐成块。 | 大块炒蛋 |
+| [收汁](#zh-16) | Reduction | 蒸发部分水分，使剩余汁液更浓。 | 番茄偏干 |
+| [临上桌组合](#zh-17) | Final assembly | 接近食用时再把各部分合到一起。 | 错峰吃饭 |
+| [分开摆放](#zh-18) | Component separation | 在摆盘时保持各食材独立可选。 | 偏好分配 |
+| [色彩分区](#zh-19) | Color blocking | 将相近颜色集中成清楚可辨的色块。 | 色彩摆盘 |
+| [剩余量记录](#zh-20) | Plate waste tracking | 按食材记录原份量与未吃完的量。 | 复盘下次用量 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 干湿搭配 | Moisture balance | 控制主食与汤汁的相对湿润程度。 | [确定菜式](01-确定菜式.md#zh) |
+| 出成率 | Yield percentage | 可用成品量与原料量之比。 | [食材分配](02-食材分配.md#zh) |
+| 切丝 | Julienne | 把食材切成细长条。 | [切配顺序](03-切配顺序.md#zh) |
+| 关键路径 | Critical path | 决定总用时的最长依赖工序链。 | [一口锅排程](04-一口锅排程.md#zh) |
+| 余热烹调 | Carryover cooking | 离开热源后食物内部仍因余热继续受热。 | [火候与状态](05-火候与状态.md#zh) |
+| 勾芡 | Starch thickening | 用淀粉浆增稠汤汁，缺原料时改用其他方法。 | [汁水补救](06-汁水补救.md#zh) |
+| 装盘 | Plating | 安排各组成部分在盘中的位置与分量。 | [装盘与复盘](07-装盘与复盘.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t21)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　省时间
 
 [English](#en-01) · [本页目录](#zh) · [少洗碗](#zh-02)
+
+**备料 · Mise en place**　动手烹调前把材料和工具准备就绪。　[术语表](#zh-terms)
 
 **适合**　排最快上桌顺序。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [不添食材](#zh-03)
 
+**分批拌制 · Batch mixing**　按容器容量分次拌匀。　[术语表](#zh-terms)
+
 **适合**　设计一碗拌匀法。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　不添食材
 
 [English](#en-03) · [本页目录](#zh) · [省时间](#zh-01)
+
+**刀工 · Knife cuts**　通过切法控制形状、口感和受热。　[术语表](#zh-terms)
 
 **适合**　只改黄瓜切法丰富口感。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [确定菜式](01-确定菜式.md) · [米饭较干](#zh-11)
 
+**烹调方法 · Cooking method**　结合器具和材料决定如何传热与处理食物。　[术语表](#zh-terms)
+
 **适合**　比较汤面和拌面。
 
 **初阶**
@@ -190,6 +245,8 @@
 ### 05　分量安排
 
 [English](#en-05) · [本页目录](#zh) · [食材分配](02-食材分配.md) · [偏好多蛋](#zh-12)
+
+**份量控制 · Portion control**　按用餐人数分配固体食材和汤汁。　[术语表](#zh-terms)
 
 **适合**　让两碗配料均衡。
 
@@ -229,6 +286,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [切配顺序](03-切配顺序.md) · [无备用盘](#zh-13)
 
+**切片厚度 · Slice thickness**　切片两面间的距离，会影响受热时间。　[术语表](#zh-terms)
+
 **适合**　检查蘑菇片与菜梗。
 
 **初阶**
@@ -266,6 +325,8 @@
 ### 07　占锅顺序
 
 [English](#en-07) · [本页目录](#zh) · [一口锅排程](04-一口锅排程.md) · [备菜延误](#zh-14)
+
+**下锅顺序 · Cooking sequence**　按所需时间和目标口感安排先后。　[术语表](#zh-terms)
 
 **适合**　写一锅时间轴。
 
@@ -305,6 +366,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [火候与状态](05-火候与状态.md) · [大块炒蛋](#zh-15)
 
+**熟度 · Doneness**　食材烹调后达到的内部状态与质地。　[术语表](#zh-terms)
+
 **适合**　给面条熟度检查法。
 
 **初阶**
@@ -343,6 +406,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [汁水补救](06-汁水补救.md) · [番茄偏干](#zh-16)
 
+**调味浓度 · Seasoning concentration**　调味料相对于汤汁量的比例。　[术语表](#zh-terms)
+
 **适合**　汤偏少时怎样调整。
 
 **初阶**
@@ -380,6 +445,8 @@
 ### 10　出锅顺序
 
 [English](#en-10) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [错峰吃饭](#zh-17)
+
+**出餐顺序 · Service sequence**　把完成、分装和上桌的时点排好。　[术语表](#zh-terms)
 
 **适合**　安排两碗同时端出。
 
@@ -422,6 +489,8 @@
 ### 11　米饭较干
 
 [English](#en-11) · [本页目录](#zh) · [确定菜式](01-确定菜式.md) · [菜式选择](#zh-04)
+
+**吸水性 · Absorption**　米粒等材料吸收周围液体的能力。　[术语表](#zh-terms)
 
 **变化**　换成干爽的米饭，哪一步可以大胆调整？
 
@@ -471,6 +540,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [食材分配](02-食材分配.md) · [分量安排](#zh-05)
 
+**分餐 · Individual portioning**　混合前按每人偏好分配不同成分。　[术语表](#zh-terms)
+
 **变化**　若一人想多吃蛋，怎样在装盘时分开而不多用锅？
 
 **初阶**
@@ -518,6 +589,8 @@
 ### 13　无备用盘
 
 [English](#en-13) · [本页目录](#zh) · [切配顺序](03-切配顺序.md) · [切配厚度](#zh-06)
+
+**暂盛 · Setting aside**　把完成的部分暂时移出烹调器具。　[术语表](#zh-terms)
 
 **变化**　如果没有多余盘子，能把炒蛋先放在两碗饭上吗？
 
@@ -567,6 +640,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [一口锅排程](04-一口锅排程.md) · [占锅顺序](#zh-07)
 
+**并行工序 · Parallel tasks**　资源不冲突时能同时进行的操作。　[术语表](#zh-terms)
+
 **变化**　若切配慢了三分钟，后面哪些工序不能靠同时用锅缩短？
 
 **初阶**
@@ -614,6 +689,8 @@
 ### 15　大块炒蛋
 
 [English](#en-15) · [本页目录](#zh) · [火候与状态](05-火候与状态.md) · [状态判断](#zh-08)
+
+**凝固 · Coagulation**　鸡蛋受热时蛋白质聚集，蛋液逐渐成块。　[术语表](#zh-terms)
 
 **变化**　若想吃较大蛋块，翻动次数怎么变？
 
@@ -663,6 +740,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [汁水补救](06-汁水补救.md) · [汤量补救](#zh-09)
 
+**收汁 · Reduction**　蒸发部分水分，使剩余汁液更浓。　[术语表](#zh-terms)
+
 **变化**　若番茄偏干且只剩薄薄一层汁，是否还该继续收浓？
 
 **初阶**
@@ -710,6 +789,8 @@
 ### 17　错峰吃饭
 
 [English](#en-17) · [本页目录](#zh) · [装盘与复盘](07-装盘与复盘.md) · [出锅顺序](#zh-10)
+
+**临上桌组合 · Final assembly**　接近食用时再把各部分合到一起。　[术语表](#zh-terms)
 
 **变化**　若第二个人晚几分钟吃，最后哪一步可以推迟？
 
@@ -763,6 +844,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [色彩摆盘](#zh-19)
 
+**分开摆放 · Component separation**　在摆盘时保持各食材独立可选。　[术语表](#zh-terms)
+
 **适合**　安排三份拼盘。
 
 **初阶**
@@ -798,6 +881,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [复盘下次用量](#zh-20)
 
+**色彩分区 · Color blocking**　将相近颜色集中成清楚可辨的色块。　[术语表](#zh-terms)
+
 **适合**　设计摆放顺序。
 
 **初阶**
@@ -832,6 +917,8 @@
 ### 20　复盘下次用量
 
 [English](#en-20) · [本页目录](#zh) · [偏好分配](#zh-18)
+
+**剩余量记录 · Plate waste tracking**　按食材记录原份量与未吃完的量。　[术语表](#zh-terms)
 
 **适合**　设计餐后记录。
 
@@ -874,6 +961,8 @@
 
 # Dinner planning · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t21)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Save time](#en-01) · [Minimize cleanup](#en-02) · [Use what is on hand](#en-03)
@@ -883,6 +972,51 @@
 **Change a constraint**　[Drier rice](#en-11) · [Unequal portions](#en-12) · [No spare plate](#en-13) · [Prep overrun](#en-14) · [Large curds](#en-15) · [Dry tomatoes](#en-16) · [Staggered serving](#en-17)
 
 **Check before delivery**　[Preferences](#en-18) · [Presentation](#en-19) · [Next time](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Mise en place](#en-01) | 备料 | Have ingredients and tools ready before cooking. | Save time |
+| [Batch mixing](#en-02) | 分批拌制 | Mix portions separately to suit vessel capacity. | Minimize cleanup |
+| [Knife cuts](#en-03) | 刀工 | Cut size and shape affect texture and cooking. | Use what is on hand |
+| [Cooking method](#en-04) | 烹调方法 | Choose how to cook food with available tools and ingredients. | Dish format |
+| [Portion control](#en-05) | 份量控制 | Divide solids and liquid among diners. | Portioning |
+| [Slice thickness](#en-06) | 切片厚度 | Distance between cut faces affects heating time. | Cut size |
+| [Cooking sequence](#en-07) | 下锅顺序 | Order ingredients by cooking needs and desired texture. | Pot sequence |
+| [Doneness](#en-08) | 熟度 | Internal state and texture achieved by cooking. | Texture check |
+| [Seasoning concentration](#en-09) | 调味浓度 | Amount of seasoning relative to liquid. | Liquid adjustment |
+| [Service sequence](#en-10) | 出餐顺序 | Coordinate finishing, portioning and serving. | Serving order |
+| [Absorption](#en-11) | 吸水性 | Capacity of food such as rice to take up liquid. | Drier rice |
+| [Individual portioning](#en-12) | 分餐 | Allocate ingredients to individual preferences before mixing. | Unequal portions |
+| [Setting aside](#en-13) | 暂盛 | Temporarily transfer a finished component out of the pan. | No spare plate |
+| [Parallel tasks](#en-14) | 并行工序 | Steps that can overlap without competing for equipment. | Prep overrun |
+| [Coagulation](#en-15) | 凝固 | Egg proteins aggregate during heating and form curds. | Large curds |
+| [Reduction](#en-16) | 收汁 | Evaporate water to concentrate the remaining liquid. | Dry tomatoes |
+| [Final assembly](#en-17) | 临上桌组合 | Combine components close to serving time. | Staggered serving |
+| [Component separation](#en-18) | 分开摆放 | Keep components separately selectable on the plate. | Preferences |
+| [Color blocking](#en-19) | 色彩分区 | Group colors into distinct visible areas. | Presentation |
+| [Plate waste tracking](#en-20) | 剩余量记录 | Track starting portions and leftovers by ingredient. | Next time |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Moisture balance | 干湿搭配 | Balance moisture in the staple and sauce. | [Choosing a dish](01-确定菜式.md#english) |
+| Yield percentage | 出成率 | Usable output as a share of starting quantity. | [Portions](02-食材分配.md#english) |
+| Julienne | 切丝 | Cut ingredients into fine strips. | [Preparation order](03-切配顺序.md#english) |
+| Critical path | 关键路径 | Longest dependent sequence governing completion time. | [Scheduling one pan](04-一口锅排程.md#english) |
+| Carryover cooking | 余热烹调 | Retained heat continues cooking after removal from heat. | [Heat and texture](05-火候与状态.md#english) |
+| Starch thickening | 勾芡 | Thicken with a starch slurry when available. | [Excess liquid](06-汁水补救.md#english) |
+| Plating | 装盘 | Arrange food components and portions for serving. | [Serving and review](07-装盘与复盘.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t21)
 
 ## One edit that matters
 
@@ -911,6 +1045,8 @@
 ### 01　Save time
 
 [简体中文](#zh-01) · [Contents](#english) · [Minimize cleanup](#en-02)
+
+**Mise en place · 备料**　Have ingredients and tools ready before cooking.　[Glossary](#en-terms)
 
 **Use for**　Sequence a quick meal.
 
@@ -950,6 +1086,8 @@ Test a small portion and describe the cue for stopping the sauce.
 
 [简体中文](#zh-02) · [Contents](#english) · [Use what is on hand](#en-03)
 
+**Batch mixing · 分批拌制**　Mix portions separately to suit vessel capacity.　[Glossary](#en-terms)
+
 **Use for**　Plan one-bowl mixing.
 
 **Beginner**
@@ -987,6 +1125,8 @@ Test a small portion and describe the cue for stopping the sauce.
 ### 03　Use what is on hand
 
 [简体中文](#zh-03) · [Contents](#english) · [Save time](#en-01)
+
+**Knife cuts · 刀工**　Cut size and shape affect texture and cooking.　[Glossary](#en-terms)
 
 **Use for**　Vary texture with cucumber cuts.
 
@@ -1032,6 +1172,8 @@ Test a small portion and describe the cue for stopping the sauce.
 
 [简体中文](#zh-04) · [Contents](#english) · [Choosing a dish](01-确定菜式.md#english) · [Drier rice](#en-11)
 
+**Cooking method · 烹调方法**　Choose how to cook food with available tools and ingredients.　[Glossary](#en-terms)
+
 **Use for**　Compare soup and drained noodles.
 
 **Beginner**
@@ -1074,6 +1216,8 @@ just the same pot.
 ### 05　Portioning
 
 [简体中文](#zh-05) · [Contents](#english) · [Portions](02-食材分配.md#english) · [Unequal portions](#en-12)
+
+**Portion control · 份量控制**　Divide solids and liquid among diners.　[Glossary](#en-terms)
 
 **Use for**　Balance both servings.
 
@@ -1118,6 +1262,8 @@ just the same pot.
 
 [简体中文](#zh-06) · [Contents](#english) · [Preparation order](03-切配顺序.md#english) · [No spare plate](#en-13)
 
+**Slice thickness · 切片厚度**　Distance between cut faces affects heating time.　[Glossary](#en-terms)
+
 **Use for**　Check slices and stems.
 
 **Beginner**
@@ -1160,6 +1306,8 @@ just the same pot.
 ### 07　Pot sequence
 
 [简体中文](#zh-07) · [Contents](#english) · [Scheduling one pan](04-一口锅排程.md#english) · [Prep overrun](#en-14)
+
+**Cooking sequence · 下锅顺序**　Order ingredients by cooking needs and desired texture.　[Glossary](#en-terms)
 
 **Use for**　Build a one-pot timeline.
 
@@ -1206,6 +1354,8 @@ just the same pot.
 
 [简体中文](#zh-08) · [Contents](#english) · [Heat and texture](05-火候与状态.md#english) · [Large curds](#en-15)
 
+**Doneness · 熟度**　Internal state and texture achieved by cooking.　[Glossary](#en-terms)
+
 **Use for**　Describe noodle doneness checks.
 
 **Beginner**
@@ -1251,6 +1401,8 @@ just the same pot.
 
 [简体中文](#zh-09) · [Contents](#english) · [Excess liquid](06-汁水补救.md#english) · [Dry tomatoes](#en-16)
 
+**Seasoning concentration · 调味浓度**　Amount of seasoning relative to liquid.　[Glossary](#en-terms)
+
 **Use for**　Adjust low broth.
 
 **Beginner**
@@ -1293,6 +1445,8 @@ just the same pot.
 ### 10　Serving order
 
 [简体中文](#zh-10) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Staggered serving](#en-17)
+
+**Service sequence · 出餐顺序**　Coordinate finishing, portioning and serving.　[Glossary](#en-terms)
 
 **Use for**　Serve both bowls together.
 
@@ -1342,6 +1496,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Drier rice
 
 [简体中文](#zh-11) · [Contents](#english) · [Choosing a dish](01-确定菜式.md#english) · [Dish format](#en-04)
+
+**Absorption · 吸水性**　Capacity of food such as rice to take up liquid.　[Glossary](#en-terms)
 
 **Change**　What changes if the rice is dry?
 
@@ -1395,6 +1551,8 @@ Reconsider fried rice. Check how much liquid remains before adding rice. Mix a l
 
 [简体中文](#zh-12) · [Contents](#english) · [Portions](02-食材分配.md#english) · [Portioning](#en-05)
 
+**Individual portioning · 分餐**　Allocate ingredients to individual preferences before mixing.　[Glossary](#en-terms)
+
 **Change**　One person wants more egg. Do you need another pan?
 
 **Beginner**
@@ -1443,6 +1601,8 @@ Divide the egg pieces unevenly before topping with tomatoes. Total ingredients s
 ### 13　No spare plate
 
 [简体中文](#zh-13) · [Contents](#english) · [Preparation order](03-切配顺序.md#english) · [Cut size](#en-06)
+
+**Setting aside · 暂盛**　Temporarily transfer a finished component out of the pan.　[Glossary](#en-terms)
 
 **Change**　What if there's no spare plate?
 
@@ -1493,6 +1653,8 @@ Put cooked eggs on the rice and finish with tomatoes from the same pan.
 
 [简体中文](#zh-14) · [Contents](#english) · [Scheduling one pan](04-一口锅排程.md#english) · [Pot sequence](#en-07)
 
+**Parallel tasks · 并行工序**　Steps that can overlap without competing for equipment.　[Glossary](#en-terms)
+
 **Change**　Preparation ran three minutes late. What cannot overlap?
 
 **Beginner**
@@ -1541,6 +1703,8 @@ Eggs and tomato cooking both need the pan. Drop garnish rather than overlap excl
 ### 15　Large curds
 
 [简体中文](#zh-15) · [Contents](#english) · [Heat and texture](05-火候与状态.md#english) · [Texture check](#en-08)
+
+**Coagulation · 凝固**　Egg proteins aggregate during heating and form curds.　[Glossary](#en-terms)
 
 **Change**　How do you get larger curds?
 
@@ -1594,6 +1758,8 @@ Let the mixture start setting, then push it in broad sections with fewer strokes
 
 [简体中文](#zh-16) · [Contents](#english) · [Excess liquid](06-汁水补救.md#english) · [Liquid adjustment](#en-09)
 
+**Reduction · 收汁**　Evaporate water to concentrate the remaining liquid.　[Glossary](#en-terms)
+
 **Change**　What if only a thin layer of sauce remains?
 
 **Beginner**
@@ -1645,6 +1811,8 @@ Stop reducing and combine promptly. Further evaporation could leave too little s
 ### 17　Staggered serving
 
 [简体中文](#zh-17) · [Contents](#english) · [Serving and review](07-装盘与复盘.md#english) · [Serving order](#en-10)
+
+**Final assembly · 临上桌组合**　Combine components close to serving time.　[Glossary](#en-terms)
 
 **Change**　What if one person is a few minutes late?
 
@@ -1702,6 +1870,8 @@ Delay the last pour for their bowl so the rice absorbs less. Serve the other por
 
 [简体中文](#zh-18) · [Contents](#english) · [Presentation](#en-19)
 
+**Component separation · 分开摆放**　Keep components separately selectable on the plate.　[Glossary](#en-terms)
+
 **Use for**　Plan three portions.
 
 **Beginner**
@@ -1740,6 +1910,8 @@ next time.
 ### 19　Presentation
 
 [简体中文](#zh-19) · [Contents](#english) · [Next time](#en-20)
+
+**Color blocking · 色彩分区**　Group colors into distinct visible areas.　[Glossary](#en-terms)
 
 **Use for**　Arrange the fruit.
 
@@ -1781,6 +1953,8 @@ next time.
 ### 20　Next time
 
 [简体中文](#zh-20) · [Contents](#english) · [Preferences](#en-18)
+
+**Plate waste tracking · 剩余量记录**　Track starting portions and leftovers by ingredient.　[Glossary](#en-terms)
 
 **Use for**　Plan a post-meal note.
 
