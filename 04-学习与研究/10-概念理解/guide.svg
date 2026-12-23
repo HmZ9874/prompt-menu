@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>正方形在哪里 / Where squares belong</title><desc>矩形和菱形重叠处是正方形。左侧和右侧的例子只属于其中一类。 Squares occupy the overlap between rectangles and rhombi. The outer examples meet just one condition each.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">10</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">正方形在哪里</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Where squares belong</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<circle cx="388" cy="264" r="153" fill="#D4EBE6"/>
+<circle cx="612" cy="264" r="153" fill="#F9DDC6"/>
+<path d="M500 160 A153 153 0 0 1 500 368 A153 153 0 0 1 500 160" fill="#FFD775"/>
+<rect x="281" y="220" width="112" height="55" rx="0" fill="#087D73"/>
+<rect x="472" y="218" width="56" height="56" rx="0" fill="#15334A"/>
+<path d="M662 203 L725 243 662 283 599 243Z" fill="#C04429"/>
+<text x="328" y="318" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">矩形</text>
+<text x="328" y="346" fill="#15334A" font-size="17" font-weight="500" text-anchor="middle">Rectangle</text>
+<text x="500" y="318" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">正方形</text>
+<text x="500" y="346" fill="#15334A" font-size="17" font-weight="500" text-anchor="middle">Square</text>
+<text x="672" y="318" fill="#15334A" font-size="21" font-weight="650" text-anchor="middle">菱形</text>
+<text x="672" y="346" fill="#15334A" font-size="17" font-weight="500" text-anchor="middle">Rhombus</text>
+</g></svg>

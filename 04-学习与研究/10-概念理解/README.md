@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../10-概念理解.md)
 
-# 概念理解 · 32 项分级菜单
+# 概念理解 · 67 项分级菜单
+
+> [**图解与专业术语 · 35 项**](field.md#zh)　[定义与推理](field.md#zh-g1) · [概率语言](field.md#zh-g2) · [模型与表征](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t10)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[打乱顺序](#zh-11) · [整体平移](#zh-12) · [同值反例](#zh-13) · [连续替换](#zh-14) · [两个观测](#zh-15) · [超时人数](#zh-16) · [六笔订单](#zh-17)
 
 **交付前检查**　[正向变化](#zh-18) · [反向变化](#zh-19) · [全程核对](#zh-20)
+
+![正方形在哪里](guide.svg)
+
+矩形和菱形重叠处是正方形。左侧和右侧的例子只属于其中一类。　[交集](field.md#zh-p12)
 
 <a id="zh-terms"></a>
 
@@ -1300,7 +1306,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../10-概念理解.md#english)
 
-# Understanding concepts · 32 choices at three levels
+# Understanding concepts · 67 choices at three levels
+
+> [**Illustrated terms · 35**](field.md#english)　[Definitions and logic](field.md#en-g1) · [Probability](field.md#en-g2) · [Models and representations](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t10)
 
@@ -1313,6 +1321,10 @@
 **Change a constraint**　[Reordered data](#en-11) · [Equal shift](#en-12) · [Equal values](#en-13) · [Successive edits](#en-14) · [Two observations](#en-15) · [Threshold count](#en-16) · [Six orders](#en-17)
 
 **Check before delivery**　[Forward rate](#en-18) · [Reverse rate](#en-19) · [Round trip](#en-20)
+
+![Where squares belong](guide.svg)
+
+Squares occupy the overlap between rectangles and rhombi. The outer examples meet just one condition each.　[Intersection](field.md#en-p12)
 
 <a id="en-terms"></a>
 
