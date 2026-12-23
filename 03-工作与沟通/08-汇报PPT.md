@@ -6,7 +6,7 @@
 
 # 做一份汇报 PPT
 
-> [**20 项分级详解**](08-汇报PPT/README.md)　[通报进度](08-汇报PPT/README.md#zh-01) · [比较方案](08-汇报PPT/README.md#zh-02) · [申请资源](08-汇报PPT/README.md#zh-03)
+> [**32 项分级详解**](08-汇报PPT/README.md)　[通报进度](08-汇报PPT/README.md#zh-01) · [比较方案](08-汇报PPT/README.md#zh-02) · [申请资源](08-汇报PPT/README.md#zh-03)
 
 | 专题课 | 新案例 | 变式与参考答案 |
 | --- | --- | --- |
@@ -117,7 +117,7 @@
 
 # Plan a decision-ready presentation
 
-> [**20 choices at three levels**](08-汇报PPT/README.md#english)　[Inform](08-汇报PPT/README.md#en-01) · [Choose](08-汇报PPT/README.md#en-02) · [Approve](08-汇报PPT/README.md#en-03)
+> [**32 choices at three levels**](08-汇报PPT/README.md#english)　[Inform](08-汇报PPT/README.md#en-01) · [Choose](08-汇报PPT/README.md#en-02) · [Approve](08-汇报PPT/README.md#en-03)
 
 | Lesson | New case | Variation with answer |
 | --- | --- | --- |
