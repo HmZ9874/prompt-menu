@@ -6,7 +6,7 @@
 
 # 日常与选择
 
-> **按细节选提示词**　[旅行规划 · 32 项](19-旅行规划/README.md) · [选购比较 · 32 项](20-选购比较/README.md) · [晚餐安排 · 32 项](21-晚餐安排/README.md)
+> **按细节选提示词**　[旅行规划 · 62 项](19-旅行规划/README.md) · [选购比较 · 63 项](20-选购比较/README.md) · [晚餐安排 · 80 项](21-晚餐安排/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 # Everyday decisions
 
-> **Browse individual choices**　[Trip planning · 32](19-旅行规划/README.md#english) · [Product comparisons · 32](20-选购比较/README.md#english) · [Dinner planning · 32](21-晚餐安排/README.md#english)
+> **Browse individual choices**　[Trip planning · 62](19-旅行规划/README.md#english) · [Product comparisons · 63](20-选购比较/README.md#english) · [Dinner planning · 80](21-晚餐安排/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
