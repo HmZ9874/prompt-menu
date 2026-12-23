@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../20-选购比较.md)
 
-# 选购比较 · 32 项分级菜单
+# 选购比较 · 63 项分级菜单
+
+> [**图解与专业术语 · 31 项**](field.md#zh)　[多准则决策](field.md#zh-g1) · [实测与可靠性](field.md#zh-g2) · [消费判断](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t20)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[步行缩短](#zh-11) · [带保护套](#zh-12) · [重量口径](#zh-13) · [都不合格](#zh-14) · [只试五分钟](#zh-15) · [可选附件](#zh-16) · [都能装下](#zh-17)
 
 **交付前检查**　[首年总价](#zh-18) · [使用频率](#zh-19) · [持平点](#zh-20)
+
+![谁被全面超过](guide.svg)
+
+乙比丙更快、更便宜，噪声也更低。甲便宜但更慢，仍有选择价值。　[支配关系](field.md#zh-p07)
 
 <a id="zh-terms"></a>
 
@@ -1419,7 +1425,9 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../20-选购比较.md#english)
 
-# Product comparisons · 32 choices at three levels
+# Product comparisons · 63 choices at three levels
+
+> [**Illustrated terms · 31**](field.md#english)　[Multi-criteria decisions](field.md#en-g1) · [Testing and reliability](field.md#en-g2) · [Consumer judgment](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t20)
 
@@ -1432,6 +1440,10 @@ A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
 **Change a constraint**　[Short walk](#en-11) · [Laptop sleeve](#en-12) · [Weight basis](#en-13) · [Both fail](#en-14) · [Brief fitting](#en-15) · [Optional add-on](#en-16) · [Both fit](#en-17)
 
 **Check before delivery**　[First year](#en-18) · [Usage sensitivity](#en-19) · [Break-even](#en-20)
+
+![Which option is dominated](guide.svg)
+
+B beats C on speed, price and noise. A costs less but is slower, so a trade-off remains.　[Dominance](field.md#en-p07)
 
 <a id="en-terms"></a>
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>谁被全面超过 / Which option is dominated</title><desc>乙比丙更快、更便宜，噪声也更低。甲便宜但更慢，仍有选择价值。 B beats C on speed, price and noise. A costs less but is slower, so a trade-off remains.</desc><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="440" rx="0" fill="#F8F7F2"/>
+<rect x="40" y="29" width="55" height="42" rx="6" fill="#087D73"/>
+<text x="67" y="58" fill="#FFFFFF" font-size="22" font-weight="650" text-anchor="middle">20</text>
+<text x="114" y="59" fill="#15334A" font-size="30" font-weight="650" text-anchor="start">谁被全面超过</text>
+<text x="955" y="57" fill="#52687A" font-size="24" font-weight="650" text-anchor="end">Which option is dominated</text>
+<line x1="40" y1="94" x2="960" y2="94" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="171" y1="132" x2="171" y2="358" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="171" y1="358" x2="852" y2="358" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<line x1="202" y1="353" x2="202" y2="365" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="202" y="388" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">600</text>
+<line x1="402" y1="353" x2="402" y2="365" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="402" y="388" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">700</text>
+<line x1="602" y1="353" x2="602" y2="365" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="602" y="388" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">800</text>
+<line x1="802" y1="353" x2="802" y2="365" stroke="#52687A" stroke-width="3" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="802" y="388" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">900</text>
+<line x1="171" y1="332" x2="852" y2="332" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="131" y="339" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">20</text>
+<line x1="171" y1="247" x2="852" y2="247" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="131" y="254" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">25</text>
+<line x1="171" y1="162" x2="852" y2="162" stroke="#D7DFE3" stroke-width="2" stroke-dasharray="none" stroke-linecap="butt"/>
+<text x="131" y="169" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">30</text>
+<text x="502" y="422" fill="#15334A" font-size="19" font-weight="650" text-anchor="middle">价格 · Price (¥)</text>
+<text x="182" y="125" fill="#15334A" font-size="18" font-weight="650" text-anchor="middle">速度 · Pages/min</text>
+<circle cx="202" cy="332" r="13" fill="#15334A"/>
+<text x="226" y="325" fill="#15334A" font-size="21" font-weight="650" text-anchor="start">A · 50 dB</text>
+<circle cx="602" cy="162" r="13" fill="#087D73"/>
+<text x="626" y="155" fill="#087D73" font-size="21" font-weight="650" text-anchor="start">B · 45 dB</text>
+<circle cx="802" cy="247" r="13" fill="#C04429"/>
+<text x="826" y="240" fill="#C04429" font-size="21" font-weight="650" text-anchor="start">C · 48 dB</text>
+</g></svg>
