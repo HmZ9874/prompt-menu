@@ -104,6 +104,8 @@
 
 **现状汇报 · Status briefing**　交代当前事实、变化和未决事项。　[术语表](#zh-terms)
 
+![现状汇报示意图，交代当前事实、变化和未决事项](figures/08-01.png)
+
 **适合**　做一页试点概况。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **方案比较矩阵 · Decision matrix**　让候选方案按同一组标准逐项比较。　[术语表](#zh-terms)
 
+![方案比较矩阵示意图，让候选方案按同一组标准逐项比较](figures/08-02.png)
+
 **适合**　比较保留一晚与两晚。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [通报进度](#zh-01)
 
 **资源申请 · Resource request**　说明需要的投入、期限和批准范围。　[术语表](#zh-terms)
+
+![资源申请示意图，说明需要的投入、期限和批准范围](figures/08-03.png)
 
 **适合**　申请再试一周。
 
@@ -219,6 +225,8 @@
 
 **决策点 · Decision point**　需要听众做出明确选择的环节。　[术语表](#zh-terms)
 
+![决策点示意图，需要听众做出明确选择的环节](figures/08-04.png)
+
 **适合**　写主持人开场。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [论证顺序](02-论证顺序.md) · [听众知情](#zh-12)
 
 **论证链 · Chain of reasoning**　从证据逐步推向结论的逻辑顺序。　[术语表](#zh-terms)
+
+![论证链示意图，从证据逐步推向结论的逻辑顺序](figures/08-05.png)
 
 **适合**　排三页论证。
 
@@ -293,6 +303,8 @@
 
 **结论式标题 · Action title**　用一句完整判断概括本页要点。　[术语表](#zh-terms)
 
+![结论式标题示意图，用一句完整判断概括本页要点](figures/08-06.png)
+
 **适合**　改写容量分析。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [图表选择](04-图表选择.md) · [座位图标](#zh-14)
 
 **图形编码 · Visual encoding**　把数量或类别映射到长度、位置或形状。　[术语表](#zh-terms)
+
+![图形编码示意图，把数量或类别映射到长度、位置或形状](figures/08-07.png)
 
 **适合**　画座位示意说明。
 
@@ -367,6 +381,8 @@
 
 **反例 · Counterexample**　足以推翻过强断言的一种情形。　[术语表](#zh-terms)
 
+![反例示意图，足以推翻过强断言的一种情形](figures/08-08.png)
+
 **适合**　写不用加班次的情形。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **时间分配 · Time budget**　给内容、讨论和请求预留时长。　[术语表](#zh-terms)
 
+![时间分配示意图，给内容、讨论和请求预留时长](figures/08-09.png)
+
 **适合**　设计90秒口头汇报。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [客流未知](#zh-17)
 
 **备用页 · Backup slides**　供追问时再调出的证据页。　[术语表](#zh-terms)
+
+![备用页示意图，供追问时再调出的证据页](figures/08-10.png)
 
 **适合**　准备费用追问。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [决策目标](01-决策目标.md) · [决策句](#zh-04)
 
 **告知型演示 · Informative presentation**　以建立共同理解为目标的演示。　[术语表](#zh-terms)
+
+![告知型演示示意图，以建立共同理解为目标的演示](figures/08-11.png)
 
 **变化**　若只做情况通报，首句该去掉哪个动词？
 
@@ -532,6 +554,8 @@
 
 **听众分析 · Audience analysis**　判断哪些背景已知、哪些争议尚存。　[术语表](#zh-terms)
 
+![听众分析示意图，判断哪些背景已知、哪些争议尚存](figures/08-12.png)
+
 **变化**　店主已知道缺口时，可以压缩哪两页？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [结论式标题](03-结论式标题.md) · [结论标题](#zh-06)
 
 **情景假设 · Scenario assumption**　计算只在指定条件成立时有效。　[术语表](#zh-terms)
+
+![情景假设示意图，计算只在指定条件成立时有效](figures/08-13.png)
 
 **变化**　若 18 人只是报名数，标题需增加什么限定？
 
@@ -632,6 +658,8 @@
 
 **象形图 · Pictogram chart**　每个图标代表固定数量单位。　[术语表](#zh-terms)
 
+![象形图示意图，每个图标代表固定数量单位](figures/08-14.png)
+
 **变化**　改用座位小图标，每枚代表几座最容易核对？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [方案与反例](05-方案与反例.md) · [反例页](#zh-08)
 
 **容量余量 · Spare capacity**　可用上限减去实际占用。　[术语表](#zh-terms)
+
+![容量余量示意图，可用上限减去实际占用](figures/08-15.png)
 
 **变化**　若只滞留三人，仍有多少缓冲？
 
@@ -732,6 +762,8 @@
 
 **回扣主旨 · Bridging**　回答插问后把话题接回核心决定。　[术语表](#zh-terms)
 
+![回扣主旨示意图，回答插问后把话题接回核心决定](figures/08-16.png)
+
 **变化**　若店主中途追问一分钟，哪一句必须回来补讲？
 
 **初阶**
@@ -781,6 +813,8 @@
 [English](#en-17) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [附录导航](#zh-10)
 
 **不确定性披露 · Uncertainty disclosure**　明确哪些结论还缺少证据。　[术语表](#zh-terms)
+
+![不确定性披露示意图，明确哪些结论还缺少证据](figures/08-17.png)
 
 **变化**　若没有历史客流数据，哪句保证必须撤掉？
 
@@ -836,6 +870,8 @@
 
 **计量单位 · Unit of measure**　数字究竟在数人、件还是次数。　[术语表](#zh-terms)
 
+![计量单位示意图，数字究竟在数人、件还是次数](figures/08-18.png)
+
 **适合**　给两个数字命名。
 
 **初阶**
@@ -873,6 +909,8 @@
 
 **漏斗图 · Funnel chart**　展示同一批对象逐阶段留下多少。　[术语表](#zh-terms)
 
+![漏斗图示意图，展示同一批对象逐阶段留下多少](figures/08-19.png)
+
 **适合**　检查漏斗图能否用。
 
 **初阶**
@@ -909,6 +947,8 @@
 [English](#en-20) · [本页目录](#zh) · [指标命名](#zh-18)
 
 **对照条件 · Comparison condition**　为解释结果提供可比较的参照情境。　[术语表](#zh-terms)
+
+![对照条件示意图，为解释结果提供可比较的参照情境](figures/08-20.png)
 
 **适合**　回应销量是否由试吃带动。
 
@@ -949,6 +989,8 @@
 
 **通俗解释**　让决策者快速看清结论和请求的短文。
 
+![决策摘要示意图，让决策者快速看清结论和请求的短文](figures/08-21.png)
+
 **初阶**
 
 ```text
@@ -981,6 +1023,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用下层证据分组支撑上层结论。
+
+![金字塔结构示意图，用下层证据分组支撑上层结论](figures/08-22.png)
 
 **初阶**
 
@@ -1015,6 +1059,8 @@
 
 **通俗解释**　以可验证的判断配支持它的图表。
 
+![论断与证据示意图，以可验证的判断配支持它的图表](figures/08-23.png)
+
 **初阶**
 
 ```text
@@ -1048,6 +1094,8 @@
 
 **通俗解释**　同尺度并列多张同类图表。
 
+![小多图示意图，同尺度并列多张同类图表](figures/08-24.png)
+
 **初阶**
 
 ```text
@@ -1080,6 +1128,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　检验关键假设变化会不会改变结论。
+
+![敏感性分析示意图，检验关键假设变化会不会改变结论](figures/08-25.png)
 
 **初阶**
 
@@ -1116,6 +1166,8 @@
 
 **通俗解释**　仅供讲者提醒内容和节奏的文字。
 
+![讲者备注示意图，仅供讲者提醒内容和节奏的文字](figures/08-26.png)
+
 **初阶**
 
 ```text
@@ -1150,6 +1202,8 @@
 
 **通俗解释**　正文之外供复核的详细材料。
 
+![附录示意图，正文之外供复核的详细材料](figures/08-27.png)
+
 **初阶**
 
 ```text
@@ -1182,6 +1236,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　逐步展示增减如何得到最终值的图。
+
+![瀑布图示意图，逐步展示增减如何得到最终值的图](figures/08-28.png)
 
 **初阶**
 
@@ -1217,6 +1273,8 @@
 
 **通俗解释**　用线连接同一对象两个数值的图。
 
+![哑铃图示意图，用线连接同一对象两个数值的图](figures/08-29.png)
+
 **初阶**
 
 ```text
@@ -1249,6 +1307,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把说明放在对应图形旁。
+
+![直接标注示意图，把说明放在对应图形旁](figures/08-30.png)
 
 **初阶**
 
@@ -1283,6 +1343,8 @@
 
 **通俗解释**　按讲述顺序逐步展示信息。
 
+![渐进呈现示意图，按讲述顺序逐步展示信息](figures/08-31.png)
+
 **初阶**
 
 ```text
@@ -1315,6 +1377,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　移开页面后请观众复述关键信息。
+
+![无提示回忆测试示意图，移开页面后请观众复述关键信息](figures/08-32.png)
 
 **初阶**
 
@@ -1451,6 +1515,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Status briefing · 现状汇报**　Summarize facts, changes and outstanding issues.　[Glossary](#en-terms)
 
+![Status briefing — Summarize facts, changes and outstanding issues](figures/08-01.png)
+
 **Use for**　Summarize the trial.
 
 **Beginner**
@@ -1491,6 +1557,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 
 **Decision matrix · 方案比较矩阵**　Evaluate alternatives against a common set of criteria.　[Glossary](#en-terms)
 
+![Decision matrix — Evaluate alternatives against a common set of criteria](figures/08-02.png)
+
 **Use for**　Compare keeping one night or two.
 
 **Beginner**
@@ -1530,6 +1598,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 [简体中文](#zh-03) · [Contents](#english) · [Inform](#en-01)
 
 **Resource request · 资源申请**　State the required inputs, duration and approval scope.　[Glossary](#en-terms)
+
+![Resource request — State the required inputs, duration and approval scope](figures/08-03.png)
 
 **Use for**　Request another trial week.
 
@@ -1577,6 +1647,8 @@ Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
 
 **Decision point · 决策点**　A specific choice the audience must make.　[Glossary](#en-terms)
 
+![Decision point — A specific choice the audience must make](figures/08-04.png)
+
 **Use for**　Open the meeting.
 
 **Beginner**
@@ -1617,6 +1689,8 @@ pending costs.
 [简体中文](#zh-05) · [Contents](#english) · [Argument order](02-论证顺序.md#english) · [Informed audience](#en-12)
 
 **Chain of reasoning · 论证链**　Logical steps connecting evidence to a conclusion.　[Glossary](#en-terms)
+
+![Chain of reasoning — Logical steps connecting evidence to a conclusion](figures/08-05.png)
 
 **Use for**　Sequence three slides.
 
@@ -1661,6 +1735,8 @@ pending costs.
 
 **Action title · 结论式标题**　State the slide's takeaway as a claim.　[Glossary](#en-terms)
 
+![Action title — State the slide's takeaway as a claim](figures/08-06.png)
+
 **Use for**　Replace Capacity analysis.
 
 **Beginner**
@@ -1704,6 +1780,8 @@ pending costs.
 
 **Visual encoding · 图形编码**　Map data to length, position or shape.　[Glossary](#en-terms)
 
+![Visual encoding — Map data to length, position or shape](figures/08-07.png)
+
 **Use for**　Specify a seat visual.
 
 **Beginner**
@@ -1744,6 +1822,8 @@ pending costs.
 [简体中文](#zh-08) · [Contents](#english) · [Stress-testing a plan](05-方案与反例.md#english) · [Three lingerers](#en-15)
 
 **Counterexample · 反例**　A case that disproves an overbroad claim.　[Glossary](#en-terms)
+
+![Counterexample — A case that disproves an overbroad claim](figures/08-08.png)
 
 **Use for**　Find a case needing no extra class.
 
@@ -1786,6 +1866,8 @@ pending costs.
 
 **Time budget · 时间分配**　Allocate time for content, discussion and requests.　[Glossary](#en-terms)
 
+![Time budget — Allocate time for content, discussion and requests](figures/08-09.png)
+
 **Use for**　Plan a 90-second pitch.
 
 **Beginner**
@@ -1826,6 +1908,8 @@ pending costs.
 [简体中文](#zh-10) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Unknown traffic](#en-17)
 
 **Backup slides · 备用页**　Evidence slides held for audience questions.　[Glossary](#en-terms)
+
+![Backup slides — Evidence slides held for audience questions](figures/08-10.png)
 
 **Use for**　Prepare for a fee question.
 
@@ -1873,6 +1957,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Decision first](01-决策目标.md#english) · [Decision sentence](#en-04)
 
 **Informative presentation · 告知型演示**　A presentation aimed at shared understanding.　[Glossary](#en-terms)
+
+![Informative presentation — A presentation aimed at shared understanding](figures/08-11.png)
 
 **Change**　What if you're just providing an update?
 
@@ -1925,6 +2011,8 @@ Drop “approve” and “authorize.” Say what is planned and what is still un
 
 **Audience analysis · 听众分析**　Identify shared knowledge and unresolved questions.　[Glossary](#en-terms)
 
+![Audience analysis — Identify shared knowledge and unresolved questions](figures/08-12.png)
+
 **Change**　The owner knows the shortfall. What can you merge?
 
 **Beginner**
@@ -1976,6 +2064,8 @@ Combine the constraint and calculation, then use the extra time for trade-offs.
 
 **Scenario assumption · 情景假设**　A condition under which a calculation applies.　[Glossary](#en-terms)
 
+![Scenario assumption — A condition under which a calculation applies](figures/08-13.png)
+
 **Change**　What if 18 is only the number registered?
 
 **Beginner**
@@ -2026,6 +2116,8 @@ Specify “If all 18 registrants attend at once.” Actual occupancy may differ.
 [简体中文](#zh-14) · [Contents](#english) · [Chart choice](04-图表选择.md#english) · [Visual encoding](#en-07)
 
 **Pictogram chart · 象形图**　Each symbol represents a fixed number of units.　[Glossary](#en-terms)
+
+![Pictogram chart — Each symbol represents a fixed number of units](figures/08-14.png)
 
 **Change**　How many seats should a chair icon represent?
 
@@ -2081,6 +2173,8 @@ One icon per seat is practical for 30. Label reservations and event seats.
 
 **Spare capacity · 容量余量**　Capacity limit less actual occupancy.　[Glossary](#en-terms)
 
+![Spare capacity — Capacity limit less actual occupancy](figures/08-15.png)
+
 **Change**　What if only three linger?
 
 **Beginner**
@@ -2135,6 +2229,8 @@ Nine plus three fills all 12 seats. There is no buffer.
 
 **Bridging · 回扣主旨**　Connect a response back to the main decision.　[Glossary](#en-terms)
 
+![Bridging — Connect a response back to the main decision](figures/08-16.png)
+
 **Change**　What must you return to after a minute of questions?
 
 **Beginner**
@@ -2185,6 +2281,8 @@ Restate the request to pilot two groups and manage entry by actual vacancies.
 [简体中文](#zh-17) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Appendix](#en-10)
 
 **Uncertainty disclosure · 不确定性披露**　Specify what evidence is still missing.　[Glossary](#en-terms)
+
+![Uncertainty disclosure — Specify what evidence is still missing](figures/08-17.png)
 
 **Change**　What assurance should you drop without footfall data?
 
@@ -2244,6 +2342,8 @@ Replace “No impact on regulars” with the reservation policy and what you'll 
 
 **Unit of measure · 计量单位**　What a number counts, such as people, items or visits.　[Glossary](#en-terms)
 
+![Unit of measure — What a number counts, such as people, items or visits](figures/08-18.png)
+
 **Use for**　Name both measures.
 
 **Beginner**
@@ -2281,6 +2381,8 @@ Specify the record needed to count purchasers separately from boxes.
 
 **Funnel chart · 漏斗图**　Show how many members of one cohort reach each stage.　[Glossary](#en-terms)
 
+![Funnel chart — Show how many members of one cohort reach each stage](figures/08-19.png)
+
 **Use for**　Review a funnel chart.
 
 **Beginner**
@@ -2317,6 +2419,8 @@ Specify the record needed to count purchasers separately from boxes.
 [简体中文](#zh-20) · [Contents](#english) · [Metric naming](#en-18)
 
 **Comparison condition · 对照条件**　A comparable reference for interpreting an outcome.　[Glossary](#en-terms)
+
+![Comparison condition — A comparable reference for interpreting an outcome](figures/08-20.png)
 
 **Use for**　Answer whether samples drove sales.
 
@@ -2357,6 +2461,8 @@ Specify the record needed to count purchasers separately from boxes.
 
 **Plain meaning**　Brief summary of findings and requested action.
 
+![Executive summary — Brief summary of findings and requested action](figures/08-21.png)
+
 **Beginner**
 
 ```text
@@ -2392,6 +2498,8 @@ behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Group evidence beneath a main conclusion.
+
+![Pyramid structure — Group evidence beneath a main conclusion](figures/08-22.png)
 
 **Beginner**
 
@@ -2430,6 +2538,8 @@ the evidence behind it.
 
 **Plain meaning**　Pair a testable claim with supporting visuals.
 
+![Assertion–evidence — Pair a testable claim with supporting visuals](figures/08-23.png)
+
 **Beginner**
 
 ```text
@@ -2465,6 +2575,8 @@ evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Repeat comparable charts on a common scale.
+
+![Small multiples — Repeat comparable charts on a common scale](figures/08-24.png)
 
 **Beginner**
 
@@ -2502,6 +2614,8 @@ behind it.
 
 **Plain meaning**　Test whether changed assumptions alter the decision.
 
+![Sensitivity analysis — Test whether changed assumptions alter the decision](figures/08-25.png)
+
 **Beginner**
 
 ```text
@@ -2537,6 +2651,8 @@ behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Private presentation cues for content and timing.
+
+![Speaker notes — Private presentation cues for content and timing](figures/08-26.png)
 
 **Beginner**
 
@@ -2574,6 +2690,8 @@ evidence behind it.
 
 **Plain meaning**　Detailed material for verification outside the main talk.
 
+![Appendix — Detailed material for verification outside the main talk](figures/08-27.png)
+
 **Beginner**
 
 ```text
@@ -2608,6 +2726,8 @@ assumptions. Explain one decision about Appendix and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A chart bridging an initial value to a final value through changes.
+
+![Waterfall chart — A chart bridging an initial value to a final value through changes](figures/08-28.png)
 
 **Beginner**
 
@@ -2644,6 +2764,8 @@ behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A line joining two values for each item.
+
+![Dumbbell plot — A line joining two values for each item](figures/08-29.png)
 
 **Beginner**
 
@@ -2682,6 +2804,8 @@ evidence behind it.
 
 **Plain meaning**　Placing labels beside the marks they describe.
 
+![Direct labeling — Placing labels beside the marks they describe](figures/08-30.png)
+
 **Beginner**
 
 ```text
@@ -2718,6 +2842,8 @@ behind it.
 
 **Plain meaning**　Revealing information in stages.
 
+![Progressive disclosure — Revealing information in stages](figures/08-31.png)
+
 **Beginner**
 
 ```text
@@ -2753,6 +2879,8 @@ evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Asking for recall after a slide disappears.
+
+![Unaided recall test — Asking for recall after a slide disappears](figures/08-32.png)
 
 **Beginner**
 

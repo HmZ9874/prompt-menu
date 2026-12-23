@@ -90,6 +90,8 @@
 
 **通俗解释**　从背景经矛盾引出问题和回答。
 
+![情境冲突问题答案示意图，从背景经矛盾引出问题和回答](figures/08-33.png)
+
 **初阶**
 
 ```text
@@ -123,6 +125,8 @@
 
 **通俗解释**　贯穿各页的推理顺序。
 
+![故事线示意图，贯穿各页的推理顺序](figures/08-34.png)
+
 **初阶**
 
 ```text
@@ -154,6 +158,8 @@
 [English](#en-p03) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　逐页草图。
+
+![故事板示意图，逐页草图](figures/08-35.png)
 
 **初阶**
 
@@ -187,6 +193,8 @@
 
 **通俗解释**　提示进度和方向的话。
 
+![路标语示意图，提示进度和方向的话](figures/08-36.png)
+
 **初阶**
 
 ```text
@@ -218,6 +226,8 @@
 [English](#en-p05) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　整场要回答的主问题。
+
+![关键问题示意图，整场要回答的主问题](figures/08-37.png)
 
 **初阶**
 
@@ -251,6 +261,8 @@
 
 **通俗解释**　可执行的主张。
 
+![执行建议示意图，可执行的主张](figures/08-38.png)
+
 **初阶**
 
 ```text
@@ -282,6 +294,8 @@
 [English](#en-p07) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　另一种选择下可能的结果。
+
+![反事实情景示意图，另一种选择下可能的结果](figures/08-39.png)
 
 **初阶**
 
@@ -315,6 +329,8 @@
 
 **通俗解释**　预想异议并练习回答。
 
+![问答预演示意图，预想异议并练习回答](figures/08-40.png)
+
 **初阶**
 
 ```text
@@ -347,6 +363,8 @@
 
 **通俗解释**　极短的核心提案。
 
+![电梯陈述示意图，极短的核心提案](figures/08-41.png)
+
 **初阶**
 
 ```text
@@ -378,6 +396,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　同组多柱并排。
+
+![分组柱状图示意图，同组多柱并排](figures/08-42.png)
 
 **初阶**
 
@@ -412,6 +432,8 @@
 
 **通俗解释**　各部分叠成总量。
 
+![堆叠柱状图示意图，各部分叠成总量](figures/08-43.png)
+
 **初阶**
 
 ```text
@@ -444,6 +466,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　各组同高看占比。
+
+![百分比堆叠图示意图，各组同高看占比](figures/08-44.png)
 
 **初阶**
 
@@ -478,6 +502,8 @@
 
 **通俗解释**　连接有序观测。
 
+![折线图示意图，连接有序观测](figures/08-45.png)
+
 **初阶**
 
 ```text
@@ -510,6 +536,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用斜线比较两端变化。
+
+![斜率图示意图，用斜线比较两端变化](figures/08-46.png)
 
 **初阶**
 
@@ -544,6 +572,8 @@
 
 **通俗解释**　点表示成对数值。
 
+![散点图示意图，点表示成对数值](figures/08-47.png)
+
 **初阶**
 
 ```text
@@ -576,6 +606,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用圆面积表示额外量。
+
+![气泡图示意图，用圆面积表示额外量](figures/08-48.png)
 
 **初阶**
 
@@ -610,6 +642,8 @@
 
 **通俗解释**　用色深表现数值。
 
+![热力图示意图，用色深表现数值](figures/08-49.png)
+
 **初阶**
 
 ```text
@@ -643,6 +677,8 @@
 
 **通俗解释**　条形与目标标线对照。
 
+![子弹图示意图，条形与目标标线对照](figures/08-50.png)
+
 **初阶**
 
 ```text
@@ -674,6 +710,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用点的位置比较量。
+
+![点图示意图，用点的位置比较量](figures/08-51.png)
 
 **初阶**
 
@@ -708,6 +746,8 @@
 
 **通俗解释**　连续区间的频数图。
 
+![直方图示意图，连续区间的频数图](figures/08-52.png)
+
 **初阶**
 
 ```text
@@ -740,6 +780,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　扇区表示整体份额。
+
+![饼图示意图，扇区表示整体份额](figures/08-53.png)
 
 **初阶**
 
@@ -774,6 +816,8 @@
 
 **通俗解释**　统一跨页格式的底板。
 
+![母版示意图，统一跨页格式的底板](figures/08-54.png)
+
 **初阶**
 
 ```text
@@ -805,6 +849,8 @@
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　预设内容区域。
+
+![占位符示意图，预设内容区域](figures/08-55.png)
 
 **初阶**
 
@@ -838,6 +884,8 @@
 
 **通俗解释**　画面宽与高之比。
 
+![宽高比示意图，画面宽与高之比](figures/08-56.png)
+
 **初阶**
 
 ```text
@@ -869,6 +917,8 @@
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　键盘移动的先后。
+
+![焦点顺序示意图，键盘移动的先后](figures/08-57.png)
 
 **初阶**
 
@@ -902,6 +952,8 @@
 
 **通俗解释**　辅助阅读的内容次序。
 
+![阅读顺序示意图，辅助阅读的内容次序](figures/08-58.png)
+
 **初阶**
 
 ```text
@@ -933,6 +985,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用多种线索表示同一类别。
+
+![冗余编码示意图，用多种线索表示同一类别](figures/08-59.png)
 
 **初阶**
 
@@ -966,6 +1020,8 @@
 
 **通俗解释**　文字指向数据的连线。
 
+![标注线示意图，文字指向数据的连线](figures/08-60.png)
+
 **初阶**
 
 ```text
@@ -997,6 +1053,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　只给重点用的突出色。
+
+![强调色示意图，只给重点用的突出色](figures/08-61.png)
 
 **初阶**
 
@@ -1030,6 +1088,8 @@
 
 **通俗解释**　逐项显示页面对象。
 
+![构建动画示意图，逐项显示页面对象](figures/08-62.png)
+
 **初阶**
 
 ```text
@@ -1061,6 +1121,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　供独立阅读的版本。
+
+![讲义版示意图，供独立阅读的版本](figures/08-63.png)
 
 **初阶**
 
@@ -1182,6 +1244,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Situation, complication, question and answer.
 
+![SCQA — Situation, complication, question and answer](figures/08-33.png)
+
 **Beginner**
 
 ```text
@@ -1215,6 +1279,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Argument linking slides.
+
+![Storyline — Argument linking slides](figures/08-34.png)
 
 **Beginner**
 
@@ -1250,6 +1316,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 
 **Plain meaning**　Sequence of slide sketches.
 
+![Storyboard — Sequence of slide sketches](figures/08-35.png)
+
 **Beginner**
 
 ```text
@@ -1283,6 +1351,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Orientation for listeners.
+
+![Signposting — Orientation for listeners](figures/08-36.png)
 
 **Beginner**
 
@@ -1318,6 +1388,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 
 **Plain meaning**　Central decision question.
 
+![Governing question — Central decision question](figures/08-37.png)
+
 **Beginner**
 
 ```text
@@ -1351,6 +1423,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Proposed action.
+
+![Recommendation — Proposed action](figures/08-38.png)
 
 **Beginner**
 
@@ -1386,6 +1460,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 
 **Plain meaning**　Hypothetical alternative outcome.
 
+![Counterfactual scenario — Hypothetical alternative outcome](figures/08-39.png)
+
 **Beginner**
 
 ```text
@@ -1419,6 +1495,8 @@ scenario” and show where this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Practicing responses to objections.
+
+![Q&A rehearsal — Practicing responses to objections](figures/08-40.png)
 
 **Beginner**
 
@@ -1454,6 +1532,8 @@ rehearsal” and show where this rule could fail.
 
 **Plain meaning**　Brief verbal pitch.
 
+![Elevator pitch — Brief verbal pitch](figures/08-41.png)
+
 **Beginner**
 
 ```text
@@ -1488,6 +1568,8 @@ distinguish attendance from concurrent occupancy. Explain the choice of
 
 **Plain meaning**　Side-by-side bars.
 
+![Grouped bars — Side-by-side bars](figures/08-42.png)
+
 **Beginner**
 
 ```text
@@ -1520,6 +1602,8 @@ fail.
 [中文](#zh-p11) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Parts stacked into totals.
+
+![Stacked bars — Parts stacked into totals](figures/08-43.png)
 
 **Beginner**
 
@@ -1554,6 +1638,8 @@ fail.
 
 **Plain meaning**　Equal heights showing shares.
 
+![100% stacked bars — Equal heights showing shares](figures/08-44.png)
+
 **Beginner**
 
 ```text
@@ -1587,6 +1673,8 @@ could fail.
 
 **Plain meaning**　Connected ordered observations.
 
+![Line chart — Connected ordered observations](figures/08-45.png)
+
 **Beginner**
 
 ```text
@@ -1619,6 +1707,8 @@ fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Lines comparing two endpoints.
+
+![Slopegraph — Lines comparing two endpoints](figures/08-46.png)
 
 **Beginner**
 
@@ -1654,6 +1744,8 @@ rule could fail.
 
 **Plain meaning**　Dots representing numeric pairs.
 
+![Scatterplot — Dots representing numeric pairs](figures/08-47.png)
+
 **Beginner**
 
 ```text
@@ -1686,6 +1778,8 @@ fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Area encodes a quantity.
+
+![Bubble chart — Area encodes a quantity](figures/08-48.png)
 
 **Beginner**
 
@@ -1720,6 +1814,8 @@ rule could fail.
 
 **Plain meaning**　Color intensity encodes values.
 
+![Heatmap — Color intensity encodes values](figures/08-49.png)
+
 **Beginner**
 
 ```text
@@ -1751,6 +1847,8 @@ data. Explain the choice of “Heatmap” and show where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Bar against a reference marker.
+
+![Bullet chart — Bar against a reference marker](figures/08-50.png)
 
 **Beginner**
 
@@ -1784,6 +1882,8 @@ Explain the choice of “Bullet chart” and show where this rule could fail.
 
 **Plain meaning**　Positioned dots for comparison.
 
+![Dot plot — Positioned dots for comparison](figures/08-51.png)
+
 **Beginner**
 
 ```text
@@ -1815,6 +1915,8 @@ data. Explain the choice of “Dot plot” and show where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Counts across numeric bins.
+
+![Histogram — Counts across numeric bins](figures/08-52.png)
 
 **Beginner**
 
@@ -1849,6 +1951,8 @@ could fail.
 
 **Plain meaning**　Slices of one whole.
 
+![Pie chart — Slices of one whole](figures/08-53.png)
+
 **Beginner**
 
 ```text
@@ -1881,6 +1985,8 @@ could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Reusable deck-wide styling.
+
+![Slide master — Reusable deck-wide styling](figures/08-54.png)
 
 **Beginner**
 
@@ -1916,6 +2022,8 @@ rule could fail.
 
 **Plain meaning**　Reserved content area.
 
+![Placeholder — Reserved content area](figures/08-55.png)
+
 **Beginner**
 
 ```text
@@ -1949,6 +2057,8 @@ could fail.
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Ratio of width to height.
+
+![Aspect ratio — Ratio of width to height](figures/08-56.png)
 
 **Beginner**
 
@@ -1984,6 +2094,8 @@ rule could fail.
 
 **Plain meaning**　Order of keyboard focus.
 
+![Focus order — Order of keyboard focus](figures/08-57.png)
+
 **Beginner**
 
 ```text
@@ -2017,6 +2129,8 @@ where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Sequence for assistive reading.
+
+![Reading order — Sequence for assistive reading](figures/08-58.png)
 
 **Beginner**
 
@@ -2052,6 +2166,8 @@ this rule could fail.
 
 **Plain meaning**　Multiple cues for one category.
 
+![Redundant encoding — Multiple cues for one category](figures/08-59.png)
+
 **Beginner**
 
 ```text
@@ -2085,6 +2201,8 @@ where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Connector from label to mark.
+
+![Leader line — Connector from label to mark](figures/08-60.png)
 
 **Beginner**
 
@@ -2120,6 +2238,8 @@ could fail.
 
 **Plain meaning**　Color reserved for emphasis.
 
+![Accent color — Color reserved for emphasis](figures/08-61.png)
+
 **Beginner**
 
 ```text
@@ -2154,6 +2274,8 @@ rule could fail.
 
 **Plain meaning**　Staged object reveals.
 
+![Build animation — Staged object reveals](figures/08-62.png)
+
 **Beginner**
 
 ```text
@@ -2187,6 +2309,8 @@ could fail.
 [中文](#zh-p31) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Standalone audience copy.
+
+![Handout — Standalone audience copy](figures/08-63.png)
 
 **Beginner**
 
