@@ -6,6 +6,8 @@
 
 # 画图与设计
 
+[设计学工作室 · 8 所院校课程分析](design-studio.md)　·　[15 讲双语图解](design-labs.md)　·　[43 篇研究导读](design-research.md)　·　[评图与答辩](design-review.md)
+
 [标志设计工作室 · 从一页简报到印刷、上屏和改版](03-标志设计/studio.md#start)
 
 > **按细节选提示词**　[AI 绘画 · 437 项](01-AI绘画/atlas/README.md) · [活动海报 · 66 项](02-活动海报/README.md) · [标志设计 · 130 项](03-标志设计/README.md)
@@ -35,6 +37,8 @@
 [Prompt Menu](../README.md#english)
 
 # Art & design
+
+[Design studio · 8 curricula](design-studio.md)　·　[15 illustrated labs](design-labs.md)　·　[43 annotated readings](design-research.md)　·　[Critique and defence](design-review.md)
 
 [Logo studio · Take a brief through print, digital delivery and redesign](03-标志设计/studio.md#start)
 
