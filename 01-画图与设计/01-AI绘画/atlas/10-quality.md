@@ -6,7 +6,7 @@
 
 # 10　光质与光效
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-10-01) · [全库术语索引](../../../TERMS.md#zh-a10)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-10-01) · [全库术语索引](../../../TERMS.md#zh-a10)
 
 怎样区分影子的软硬、明暗反差和整体亮度？
 
@@ -45,15 +45,21 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 光比 | Lighting ratio | 指定亮暗两侧或主辅光之间的比例，先说明测量对象。 |
-| 半影 | Penumbra | 只有部分光源被挡住的过渡区域。 |
-| 高光 | Specular highlight | 光源在表面反射形成的局部亮区。 |
-| 焦散 | Caustics | 反射或折射的光聚集形成亮纹。 |
-| 边缘暗角 | Vignetting | 画面边缘亮度低于中心。 |
+| [光比](#zh-x01) | Lighting ratio | 指定亮暗两侧或主辅光之间的比例，先说明测量对象。 |
+| [半影](#zh-x02) | Penumbra | 只有部分光源被挡住的过渡区域。 |
+| [高光](#zh-x03) | Specular highlight | 光源在表面反射形成的局部亮区。 |
+| [焦散](#zh-x04) | Caustics | 反射或折射的光聚集形成亮纹。 |
+| [边缘暗角](#zh-x05) | Vignetting | 画面边缘亮度低于中心。 |
+| [平方反比定律（逆平方定律）](#zh-x06) | Inverse-square law | 理想点光照度与距离平方成反比。 |
+| [遮光旗](#zh-x07) | Flag | 阻挡部分入射光的不透明板。 |
+| [光束扩散角](#zh-x08) | Beam angle | 光束展开的角度范围。 |
+| [过曝](#zh-x09) | Overexposure | 曝光偏高造成亮部层次变少。 |
+
+延伸阅读 · [光照与距离 · Inverse-square law](https://www.scantips.com/lights/flashbasics1.html)
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a10)
 
@@ -729,6 +735,271 @@
 
 **调整与取舍**　形体粘连先改姿势。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　光比 · Lighting ratio
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　指定亮暗两侧或主辅光之间的比例，先说明测量对象。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光比」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光比」。对比明暗差小和大的两幅。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光比」。对比明暗差小和大的两幅。
+保持主光不动，只降低暗侧反光。
+```
+
+**灯光师为什么这样做**　单独改变补光能看出反差从何而来。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　半影 · Penumbra
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　只有部分光源被挡住的过渡区域。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「半影」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「半影」。杯底影实，远端柔化。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「半影」。杯底影实，远端柔化。
+模拟有面积的窗光，影缘连续变宽。
+```
+
+**灯光师为什么这样做**　离开遮挡物后影缘常更软。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　高光 · Specular highlight
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　光源在表面反射形成的局部亮区。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「高光」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「高光」。杯口有一道白亮细线。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「高光」。杯口有一道白亮细线。
+最亮处在迎窗侧，侧壁留灰阶。
+```
+
+**灯光师为什么这样做**　整圈纯白会压平圆柱体。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　焦散 · Caustics
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　反射或折射的光聚集形成亮纹。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「焦散」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「焦散」。杯影内出现弯曲亮纹。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「焦散」。杯影内出现弯曲亮纹。
+亮纹靠近水体投影边界，桌外不要重复。
+```
+
+**灯光师为什么这样做**　折射亮纹应依赖透光物的位置。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　边缘暗角 · Vignetting
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　画面边缘亮度低于中心。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「边缘暗角」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「边缘暗角」。轻压四角。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「边缘暗角」。轻压四角。暗角平滑过渡，
+桌子本来的投影不变。
+```
+
+**灯光师为什么这样做**　明显黑圈会像额外物体。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　平方反比定律（逆平方定律） · Inverse-square law
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　理想点光照度与距离平方成反比。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「平方反比定律（逆平方定律）」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「平方反比定律（逆平方定律）」。
+改用小灯照两张白卡。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「平方反比定律（逆平方定律）」。
+改用小灯照两张白卡。距离一倍和两倍，同朝向无反射，标后者约四分之一照度。
+```
+
+**灯光师为什么这样做**　限定点光条件才能使用该估算。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　遮光旗 · Flag
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　阻挡部分入射光的不透明板。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「遮光旗」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「遮光旗」。挡住杯后多余亮斑。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「遮光旗」。挡住杯后多余亮斑。
+保留杯口亮线，只压暗背景。
+```
+
+**灯光师为什么这样做**　局部遮光比全图变暗更能保住主体。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　光束扩散角 · Beam angle
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　光束展开的角度范围。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光束扩散角」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光束扩散角」。
+用射灯对照宽窄两种光池。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「光束扩散角」。
+用射灯对照宽窄两种光池。灯距固定，检查亮区是否越过桌沿。
+```
+
+**灯光师为什么这样做**　距离也会改变覆盖面积。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　过曝 · Overexposure
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　曝光偏高造成亮部层次变少。
+
+**初阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「过曝」。
+```
+
+**中阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「过曝」。对比两幅白桌纹理。
+```
+
+**高阶**
+
+```text
+画光线穿过玻璃水杯照到白桌上。重点表现「过曝」。对比两幅白桌纹理。
+第一幅仅杯口亮，第二幅让白桌局部失纹。
+```
+
+**灯光师为什么这样做**　重要表面的细节决定曝光取舍。
+
 [布光与方向](09-lighting.md) · [全部选项](README.md) · [色彩理论](11-color.md)
 
 ---
@@ -741,7 +1012,7 @@
 
 # 10　Light quality and effects
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-10-01) · [All terms](../../../TERMS.md#en-a10)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-10-01) · [All terms](../../../TERMS.md#en-a10)
 
 How do edge softness, contrast and overall brightness differ?
 
@@ -780,15 +1051,21 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Lighting ratio | 光比 | Specify what is compared, such as lit and shadow sides or key and fill. |
-| Penumbra | 半影 | Transition where a source is partly blocked. |
-| Specular highlight | 高光 | A bright reflection of a source on a surface. |
-| Caustics | 焦散 | Bright patterns from concentrated reflected or refracted light. |
-| Vignetting | 边缘暗角 | Light falls off toward the frame edges. |
+| [Lighting ratio](#en-x01) | 光比 | Specify what is compared, such as lit and shadow sides or key and fill. |
+| [Penumbra](#en-x02) | 半影 | Transition where a source is partly blocked. |
+| [Specular highlight](#en-x03) | 高光 | A bright reflection of a source on a surface. |
+| [Caustics](#en-x04) | 焦散 | Bright patterns from concentrated reflected or refracted light. |
+| [Vignetting](#en-x05) | 边缘暗角 | Light falls off toward the frame edges. |
+| [Inverse-square law](#en-x06) | 平方反比定律（逆平方定律） | Ideal point-source illuminance varies with inverse distance squared. |
+| [Flag](#en-x07) | 遮光旗 | Opaque panel blocking selected light. |
+| [Beam angle](#en-x08) | 光束扩散角 | Angular spread of a light beam. |
+| [Overexposure](#en-x09) | 过曝 | Excess exposure reduces highlight detail. |
+
+Further reading · [光照与距离 · Inverse-square law](https://www.scantips.com/lights/flashbasics1.html)
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a10)
 
@@ -1522,5 +1799,293 @@ Show sky through wheels and blacken the front.
 **Why it works**　Gaps replace detail. Once internal texture disappears all recognition depends on the outline.
 
 **Adjust or reconsider**　Adjust pose if merged.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Lighting ratio · 光比
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Specify what is compared, such as lit and shadow sides or key and fill.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Lighting
+ratio.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Lighting
+ratio. Show low and high contrast variants.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Lighting
+ratio. Show low and high contrast variants. Hold the key fixed and reduce
+shadow-side bounce.
+```
+
+**Professional reasoning · Lighting artist**　Changing only fill isolates contrast.
+
+<a id="en-x02"></a>
+
+### Extension 02　Penumbra · 半影
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Transition where a source is partly blocked.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Penumbra.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Penumbra. Keep contact sharp and soften the far shadow.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Penumbra. Keep contact sharp and soften the far shadow. Use a broad window and
+widen the transition gradually.
+```
+
+**Professional reasoning · Lighting artist**　Penumbra often widens away from an occluder.
+
+<a id="en-x03"></a>
+
+### Extension 03　Specular highlight · 高光
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A bright reflection of a source on a surface.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Specular
+highlight.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Specular
+highlight. Put a thin highlight on the rim.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Specular
+highlight. Put a thin highlight on the rim. Reserve peak brightness for the
+window side and grade the wall.
+```
+
+**Professional reasoning · Lighting artist**　A white outline flattens the cylinder.
+
+<a id="en-x04"></a>
+
+### Extension 04　Caustics · 焦散
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Bright patterns from concentrated reflected or refracted light.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Caustics.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Caustics. Curve bright traces inside the shadow.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Caustics. Curve bright traces inside the shadow. Keep patterns near the water
+projection only.
+```
+
+**Professional reasoning · Lighting artist**　Caustics depend on the transmitting object.
+
+<a id="en-x05"></a>
+
+### Extension 05　Vignetting · 边缘暗角
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light falls off toward the frame edges.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Vignetting.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Vignetting. Darken corners gently.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Vignetting. Darken corners gently. Fade smoothly without altering the cast
+shadow.
+```
+
+**Professional reasoning · Lighting artist**　A dark ring can read as an object.
+
+<a id="en-x06"></a>
+
+### Extension 06　Inverse-square law · 平方反比定律（逆平方定律）
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ideal point-source illuminance varies with inverse distance squared.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Inverse-square law.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Inverse-square law. Light two white cards with a small lamp.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Inverse-square law. Light two white cards with a small lamp. Double one
+distance at equal incidence without bounce and mark quarter illuminance.
+```
+
+**Professional reasoning · Lighting artist**　The estimate depends on a point source.
+
+<a id="en-x07"></a>
+
+### Extension 07　Flag · 遮光旗
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Opaque panel blocking selected light.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Flag.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Flag.
+Block glare behind the glass.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Flag.
+Block glare behind the glass. Darken only the backdrop and preserve the rim.
+```
+
+**Professional reasoning · Lighting artist**　Blocking spill preserves subject exposure.
+
+<a id="en-x08"></a>
+
+### Extension 08　Beam angle · 光束扩散角
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Angular spread of a light beam.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Beam
+angle.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Beam
+angle. Compare narrow and wide pools from a spotlight.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on Beam
+angle. Compare narrow and wide pools from a spotlight. Fix distance and check
+coverage at the table edge.
+```
+
+**Professional reasoning · Lighting artist**　Distance also affects coverage.
+
+<a id="en-x09"></a>
+
+### Extension 09　Overexposure · 过曝
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Excess exposure reduces highlight detail.
+
+**Beginner**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Overexposure.
+```
+
+**Intermediate**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Overexposure. Compare texture in two bright tabletops.
+```
+
+**Advanced**
+
+```text
+Draw light passing through a water glass onto a white table. Focus on
+Overexposure. Compare texture in two bright tabletops. Clip only the rim first
+and lose local table texture second.
+```
+
+**Professional reasoning · Lighting artist**　Important surfaces determine acceptable clipping.
 
 [Lighting patterns and direction](09-lighting.md#english) · [All options](README.md#english) · [Color relationships](11-color.md#english)

@@ -6,7 +6,7 @@
 
 # 09　布光与方向
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-09-01) · [全库术语索引](../../../TERMS.md#zh-a09)
+> [本页术语表](#zh-terms) · [扩展术语 · 13 项](#zh-more) · [直接看提示词](#zh-09-01) · [全库术语索引](../../../TERMS.md#zh-a09)
 
 **环形光与环形灯**　这里的 Loop lighting 说的是鼻影形状。Ring light 是环形灯具，可以在眼里留下环状反光。
 
@@ -44,19 +44,23 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 13 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 主光 | Key light | 决定主体主要明暗形状的光。 |
-| 辅光 | Fill light | 控制主光留下的阴影深度。 |
-| 背景光 | Background light | 单独照亮背景控制层次和分离度。 |
-| 发丝光 | Hair light | 专门打亮发丝边缘，让头发与背景分离。 |
-| 眼神光 | Catchlight | 眼睛里反射出的亮点。 |
-| 宽面光 | Broad lighting | 主要照亮脸朝向相机的较宽一侧。 |
-| 窄面光 | Short lighting | 主要照亮转离相机的较窄一侧。 |
-| 贝壳光 | Clamshell lighting | 正面上下安排光源或反光板包住面部。 |
-| 交叉布光 | Cross lighting | 用来自相对方向的光分别勾出轮廓。 |
+| [主光](#zh-x01) | Key light | 决定主体主要明暗形状的光。 |
+| [辅光](#zh-x02) | Fill light | 控制主光留下的阴影深度。 |
+| [背景光](#zh-x03) | Background light | 单独照亮背景控制层次和分离度。 |
+| [发丝光](#zh-x04) | Hair light | 专门打亮发丝边缘，让头发与背景分离。 |
+| [眼神光](#zh-x05) | Catchlight | 眼睛里反射出的亮点。 |
+| [宽面光](#zh-x06) | Broad lighting | 主要照亮脸朝向相机的较宽一侧。 |
+| [窄面光](#zh-x07) | Short lighting | 主要照亮转离相机的较窄一侧。 |
+| [贝壳光](#zh-x08) | Clamshell lighting | 正面上下安排光源或反光板包住面部。 |
+| [交叉布光](#zh-x09) | Cross lighting | 用来自相对方向的光分别勾出轮廓。 |
+| [硬质侧逆光](#zh-x10) | Hard kicker | 从偏后方照亮局部边缘的小面积硬光。 |
+| [遮扉](#zh-x11) | Barn doors | 限制灯光照射范围的活动叶片。 |
+| [柔光箱](#zh-x12) | Softbox | 把灯光扩展为较大柔和发光面的附件。 |
+| [蜂巢控光](#zh-x13) | Grid | 限制光束向侧方扩散的网格附件。 |
 
 **延伸阅读**　[MPB · Portrait lighting](https://www.mpb.com/en-eu/content/tips-and-techniques/learn-top-8-portrait-lighting-setups) · [ExpertPhotography · Loop lighting](https://expertphotography.com/loop-lighting-portraits)
 
@@ -510,6 +514,385 @@
 
 **调整与取舍**　像贴纸就截断部分亮线。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　主光 · Key light
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　决定主体主要明暗形状的光。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「主光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「主光」。大灯在左前上方。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「主光」。大灯在左前上方。碗口左缘亮，
+鼻影向右，碗底仍可见。
+```
+
+**灯光师为什么这样做**　同一盏主光应在脸和碗上留下相符线索。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　辅光 · Fill light
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　控制主光留下的阴影深度。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「辅光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「辅光」。右边白板补暗部。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「辅光」。右边白板补暗部。
+抬起右眼暗部，保留鼻影方向。
+```
+
+**灯光师为什么这样做**　辅光太强会消掉主光塑形。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　背景光 · Background light
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　单独照亮背景控制层次和分离度。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「背景光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「背景光」。单独照亮后墙。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「背景光」。单独照亮后墙。
+浅灰光斑放在黑发后，避开白碗。
+```
+
+**灯光师为什么这样做**　同样的亮底会吞掉浅色碗沿。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　发丝光 · Hair light
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　专门打亮发丝边缘，让头发与背景分离。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「发丝光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「发丝光」。斜后方给发梢一道亮边。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「发丝光」。斜后方给发梢一道亮边。
+限制亮线在发梢，别照到鼻尖。
+```
+
+**灯光师为什么这样做**　溢光会造成第二个不必要的面部重点。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　眼神光 · Catchlight
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　眼睛里反射出的亮点。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「眼神光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「眼神光」。双眼保留同源小亮点。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「眼神光」。双眼保留同源小亮点。
+亮点位置与左上柔光箱一致，保留瞳孔。
+```
+
+**灯光师为什么这样做**　眼睛里的灯影可反查光位。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　宽面光 · Broad lighting
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主要照亮脸朝向相机的较宽一侧。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「宽面光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「宽面光」。脸转向右，照向镜头的宽侧。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「宽面光」。脸转向右，照向镜头的宽侧。
+远侧略暗，白碗压低半档观感。
+```
+
+**灯光师为什么这样做**　亮面面积会改变脸部宽度观感。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　窄面光 · Short lighting
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主要照亮转离相机的较窄一侧。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「窄面光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「窄面光」。主光照远侧窄脸颊。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「窄面光」。主光照远侧窄脸颊。
+近颊暗下，远眼不要被鼻影遮没。
+```
+
+**灯光师为什么这样做**　阴影能收窄轮廓也可能吞掉表情。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　贝壳光 · Clamshell lighting
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　正面上下安排光源或反光板包住面部。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「贝壳光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「贝壳光」。上方柔光箱配下方白板。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「贝壳光」。上方柔光箱配下方白板。
+下方反光弱于上方，保留下巴分界。
+```
+
+**灯光师为什么这样做**　上下等亮可能让脸失去起伏。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　交叉布光 · Cross lighting
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用来自相对方向的光分别勾出轮廓。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「交叉布光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「交叉布光」。左前和右后两灯相对。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「交叉布光」。左前和右后两灯相对。
+一灯塑脸一灯勾肩，碗面只留一条主反光。
+```
+
+**灯光师为什么这样做**　多道强反光会分散注意。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　硬质侧逆光 · Hard kicker
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从偏后方照亮局部边缘的小面积硬光。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「硬质侧逆光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「硬质侧逆光」。用硬光点出一侧肩线。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「硬质侧逆光」。用硬光点出一侧肩线。
+光止于衣领，脸部仍用柔光。
+```
+
+**灯光师为什么这样做**　软硬分工能把粗布和皮肤区分开。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　遮扉 · Barn doors
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　限制灯光照射范围的活动叶片。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「遮扉」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「遮扉」。缩窄照背景的光束。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「遮扉」。缩窄照背景的光束。
+只让墙上出现窄亮带，白碗不受影响。
+```
+
+**灯光师为什么这样做**　限制照射范围可避免局部过亮。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　柔光箱 · Softbox
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把灯光扩展为较大柔和发光面的附件。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「柔光箱」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「柔光箱」。模拟近距离大矩形光源。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「柔光箱」。模拟近距离大矩形光源。
+观察碗面矩形反光和脸侧宽半影。
+```
+
+**灯光师为什么这样做**　光源形状和相对尺寸能同时校验。
+
+<a id="zh-x13"></a>
+
+### 扩展 13　蜂巢控光 · Grid
+
+[English](#en-x13) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　限制光束向侧方扩散的网格附件。
+
+**初阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「蜂巢控光」。
+```
+
+**中阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「蜂巢控光」。收紧主光覆盖区。
+```
+
+**高阶**
+
+```text
+设计陶艺师捧白碗的棚拍半身照。重点表现「蜂巢控光」。收紧主光覆盖区。
+白碗有柔亮过渡，背景不被照亮。
+```
+
+**灯光师为什么这样做**　控制光束范围与控制软硬是两件事。
+
 [光源与时段](08-sources.md) · [全部选项](README.md) · [光质与光效](10-quality.md)
 
 ---
@@ -522,7 +905,7 @@
 
 # 09　Lighting patterns and direction
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-09-01) · [All terms](../../../TERMS.md#en-a09)
+> [Glossary](#en-terms) · [13 additional terms](#en-more) · [Jump to prompts](#en-09-01) · [All terms](../../../TERMS.md#en-a09)
 
 **Loop lighting and ring lights**　One describes a nose shadow. The other is a circular fixture that can leave a ring-shaped catchlight.
 
@@ -560,19 +943,23 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**13 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Key light | 主光 | The principal source shaping the subject. |
-| Fill light | 辅光 | Control the depth of shadows left by the key. |
-| Background light | 背景光 | Light the backdrop independently to control separation. |
-| Hair light | 发丝光 | Pick out strands to separate hair from the background. |
-| Catchlight | 眼神光 | A source reflected in the eye. |
-| Broad lighting | 宽面光 | Light the broader cheek facing the camera. |
-| Short lighting | 窄面光 | Light the narrower side turned away from camera. |
-| Clamshell lighting | 贝壳光 | Shape the face with sources or a reflector above and below. |
-| Cross lighting | 交叉布光 | Light from opposing directions to define forms. |
+| [Key light](#en-x01) | 主光 | The principal source shaping the subject. |
+| [Fill light](#en-x02) | 辅光 | Control the depth of shadows left by the key. |
+| [Background light](#en-x03) | 背景光 | Light the backdrop independently to control separation. |
+| [Hair light](#en-x04) | 发丝光 | Pick out strands to separate hair from the background. |
+| [Catchlight](#en-x05) | 眼神光 | A source reflected in the eye. |
+| [Broad lighting](#en-x06) | 宽面光 | Light the broader cheek facing the camera. |
+| [Short lighting](#en-x07) | 窄面光 | Light the narrower side turned away from camera. |
+| [Clamshell lighting](#en-x08) | 贝壳光 | Shape the face with sources or a reflector above and below. |
+| [Cross lighting](#en-x09) | 交叉布光 | Light from opposing directions to define forms. |
+| [Hard kicker](#en-x10) | 硬质侧逆光 | A small hard source grazing a rear edge. |
+| [Barn doors](#en-x11) | 遮扉 | Adjustable leaves restricting a beam. |
+| [Softbox](#en-x12) | 柔光箱 | A modifier creating a larger luminous surface. |
+| [Grid](#en-x13) | 蜂巢控光 | A modifier limiting sideways light spread. |
 
 **Further reading**　[MPB · Portrait lighting](https://www.mpb.com/en-eu/content/tips-and-techniques/learn-top-8-portrait-lighting-setups) · [ExpertPhotography · Loop lighting](https://expertphotography.com/loop-lighting-portraits)
 
@@ -1066,5 +1453,423 @@ only against uninterrupted dark cloth.
 **Why it works**　Rims separate similar values. A rim is useful where dark values merge and redundant against bright backing.
 
 **Adjust or reconsider**　Break the contour if sticker-like.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Key light · 主光
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The principal source shaping the subject.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Key light.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Key light. Place a large key high front left.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Key light. Place a large key high front left. Light the left rim and cast the
+nose shadow right with base detail.
+```
+
+**Professional reasoning · Gaffer**　One key must agree across face and bowl.
+
+<a id="en-x02"></a>
+
+### Extension 02　Fill light · 辅光
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Control the depth of shadows left by the key.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Fill light.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Fill light. Bounce light with a white card on the right.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Fill light. Bounce light with a white card on the right. Lift the right eye
+without reversing the nose shadow.
+```
+
+**Professional reasoning · Gaffer**　Excess fill erases modeling.
+
+<a id="en-x03"></a>
+
+### Extension 03　Background light · 背景光
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light the backdrop independently to control separation.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Background light.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Background light. Light the rear wall separately.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Background light. Light the rear wall separately. Put a gray pool behind dark
+hair away from the bowl.
+```
+
+**Professional reasoning · Gaffer**　A bright backdrop can swallow a pale rim.
+
+<a id="en-x04"></a>
+
+### Extension 04　Hair light · 发丝光
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Pick out strands to separate hair from the background.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hair light.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hair light. Graze hair from behind.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hair light. Graze hair from behind. Confine highlights to hair and spare the
+nose.
+```
+
+**Professional reasoning · Gaffer**　Spill introduces a distracting facial accent.
+
+<a id="en-x05"></a>
+
+### Extension 05　Catchlight · 眼神光
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A source reflected in the eye.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Catchlight.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Catchlight. Reflect one source in both eyes.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Catchlight. Reflect one source in both eyes. Match dots to an upper-left
+softbox and retain pupils.
+```
+
+**Professional reasoning · Gaffer**　Eye reflections reveal source placement.
+
+<a id="en-x06"></a>
+
+### Extension 06　Broad lighting · 宽面光
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light the broader cheek facing the camera.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Broad lighting.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Broad lighting. Turn right and light the broader visible cheek.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Broad lighting. Turn right and light the broader visible cheek. Shade the
+narrow side and subdue the bowl.
+```
+
+**Professional reasoning · Gaffer**　The lit area alters apparent facial breadth.
+
+<a id="en-x07"></a>
+
+### Extension 07　Short lighting · 窄面光
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light the narrower side turned away from camera.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Short lighting.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Short lighting. Light the narrower far cheek.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Short lighting. Light the narrower far cheek. Darken the near cheek but
+protect the far eye.
+```
+
+**Professional reasoning · Gaffer**　Shade shapes the cheek but can hide expression.
+
+<a id="en-x08"></a>
+
+### Extension 08　Clamshell lighting · 贝壳光
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Shape the face with sources or a reflector above and below.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Clamshell lighting.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Clamshell lighting. Pair an upper softbox with a lower card.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Clamshell lighting. Pair an upper softbox with a lower card. Keep the lower
+bounce weaker and preserve the jawline.
+```
+
+**Professional reasoning · Gaffer**　Equal sources may flatten relief.
+
+<a id="en-x09"></a>
+
+### Extension 09　Cross lighting · 交叉布光
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light from opposing directions to define forms.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Cross lighting.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Cross lighting. Set lights front left and rear right.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Cross lighting. Set lights front left and rear right. Model face and shoulder
+separately with one main bowl reflection.
+```
+
+**Professional reasoning · Gaffer**　Multiple bright reflections divide attention.
+
+<a id="en-x10"></a>
+
+### Extension 10　Hard kicker · 硬质侧逆光
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A small hard source grazing a rear edge.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hard kicker.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hard kicker. Accent one shoulder sharply.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Hard kicker. Accent one shoulder sharply. Stop at the collar and keep the face
+softly lit.
+```
+
+**Professional reasoning · Gaffer**　Contrasting hardness separates cloth and skin.
+
+<a id="en-x11"></a>
+
+### Extension 11　Barn doors · 遮扉
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Adjustable leaves restricting a beam.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Barn doors.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Barn doors. Narrow the background beam.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Barn doors. Narrow the background beam. Keep a slim lit strip on the wall and
+spare the bowl.
+```
+
+**Professional reasoning · Gaffer**　Restricting coverage prevents spill.
+
+<a id="en-x12"></a>
+
+### Extension 12　Softbox · 柔光箱
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A modifier creating a larger luminous surface.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Softbox.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Softbox. Simulate a large nearby rectangle.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Softbox. Simulate a large nearby rectangle. Show a rectangular reflection and
+a broad cheek transition.
+```
+
+**Professional reasoning · Gaffer**　Highlight shape and penumbra check source geometry.
+
+<a id="en-x13"></a>
+
+### Extension 13　Grid · 蜂巢控光
+
+[简体中文](#zh-x13) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A modifier limiting sideways light spread.
+
+**Beginner**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Grid.
+```
+
+**Intermediate**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Grid. Confine the key to the sitter.
+```
+
+**Advanced**
+
+```text
+Design a waist-up studio portrait of a potter holding a white bowl. Focus on
+Grid. Confine the key to the sitter. Keep smooth shading on the bowl and an
+unlit background.
+```
+
+**Professional reasoning · Gaffer**　Beam coverage and softness are distinct.
 
 [Sources and time of day](08-sources.md#english) · [All options](README.md#english) · [Light quality and effects](10-quality.md#english)

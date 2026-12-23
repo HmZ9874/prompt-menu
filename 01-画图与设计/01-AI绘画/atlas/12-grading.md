@@ -6,7 +6,7 @@
 
 # 12　电影调色与成像
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-12-01) · [全库术语索引](../../../TERMS.md#zh-a12)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-12-01) · [全库术语索引](../../../TERMS.md#zh-a12)
 
 如何改变年代感，又保留画面的关键线索？
 
@@ -31,15 +31,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 白平衡 | White balance | 调整颜色让指定参照白呈中性。 |
-| 色偏 | Color cast | 整幅影像出现共同的颜色倾向。 |
-| 黑位 | Black level | 影像中被映射为黑色的亮度基准。 |
-| 分离色调 | Split toning | 分别为高光和阴影添加色彩。 |
-| 查找表 | Look-up table · LUT | 按预设关系转换输入和输出色值。 |
+| [白平衡](#zh-x01) | White balance | 调整颜色让指定参照白呈中性。 |
+| [色偏](#zh-x02) | Color cast | 整幅影像出现共同的颜色倾向。 |
+| [黑位](#zh-x03) | Black level | 影像中被映射为黑色的亮度基准。 |
+| [分离色调](#zh-x04) | Split toning | 分别为高光和阴影添加色彩。 |
+| [查找表](#zh-x05) | Look-up table · LUT | 按预设关系转换输入和输出色值。 |
+| [色调映射](#zh-x06) | Tone mapping | 把宽亮度范围压入可显示范围。 |
+| [胶片晕光](#zh-x07) | Halation | 亮边附近出现带色的扩散光晕。 |
+| [暗部压死](#zh-x08) | Crushed blacks | 较暗的不同层次被压成同一黑色。 |
+| [镜头匹配](#zh-x09) | Shot matching | 使不同画面的共同物体颜色亮度连续。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a12)
 
@@ -313,6 +317,269 @@
 
 **调整与取舍**　脸发黄就减中心染色。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　白平衡 · White balance
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　调整颜色让指定参照白呈中性。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「白平衡」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「白平衡」。以灰卡校正一版。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「白平衡」。以灰卡校正一版。
+另一版保留灯笼暖色，白瓷仍能认出。
+```
+
+**调色师为什么这样做**　全局校正有时会抹掉现场气氛。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　色偏 · Color cast
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　整幅影像出现共同的颜色倾向。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色偏」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色偏」。对比偏绿和修正版。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色偏」。对比偏绿和修正版。
+观察中性碗底，保留真实绿色花纹。
+```
+
+**调色师为什么这样做**　中性物能分清原色与偏色。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　黑位 · Black level
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　影像中被映射为黑色的亮度基准。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「黑位」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「黑位」。比较抬黑和压黑。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「黑位」。比较抬黑和压黑。
+黑布褶皱至少保留两层。
+```
+
+**调色师为什么这样做**　失去暗部层次会让背景糊成一片。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　分离色调 · Split toning
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　分别为高光和阴影添加色彩。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「分离色调」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「分离色调」。暗部偏青亮部偏金。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「分离色调」。暗部偏青亮部偏金。
+限制中间调染色，避免白碗两色断层。
+```
+
+**调色师为什么这样做**　突兀分界会像瓷器本身有色块。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　查找表 · Look-up table · LUT
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按预设关系转换输入和输出色值。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「查找表」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「查找表」。示意统一色彩映射前后。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「查找表」。示意统一色彩映射前后。
+另列输入色彩空间待核，不宣称已套用真实文件。
+```
+
+**调色师为什么这样做**　输入条件不同会改变映射结果。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　色调映射 · Tone mapping
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把宽亮度范围压入可显示范围。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色调映射」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色调映射」。同时保住灯笼和碗底。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「色调映射」。同时保住灯笼和碗底。
+压缩灯芯周围亮度，不要给碗沿加光圈。
+```
+
+**调色师为什么这样做**　过度局部增强会制造假边。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　胶片晕光 · Halation
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　亮边附近出现带色的扩散光晕。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「胶片晕光」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「胶片晕光」。摊灯边缘淡红。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「胶片晕光」。摊灯边缘淡红。
+只在强逆光轮廓出现，黑布不染红。
+```
+
+**调色师为什么这样做**　局部性区分晕光和全局滤镜。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　暗部压死 · Crushed blacks
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　较暗的不同层次被压成同一黑色。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「暗部压死」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「暗部压死」。做一幅阴影丢失示范。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「暗部压死」。做一幅阴影丢失示范。
+旁放保留摊布纹理的版本，亮部一致。
+```
+
+**调色师为什么这样做**　固定亮部才能看清阴影损失。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　镜头匹配 · Shot matching
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　使不同画面的共同物体颜色亮度连续。
+
+**初阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「镜头匹配」。
+```
+
+**中阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「镜头匹配」。对照全景与局部。
+```
+
+**高阶**
+
+```text
+为夜市白瓷摊做两幅调色对照。重点表现「镜头匹配」。对照全景与局部。
+先对齐同一白碗再校摊布。
+```
+
+**调色师为什么这样做**　共同参照能减少剪接跳色。
+
 [色彩理论](11-color.md) · [全部选项](README.md) · [人物设计与动作](13-character.md)
 
 ---
@@ -325,7 +592,7 @@
 
 # 12　Grading and finish
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-12-01) · [All terms](../../../TERMS.md#en-a12)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-12-01) · [All terms](../../../TERMS.md#en-a12)
 
 How do you shift period while keeping the story legible?
 
@@ -350,15 +617,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| White balance | 白平衡 | Adjust color to render a chosen white neutral. |
-| Color cast | 色偏 | A general tint across an image. |
-| Black level | 黑位 | The reference level rendered as black. |
-| Split toning | 分离色调 | Tint highlights and shadows separately. |
-| Look-up table · LUT | 查找表 | Remap color values using a stored transformation. |
+| [White balance](#en-x01) | 白平衡 | Adjust color to render a chosen white neutral. |
+| [Color cast](#en-x02) | 色偏 | A general tint across an image. |
+| [Black level](#en-x03) | 黑位 | The reference level rendered as black. |
+| [Split toning](#en-x04) | 分离色调 | Tint highlights and shadows separately. |
+| [Look-up table · LUT](#en-x05) | 查找表 | Remap color values using a stored transformation. |
+| [Tone mapping](#en-x06) | 色调映射 | Fit a wide brightness range into display limits. |
+| [Halation](#en-x07) | 胶片晕光 | Tinted light spread near bright edges. |
+| [Crushed blacks](#en-x08) | 暗部压死 | Distinct shadows collapse into black. |
+| [Shot matching](#en-x09) | 镜头匹配 | Align color and brightness of shared objects across shots. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a12)
 
@@ -650,5 +921,283 @@ brick and crease only print edges.
 **Why it works**　Uneven aging suggests a physical print. A crease belongs to the print and can cross objects at different depths.
 
 **Adjust or reconsider**　Reduce central stain on faces.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　White balance · 白平衡
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Adjust color to render a chosen white neutral.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on White balance.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on White balance.
+Neutralize one grade using a gray card.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on White balance.
+Neutralize one grade using a gray card. Retain warm lanterns in the other with
+recognizable white porcelain.
+```
+
+**Professional reasoning · Colorist**　Global correction can remove atmosphere.
+
+<a id="en-x02"></a>
+
+### Extension 02　Color cast · 色偏
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A general tint across an image.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Color cast.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Color cast.
+Compare a green cast with a correction.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Color cast.
+Compare a green cast with a correction. Inspect neutral bases and preserve
+green decoration.
+```
+
+**Professional reasoning · Colorist**　Neutral objects distinguish tint from pigment.
+
+<a id="en-x03"></a>
+
+### Extension 03　Black level · 黑位
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The reference level rendered as black.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Black level.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Black level.
+Compare lifted and deep blacks.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Black level.
+Compare lifted and deep blacks. Preserve two levels of cloth folds.
+```
+
+**Professional reasoning · Colorist**　Lost shadow separation merges the backdrop.
+
+<a id="en-x04"></a>
+
+### Extension 04　Split toning · 分离色调
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Tint highlights and shadows separately.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Split toning.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Split toning.
+Tint shadows teal and highlights gold.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Split toning.
+Tint shadows teal and highlights gold. Protect midtones and blend transitions
+across bowls.
+```
+
+**Professional reasoning · Colorist**　Abrupt grading resembles painted patches.
+
+<a id="en-x05"></a>
+
+### Extension 05　Look-up table · LUT · 查找表
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Remap color values using a stored transformation.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Look-up table ·
+LUT.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Look-up table ·
+LUT. Simulate before and after one color transform.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Look-up table ·
+LUT. Simulate before and after one color transform. Flag input color space and
+avoid claiming a real file was applied.
+```
+
+**Professional reasoning · Colorist**　Transforms depend on the input space.
+
+<a id="en-x06"></a>
+
+### Extension 06　Tone mapping · 色调映射
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Fit a wide brightness range into display limits.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Tone mapping.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Tone mapping.
+Keep lantern and bowl detail.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Tone mapping.
+Keep lantern and bowl detail. Compress hot lanterns without halos at rims.
+```
+
+**Professional reasoning · Colorist**　Aggressive local contrast creates false edges.
+
+<a id="en-x07"></a>
+
+### Extension 07　Halation · 胶片晕光
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Tinted light spread near bright edges.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Halation.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Halation. Add
+faint red fringes near lamps.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Halation. Add
+faint red fringes near lamps. Confine fringes to intense edges away from
+cloth.
+```
+
+**Professional reasoning · Colorist**　Localization separates halation from a global tint.
+
+<a id="en-x08"></a>
+
+### Extension 08　Crushed blacks · 暗部压死
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Distinct shadows collapse into black.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Crushed blacks.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Crushed blacks.
+Show shadow loss.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Crushed blacks.
+Show shadow loss. Pair with textured cloth at matching highlights.
+```
+
+**Professional reasoning · Colorist**　Matching highlights isolates shadow loss.
+
+<a id="en-x09"></a>
+
+### Extension 09　Shot matching · 镜头匹配
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Align color and brightness of shared objects across shots.
+
+**Beginner**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Shot matching.
+```
+
+**Intermediate**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Shot matching.
+Compare a wide view and detail.
+```
+
+**Advanced**
+
+```text
+Plan two grades for a night market porcelain stall. Focus on Shot matching.
+Compare a wide view and detail. Match a shared bowl before adjusting cloth.
+```
+
+**Professional reasoning · Colorist**　A shared reference reduces visible color jumps.
 
 [Color relationships](11-color.md#english) · [All options](README.md#english) · [Character and gesture](13-character.md#english)

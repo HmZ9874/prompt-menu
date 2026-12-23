@@ -6,7 +6,7 @@
 
 # 14　环境与天气
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-14-01) · [全库术语索引](../../../TERMS.md#zh-a14)
+> [本页术语表](#zh-terms) · [扩展术语 · 8 项](#zh-more) · [直接看提示词](#zh-14-01) · [全库术语索引](../../../TERMS.md#zh-a14)
 
 如何让不同距离的景物属于同一片天气？
 
@@ -31,14 +31,18 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 8 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 地平轮廓 | Skyline | 建筑或地形与天空交界的连续外形。 |
-| 尺度参照 | Scale reference | 用已知大小的物体交代环境尺度。 |
-| 能见度 | Visibility | 当前条件下可以辨识物体的距离。 |
-| 积云 | Cumulus | 底部相对平坦、顶部呈团块的云。 |
+| [地平轮廓](#zh-x01) | Skyline | 建筑或地形与天空交界的连续外形。 |
+| [尺度参照](#zh-x02) | Scale reference | 用已知大小的物体交代环境尺度。 |
+| [能见度](#zh-x03) | Visibility | 当前条件下可以辨识物体的距离。 |
+| [积云](#zh-x04) | Cumulus | 底部相对平坦、顶部呈团块的云。 |
+| [层云](#zh-x05) | Stratus | 低而连续的云层。 |
+| [降水带](#zh-x06) | Rain shaft | 从云底垂落的可见降水带。 |
+| [谷雾](#zh-x07) | Valley fog | 谷底积聚而较高处仍清晰的雾。 |
+| [纹理梯度](#zh-x08) | Texture gradient | 重复地面纹理随距离缩小变密。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a14)
 
@@ -312,6 +316,240 @@
 
 **调整与取舍**　若矛盾先统一旗向。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　地平轮廓 · Skyline
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　建筑或地形与天空交界的连续外形。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「地平轮廓」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「地平轮廓」。屋脊高低错落。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「地平轮廓」。屋脊高低错落。塔顶高于树冠，
+避开远山尖峰。
+```
+
+**场景设计师为什么这样做**　轮廓重叠会削弱地标辨识度。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　尺度参照 · Scale reference
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用已知大小的物体交代环境尺度。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「尺度参照」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「尺度参照」。塔脚放一位行人。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「尺度参照」。塔脚放一位行人。
+让人和塔共享地面，门高约一人多。
+```
+
+**场景设计师为什么这样做**　同一深度的大小才能直接比较。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　能见度 · Visibility
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　当前条件下可以辨识物体的距离。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「能见度」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「能见度」。雾中只看清前排屋顶。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「能见度」。雾中只看清前排屋顶。
+远塔仅存灰影，近处窗棂锐利。
+```
+
+**场景设计师为什么这样做**　雾应随视程削弱对比。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　积云 · Cumulus
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　底部相对平坦、顶部呈团块的云。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「积云」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「积云」。天空有平底团状云。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「积云」。天空有平底团状云。上缘向光，
+下缘有冷影，地面同步留云影。
+```
+
+**场景设计师为什么这样做**　云影把天空和地面连在一起。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　层云 · Stratus
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　低而连续的云层。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「层云」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「层云」。淡灰低云覆盖山腰。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「层云」。淡灰低云覆盖山腰。弱化直射影，
+山脊间断隐没。
+```
+
+**场景设计师为什么这样做**　低云影响光质和遮挡。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　降水带 · Rain shaft
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从云底垂落的可见降水带。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「降水带」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「降水带」。远谷有窄雨带。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「降水带」。远谷有窄雨带。雨下屋顶变淡，
+近村仍在阳光里。
+```
+
+**场景设计师为什么这样做**　局部天气能划开远近空间。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　谷雾 · Valley fog
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　谷底积聚而较高处仍清晰的雾。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「谷雾」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「谷雾」。低谷积雾，塔顶露出。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「谷雾」。低谷积雾，塔顶露出。
+按海拔遮住低屋，不按距离一律变淡。
+```
+
+**场景设计师为什么这样做**　雾层高度决定哪些屋顶露出。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　纹理梯度 · Texture gradient
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　重复地面纹理随距离缩小变密。
+
+**初阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「纹理梯度」。
+```
+
+**中阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「纹理梯度」。从近处石路看到远田。
+```
+
+**高阶**
+
+```text
+画山谷中的旧水塔与村庄。重点表现「纹理梯度」。从近处石路看到远田。
+石块朝远处变小变密，远端合为色带。
+```
+
+**场景设计师为什么这样做**　纹理密度本身就是距离线索。
+
 [人物设计与动作](13-character.md) · [全部选项](README.md) · [材质表现](15-materials.md)
 
 ---
@@ -324,7 +562,7 @@
 
 # 14　Place and weather
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-14-01) · [All terms](../../../TERMS.md#en-a14)
+> [Glossary](#en-terms) · [8 additional terms](#en-more) · [Jump to prompts](#en-14-01) · [All terms](../../../TERMS.md#en-a14)
 
 How do different distances share one climate?
 
@@ -349,14 +587,18 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**8 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Skyline | 地平轮廓 | Boundary between the sky and buildings or terrain. |
-| Scale reference | 尺度参照 | Show environmental scale through a familiar object. |
-| Visibility | 能见度 | Distance at which objects remain discernible. |
-| Cumulus | 积云 | Clouds with rounded tops and relatively flat bases. |
+| [Skyline](#en-x01) | 地平轮廓 | Boundary between the sky and buildings or terrain. |
+| [Scale reference](#en-x02) | 尺度参照 | Show environmental scale through a familiar object. |
+| [Visibility](#en-x03) | 能见度 | Distance at which objects remain discernible. |
+| [Cumulus](#en-x04) | 积云 | Clouds with rounded tops and relatively flat bases. |
+| [Stratus](#en-x05) | 层云 | A continuous low cloud sheet. |
+| [Rain shaft](#en-x06) | 降水带 | A visible band of precipitation below clouds. |
+| [Valley fog](#en-x07) | 谷雾 | Fog pooling below clearer slopes. |
+| [Texture gradient](#en-x08) | 纹理梯度 | Ground texture appears finer with distance. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a14)
 
@@ -653,5 +895,249 @@ lengthen near streaks.
 **Why it works**　Shared vectors establish wind. A sheltered wall gives the eye relief from dense slanting streaks.
 
 **Adjust or reconsider**　Align flags first.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Skyline · 地平轮廓
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Boundary between the sky and buildings or terrain.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Skyline.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Skyline. Stagger
+rooftops.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Skyline. Stagger
+rooftops. Clear the trees and separate tower and summit.
+```
+
+**Professional reasoning · Environment artist**　Merged silhouettes obscure landmarks.
+
+<a id="en-x02"></a>
+
+### Extension 02　Scale reference · 尺度参照
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Show environmental scale through a familiar object.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Scale reference.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Scale reference.
+Place a walker at the tower base.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Scale reference.
+Place a walker at the tower base. Ground both together with a doorway just
+taller than the walker.
+```
+
+**Professional reasoning · Environment artist**　Direct scale comparison needs shared depth.
+
+<a id="en-x03"></a>
+
+### Extension 03　Visibility · 能见度
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Distance at which objects remain discernible.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Visibility.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Visibility. Reveal
+only near roofs in mist.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Visibility. Reveal
+only near roofs in mist. Keep a faint tower and crisp nearby mullions.
+```
+
+**Professional reasoning · Environment artist**　Haze reduces contrast over distance.
+
+<a id="en-x04"></a>
+
+### Extension 04　Cumulus · 积云
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Clouds with rounded tops and relatively flat bases.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Cumulus.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Cumulus. Build
+rounded clouds with flat bases.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Cumulus. Build
+rounded clouds with flat bases. Light upper edges with cool undersides and
+matching land shadows.
+```
+
+**Professional reasoning · Environment artist**　Cloud shadows connect sky and ground.
+
+<a id="en-x05"></a>
+
+### Extension 05　Stratus · 层云
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A continuous low cloud sheet.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Stratus.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Stratus. Wrap the
+slopes in low gray cloud.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Stratus. Wrap the
+slopes in low gray cloud. Soften sun shadows and break the ridge line.
+```
+
+**Professional reasoning · Environment artist**　Cloud cover changes visibility and lighting.
+
+<a id="en-x06"></a>
+
+### Extension 06　Rain shaft · 降水带
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A visible band of precipitation below clouds.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Rain shaft.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Rain shaft. Show a
+narrow rain shaft beyond.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Rain shaft. Show a
+narrow rain shaft beyond. Fade distant roofs and keep the near village sunny.
+```
+
+**Professional reasoning · Environment artist**　Localized weather separates depth planes.
+
+<a id="en-x07"></a>
+
+### Extension 07　Valley fog · 谷雾
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Fog pooling below clearer slopes.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Valley fog.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Valley fog. Pool fog
+below the tower cap.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Valley fog. Pool fog
+below the tower cap. Hide low roofs by elevation rather than distance alone.
+```
+
+**Professional reasoning · Environment artist**　Fog depth determines which roofs emerge.
+
+<a id="en-x08"></a>
+
+### Extension 08　Texture gradient · 纹理梯度
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Ground texture appears finer with distance.
+
+**Beginner**
+
+```text
+Draw a village and old water tower in a valley. Focus on Texture gradient.
+```
+
+**Intermediate**
+
+```text
+Draw a village and old water tower in a valley. Focus on Texture gradient.
+Lead from cobbles to distant fields.
+```
+
+**Advanced**
+
+```text
+Draw a village and old water tower in a valley. Focus on Texture gradient.
+Lead from cobbles to distant fields. Shrink stones into a continuous band.
+```
+
+**Professional reasoning · Environment artist**　Texture density signals distance.
 
 [Character and gesture](13-character.md#english) · [All options](README.md#english) · [Material studies](15-materials.md#english)

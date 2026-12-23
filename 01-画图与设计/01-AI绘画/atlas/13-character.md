@@ -6,7 +6,7 @@
 
 # 13　人物设计与动作
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-13-01) · [全库术语索引](../../../TERMS.md#zh-a13)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-13-01) · [全库术语索引](../../../TERMS.md#zh-a13)
 
 如何用一个瞬间交代职业、个性和动作？
 
@@ -35,15 +35,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 角色转面图 | Character turnaround | 用多个固定方向记录同一角色造型。 |
-| 设定表 | Model sheet | 汇总比例、配色和不可变的识别特征。 |
-| 对立式平衡 | Contrapposto | 重心落在一腿，肩胯产生相反倾斜。 |
-| 预备动作 | Anticipation | 主要动作前显示发力准备的姿态。 |
-| 重心 | Center of gravity | 判断人物姿态能否由支撑点稳定承托的参考。 |
+| [角色转面图](#zh-x01) | Character turnaround | 用多个固定方向记录同一角色造型。 |
+| [设定表](#zh-x02) | Model sheet | 汇总比例、配色和不可变的识别特征。 |
+| [对立式平衡](#zh-x03) | Contrapposto | 重心落在一腿，肩胯产生相反倾斜。 |
+| [预备动作](#zh-x04) | Anticipation | 主要动作前显示发力准备的姿态。 |
+| [重心](#zh-x05) | Center of gravity | 判断人物姿态能否由支撑点稳定承托的参考。 |
+| [剪影测试](#zh-x06) | Silhouette test | 只看外轮廓能否辨认动作。 |
+| [表情表](#zh-x07) | Expression sheet | 同一角色的多种情绪参考。 |
+| [动作弧线](#zh-x08) | Motion arc | 运动部位经过的曲线路径。 |
+| [负重褶皱](#zh-x09) | Tension folds | 面料沿拉力方向形成的褶线。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a13)
 
@@ -389,6 +393,269 @@
 
 **调整与取舍**　像爆炸就统一水滴方向。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　角色转面图 · Character turnaround
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用多个固定方向记录同一角色造型。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「角色转面图」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「角色转面图」。正侧背三视图并排。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「角色转面图」。正侧背三视图并排。
+同一比例，肩带从本人左肩通往右胯。
+```
+
+**角色设计师为什么这样做**　以角色自身左右为准能避免换面后背包跳边。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　设定表 · Model sheet
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　汇总比例、配色和不可变的识别特征。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「设定表」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「设定表」。列制服与配件细节。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「设定表」。列制服与配件细节。
+锁定帽檐缺口、三颗铜扣和靴色。
+```
+
+**角色设计师为什么这样做**　稳定特征便于核对不同姿势是否同一人。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　对立式平衡 · Contrapposto
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　重心落在一腿，肩胯产生相反倾斜。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「对立式平衡」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「对立式平衡」。让重量落在右腿。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「对立式平衡」。让重量落在右腿。右胯稍高，
+肩线反倾，左膝放松。
+```
+
+**角色设计师为什么这样做**　支撑腿和放松腿有差别才像站稳。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　预备动作 · Anticipation
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主要动作前显示发力准备的姿态。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「预备动作」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「预备动作」。画跨水沟前的屈膝。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「预备动作」。画跨水沟前的屈膝。
+重心先下沉，后脚蹬地前邮袋贴身。
+```
+
+**角色设计师为什么这样做**　先蓄力才能看出接下来要跳。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　重心 · Center of gravity
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　判断人物姿态能否由支撑点稳定承托的参考。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「重心」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「重心」。表现背重物上坡。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「重心」。表现背重物上坡。躯干前倾，
+后脚抬起前让身体移向前脚。
+```
+
+**角色设计师为什么这样做**　负重会改变维持平衡的姿态。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　剪影测试 · Silhouette test
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　只看外轮廓能否辨认动作。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「剪影测试」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「剪影测试」。人物涂成全黑。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「剪影测试」。人物涂成全黑。
+手臂与邮袋之间留三角空隙。
+```
+
+**角色设计师为什么这样做**　内部细节消失仍要读懂动作。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　表情表 · Expression sheet
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一角色的多种情绪参考。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「表情表」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「表情表」。并排期待、失望和释然。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「表情表」。并排期待、失望和释然。
+固定脸型与头部方向，只调眉眼和嘴。
+```
+
+**角色设计师为什么这样做**　固定结构能分清情绪与换脸。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　动作弧线 · Motion arc
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　运动部位经过的曲线路径。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「动作弧线」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「动作弧线」。三格画挥手。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「动作弧线」。三格画挥手。以肘为轴，
+手腕沿弧移动。
+```
+
+**角色设计师为什么这样做**　关节决定自然运动轨迹。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　负重褶皱 · Tension folds
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　面料沿拉力方向形成的褶线。
+
+**初阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「负重褶皱」。
+```
+
+**中阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「负重褶皱」。衣服在肩带下被拉紧。
+```
+
+**高阶**
+
+```text
+设计背着邮袋的山村邮递员。重点表现「负重褶皱」。衣服在肩带下被拉紧。
+褶线从受力点发散，松侧自然下垂。
+```
+
+**角色设计师为什么这样做**　褶皱解释重物如何作用于身体。
+
 [电影调色与成像](12-grading.md) · [全部选项](README.md) · [环境与天气](14-environment.md)
 
 ---
@@ -401,7 +668,7 @@
 
 # 13　Character and gesture
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-13-01) · [All terms](../../../TERMS.md#en-a13)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-13-01) · [All terms](../../../TERMS.md#en-a13)
 
 How does one instant convey work, personality and movement?
 
@@ -430,15 +697,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Character turnaround | 角色转面图 | Document a character from several consistent directions. |
-| Model sheet | 设定表 | Record proportions, palette and defining features. |
-| Contrapposto | 对立式平衡 | Weight on one leg creates opposing shoulder and hip tilts. |
-| Anticipation | 预备动作 | A preparatory pose leading into an action. |
-| Center of gravity | 重心 | A reference for judging balance over the support area. |
+| [Character turnaround](#en-x01) | 角色转面图 | Document a character from several consistent directions. |
+| [Model sheet](#en-x02) | 设定表 | Record proportions, palette and defining features. |
+| [Contrapposto](#en-x03) | 对立式平衡 | Weight on one leg creates opposing shoulder and hip tilts. |
+| [Anticipation](#en-x04) | 预备动作 | A preparatory pose leading into an action. |
+| [Center of gravity](#en-x05) | 重心 | A reference for judging balance over the support area. |
+| [Silhouette test](#en-x06) | 剪影测试 | Assess pose from outline alone. |
+| [Expression sheet](#en-x07) | 表情表 | Multiple emotional states for one character. |
+| [Motion arc](#en-x08) | 动作弧线 | Curved path traced by moving parts. |
+| [Tension folds](#en-x09) | 负重褶皱 | Cloth ridges formed by tension. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a13)
 
@@ -814,5 +1085,284 @@ tangentially under a steady shoulder.
 **Why it works**　Lag implies motion. Released beads under a steady shoulder locate the flick at the wrist.
 
 **Adjust or reconsider**　Align droplets if explosive.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Character turnaround · 角色转面图
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Document a character from several consistent directions.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Character turnaround.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Character turnaround.
+Line up front, profile and back.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Character turnaround.
+Line up front, profile and back. Match scale and run the strap from left
+shoulder to right hip.
+```
+
+**Professional reasoning · Character designer**　Body-relative directions preserve bag continuity.
+
+<a id="en-x02"></a>
+
+### Extension 02　Model sheet · 设定表
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Record proportions, palette and defining features.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Model sheet.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Model sheet. Show
+uniform and accessories.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Model sheet. Show
+uniform and accessories. Keep a brim notch, three brass buttons and boot color
+constant.
+```
+
+**Professional reasoning · Character designer**　Stable markers keep identity across poses.
+
+<a id="en-x03"></a>
+
+### Extension 03　Contrapposto · 对立式平衡
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Weight on one leg creates opposing shoulder and hip tilts.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Contrapposto.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Contrapposto. Rest
+weight on the right leg.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Contrapposto. Rest
+weight on the right leg. Raise the right hip, countertilt shoulders and soften
+the left knee.
+```
+
+**Professional reasoning · Character designer**　Uneven loading makes the pose grounded.
+
+<a id="en-x04"></a>
+
+### Extension 04　Anticipation · 预备动作
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A preparatory pose leading into an action.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Anticipation.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Anticipation. Bend
+knees before crossing a ditch.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Anticipation. Bend
+knees before crossing a ditch. Lower the body and tuck the bag before
+push-off.
+```
+
+**Professional reasoning · Character designer**　Compression anticipates the leap.
+
+<a id="en-x05"></a>
+
+### Extension 05　Center of gravity · 重心
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A reference for judging balance over the support area.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Center of gravity.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Center of gravity.
+Show a loaded uphill stride.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Center of gravity.
+Show a loaded uphill stride. Lean forward and transfer weight before lifting
+the rear foot.
+```
+
+**Professional reasoning · Character designer**　Load changes the balancing pose.
+
+<a id="en-x06"></a>
+
+### Extension 06　Silhouette test · 剪影测试
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Assess pose from outline alone.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Silhouette test.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Silhouette test. Fill
+the figure in black.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Silhouette test. Fill
+the figure in black. Open a triangular gap between arm and bag.
+```
+
+**Professional reasoning · Character designer**　The action must survive loss of detail.
+
+<a id="en-x07"></a>
+
+### Extension 07　Expression sheet · 表情表
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Multiple emotional states for one character.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Expression sheet.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Expression sheet.
+Show anticipation, disappointment and relief.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Expression sheet.
+Show anticipation, disappointment and relief. Fix head shape and direction and
+vary features only.
+```
+
+**Professional reasoning · Character designer**　Stable structure separates mood from identity.
+
+<a id="en-x08"></a>
+
+### Extension 08　Motion arc · 动作弧线
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Curved path traced by moving parts.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Motion arc.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Motion arc. Show a
+wave in three panels.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Motion arc. Show a
+wave in three panels. Pivot at the elbow and arc the wrist.
+```
+
+**Professional reasoning · Character designer**　Joint rotation guides natural motion.
+
+<a id="en-x09"></a>
+
+### Extension 09　Tension folds · 负重褶皱
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Cloth ridges formed by tension.
+
+**Beginner**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Tension folds.
+```
+
+**Intermediate**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Tension folds. Pull
+the shirt beneath the strap.
+```
+
+**Advanced**
+
+```text
+Design a mountain postal worker with a mailbag. Focus on Tension folds. Pull
+the shirt beneath the strap. Radiate folds from the pressure point and drop
+loose cloth.
+```
+
+**Professional reasoning · Character designer**　Fabric shows where the load acts.
 
 [Grading and finish](12-grading.md#english) · [All options](README.md#english) · [Place and weather](14-environment.md#english)

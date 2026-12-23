@@ -6,7 +6,7 @@
 
 # 08　光源与时段
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-08-01) · [全库术语索引](../../../TERMS.md#zh-a08)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-08-01) · [全库术语索引](../../../TERMS.md#zh-a08)
 
 哪些表面告诉观众光从哪里来？
 
@@ -41,15 +41,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 自然光 | Natural light | 来自太阳、天空等自然光源的照明。 |
-| 持续光 | Continuous light | 曝光前后持续发亮的光源。 |
-| 混合光 | Mixed lighting | 同时采用多种来源或色温的光。 |
-| 动机光 | Motivated lighting | 布光方向和颜色有场景内的合理来源。 |
-| 负补光 | Negative fill | 用黑色表面吸收环境反射，压暗阴影。 |
+| [自然光](#zh-x01) | Natural light | 来自太阳、天空等自然光源的照明。 |
+| [持续光](#zh-x02) | Continuous light | 曝光前后持续发亮的光源。 |
+| [混合光](#zh-x03) | Mixed lighting | 同时采用多种来源或色温的光。 |
+| [动机光](#zh-x04) | Motivated lighting | 布光方向和颜色有场景内的合理来源。 |
+| [负补光](#zh-x05) | Negative fill | 用黑色表面吸收环境反射，压暗阴影。 |
+| [轮廓背光](#zh-x06) | Edge backlight | 从背后擦亮外缘的光。 |
+| [天窗光](#zh-x07) | Skylight from above | 从屋顶开口进入的日光。 |
+| [烛光](#zh-x08) | Candlelight | 小火焰附近的局部暖光。 |
+| [反射光](#zh-x09) | Reflected light | 经其他表面反弹后到达主体的光。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a08)
 
@@ -593,6 +597,269 @@
 
 **调整与取舍**　暗部太艳时减蓝。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　自然光 · Natural light
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　来自太阳、天空等自然光源的照明。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「自然光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「自然光」。只用窗外暮光。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「自然光」。只用窗外暮光。近窗面包亮，
+货架深处逐渐暗下去。
+```
+
+**摄影师为什么这样做**　亮度递减交代空间纵深。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　持续光 · Continuous light
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　曝光前后持续发亮的光源。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「持续光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「持续光」。用一直亮着的工作灯照案板。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「持续光」。用一直亮着的工作灯照案板。
+分两格画手移开前后，灯影方向相同。
+```
+
+**摄影师为什么这样做**　固定光便于比较动作造成的阴影变化。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　混合光 · Mixed lighting
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同时采用多种来源或色温的光。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「混合光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「混合光」。门外冷蓝，柜内橙黄。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「混合光」。门外冷蓝，柜内橙黄。
+白围裙左右受两色光，中间保留过渡。
+```
+
+**摄影师为什么这样做**　中性物能让不同光色一眼被看见。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　动机光 · Motivated lighting
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　布光方向和颜色有场景内的合理来源。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「动机光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「动机光」。用柜台吊灯解释脸上的暖光。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「动机光」。用柜台吊灯解释脸上的暖光。
+灯在左上，鼻影向右下，墙面补光很弱。
+```
+
+**摄影师为什么这样做**　可见灯位要能解释实际阴影。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　负补光 · Negative fill
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用黑色表面吸收环境反射，压暗阴影。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「负补光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「负补光」。压暗远离窗户的脸侧。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「负补光」。压暗远离窗户的脸侧。
+暗侧模拟黑旗吸去反光，眼窝仍有细节。
+```
+
+**摄影师为什么这样做**　减反光能塑形而不必提高窗光。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　轮廓背光 · Edge backlight
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从背后擦亮外缘的光。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「轮廓背光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「轮廓背光」。让头巾边缘透亮。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「轮廓背光」。让头巾边缘透亮。
+仅靠窗一侧发亮，头顶别围成光圈。
+```
+
+**摄影师为什么这样做**　方向明确才像真实窗光。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　天窗光 · Skylight from above
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从屋顶开口进入的日光。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「天窗光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「天窗光」。高处开窗照面团。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「天窗光」。高处开窗照面团。
+案板亮斑与天窗形状相应，遮挡处保留阴影。
+```
+
+**摄影师为什么这样做**　投影形状提示画外光源。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　烛光 · Candlelight
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　小火焰附近的局部暖光。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「烛光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「烛光」。收银台边有一根蜡烛。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「烛光」。收银台边有一根蜡烛。
+只照亮手指和零钱，远墙仍靠天光。
+```
+
+**摄影师为什么这样做**　小光源不能无故照亮整屋。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　反射光 · Reflected light
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　经其他表面反弹后到达主体的光。
+
+**初阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「反射光」。
+```
+
+**中阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「反射光」。面颊下方有桌面暖反光。
+```
+
+**高阶**
+
+```text
+画一间黄昏营业的面包房。重点表现「反射光」。面颊下方有桌面暖反光。
+靠近木桌的下巴偏暖，额头仍冷。
+```
+
+**摄影师为什么这样做**　反光染色应与邻近材料相符。
+
 [景别](07-shots.md) · [全部选项](README.md) · [布光与方向](09-lighting.md)
 
 ---
@@ -605,7 +872,7 @@
 
 # 08　Sources and time of day
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-08-01) · [All terms](../../../TERMS.md#en-a08)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-08-01) · [All terms](../../../TERMS.md#en-a08)
 
 Which surfaces reveal the source?
 
@@ -640,15 +907,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Natural light | 自然光 | Illumination from natural sources such as sun and sky. |
-| Continuous light | 持续光 | A source that stays lit across an exposure. |
-| Mixed lighting | 混合光 | Combine sources of different kinds or colors. |
-| Motivated lighting | 动机光 | A plausible scene source motivates direction and color. |
-| Negative fill | 负补光 | Use dark surfaces to absorb bounce and deepen shadows. |
+| [Natural light](#en-x01) | 自然光 | Illumination from natural sources such as sun and sky. |
+| [Continuous light](#en-x02) | 持续光 | A source that stays lit across an exposure. |
+| [Mixed lighting](#en-x03) | 混合光 | Combine sources of different kinds or colors. |
+| [Motivated lighting](#en-x04) | 动机光 | A plausible scene source motivates direction and color. |
+| [Negative fill](#en-x05) | 负补光 | Use dark surfaces to absorb bounce and deepen shadows. |
+| [Edge backlight](#en-x06) | 轮廓背光 | Rear illumination grazing an edge. |
+| [Skylight from above](#en-x07) | 天窗光 | Daylight through a roof opening. |
+| [Candlelight](#en-x08) | 烛光 | Localized warm light from a flame. |
+| [Reflected light](#en-x09) | 反射光 | Light redirected from surrounding surfaces. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a08)
 
@@ -1235,5 +1506,277 @@ only broad sky in metal.
 **Why it works**　Ambient sets shadow color. Define the shadow baseline before deciding what a work lamp changes.
 
 **Adjust or reconsider**　Reduce blue if saturated.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Natural light · 自然光
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Illumination from natural sources such as sun and sky.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Natural light.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Natural light. Use only fading daylight.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Natural light. Use only fading daylight.
+Light loaves by the window and darken deeper shelves.
+```
+
+**Professional reasoning · Photographer**　Light falloff locates shelves in depth.
+
+<a id="en-x02"></a>
+
+### Extension 02　Continuous light · 持续光
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A source that stays lit across an exposure.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Continuous light.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Continuous light. Light the board with a
+continuous task lamp.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Continuous light. Light the board with a
+continuous task lamp. Show hand movement in two panels under one fixed light.
+```
+
+**Professional reasoning · Photographer**　Constant light isolates changes from the hand.
+
+<a id="en-x03"></a>
+
+### Extension 03　Mixed lighting · 混合光
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Combine sources of different kinds or colors.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Mixed lighting.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Mixed lighting. Use blue outdoors and
+amber inside.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Mixed lighting. Use blue outdoors and
+amber inside. Blend both casts across the white apron.
+```
+
+**Professional reasoning · Photographer**　A neutral reference reveals mixed illumination.
+
+<a id="en-x04"></a>
+
+### Extension 04　Motivated lighting · 动机光
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A plausible scene source motivates direction and color.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Motivated lighting.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Motivated lighting. Motivate warm facial
+light with a pendant.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Motivated lighting. Motivate warm facial
+light with a pendant. Set lamp upper left, nose shadow lower right and weak
+wall bounce.
+```
+
+**Professional reasoning · Photographer**　Visible fixtures make shadow direction testable.
+
+<a id="en-x05"></a>
+
+### Extension 05　Negative fill · 负补光
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Use dark surfaces to absorb bounce and deepen shadows.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Negative fill.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Negative fill. Deepen the cheek away
+from the window.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Negative fill. Deepen the cheek away
+from the window. Simulate a black flag cutting bounce while retaining eye
+detail.
+```
+
+**Professional reasoning · Photographer**　Removing bounce shapes form without brightening the window.
+
+<a id="en-x06"></a>
+
+### Extension 06　Edge backlight · 轮廓背光
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Rear illumination grazing an edge.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Edge backlight.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Edge backlight. Light the scarf edge.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Edge backlight. Light the scarf edge.
+Keep highlights window-side without a halo.
+```
+
+**Professional reasoning · Photographer**　A directional edge feels motivated.
+
+<a id="en-x07"></a>
+
+### Extension 07　Skylight from above · 天窗光
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Daylight through a roof opening.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Skylight from above.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Skylight from above. Light dough through
+a roof opening.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Skylight from above. Light dough through
+a roof opening. Echo the opening on the board and respect occlusion.
+```
+
+**Professional reasoning · Photographer**　A projected shape implies an unseen source.
+
+<a id="en-x08"></a>
+
+### Extension 08　Candlelight · 烛光
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Localized warm light from a flame.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Candlelight.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Candlelight. Place a candle beside the
+till.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Candlelight. Place a candle beside the
+till. Light fingers and coins while leaving the far wall to daylight.
+```
+
+**Professional reasoning · Photographer**　A small source should not dominate the entire room.
+
+<a id="en-x09"></a>
+
+### Extension 09　Reflected light · 反射光
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light redirected from surrounding surfaces.
+
+**Beginner**
+
+```text
+Illustrate a bakery at dusk. Focus on Reflected light.
+```
+
+**Intermediate**
+
+```text
+Illustrate a bakery at dusk. Focus on Reflected light. Bounce warm counter
+light under the cheek.
+```
+
+**Advanced**
+
+```text
+Illustrate a bakery at dusk. Focus on Reflected light. Bounce warm counter
+light under the cheek. Warm the jaw near wood but keep the forehead cool.
+```
+
+**Professional reasoning · Photographer**　Bounce color depends on nearby materials.
 
 [Shot sizes](07-shots.md#english) · [All options](README.md#english) · [Lighting patterns and direction](09-lighting.md#english)

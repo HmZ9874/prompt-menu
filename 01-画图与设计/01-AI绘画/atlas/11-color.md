@@ -6,7 +6,7 @@
 
 # 11　色彩理论
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-11-01) · [全库术语索引](../../../TERMS.md#zh-a11)
+> [本页术语表](#zh-terms) · [扩展术语 · 10 项](#zh-more) · [直接看提示词](#zh-11-01) · [全库术语索引](../../../TERMS.md#zh-a11)
 
 怎么配色才看得清主角？
 
@@ -37,16 +37,20 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 10 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 色相 | Hue | 颜色属于红、绿、蓝等哪一类。 |
-| 明度 | Value | 颜色看起来有多亮或多暗。 |
-| 饱和度 | Saturation | 颜色看起来鲜明还是灰淡。 |
-| 单色配色 | Monochromatic scheme | 同一色相变化明度与饱和度。 |
-| 三等分配色 | Triadic scheme | 在色环上选取近似等间距的三色。 |
-| 双互补色 | Tetradic scheme | 用两组互补色安排四种色相。 |
+| [色相](#zh-x01) | Hue | 颜色属于红、绿、蓝等哪一类。 |
+| [明度](#zh-x02) | Value | 颜色看起来有多亮或多暗。 |
+| [饱和度](#zh-x03) | Saturation | 颜色看起来鲜明还是灰淡。 |
+| [单色配色](#zh-x04) | Monochromatic scheme | 同一色相变化明度与饱和度。 |
+| [三等分配色](#zh-x05) | Triadic scheme | 在色环上选取近似等间距的三色。 |
+| [双互补色](#zh-x06) | Tetradic scheme | 用两组互补色安排四种色相。 |
+| [固有色与环境色](#zh-x07) | Local and reflected color | 物体本色与周围反光共同决定外观。 |
+| [色彩面积比](#zh-x08) | Color proportion | 各颜色覆盖画面的相对份额。 |
+| [同时对比](#zh-x09) | Simultaneous contrast | 同色会因邻色不同看起来有差异。 |
+| [色域](#zh-x10) | Color gamut | 某种介质或设备可表现的颜色范围。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a11)
 
@@ -518,6 +522,298 @@
 
 **调整与取舍**　细节丢失就降低亮部饱和。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　色相 · Hue
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　颜色属于红、绿、蓝等哪一类。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色相」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色相」。只改变塔身红蓝倾向。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色相」。只改变塔身红蓝倾向。
+让两版明度和彩度尽量接近。
+```
+
+**视觉设计师为什么这样做**　避免把更亮误判为颜色更合适。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　明度 · Value
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　颜色看起来有多亮或多暗。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「明度」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「明度」。先交灰阶小稿。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「明度」。先交灰阶小稿。塔、海、
+天分成三个可辨亮度。
+```
+
+**视觉设计师为什么这样做**　灰阶能暴露只靠色相的分区。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　饱和度 · Saturation
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　颜色看起来鲜明还是灰淡。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「饱和度」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「饱和度」。让塔尖最鲜艳。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「饱和度」。让塔尖最鲜艳。
+海面压低彩度但保留明暗起伏。
+```
+
+**视觉设计师为什么这样做**　降低彩度无需把背景压黑。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　单色配色 · Monochromatic scheme
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一色相变化明度与饱和度。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「单色配色」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「单色配色」。只用蓝色系。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「单色配色」。只用蓝色系。以亮浅蓝分出塔，
+深蓝留给礁石。
+```
+
+**视觉设计师为什么这样做**　少色时明度承担层级。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　三等分配色 · Triadic scheme
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在色环上选取近似等间距的三色。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「三等分配色」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「三等分配色」。采用红黄蓝三色。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「三等分配色」。采用红黄蓝三色。蓝占大面，
+红给塔，黄只给灯。
+```
+
+**视觉设计师为什么这样做**　三色等量容易争抢焦点。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　双互补色 · Tetradic scheme
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用两组互补色安排四种色相。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「双互补色」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「双互补色」。用蓝橙、红绿两组。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「双互补色」。用蓝橙、红绿两组。
+让红绿只出现在小旗上。
+```
+
+**视觉设计师为什么这样做**　第二组冲突过强会削弱灯塔。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　固有色与环境色 · Local and reflected color
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　物体本色与周围反光共同决定外观。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「固有色与环境色」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「固有色与环境色」。把白塔暗侧染蓝。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「固有色与环境色」。把白塔暗侧染蓝。
+亮面留白，蓝色随靠海方向加强。
+```
+
+**视觉设计师为什么这样做**　留一处中性面便于判断原色。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　色彩面积比 · Color proportion
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　各颜色覆盖画面的相对份额。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色彩面积比」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色彩面积比」。比较大蓝小橙和大橙小蓝。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色彩面积比」。比较大蓝小橙和大橙小蓝。
+锁定轮廓，仅交换天空和海面配色。
+```
+
+**视觉设计师为什么这样做**　同一组颜色也会产生不同气氛。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　同时对比 · Simultaneous contrast
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同色会因邻色不同看起来有差异。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「同时对比」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「同时对比」。两块相同灰色放在冷暖背景上。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「同时对比」。两块相同灰色放在冷暖背景上。
+保留一条连接灰块的同色桥。
+```
+
+**视觉设计师为什么这样做**　连接处能证明色值未变。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　色域 · Color gamut
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　某种介质或设备可表现的颜色范围。
+
+**初阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色域」。
+```
+
+**中阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色域」。给屏幕蓝做低彩度印刷备选。
+```
+
+**高阶**
+
+```text
+为海港灯塔海报设计配色。重点表现「色域」。给屏幕蓝做低彩度印刷备选。
+保留塔与天的明度差，标注仍需打样。
+```
+
+**视觉设计师为什么这样做**　屏幕预览不能保证印刷颜色。
+
 [光质与光效](10-quality.md) · [全部选项](README.md) · [电影调色与成像](12-grading.md)
 
 ---
@@ -530,7 +826,7 @@
 
 # 11　Color relationships
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-11-01) · [All terms](../../../TERMS.md#en-a11)
+> [Glossary](#en-terms) · [10 additional terms](#en-more) · [Jump to prompts](#en-11-01) · [All terms](../../../TERMS.md#en-a11)
 
 How does a palette separate the subject?
 
@@ -561,16 +857,20 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**10 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Hue | 色相 | Color family such as red, green or blue. |
-| Value | 明度 | How light or dark a color appears. |
-| Saturation | 饱和度 | How vivid or muted a color appears. |
-| Monochromatic scheme | 单色配色 | Vary value and saturation within a hue. |
-| Triadic scheme | 三等分配色 | Choose three evenly spaced hues on a color wheel. |
-| Tetradic scheme | 双互补色 | Organize four hues in two complementary pairs. |
+| [Hue](#en-x01) | 色相 | Color family such as red, green or blue. |
+| [Value](#en-x02) | 明度 | How light or dark a color appears. |
+| [Saturation](#en-x03) | 饱和度 | How vivid or muted a color appears. |
+| [Monochromatic scheme](#en-x04) | 单色配色 | Vary value and saturation within a hue. |
+| [Triadic scheme](#en-x05) | 三等分配色 | Choose three evenly spaced hues on a color wheel. |
+| [Tetradic scheme](#en-x06) | 双互补色 | Organize four hues in two complementary pairs. |
+| [Local and reflected color](#en-x07) | 固有色与环境色 | Surface color interacts with surrounding bounce. |
+| [Color proportion](#en-x08) | 色彩面积比 | Relative area assigned to each color. |
+| [Simultaneous contrast](#en-x09) | 同时对比 | Neighbor colors alter perceived color. |
+| [Color gamut](#en-x10) | 色域 | Colors reproducible by a medium or device. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a11)
 
@@ -1079,5 +1379,312 @@ white surround and visible weave.
 **Why it works**　White space buffers intensity. Few intense hues keep a bold composition orderly on small screens.
 
 **Adjust or reconsider**　Mute highlights to recover detail.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Hue · 色相
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Color family such as red, green or blue.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Hue.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Hue. Change only the
+tower hue from red to blue.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Hue. Change only the
+tower hue from red to blue. Match lightness and chroma across variants.
+```
+
+**Professional reasoning · Visual designer**　Brightness can masquerade as color preference.
+
+<a id="en-x02"></a>
+
+### Extension 02　Value · 明度
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How light or dark a color appears.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Value.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Value. Start with a
+grayscale study.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Value. Start with a
+grayscale study. Separate tower, sea and sky into distinct values.
+```
+
+**Professional reasoning · Visual designer**　Grayscale exposes hue-only separation.
+
+<a id="en-x03"></a>
+
+### Extension 03　Saturation · 饱和度
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How vivid or muted a color appears.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Saturation.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Saturation. Give the
+beacon the most vivid hue.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Saturation. Give the
+beacon the most vivid hue. Mute the sea while preserving wave values.
+```
+
+**Professional reasoning · Visual designer**　Muted color need not mean dark color.
+
+<a id="en-x04"></a>
+
+### Extension 04　Monochromatic scheme · 单色配色
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Vary value and saturation within a hue.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Monochromatic scheme.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Monochromatic scheme.
+Use blue alone.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Monochromatic scheme.
+Use blue alone. Pale blue tower against deep blue rocks.
+```
+
+**Professional reasoning · Visual designer**　Value carries hierarchy in one hue.
+
+<a id="en-x05"></a>
+
+### Extension 05　Triadic scheme · 三等分配色
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Choose three evenly spaced hues on a color wheel.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Triadic scheme.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Triadic scheme. Use a
+red-yellow-blue triad.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Triadic scheme. Use a
+red-yellow-blue triad. Let blue dominate with red tower and yellow lamp.
+```
+
+**Professional reasoning · Visual designer**　Equal areas can compete.
+
+<a id="en-x06"></a>
+
+### Extension 06　Tetradic scheme · 双互补色
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Organize four hues in two complementary pairs.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Tetradic scheme.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Tetradic scheme. Pair
+blue and orange with red and green.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Tetradic scheme. Pair
+blue and orange with red and green. Restrict red and green to tiny flags.
+```
+
+**Professional reasoning · Visual designer**　A strong second pair competes with the beacon.
+
+<a id="en-x07"></a>
+
+### Extension 07　Local and reflected color · 固有色与环境色
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Surface color interacts with surrounding bounce.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Local and reflected
+color.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Local and reflected
+color. Tint the white tower's shaded side blue.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Local and reflected
+color. Tint the white tower's shaded side blue. Retain white in light and
+increase blue toward the sea.
+```
+
+**Professional reasoning · Visual designer**　A neutral patch reveals the underlying color.
+
+<a id="en-x08"></a>
+
+### Extension 08　Color proportion · 色彩面积比
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Relative area assigned to each color.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color proportion.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color proportion.
+Compare blue-dominant and orange-dominant versions.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color proportion.
+Compare blue-dominant and orange-dominant versions. Keep outlines fixed and
+swap sky and sea colors.
+```
+
+**Professional reasoning · Visual designer**　Area changes mood with an unchanged palette.
+
+<a id="en-x09"></a>
+
+### Extension 09　Simultaneous contrast · 同时对比
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Neighbor colors alter perceived color.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Simultaneous contrast.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Simultaneous contrast.
+Place identical grays on warm and cool grounds.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Simultaneous contrast.
+Place identical grays on warm and cool grounds. Join the patches with a
+continuous gray strip.
+```
+
+**Professional reasoning · Visual designer**　The connection demonstrates identical values.
+
+<a id="en-x10"></a>
+
+### Extension 10　Color gamut · 色域
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Colors reproducible by a medium or device.
+
+**Beginner**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color gamut.
+```
+
+**Intermediate**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color gamut. Offer a
+muted print alternative for screen blue.
+```
+
+**Advanced**
+
+```text
+Design a color scheme for a lighthouse poster. Focus on Color gamut. Offer a
+muted print alternative for screen blue. Protect tower contrast and label
+proofing as pending.
+```
+
+**Professional reasoning · Visual designer**　A display cannot guarantee print reproduction.
 
 [Light quality and effects](10-quality.md#english) · [All options](README.md#english) · [Grading and finish](12-grading.md#english)
