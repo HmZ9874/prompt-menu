@@ -10,6 +10,10 @@
 
 从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
 
+### [从论文到高阶提示词 · 60 道推演](workbook/EVIDENCE.md#cases)
+
+从 [AI 绘画的手指与遮挡](workbook/CLASSICS.md#task-01) 开始，或试试 [SQL 为什么多算一笔钱](workbook/06.md#zh-06-09)、[怎样查出分流异常](workbook/38.md#zh-38-09)。841 个任务增加了检查步骤，另有 [原有 21 个场景的加练](workbook/CLASSICS.md) 和 [39 篇文献的研究结论与适用边界](workbook/EVIDENCE.md#papers)。
+
 ### [新增 841 个任务 · 双语目录](workbook/README.md)
 
 841 张任务图，从具体问题讲起。另有 321 组易混术语，每个词一张图，共 642 张。相关课程沿用原图和例子，复用不计作新增。
@@ -116,6 +120,10 @@
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
 Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
+
+### [From research to advanced prompts · 60 worked examples](workbook/EVIDENCE.md#cases)
+
+Start with [fingers and occlusion in AI art](workbook/CLASSICS.md#task-01), [double counting in SQL](workbook/06.md#en-06-09) or [sample ratio mismatches](workbook/38.md#en-38-09). Find checks for all 841 tasks, [extensions for the original 21](workbook/CLASSICS.md) and [findings and limits of 39 sources](workbook/EVIDENCE.md#papers).
 
 ### [Browse 841 additional tasks in English](workbook/README.md#english)
 
