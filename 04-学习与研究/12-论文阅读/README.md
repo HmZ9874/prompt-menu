@@ -6,6 +6,8 @@
 
 # 论文阅读 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t12)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[提取发现](#zh-01) · [判断可信度](#zh-02) · [组会分享](#zh-03)
@@ -15,6 +17,53 @@
 **换条件再试**　[扩大人群](#zh-11) · [改为随机](#zh-12) · [题目重合](#zh-13) · [补充标准差](#zh-14) · [基线相同](#zh-15) · [补到方法段](#zh-16) · [教师决策](#zh-17)
 
 **交付前检查**　[对齐指标](#zh-18) · [证据冲突](#zh-19) · [综述措辞](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [描述性统计](#zh-01) | Descriptive statistics | 用计数、比例等概括已观察样本。 | 提取发现 |
+| [自愿应答偏差](#zh-02) | Voluntary response bias | 主动答卷者可能系统性地不同于未答者。 | 判断可信度 |
+| [研究局限](#zh-03) | Study limitations | 限制结论解释和适用范围的条件。 | 组会分享 |
+| [操作化](#zh-04) | Operationalization | 把抽象概念转换成可观察的变量。 | 变量拆解 |
+| [分配单位](#zh-05) | Unit of allocation | 被分配到某种处理条件的最小单位。 | 分配单位 |
+| [构念效度](#zh-06) | Construct validity | 测量结果能否支持对目标能力的解释。 | 测量效度 |
+| [均值差](#zh-07) | Mean difference | 一组平均值减另一组平均值，保留原单位。 | 效应表达 |
+| [混杂](#zh-08) | Confounding | 其他因素同时关联分组与结果，干扰因果解释。 | 混杂因素 |
+| [证据溯源](#zh-09) | Evidence tracing | 把判断对应到可以定位的原文或数据。 | 证据追溯 |
+| [批判性评价](#zh-10) | Critical appraisal | 检查研究设计、结果可信度和可用范围。 | 讨论问题 |
+| [外部效度](#zh-11) | External validity | 研究结果能否推广到其他人群或环境。 | 扩大人群 |
+| [随机分配](#zh-12) | Random allocation | 用随机机制决定参加者进入哪一组。 | 改为随机 |
+| [练习效应](#zh-13) | Practice effect | 熟悉测验本身带来的表现变化。 | 题目重合 |
+| [标准差](#zh-14) | Standard deviation · SD | 以原单位描述数据围绕均值的离散程度。 | 补充标准差 |
+| [基线可比性](#zh-15) | Baseline comparability | 干预前各组重要特征的相似程度。 | 基线相同 |
+| [方法学核查](#zh-16) | Methods appraisal | 回到方法部分核对样本、步骤和分析设计。 | 补到方法段 |
+| [适用性](#zh-17) | Applicability | 研究条件与实际使用环境的匹配程度。 | 教师决策 |
+| [结局指标](#zh-18) | Outcome measure | 研究用于衡量结果的具体任务或数值。 | 对齐指标 |
+| [异质性](#zh-19) | Heterogeneity | 研究人群、方法或结果之间的差异。 | 证据冲突 |
+| [叙述性综合](#zh-20) | Narrative synthesis | 用有结构的文字比较证据与差异。 | 综述措辞 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 研究假设 | Research hypothesis | 可用数据检验的预期关系。 | [研究问题](01-研究问题.md#zh) |
+| 观察性研究 | Observational study | 研究者观察既有暴露或分组。 | [研究设计](02-研究设计.md#zh) |
+| 因变量 | Dependent variable | 研究试图解释或预测的结果变量。 | [指标含义](03-指标含义.md#zh) |
+| 置信区间 | Confidence interval | 按具有指定长期覆盖率的方法得到的参数区间。 | [差异与不确定性](04-差异与不确定性.md#zh) |
+| 选择偏差 | Selection bias | 进入样本或分析的方式造成系统偏差。 | [因果判断](05-因果判断.md#zh) |
+| 原始研究 | Primary study | 直接报告数据收集或分析的研究。 | [证据定位](06-证据定位.md#zh) |
+| 效应量 | Effect size | 表示差异或关联强弱的量。 | [组会表达](07-组会表达.md#zh) |
+
+**延伸阅读**　[Penn State · Sampling](https://online.stat.psu.edu/stat800/Lesson03) · [Penn State · Comparative studies](https://online.stat.psu.edu/stat100/Lesson02)
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t12)
 
 ## 先看一处修改
 
@@ -43,6 +92,8 @@
 ### 01　提取发现
 
 [English](#en-01) · [本页目录](#zh) · [判断可信度](#zh-02)
+
+**描述性统计 · Descriptive statistics**　用计数、比例等概括已观察样本。　[术语表](#zh-terms)
 
 **适合**　用一句话概括结果。
 
@@ -79,6 +130,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [组会分享](#zh-03)
 
+**自愿应答偏差 · Voluntary response bias**　主动答卷者可能系统性地不同于未答者。　[术语表](#zh-terms)
+
 **适合**　检查能否代表全校。
 
 **初阶**
@@ -113,6 +166,8 @@
 ### 03　组会分享
 
 [English](#en-03) · [本页目录](#zh) · [提取发现](#zh-01)
+
+**研究局限 · Study limitations**　限制结论解释和适用范围的条件。　[术语表](#zh-terms)
 
 **适合**　做一页汇报。
 
@@ -153,6 +208,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [研究问题](01-研究问题.md) · [扩大人群](#zh-11)
 
+**操作化 · Operationalization**　把抽象概念转换成可观察的变量。　[术语表](#zh-terms)
+
 **适合**　写成可回答的问题。
 
 **初阶**
@@ -190,6 +247,8 @@
 ### 05　分配单位
 
 [English](#en-05) · [本页目录](#zh) · [研究设计](02-研究设计.md) · [改为随机](#zh-12)
+
+**分配单位 · Unit of allocation**　被分配到某种处理条件的最小单位。　[术语表](#zh-terms)
 
 **适合**　辨认班级和学生的角色。
 
@@ -229,6 +288,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [指标含义](03-指标含义.md) · [题目重合](#zh-13)
 
+**构念效度 · Construct validity**　测量结果能否支持对目标能力的解释。　[术语表](#zh-terms)
+
 **适合**　区分分数和学习能力。
 
 **初阶**
@@ -266,6 +327,8 @@
 ### 07　效应表达
 
 [English](#en-07) · [本页目录](#zh) · [差异与不确定性](04-差异与不确定性.md) · [补充标准差](#zh-14)
+
+**均值差 · Mean difference**　一组平均值减另一组平均值，保留原单位。　[术语表](#zh-terms)
 
 **适合**　计算组间分差。
 
@@ -305,6 +368,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [因果判断](05-因果判断.md) · [基线相同](#zh-15)
 
+**混杂 · Confounding**　其他因素同时关联分组与结果，干扰因果解释。　[术语表](#zh-terms)
+
 **适合**　找教学材料以外的解释。
 
 **初阶**
@@ -343,6 +408,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [证据定位](06-证据定位.md) · [补到方法段](#zh-16)
 
+**证据溯源 · Evidence tracing**　把判断对应到可以定位的原文或数据。　[术语表](#zh-terms)
+
 **适合**　建结论证据表。
 
 **初阶**
@@ -380,6 +447,8 @@
 ### 10　讨论问题
 
 [English](#en-10) · [本页目录](#zh) · [组会表达](07-组会表达.md) · [教师决策](#zh-17)
+
+**批判性评价 · Critical appraisal**　检查研究设计、结果可信度和可用范围。　[术语表](#zh-terms)
 
 **适合**　设计组会追问。
 
@@ -422,6 +491,8 @@
 ### 11　扩大人群
 
 [English](#en-11) · [本页目录](#zh) · [研究问题](01-研究问题.md) · [变量拆解](#zh-04)
+
+**外部效度 · External validity**　研究结果能否推广到其他人群或环境。　[术语表](#zh-terms)
 
 **变化**　若研究对象改为全校学生，还缺什么信息？
 
@@ -471,6 +542,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [研究设计](02-研究设计.md) · [分配单位](#zh-05)
 
+**随机分配 · Random allocation**　用随机机制决定参加者进入哪一组。　[术语表](#zh-terms)
+
 **变化**　若参加者仍自愿但随机分组，哪项担忧有所减轻？
 
 **初阶**
@@ -518,6 +591,8 @@
 ### 13　题目重合
 
 [English](#en-13) · [本页目录](#zh) · [指标含义](03-指标含义.md) · [测量效度](#zh-06)
+
+**练习效应 · Practice effect**　熟悉测验本身带来的表现变化。　[术语表](#zh-terms)
 
 **变化**　若测验题与练习题完全相同，还应担心什么？
 
@@ -567,6 +642,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [差异与不确定性](04-差异与不确定性.md) · [效应表达](#zh-07)
 
+**标准差 · Standard deviation · SD**　以原单位描述数据围绕均值的离散程度。　[术语表](#zh-terms)
+
 **变化**　若给出各组标准差，仍需检查哪些设计假设？
 
 **初阶**
@@ -614,6 +691,8 @@
 ### 15　基线相同
 
 [English](#en-15) · [本页目录](#zh) · [因果判断](05-因果判断.md) · [混杂因素](#zh-08)
+
+**基线可比性 · Baseline comparability**　干预前各组重要特征的相似程度。　[术语表](#zh-terms)
 
 **变化**　补上相同的前测均值后，自选组的担忧全都消失了吗？
 
@@ -663,6 +742,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [证据定位](06-证据定位.md) · [证据追溯](#zh-09)
 
+**方法学核查 · Methods appraisal**　回到方法部分核对样本、步骤和分析设计。　[术语表](#zh-terms)
+
 **变化**　拿到完整方法段后，哪些标记可以更新？
 
 **初阶**
@@ -710,6 +791,8 @@
 ### 17　教师决策
 
 [English](#en-17) · [本页目录](#zh) · [组会表达](07-组会表达.md) · [讨论问题](#zh-10)
+
+**适用性 · Applicability**　研究条件与实际使用环境的匹配程度。　[术语表](#zh-terms)
 
 **变化**　把听众换成想立刻改课的老师，还应提醒什么？
 
@@ -763,6 +846,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [证据冲突](#zh-19)
 
+**结局指标 · Outcome measure**　研究用于衡量结果的具体任务或数值。　[术语表](#zh-terms)
+
 **适合**　建两行比较表。
 
 **初阶**
@@ -798,6 +883,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [综述措辞](#zh-20)
 
+**异质性 · Heterogeneity**　研究人群、方法或结果之间的差异。　[术语表](#zh-terms)
+
 **适合**　讨论结果方向相反怎么办。
 
 **初阶**
@@ -832,6 +919,8 @@
 ### 20　综述措辞
 
 [English](#en-20) · [本页目录](#zh) · [对齐指标](#zh-18)
+
+**叙述性综合 · Narrative synthesis**　用有结构的文字比较证据与差异。　[术语表](#zh-terms)
 
 **适合**　写两句文献综述。
 
@@ -874,6 +963,8 @@
 
 # Reading papers · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t12)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Extract finding](#en-01) · [Assess credibility](#en-02) · [Present](#en-03)
@@ -883,6 +974,53 @@
 **Change a constraint**　[Wider population](#en-11) · [Random assignment](#en-12) · [Identical items](#en-13) · [Standard deviations](#en-14) · [Equal starting means](#en-15) · [Full methods](#en-16) · [Teacher decision](#en-17)
 
 **Check before delivery**　[Align endpoints](#en-18) · [Apparent conflict](#en-19) · [Synthesis](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Descriptive statistics](#en-01) | 描述性统计 | Summarize observed data with counts or proportions. | Extract finding |
+| [Voluntary response bias](#en-02) | 自愿应答偏差 | Volunteers may differ systematically from nonrespondents. | Assess credibility |
+| [Study limitations](#en-03) | 研究局限 | Conditions limiting interpretation and applicability. | Present |
+| [Operationalization](#en-04) | 操作化 | Turn an abstract construct into measurable variables. | Variables |
+| [Unit of allocation](#en-05) | 分配单位 | The unit assigned to a treatment condition. | Assignment unit |
+| [Construct validity](#en-06) | 构念效度 | How well a measure supports interpretation of the intended construct. | Measurement fit |
+| [Mean difference](#en-07) | 均值差 | Subtract group means in the original unit. | Effect reporting |
+| [Confounding](#en-08) | 混杂 | A factor related to exposure and outcome distorts causal interpretation. | Confounding |
+| [Evidence tracing](#en-09) | 证据溯源 | Link an interpretation to specific text or data. | Evidence trail |
+| [Critical appraisal](#en-10) | 批判性评价 | Examine design, credibility and relevance. | Discussion |
+| [External validity](#en-11) | 外部效度 | How far findings generalize beyond the study setting. | Wider population |
+| [Random allocation](#en-12) | 随机分配 | Use chance to assign participants to groups. | Random assignment |
+| [Practice effect](#en-13) | 练习效应 | A performance change due to familiarity with a test. | Identical items |
+| [Standard deviation · SD](#en-14) | 标准差 | Measure spread around the mean in the original units. | Standard deviations |
+| [Baseline comparability](#en-15) | 基线可比性 | Similarity of important group characteristics before intervention. | Equal starting means |
+| [Methods appraisal](#en-16) | 方法学核查 | Inspect sampling, procedures and analysis in the methods. | Full methods |
+| [Applicability](#en-17) | 适用性 | How well study conditions match the intended use. | Teacher decision |
+| [Outcome measure](#en-18) | 结局指标 | The specific measure used to evaluate an outcome. | Align endpoints |
+| [Heterogeneity](#en-19) | 异质性 | Differences among studies in populations, methods or results. | Apparent conflict |
+| [Narrative synthesis](#en-20) | 叙述性综合 | Compare evidence and differences in structured prose. | Synthesis |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Research hypothesis | 研究假设 | Expected relationship that data can test. | [Research question](01-研究问题.md#english) |
+| Observational study | 观察性研究 | Researchers observe existing exposures or groups. | [Study design](02-研究设计.md#english) |
+| Dependent variable | 因变量 | Outcome to explain or predict. | [Outcome measures](03-指标含义.md#english) |
+| Confidence interval | 置信区间 | Parameter interval from a procedure with stated long-run coverage. | [Differences and uncertainty](04-差异与不确定性.md#english) |
+| Selection bias | 选择偏差 | Systematic distortion from entry into a sample or analysis. | [Causal reasoning](05-因果判断.md#english) |
+| Primary study | 原始研究 | Study reporting original data collection or analysis. | [Tracing evidence](06-证据定位.md#english) |
+| Effect size | 效应量 | Measure of the magnitude of a difference or association. | [Journal club](07-组会表达.md#english) |
+
+**Further reading**　[Penn State · Sampling](https://online.stat.psu.edu/stat800/Lesson03) · [Penn State · Comparative studies](https://online.stat.psu.edu/stat100/Lesson02)
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t12)
 
 ## One edit that matters
 
@@ -911,6 +1049,8 @@
 ### 01　Extract finding
 
 [简体中文](#zh-01) · [Contents](#english) · [Assess credibility](#en-02)
+
+**Descriptive statistics · 描述性统计**　Summarize observed data with counts or proportions.　[Glossary](#en-terms)
 
 **Use for**　Summarize the finding.
 
@@ -950,6 +1090,8 @@ Explain the assumption introduced by replacing respondents with all students.
 
 [简体中文](#zh-02) · [Contents](#english) · [Present](#en-03)
 
+**Voluntary response bias · 自愿应答偏差**　Volunteers may differ systematically from nonrespondents.　[Glossary](#en-terms)
+
 **Use for**　Check school-wide relevance.
 
 **Beginner**
@@ -987,6 +1129,8 @@ Explain the assumption introduced by replacing respondents with all students.
 ### 03　Present
 
 [简体中文](#zh-03) · [Contents](#english) · [Extract finding](#en-01)
+
+**Study limitations · 研究局限**　Conditions limiting interpretation and applicability.　[Glossary](#en-terms)
 
 **Use for**　Draft one slide.
 
@@ -1032,6 +1176,8 @@ Explain the assumption introduced by replacing respondents with all students.
 
 [简体中文](#zh-04) · [Contents](#english) · [Research question](01-研究问题.md#english) · [Wider population](#en-11)
 
+**Operationalization · 操作化**　Turn an abstract construct into measurable variables.　[Glossary](#en-terms)
+
 **Use for**　Form an answerable question.
 
 **Beginner**
@@ -1073,6 +1219,8 @@ priority.
 
 [简体中文](#zh-05) · [Contents](#english) · [Study design](02-研究设计.md#english) · [Random assignment](#en-12)
 
+**Unit of allocation · 分配单位**　The unit assigned to a treatment condition.　[Glossary](#en-terms)
+
 **Use for**　Separate classes from students.
 
 **Beginner**
@@ -1111,6 +1259,8 @@ priority.
 ### 06　Measurement fit
 
 [简体中文](#zh-06) · [Contents](#english) · [Outcome measures](03-指标含义.md#english) · [Identical items](#en-13)
+
+**Construct validity · 构念效度**　How well a measure supports interpretation of the intended construct.　[Glossary](#en-terms)
 
 **Use for**　Separate scores from ability.
 
@@ -1151,6 +1301,8 @@ priority.
 
 [简体中文](#zh-07) · [Contents](#english) · [Differences and uncertainty](04-差异与不确定性.md#english) · [Standard deviations](#en-14)
 
+**Mean difference · 均值差**　Subtract group means in the original unit.　[Glossary](#en-terms)
+
 **Use for**　Compute the difference.
 
 **Beginner**
@@ -1189,6 +1341,8 @@ priority.
 ### 08　Confounding
 
 [简体中文](#zh-08) · [Contents](#english) · [Causal reasoning](05-因果判断.md#english) · [Equal starting means](#en-15)
+
+**Confounding · 混杂**　A factor related to exposure and outcome distorts causal interpretation.　[Glossary](#en-terms)
 
 **Use for**　Identify a rival explanation.
 
@@ -1231,6 +1385,8 @@ priority.
 
 [简体中文](#zh-09) · [Contents](#english) · [Tracing evidence](06-证据定位.md#english) · [Full methods](#en-16)
 
+**Evidence tracing · 证据溯源**　Link an interpretation to specific text or data.　[Glossary](#en-terms)
+
 **Use for**　Map claims to evidence.
 
 **Beginner**
@@ -1271,6 +1427,8 @@ priority.
 ### 10　Discussion
 
 [简体中文](#zh-10) · [Contents](#english) · [Journal club](07-组会表达.md#english) · [Teacher decision](#en-17)
+
+**Critical appraisal · 批判性评价**　Examine design, credibility and relevance.　[Glossary](#en-terms)
 
 **Use for**　Draft discussion questions.
 
@@ -1314,6 +1472,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Wider population
 
 [简体中文](#zh-11) · [Contents](#english) · [Research question](01-研究问题.md#english) · [Variables](#en-04)
+
+**External validity · 外部效度**　How far findings generalize beyond the study setting.　[Glossary](#en-terms)
 
 **Change**　Can this stand for the whole school?
 
@@ -1371,6 +1531,8 @@ Check recruitment, grades represented, nonparticipants and how the sample compar
 
 [简体中文](#zh-12) · [Contents](#english) · [Study design](02-研究设计.md#english) · [Assignment unit](#en-05)
 
+**Random allocation · 随机分配**　Use chance to assign participants to groups.　[Glossary](#en-terms)
+
 **Change**　What if volunteers were assigned randomly?
 
 **Beginner**
@@ -1426,6 +1588,8 @@ Random assignment addresses differences due to choosing a group. Volunteers may 
 ### 13　Identical items
 
 [简体中文](#zh-13) · [Contents](#english) · [Outcome measures](03-指标含义.md#english) · [Measurement fit](#en-06)
+
+**Practice effect · 练习效应**　A performance change due to familiarity with a test.　[Glossary](#en-terms)
 
 **Change**　What if the practice items and test are identical?
 
@@ -1483,6 +1647,8 @@ Familiarity could explain performance. Try a new set testing the same skill.
 
 [简体中文](#zh-14) · [Contents](#english) · [Differences and uncertainty](04-差异与不确定性.md#english) · [Effect reporting](#en-07)
 
+**Standard deviation · SD · 标准差**　Measure spread around the mean in the original units.　[Glossary](#en-terms)
+
 **Change**　If standard deviations become available, what else matters?
 
 **Beginner**
@@ -1538,6 +1704,8 @@ Check independence, classroom clustering, repeated measures and missing observat
 ### 15　Equal starting means
 
 [简体中文](#zh-15) · [Contents](#english) · [Causal reasoning](05-因果判断.md#english) · [Confounding](#en-08)
+
+**Baseline comparability · 基线可比性**　Similarity of important group characteristics before intervention.　[Glossary](#en-terms)
 
 **Change**　Would equal baseline means remove every concern?
 
@@ -1597,6 +1765,8 @@ No. Distributions, motivation and time outside class could still differ.
 
 [简体中文](#zh-16) · [Contents](#english) · [Tracing evidence](06-证据定位.md#english) · [Evidence trail](#en-09)
 
+**Methods appraisal · 方法学核查**　Inspect sampling, procedures and analysis in the methods.　[Glossary](#en-terms)
+
 **Change**　What can change after reading the methods?
 
 **Beginner**
@@ -1652,6 +1822,8 @@ Update claims you can locate, such as recruitment or baseline procedures. Leave 
 ### 17　Teacher decision
 
 [简体中文](#zh-17) · [Contents](#english) · [Journal club](07-组会表达.md#english) · [Discussion](#en-10)
+
+**Applicability · 适用性**　How well study conditions match the intended use.　[Glossary](#en-terms)
 
 **Change**　What would you add for a teacher eager to change the course?
 
@@ -1713,6 +1885,8 @@ Explain population and timing limits. Suggest a small trial with later assessmen
 
 [简体中文](#zh-18) · [Contents](#english) · [Apparent conflict](#en-19)
 
+**Outcome measure · 结局指标**　The specific measure used to evaluate an outcome.　[Glossary](#en-terms)
+
 **Use for**　Make a two-row comparison.
 
 **Beginner**
@@ -1752,6 +1926,8 @@ narrows comparison.
 
 [简体中文](#zh-19) · [Contents](#english) · [Synthesis](#en-20)
 
+**Heterogeneity · 异质性**　Differences among studies in populations, methods or results.　[Glossary](#en-terms)
+
 **Use for**　Discuss opposite directions.
 
 **Beginner**
@@ -1790,6 +1966,8 @@ narrows comparison.
 ### 20　Synthesis
 
 [简体中文](#zh-20) · [Contents](#english) · [Align endpoints](#en-18)
+
+**Narrative synthesis · 叙述性综合**　Compare evidence and differences in structured prose.　[Glossary](#en-terms)
 
 **Use for**　Draft two synthesis sentences.
 
