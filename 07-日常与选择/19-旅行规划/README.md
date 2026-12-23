@@ -6,6 +6,8 @@
 
 # 旅行规划 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t19)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[多看几处](#zh-01) · [慢逛街区](#zh-02) · [围绕一餐](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[提前离队](#zh-11) · [施工绕行](#zh-12) · [排队二十分钟](#zh-13) · [多走两百米](#zh-14) · [进度减半](#zh-15) · [雨天拍照](#zh-16) · [回程延长](#zh-17)
 
 **交付前检查**　[窗口估算](#zh-18) · [延误压力](#zh-19) · [错过预案](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [边际路程](#zh-01) | Incremental distance | 新增一个停靠点后多出的总路程。 | 多看几处 |
+| [停留时间](#zh-02) | Dwell time | 到达某地点至离开之间的时间。 | 慢逛街区 |
+| [时间窗](#zh-03) | Time window | 某活动可以开始或完成的时间区间。 | 围绕一餐 |
+| [硬约束](#zh-04) | Hard constraint | 所有可行行程都必须满足的条件。 | 硬约束 |
+| [往返距离](#zh-05) | Round-trip distance | 实际去程和回程路程之和。 | 取舍路线 |
+| [行程时间估算](#zh-06) | Travel time estimation | 按各段距离与速度推算移动用时。 | 步行时间 |
+| [剩余里程](#zh-07) | Remaining distance allowance | 总限额扣去已走与必须走的距离。 | 剩余里程 |
+| [配速](#zh-08) | Pace | 走完单位距离所用时间。 | 体力调整 |
+| [备选行程](#zh-09) | Contingency itinerary | 特定条件出现时启用的替代路线。 | 天气替代 |
+| [折返时间](#zh-10) | Turnaround time | 为按时返回而必须开始回程的时刻。 | 返程阈值 |
+| [共同时间窗](#zh-11) | Overlapping availability | 所有同行者都能参加的时间交集。 | 提前离队 |
+| [绕行距离](#zh-12) | Detour distance | 改走其他路段比原路线增加的距离。 | 施工绕行 |
+| [排队时间](#zh-13) | Queue time | 加入队列至获得服务的等待时长。 | 排队二十分钟 |
+| [单程上限](#zh-14) | One-way distance limit | 扣除其他路程后允许走出的最大距离。 | 多走两百米 |
+| [动态重规划](#zh-15) | En-route replanning | 用实际进度重新计算后续安排。 | 进度减半 |
+| [可达性](#zh-16) | Reachability | 在当前通道、时间和体力条件下能否到达。 | 雨天拍照 |
+| [逆向排程](#zh-17) | Backward scheduling | 从必须完成的时刻向前扣除各段耗时。 | 回程延长 |
+| [换乘余量](#zh-18) | Transfer slack | 换乘间隔扣除必要移动和进站时间后的剩余。 | 窗口估算 |
+| [延误情景分析](#zh-19) | Delay scenario analysis | 改变到达时刻检查后续安排是否可行。 | 延误压力 |
+| [应变预案](#zh-20) | Contingency plan | 事先列出错过班次后的核查与行动顺序。 | 错过预案 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 软约束 | Soft constraint | 必要时可以让步的偏好。 | [硬条件与偏好](01-硬条件与偏好.md#zh) |
+| 折返路线 | Out-and-back route | 沿同一路径到达再返回。 | [选点与动线](02-选点与动线.md#zh) |
+| 时间缓冲 | Time buffer | 为不确定延误预留的时长。 | [时间预算](03-时间预算.md#zh) |
+| 累计距离 | Cumulative distance | 所有实际行走路段的长度之和。 | [步行总量](04-步行总量.md#zh) |
+| 休息间隔 | Rest interval | 连续活动之间安排的恢复时间。 | [体力与节奏](05-体力与节奏.md#zh) |
+| 替代点 | Fallback stop | 原地点不可用时的候选停留处。 | [雨天替代](06-雨天替代.md#zh) |
+| 最迟出发时间 | Latest departure | 仍有机会满足到达限制的最晚起点。 | [途中决策](07-途中决策.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t19)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　多看几处
 
 [English](#en-01) · [本页目录](#zh) · [慢逛街区](#zh-02)
+
+**边际路程 · Incremental distance**　新增一个停靠点后多出的总路程。　[术语表](#zh-terms)
 
 **适合**　安排三个可删节点。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [围绕一餐](#zh-03)
 
+**停留时间 · Dwell time**　到达某地点至离开之间的时间。　[术语表](#zh-terms)
+
 **适合**　做一街区慢游表。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　围绕一餐
 
 [English](#en-03) · [本页目录](#zh) · [多看几处](#zh-01)
+
+**时间窗 · Time window**　某活动可以开始或完成的时间区间。　[术语表](#zh-terms)
 
 **适合**　以10点半早午餐倒排。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [硬条件与偏好](01-硬条件与偏好.md) · [提前离队](#zh-11)
 
+**硬约束 · Hard constraint**　所有可行行程都必须满足的条件。　[术语表](#zh-terms)
+
 **适合**　列可用行程资源。
 
 **初阶**
@@ -190,6 +245,8 @@
 ### 05　取舍路线
 
 [English](#en-05) · [本页目录](#zh) · [选点与动线](02-选点与动线.md) · [施工绕行](#zh-12)
+
+**往返距离 · Round-trip distance**　实际去程和回程路程之和。　[术语表](#zh-terms)
 
 **适合**　判断能否兼顾两点。
 
@@ -229,6 +286,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [时间预算](03-时间预算.md) · [排队二十分钟](#zh-13)
 
+**行程时间估算 · Travel time estimation**　按各段距离与速度推算移动用时。　[术语表](#zh-terms)
+
 **适合**　计算灯塔往返用时。
 
 **初阶**
@@ -266,6 +325,8 @@
 ### 07　剩余里程
 
 [English](#en-07) · [本页目录](#zh) · [步行总量](04-步行总量.md) · [多走两百米](#zh-14)
+
+**剩余里程 · Remaining distance allowance**　总限额扣去已走与必须走的距离。　[术语表](#zh-terms)
 
 **适合**　到灯塔后还能多走多远。
 
@@ -305,6 +366,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [体力与节奏](05-体力与节奏.md) · [进度减半](#zh-15)
 
+**配速 · Pace**　走完单位距离所用时间。　[术语表](#zh-terms)
+
 **适合**　速度降至每小时2公里怎么办。
 
 **初阶**
@@ -343,6 +406,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [雨天替代](06-雨天替代.md) · [雨天拍照](#zh-16)
 
+**备选行程 · Contingency itinerary**　特定条件出现时启用的替代路线。　[术语表](#zh-terms)
+
 **适合**　拟雨天短线。
 
 **初阶**
@@ -380,6 +445,8 @@
 ### 10　返程阈值
 
 [English](#en-10) · [本页目录](#zh) · [途中决策](07-途中决策.md) · [回程延长](#zh-17)
+
+**折返时间 · Turnaround time**　为按时返回而必须开始回程的时刻。　[术语表](#zh-terms)
 
 **适合**　算最晚离开灯塔的时间。
 
@@ -422,6 +489,8 @@
 ### 11　提前离队
 
 [English](#en-11) · [本页目录](#zh) · [硬条件与偏好](01-硬条件与偏好.md) · [硬约束](#zh-04)
+
+**共同时间窗 · Overlapping availability**　所有同行者都能参加的时间交集。　[术语表](#zh-terms)
 
 **变化**　若一人必须十点半离开，共同行程如何缩短？
 
@@ -471,6 +540,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [选点与动线](02-选点与动线.md) · [取舍路线](#zh-05)
 
+**绕行距离 · Detour distance**　改走其他路段比原路线增加的距离。　[术语表](#zh-terms)
+
 **变化**　若去程要绕施工围挡，哪个距离必须重算？
 
 **初阶**
@@ -518,6 +589,8 @@
 ### 13　排队二十分钟
 
 [English](#en-13) · [本页目录](#zh) · [时间预算](03-时间预算.md) · [步行时间](#zh-06)
+
+**排队时间 · Queue time**　加入队列至获得服务的等待时长。　[术语表](#zh-terms)
 
 **变化**　若咖啡店等位二十分钟，先压缩哪段停留？
 
@@ -570,6 +643,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [步行总量](04-步行总量.md) · [剩余里程](#zh-07)
 
+**单程上限 · One-way distance limit**　扣除其他路程后允许走出的最大距离。　[术语表](#zh-terms)
+
 **变化**　若多绕行 200 米，同路往返的单程上限减少多少？
 
 **初阶**
@@ -621,6 +696,8 @@
 
 [English](#en-15) · [本页目录](#zh) · [体力与节奏](05-体力与节奏.md) · [体力调整](#zh-08)
 
+**动态重规划 · En-route replanning**　用实际进度重新计算后续安排。　[术语表](#zh-terms)
+
 **变化**　若第一段只完成计划一半，还能保留第二个点吗？
 
 **初阶**
@@ -669,6 +746,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [雨天替代](06-雨天替代.md) · [天气替代](#zh-09)
 
+**可达性 · Reachability**　在当前通道、时间和体力条件下能否到达。　[术语表](#zh-terms)
+
 **变化**　若雨天最看重拍照，如何缩短步行而保留一个画面？
 
 **初阶**
@@ -716,6 +795,8 @@
 ### 17　回程延长
 
 [English](#en-17) · [本页目录](#zh) · [途中决策](07-途中决策.md) · [返程阈值](#zh-10)
+
+**逆向排程 · Backward scheduling**　从必须完成的时刻向前扣除各段耗时。　[术语表](#zh-terms)
 
 **变化**　若回程需多十分钟，新的折返时刻是多少？
 
@@ -769,6 +850,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [延误压力](#zh-19)
 
+**换乘余量 · Transfer slack**　换乘间隔扣除必要移动和进站时间后的剩余。　[术语表](#zh-terms)
+
 **适合**　算自由时间。
 
 **初阶**
@@ -804,6 +887,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [错过预案](#zh-20)
 
+**延误情景分析 · Delay scenario analysis**　改变到达时刻检查后续安排是否可行。　[术语表](#zh-terms)
+
 **适合**　若晚到18分钟还能停留多久。
 
 **初阶**
@@ -838,6 +923,8 @@
 ### 20　错过预案
 
 [English](#en-20) · [本页目录](#zh) · [窗口估算](#zh-18)
+
+**应变预案 · Contingency plan**　事先列出错过班次后的核查与行动顺序。　[术语表](#zh-terms)
 
 **适合**　拟联系与改签核对单。
 
@@ -880,6 +967,8 @@
 
 # Trip planning · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t19)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Several stops](#en-01) · [Slow block](#en-02) · [Meal first](#en-03)
@@ -889,6 +978,51 @@
 **Change a constraint**　[Early departure](#en-11) · [Detour](#en-12) · [Queue delay](#en-13) · [Extra distance](#en-14) · [Half pace](#en-15) · [Rainy photo stop](#en-16) · [Longer return](#en-17)
 
 **Check before delivery**　[Time window](#en-18) · [Delay test](#en-19) · [Missed connection](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Incremental distance](#en-01) | 边际路程 | Extra travel caused by inserting a stop. | Several stops |
+| [Dwell time](#en-02) | 停留时间 | Time between arrival at and departure from a place. | Slow block |
+| [Time window](#en-03) | 时间窗 | Interval available to start or finish an activity. | Meal first |
+| [Hard constraint](#en-04) | 硬约束 | A requirement every feasible itinerary must satisfy. | Hard limits |
+| [Round-trip distance](#en-05) | 往返距离 | Sum of actual outbound and return distances. | Route choice |
+| [Travel time estimation](#en-06) | 行程时间估算 | Estimate movement time from segment distances and speeds. | Travel time |
+| [Remaining distance allowance](#en-07) | 剩余里程 | Limit minus traveled and essential future distance. | Distance balance |
+| [Pace](#en-08) | 配速 | Time taken per unit of distance. | Pace adjustment |
+| [Contingency itinerary](#en-09) | 备选行程 | An alternative route triggered by changed conditions. | Weather fallback |
+| [Turnaround time](#en-10) | 折返时间 | Time to turn back to meet the arrival deadline. | Return threshold |
+| [Overlapping availability](#en-11) | 共同时间窗 | Intersection of all participants' available times. | Early departure |
+| [Detour distance](#en-12) | 绕行距离 | Extra distance created by an alternate path. | Detour |
+| [Queue time](#en-13) | 排队时间 | Delay from joining a queue to receiving service. | Queue delay |
+| [One-way distance limit](#en-14) | 单程上限 | Maximum outward distance after other travel is reserved. | Extra distance |
+| [En-route replanning](#en-15) | 动态重规划 | Revise later stops using actual progress. | Half pace |
+| [Reachability](#en-16) | 可达性 | Whether a stop can be reached under actual constraints. | Rainy photo stop |
+| [Backward scheduling](#en-17) | 逆向排程 | Subtract required durations from a deadline. | Longer return |
+| [Transfer slack](#en-18) | 换乘余量 | Connection interval less walking and required entry time. | Time window |
+| [Delay scenario analysis](#en-19) | 延误情景分析 | Shift arrival time and reassess feasibility. | Delay test |
+| [Contingency plan](#en-20) | 应变预案 | Plan checks and actions for a missed departure. | Missed connection |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Soft constraint | 软约束 | A preference that may be relaxed. | [Constraints and preferences](01-硬条件与偏好.md#english) |
+| Out-and-back route | 折返路线 | Return along the same path used outbound. | [Route shape](02-选点与动线.md#english) |
+| Time buffer | 时间缓冲 | Time reserved for uncertain delays. | [Time budget](03-时间预算.md#english) |
+| Cumulative distance | 累计距离 | Sum of all walking segments. | [Total distance](04-步行总量.md#english) |
+| Rest interval | 休息间隔 | Recovery time between periods of activity. | [Pace and comfort](05-体力与节奏.md#english) |
+| Fallback stop | 替代点 | A candidate stop if the original is unavailable. | [Rain alternative](06-雨天替代.md#english) |
+| Latest departure | 最迟出发时间 | Last start consistent with the assumed arrival limit. | [Turnaround rule](07-途中决策.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t19)
 
 ## One edit that matters
 
@@ -917,6 +1051,8 @@
 ### 01　Several stops
 
 [简体中文](#zh-01) · [Contents](#english) · [Slow block](#en-02)
+
+**Incremental distance · 边际路程**　Extra travel caused by inserting a stop.　[Glossary](#en-terms)
 
 **Use for**　Plan three optional stops.
 
@@ -958,6 +1094,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 
 [简体中文](#zh-02) · [Contents](#english) · [Meal first](#en-03)
 
+**Dwell time · 停留时间**　Time between arrival at and departure from a place.　[Glossary](#en-terms)
+
 **Use for**　Plan one slow neighborhood.
 
 **Beginner**
@@ -995,6 +1133,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 ### 03　Meal first
 
 [简体中文](#zh-03) · [Contents](#english) · [Several stops](#en-01)
+
+**Time window · 时间窗**　Interval available to start or finish an activity.　[Glossary](#en-terms)
 
 **Use for**　Plan around a 10.30 brunch.
 
@@ -1038,6 +1178,8 @@ Absorb a 15-minute delay by revising an optional stop while protecting the retur
 
 [简体中文](#zh-04) · [Contents](#english) · [Constraints and preferences](01-硬条件与偏好.md#english) · [Early departure](#en-11)
 
+**Hard constraint · 硬约束**　A requirement every feasible itinerary must satisfy.　[Glossary](#en-terms)
+
 **Use for**　List usable resources.
 
 **Beginner**
@@ -1076,6 +1218,8 @@ explain when to skip it.
 ### 05　Route choice
 
 [简体中文](#zh-05) · [Contents](#english) · [Route shape](02-选点与动线.md#english) · [Detour](#en-12)
+
+**Round-trip distance · 往返距离**　Sum of actual outbound and return distances.　[Glossary](#en-terms)
 
 **Use for**　Can both stops fit.
 
@@ -1116,6 +1260,8 @@ explain when to skip it.
 
 [简体中文](#zh-06) · [Contents](#english) · [Time budget](03-时间预算.md#english) · [Queue delay](#en-13)
 
+**Travel time estimation · 行程时间估算**　Estimate movement time from segment distances and speeds.　[Glossary](#en-terms)
+
 **Use for**　Time the lighthouse walk.
 
 **Beginner**
@@ -1154,6 +1300,8 @@ explain when to skip it.
 ### 07　Distance balance
 
 [简体中文](#zh-07) · [Contents](#english) · [Total distance](04-步行总量.md#english) · [Extra distance](#en-14)
+
+**Remaining distance allowance · 剩余里程**　Limit minus traveled and essential future distance.　[Glossary](#en-terms)
 
 **Use for**　Find remaining walk allowance at lighthouse.
 
@@ -1196,6 +1344,8 @@ explain when to skip it.
 
 [简体中文](#zh-08) · [Contents](#english) · [Pace and comfort](05-体力与节奏.md#english) · [Half pace](#en-15)
 
+**Pace · 配速**　Time taken per unit of distance.　[Glossary](#en-terms)
+
 **Use for**　Replan at 2 km per hour.
 
 **Beginner**
@@ -1234,6 +1384,8 @@ explain when to skip it.
 ### 09　Weather fallback
 
 [简体中文](#zh-09) · [Contents](#english) · [Rain alternative](06-雨天替代.md#english) · [Rainy photo stop](#en-16)
+
+**Contingency itinerary · 备选行程**　An alternative route triggered by changed conditions.　[Glossary](#en-terms)
 
 **Use for**　Offer a short rainy-day alternative.
 
@@ -1275,6 +1427,8 @@ explain when to skip it.
 ### 10　Return threshold
 
 [简体中文](#zh-10) · [Contents](#english) · [Turnaround rule](07-途中决策.md#english) · [Longer return](#en-17)
+
+**Turnaround time · 折返时间**　Time to turn back to meet the arrival deadline.　[Glossary](#en-terms)
 
 **Use for**　Find latest departure from lighthouse.
 
@@ -1318,6 +1472,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Early departure
 
 [简体中文](#zh-11) · [Contents](#english) · [Constraints and preferences](01-硬条件与偏好.md#english) · [Hard limits](#en-04)
+
+**Overlapping availability · 共同时间窗**　Intersection of all participants' available times.　[Glossary](#en-terms)
 
 **Change**　What if one person leaves at 10:30?
 
@@ -1371,6 +1527,8 @@ Plan a shared route ending at their departure point by 10:30. Make any solo exte
 
 [简体中文](#zh-12) · [Contents](#english) · [Route shape](02-选点与动线.md#english) · [Route choice](#en-05)
 
+**Detour distance · 绕行距离**　Extra distance created by an alternate path.　[Glossary](#en-terms)
+
 **Change**　What if construction forces a detour?
 
 **Beginner**
@@ -1422,6 +1580,8 @@ Recalculate the true outward and return distances. Include the diversion twice i
 ### 13　Queue delay
 
 [简体中文](#zh-13) · [Contents](#english) · [Time budget](03-时间预算.md#english) · [Travel time](#en-06)
+
+**Queue time · 排队时间**　Delay from joining a queue to receiving service.　[Glossary](#en-terms)
 
 **Change**　Where do you find time for a 20-minute café queue?
 
@@ -1478,6 +1638,8 @@ Drop an optional stop or skip the queue. Preserve needed rest and return time.
 
 [简体中文](#zh-14) · [Contents](#english) · [Total distance](04-步行总量.md#english) · [Distance balance](#en-07)
 
+**One-way distance limit · 单程上限**　Maximum outward distance after other travel is reserved.　[Glossary](#en-terms)
+
 **Change**　What if diversions take another 200 m?
 
 **Beginner**
@@ -1533,6 +1695,8 @@ Split that reduction across both directions. The outward allowance falls by 100 
 
 [简体中文](#zh-15) · [Contents](#english) · [Pace and comfort](05-体力与节奏.md#english) · [Pace adjustment](#en-08)
 
+**En-route replanning · 动态重规划**　Revise later stops using actual progress.　[Glossary](#en-terms)
+
 **Change**　What if you cover only half the planned first leg?
 
 **Beginner**
@@ -1585,6 +1749,8 @@ Re-estimate both directions and stops. Cut the second stop if it consumes the ma
 
 [简体中文](#zh-16) · [Contents](#english) · [Rain alternative](06-雨天替代.md#english) · [Weather fallback](#en-09)
 
+**Reachability · 可达性**　Whether a stop can be reached under actual constraints.　[Glossary](#en-terms)
+
 **Change**　What if photography matters most in rain?
 
 **Beginner**
@@ -1636,6 +1802,8 @@ Choose one nearby composition along a verified return path and skip the second l
 ### 17　Longer return
 
 [简体中文](#zh-17) · [Contents](#english) · [Turnaround rule](07-途中决策.md#english) · [Return threshold](#en-10)
+
+**Backward scheduling · 逆向排程**　Subtract required durations from a deadline.　[Glossary](#en-terms)
 
 **Change**　What if the return takes ten minutes longer?
 
@@ -1698,6 +1866,8 @@ With 45 minutes needed, turn by 10:45. The distance cap still applies.
 
 [简体中文](#zh-18) · [Contents](#english) · [Delay test](#en-19)
 
+**Transfer slack · 换乘余量**　Connection interval less walking and required entry time.　[Glossary](#en-terms)
+
 **Use for**　Compute free time.
 
 **Beginner**
@@ -1737,6 +1907,8 @@ allowance.
 
 [简体中文](#zh-19) · [Contents](#english) · [Missed connection](#en-20)
 
+**Delay scenario analysis · 延误情景分析**　Shift arrival time and reassess feasibility.　[Glossary](#en-terms)
+
 **Use for**　Recompute after an 18-minute delay.
 
 **Beginner**
@@ -1775,6 +1947,8 @@ allowance.
 ### 20　Missed connection
 
 [简体中文](#zh-20) · [Contents](#english) · [Time window](#en-18)
+
+**Contingency plan · 应变预案**　Plan checks and actions for a missed departure.　[Glossary](#en-terms)
 
 **Use for**　List checks for a missed connection.
 
