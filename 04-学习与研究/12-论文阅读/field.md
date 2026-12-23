@@ -100,6 +100,8 @@
 
 **通俗解释**　随机分配后比较结果。
 
+![随机对照试验示意图，随机分配后比较结果](figures/12-33.png)
+
 **初阶**
 
 ```text
@@ -131,6 +133,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按现成群体随机分配。
+
+![整群随机示意图，按现成群体随机分配](figures/12-34.png)
 
 **初阶**
 
@@ -164,6 +168,8 @@
 
 **通俗解释**　纳入前看不到下一分组。
 
+![分配隐藏示意图，纳入前看不到下一分组](figures/12-35.png)
+
 **初阶**
 
 ```text
@@ -195,6 +201,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　隐藏已分配组别。
+
+![盲法示意图，隐藏已分配组别](figures/12-36.png)
 
 **初阶**
 
@@ -228,6 +236,8 @@
 
 **通俗解释**　提供比较基准的一组。
 
+![对照组示意图，提供比较基准的一组](figures/12-37.png)
+
 **初阶**
 
 ```text
@@ -259,6 +269,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　组间接触导致条件混入。
+
+![干预污染示意图，组间接触导致条件混入](figures/12-38.png)
 
 **初阶**
 
@@ -292,6 +304,8 @@
 
 **通俗解释**　未能取得后续结果。
 
+![失访示意图，未能取得后续结果](figures/12-39.png)
+
 **初阶**
 
 ```text
@@ -323,6 +337,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按最初分组分析。
+
+![意向性分析示意图，按最初分组分析](figures/12-40.png)
 
 **初阶**
 
@@ -356,6 +372,8 @@
 
 **通俗解释**　按预定依从规则分析。
 
+![符合方案分析示意图，按预定依从规则分析](figures/12-41.png)
+
 **初阶**
 
 ```text
@@ -387,6 +405,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　按结果选择公布内容。
+
+![选择性报告示意图，按结果选择公布内容](figures/12-42.png)
 
 **初阶**
 
@@ -420,6 +440,8 @@
 
 **通俗解释**　研究内因果判断可信度。
 
+![内部效度示意图，研究内因果判断可信度](figures/12-43.png)
+
 **初阶**
 
 ```text
@@ -451,6 +473,8 @@
 [English](#en-p12) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　进入统计比较的对象。
+
+![分析单位示意图，进入统计比较的对象](figures/12-44.png)
 
 **初阶**
 
@@ -484,6 +508,8 @@
 
 **通俗解释**　同组观测相似程度。
 
+![组内相关系数示意图，同组观测相似程度](figures/12-45.png)
+
 **初阶**
 
 ```text
@@ -515,6 +541,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　检验用的基准命题。
+
+![零假设示意图，检验用的基准命题](figures/12-46.png)
 
 **初阶**
 
@@ -550,6 +578,8 @@
 
 **通俗解释**　与零假设相对的命题。
 
+![备择假设示意图，与零假设相对的命题](figures/12-47.png)
+
 **初阶**
 
 ```text
@@ -583,6 +613,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　事先设定的一类错误控制水平。
+
+![显著性水平示意图，事先设定的一类错误控制水平](figures/12-48.png)
 
 **初阶**
 
@@ -619,6 +651,8 @@
 
 **通俗解释**　零假设及模型成立时同样或更极端结果的概率。
 
+![p 值示意图，零假设及模型成立时同样或更极端结果的概率](figures/12-49.png)
+
 **初阶**
 
 ```text
@@ -652,6 +686,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　错误拒绝真的零假设。
+
+![一类错误示意图，错误拒绝真的零假设](figures/12-50.png)
 
 **初阶**
 
@@ -687,6 +723,8 @@
 
 **通俗解释**　未拒绝错误的零假设。
 
+![二类错误示意图，未拒绝错误的零假设](figures/12-51.png)
+
 **初阶**
 
 ```text
@@ -720,6 +758,8 @@
 [English](#en-p20) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　指定备择下拒绝零假设的概率。
+
+![统计功效示意图，指定备择下拒绝零假设的概率](figures/12-52.png)
 
 **初阶**
 
@@ -755,6 +795,8 @@
 
 **通俗解释**　估计量抽样波动的尺度。
 
+![标准误示意图，估计量抽样波动的尺度](figures/12-53.png)
+
 **初阶**
 
 ```text
@@ -789,6 +831,8 @@
 
 **通俗解释**　同时进行多项检验。
 
+![多重比较示意图，同时进行多项检验](figures/12-54.png)
+
 **初阶**
 
 ```text
@@ -822,6 +866,8 @@
 [English](#en-p23) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按检验数分摊总体显著性水平。
+
+![邦费罗尼校正示意图，按检验数分摊总体显著性水平](figures/12-55.png)
 
 **初阶**
 
@@ -858,6 +904,8 @@
 
 **通俗解释**　一种效应随另一变量变化。
 
+![交互作用示意图，一种效应随另一变量变化](figures/12-56.png)
+
 **初阶**
 
 ```text
@@ -891,6 +939,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　事前允许的最大损失。
+
+![非劣效界值示意图，事前允许的最大损失](figures/12-57.png)
 
 **初阶**
 
@@ -927,6 +977,8 @@
 
 **通俗解释**　预测未来观测的范围。
 
+![预测区间示意图，预测未来观测的范围](figures/12-58.png)
+
 **初阶**
 
 ```text
@@ -961,6 +1013,8 @@
 
 **通俗解释**　按预定问题和方法综合证据。
 
+![系统综述示意图，按预定问题和方法综合证据](figures/12-59.png)
+
 **初阶**
 
 ```text
@@ -992,6 +1046,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　文献进入综述的条件。
+
+![纳入标准示意图，文献进入综述的条件](figures/12-60.png)
 
 **初阶**
 
@@ -1025,6 +1081,8 @@
 
 **通俗解释**　组合关键词的查询规则。
 
+![检索式示意图，组合关键词的查询规则](figures/12-61.png)
+
 **初阶**
 
 ```text
@@ -1056,6 +1114,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　识别重复记录。
+
+![文献去重示意图，识别重复记录](figures/12-62.png)
 
 **初阶**
 
@@ -1089,6 +1149,8 @@
 
 **通俗解释**　按统一表格摘录数据。
 
+![数据提取示意图，按统一表格摘录数据](figures/12-63.png)
+
 **初阶**
 
 ```text
@@ -1120,6 +1182,8 @@
 [English](#en-p32) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　方法偏离真实结果的可能性。
+
+![偏倚风险示意图，方法偏离真实结果的可能性](figures/12-64.png)
 
 **初阶**
 
@@ -1153,6 +1217,8 @@
 
 **通俗解释**　统计合并多项研究。
 
+![荟萃分析示意图，统计合并多项研究](figures/12-65.png)
+
 **初阶**
 
 ```text
@@ -1184,6 +1250,8 @@
 [English](#en-p34) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　方差较小的估计权重较大。
+
+![逆方差加权示意图，方差较小的估计权重较大](figures/12-66.png)
 
 **初阶**
 
@@ -1217,6 +1285,8 @@
 
 **通俗解释**　各研究估计与区间的图。
 
+![森林图示意图，各研究估计与区间的图](figures/12-67.png)
+
 **初阶**
 
 ```text
@@ -1248,6 +1318,8 @@
 [English](#en-p36) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　能否发表与结果有关。
+
+![发表偏倚示意图，能否发表与结果有关](figures/12-68.png)
 
 **初阶**
 
@@ -1281,6 +1353,8 @@
 
 **通俗解释**　此处假定共同真实效应。
 
+![固定效应模型示意图，此处假定共同真实效应](figures/12-69.png)
+
 **初阶**
 
 ```text
@@ -1313,6 +1387,8 @@
 
 **通俗解释**　允许研究间真实效应不同。
 
+![随机效应模型示意图，允许研究间真实效应不同](figures/12-70.png)
+
 **初阶**
 
 ```text
@@ -1344,6 +1420,8 @@
 [English](#en-p39) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　效应与精度关系图。
+
+![漏斗图示意图，效应与精度关系图](figures/12-71.png)
 
 **初阶**
 
@@ -1475,6 +1553,8 @@ Further reading　[Cochrane · Bias](https://www.cochrane.org/authors/handbooks-
 
 **Plain meaning**　Comparison after random assignment.
 
+![Randomized controlled trial — Comparison after random assignment](figures/12-33.png)
+
 **Beginner**
 
 ```text
@@ -1509,6 +1589,8 @@ where to check. Separate classes from individuals. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Randomizing intact groups.
+
+![Cluster randomization — Randomizing intact groups](figures/12-34.png)
 
 **Beginner**
 
@@ -1545,6 +1627,8 @@ where to check. Separate classes from individuals. Explain the choice of
 
 **Plain meaning**　Concealing upcoming assignment at enrollment.
 
+![Allocation concealment — Concealing upcoming assignment at enrollment](figures/12-35.png)
+
 **Beginner**
 
 ```text
@@ -1580,6 +1664,8 @@ and where to check. Separate classes from individuals. Explain the choice of
 
 **Plain meaning**　Masking assigned groups.
 
+![Blinding — Masking assigned groups](figures/12-36.png)
+
 **Beginner**
 
 ```text
@@ -1613,6 +1699,8 @@ and where to check. Separate classes from individuals. Explain the choice of
 [中文](#zh-p05) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Reference group.
+
+![Control group — Reference group](figures/12-37.png)
 
 **Beginner**
 
@@ -1649,6 +1737,8 @@ where to check. Separate classes from individuals. Explain the choice of
 
 **Plain meaning**　Exposure leaking across groups.
 
+![Contamination — Exposure leaking across groups](figures/12-38.png)
+
 **Beginner**
 
 ```text
@@ -1684,6 +1774,8 @@ choice of “Contamination” and show where this rule could fail.
 
 **Plain meaning**　Missing follow-up observations.
 
+![Loss to follow-up — Missing follow-up observations](figures/12-39.png)
+
 **Beginner**
 
 ```text
@@ -1718,6 +1810,8 @@ and where to check. Separate classes from individuals. Explain the choice of
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Analysis by original assignment.
+
+![Intention-to-treat analysis — Analysis by original assignment](figures/12-40.png)
 
 **Beginner**
 
@@ -1755,6 +1849,8 @@ fail.
 
 **Plain meaning**　Analysis under protocol adherence criteria.
 
+![Per-protocol analysis — Analysis under protocol adherence criteria](figures/12-41.png)
+
 **Beginner**
 
 ```text
@@ -1789,6 +1885,8 @@ where to check. Separate classes from individuals. Explain the choice of
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Choosing what to report based on results.
+
+![Selective reporting — Choosing what to report based on results](figures/12-42.png)
 
 **Beginner**
 
@@ -1825,6 +1923,8 @@ choice of “Selective reporting” and show where this rule could fail.
 
 **Plain meaning**　Credibility of within-study causal inference.
 
+![Internal validity — Credibility of within-study causal inference](figures/12-43.png)
+
 **Beginner**
 
 ```text
@@ -1859,6 +1959,8 @@ choice of “Internal validity” and show where this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Entity entering the analysis.
+
+![Unit of analysis — Entity entering the analysis](figures/12-44.png)
 
 **Beginner**
 
@@ -1895,6 +1997,8 @@ choice of “Unit of analysis” and show where this rule could fail.
 
 **Plain meaning**　Similarity within clusters.
 
+![Intraclass correlation (ICC) — Similarity within clusters](figures/12-45.png)
+
 **Beginner**
 
 ```text
@@ -1930,6 +2034,8 @@ and where to check. Separate classes from individuals. Explain the choice of
 
 **Plain meaning**　Reference hypothesis for testing.
 
+![Null hypothesis — Reference hypothesis for testing](figures/12-46.png)
+
 **Beginner**
 
 ```text
@@ -1963,6 +2069,8 @@ choice of “Null hypothesis” and show where this rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Competing statistical proposition.
+
+![Alternative hypothesis — Competing statistical proposition](figures/12-47.png)
 
 **Beginner**
 
@@ -2000,6 +2108,8 @@ could fail.
 
 **Plain meaning**　Prespecified type I error level.
 
+![Significance level — Prespecified type I error level](figures/12-48.png)
+
 **Beginner**
 
 ```text
@@ -2033,6 +2143,8 @@ of “Significance level” and show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Probability of a result at least as extreme under the null model.
+
+![p-value — Probability of a result at least as extreme under the null model](figures/12-49.png)
 
 **Beginner**
 
@@ -2068,6 +2180,8 @@ Explain the choice of “p-value” and show where this rule could fail.
 
 **Plain meaning**　Rejecting a true null.
 
+![Type I error — Rejecting a true null](figures/12-50.png)
+
 **Beginner**
 
 ```text
@@ -2101,6 +2215,8 @@ choice of “Type I error” and show where this rule could fail.
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Failing to reject a false null.
+
+![Type II error — Failing to reject a false null](figures/12-51.png)
 
 **Beginner**
 
@@ -2136,6 +2252,8 @@ choice of “Type II error” and show where this rule could fail.
 
 **Plain meaning**　Rejection probability under a specified alternative.
 
+![Power — Rejection probability under a specified alternative](figures/12-52.png)
+
 **Beginner**
 
 ```text
@@ -2170,6 +2288,8 @@ Explain the choice of “Power” and show where this rule could fail.
 
 **Plain meaning**　Sampling variability of an estimate.
 
+![Standard error — Sampling variability of an estimate](figures/12-53.png)
+
 **Beginner**
 
 ```text
@@ -2203,6 +2323,8 @@ choice of “Standard error” and show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Testing several contrasts.
+
+![Multiple comparisons — Testing several contrasts](figures/12-54.png)
 
 **Beginner**
 
@@ -2239,6 +2361,8 @@ of “Multiple comparisons” and show where this rule could fail.
 
 **Plain meaning**　Dividing family alpha by test count.
 
+![Bonferroni correction — Dividing family alpha by test count](figures/12-55.png)
+
 **Beginner**
 
 ```text
@@ -2274,6 +2398,8 @@ choice of “Bonferroni correction” and show where this rule could fail.
 
 **Plain meaning**　Effect varying by another variable.
 
+![Interaction — Effect varying by another variable](figures/12-56.png)
+
 **Beginner**
 
 ```text
@@ -2307,6 +2433,8 @@ Explain the choice of “Interaction” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Prespecified maximum acceptable loss.
+
+![Noninferiority margin — Prespecified maximum acceptable loss](figures/12-57.png)
 
 **Beginner**
 
@@ -2344,6 +2472,8 @@ fail.
 
 **Plain meaning**　Interval for a future observation.
 
+![Prediction interval — Interval for a future observation](figures/12-58.png)
+
 **Beginner**
 
 ```text
@@ -2380,6 +2510,8 @@ fail.
 
 **Plain meaning**　Protocol-driven evidence synthesis.
 
+![Systematic review — Protocol-driven evidence synthesis](figures/12-59.png)
+
 **Beginner**
 
 ```text
@@ -2413,6 +2545,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Rules for study inclusion.
+
+![Eligibility criteria — Rules for study inclusion](figures/12-60.png)
 
 **Beginner**
 
@@ -2448,6 +2582,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 
 **Plain meaning**　Structured search terms.
 
+![Search strategy — Structured search terms](figures/12-61.png)
+
 **Beginner**
 
 ```text
@@ -2481,6 +2617,8 @@ and show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Detecting duplicate records.
+
+![Deduplication — Detecting duplicate records](figures/12-62.png)
 
 **Beginner**
 
@@ -2516,6 +2654,8 @@ show where this rule could fail.
 
 **Plain meaning**　Structured collection of study values.
 
+![Data extraction — Structured collection of study values](figures/12-63.png)
+
 **Beginner**
 
 ```text
@@ -2549,6 +2689,8 @@ extraction” and show where this rule could fail.
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Potential systematic distortion.
+
+![Risk of bias — Potential systematic distortion](figures/12-64.png)
 
 **Beginner**
 
@@ -2584,6 +2726,8 @@ bias” and show where this rule could fail.
 
 **Plain meaning**　Statistical pooling of studies.
 
+![Meta-analysis — Statistical pooling of studies](figures/12-65.png)
+
 **Beginner**
 
 ```text
@@ -2617,6 +2761,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 [中文](#zh-p34) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　More precise estimates get more weight.
+
+![Inverse-variance weighting — More precise estimates get more weight](figures/12-66.png)
 
 **Beginner**
 
@@ -2652,6 +2798,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 
 **Plain meaning**　Study estimates with intervals.
 
+![Forest plot — Study estimates with intervals](figures/12-67.png)
+
 **Beginner**
 
 ```text
@@ -2685,6 +2833,8 @@ plot” and show where this rule could fail.
 [中文](#zh-p36) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Publication depends on results.
+
+![Publication bias — Publication depends on results](figures/12-68.png)
 
 **Beginner**
 
@@ -2720,6 +2870,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 
 **Plain meaning**　Here assuming a shared true effect.
 
+![Fixed-effect model — Here assuming a shared true effect](figures/12-69.png)
+
 **Beginner**
 
 ```text
@@ -2754,6 +2906,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 
 **Plain meaning**　Allows varying true effects.
 
+![Random-effects model — Allows varying true effects](figures/12-70.png)
+
 **Beginner**
 
 ```text
@@ -2787,6 +2941,8 @@ unsupported pooling and list retrieval needs. Explain the choice of
 [中文](#zh-p39) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Effect versus precision plot.
+
+![Funnel plot — Effect versus precision plot](figures/12-71.png)
 
 **Beginner**
 

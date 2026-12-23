@@ -106,6 +106,8 @@
 
 **描述性统计 · Descriptive statistics**　用计数、比例等概括已观察样本。　[术语表](#zh-terms)
 
+![描述性统计示意图，用计数、比例等概括已观察样本](figures/12-01.png)
+
 **适合**　用一句话概括结果。
 
 **初阶**
@@ -143,6 +145,8 @@
 
 **自愿应答偏差 · Voluntary response bias**　主动答卷者可能系统性地不同于未答者。　[术语表](#zh-terms)
 
+![自愿应答偏差示意图，主动答卷者可能系统性地不同于未答者](figures/12-02.png)
+
 **适合**　检查能否代表全校。
 
 **初阶**
@@ -179,6 +183,8 @@
 [English](#en-03) · [本页目录](#zh) · [提取发现](#zh-01)
 
 **研究局限 · Study limitations**　限制结论解释和适用范围的条件。　[术语表](#zh-terms)
+
+![研究局限示意图，限制结论解释和适用范围的条件](figures/12-03.png)
 
 **适合**　做一页汇报。
 
@@ -221,6 +227,8 @@
 
 **操作化 · Operationalization**　把抽象概念转换成可观察的变量。　[术语表](#zh-terms)
 
+![操作化示意图，把抽象概念转换成可观察的变量](figures/12-04.png)
+
 **适合**　写成可回答的问题。
 
 **初阶**
@@ -260,6 +268,8 @@
 [English](#en-05) · [本页目录](#zh) · [研究设计](02-研究设计.md) · [改为随机](#zh-12)
 
 **分配单位 · Unit of allocation**　被分配到某种处理条件的最小单位。　[术语表](#zh-terms)
+
+![分配单位示意图，被分配到某种处理条件的最小单位](figures/12-05.png)
 
 **适合**　辨认班级和学生的角色。
 
@@ -301,6 +311,8 @@
 
 **构念效度 · Construct validity**　测量结果能否支持对目标能力的解释。　[术语表](#zh-terms)
 
+![构念效度示意图，测量结果能否支持对目标能力的解释](figures/12-06.png)
+
 **适合**　区分分数和学习能力。
 
 **初阶**
@@ -340,6 +352,8 @@
 [English](#en-07) · [本页目录](#zh) · [差异与不确定性](04-差异与不确定性.md) · [补充标准差](#zh-14)
 
 **均值差 · Mean difference**　一组平均值减另一组平均值，保留原单位。　[术语表](#zh-terms)
+
+![均值差示意图，一组平均值减另一组平均值，保留原单位](figures/12-07.png)
 
 **适合**　计算组间分差。
 
@@ -381,6 +395,8 @@
 
 **混杂 · Confounding**　其他因素同时关联分组与结果，干扰因果解释。　[术语表](#zh-terms)
 
+![混杂示意图，其他因素同时关联分组与结果，干扰因果解释](figures/12-08.png)
+
 **适合**　找教学材料以外的解释。
 
 **初阶**
@@ -421,6 +437,8 @@
 
 **证据溯源 · Evidence tracing**　把判断对应到可以定位的原文或数据。　[术语表](#zh-terms)
 
+![证据溯源示意图，把判断对应到可以定位的原文或数据](figures/12-09.png)
+
 **适合**　建结论证据表。
 
 **初阶**
@@ -460,6 +478,8 @@
 [English](#en-10) · [本页目录](#zh) · [组会表达](07-组会表达.md) · [教师决策](#zh-17)
 
 **批判性评价 · Critical appraisal**　检查研究设计、结果可信度和可用范围。　[术语表](#zh-terms)
+
+![批判性评价示意图，检查研究设计、结果可信度和可用范围](figures/12-10.png)
 
 **适合**　设计组会追问。
 
@@ -504,6 +524,8 @@
 [English](#en-11) · [本页目录](#zh) · [研究问题](01-研究问题.md) · [变量拆解](#zh-04)
 
 **外部效度 · External validity**　研究结果能否推广到其他人群或环境。　[术语表](#zh-terms)
+
+![外部效度示意图，研究结果能否推广到其他人群或环境](figures/12-11.png)
 
 **变化**　若研究对象改为全校学生，还缺什么信息？
 
@@ -555,6 +577,8 @@
 
 **随机分配 · Random allocation**　用随机机制决定参加者进入哪一组。　[术语表](#zh-terms)
 
+![随机分配示意图，用随机机制决定参加者进入哪一组](figures/12-12.png)
+
 **变化**　若参加者仍自愿但随机分组，哪项担忧有所减轻？
 
 **初阶**
@@ -604,6 +628,8 @@
 [English](#en-13) · [本页目录](#zh) · [指标含义](03-指标含义.md) · [测量效度](#zh-06)
 
 **练习效应 · Practice effect**　熟悉测验本身带来的表现变化。　[术语表](#zh-terms)
+
+![练习效应示意图，熟悉测验本身带来的表现变化](figures/12-13.png)
 
 **变化**　若测验题与练习题完全相同，还应担心什么？
 
@@ -655,6 +681,8 @@
 
 **标准差 · Standard deviation · SD**　以原单位描述数据围绕均值的离散程度。　[术语表](#zh-terms)
 
+![标准差示意图，以原单位描述数据围绕均值的离散程度](figures/12-14.png)
+
 **变化**　若给出各组标准差，仍需检查哪些设计假设？
 
 **初阶**
@@ -704,6 +732,8 @@
 [English](#en-15) · [本页目录](#zh) · [因果判断](05-因果判断.md) · [混杂因素](#zh-08)
 
 **基线可比性 · Baseline comparability**　干预前各组重要特征的相似程度。　[术语表](#zh-terms)
+
+![基线可比性示意图，干预前各组重要特征的相似程度](figures/12-15.png)
 
 **变化**　补上相同的前测均值后，自选组的担忧全都消失了吗？
 
@@ -755,6 +785,8 @@
 
 **方法学核查 · Methods appraisal**　回到方法部分核对样本、步骤和分析设计。　[术语表](#zh-terms)
 
+![方法学核查示意图，回到方法部分核对样本、步骤和分析设计](figures/12-16.png)
+
 **变化**　拿到完整方法段后，哪些标记可以更新？
 
 **初阶**
@@ -804,6 +836,8 @@
 [English](#en-17) · [本页目录](#zh) · [组会表达](07-组会表达.md) · [讨论问题](#zh-10)
 
 **适用性 · Applicability**　研究条件与实际使用环境的匹配程度。　[术语表](#zh-terms)
+
+![适用性示意图，研究条件与实际使用环境的匹配程度](figures/12-17.png)
 
 **变化**　把听众换成想立刻改课的老师，还应提醒什么？
 
@@ -859,6 +893,8 @@
 
 **结局指标 · Outcome measure**　研究用于衡量结果的具体任务或数值。　[术语表](#zh-terms)
 
+![结局指标示意图，研究用于衡量结果的具体任务或数值](figures/12-18.png)
+
 **适合**　建两行比较表。
 
 **初阶**
@@ -896,6 +932,8 @@
 
 **异质性 · Heterogeneity**　研究人群、方法或结果之间的差异。　[术语表](#zh-terms)
 
+![异质性示意图，研究人群、方法或结果之间的差异](figures/12-19.png)
+
 **适合**　讨论结果方向相反怎么办。
 
 **初阶**
@@ -932,6 +970,8 @@
 [English](#en-20) · [本页目录](#zh) · [对齐指标](#zh-18)
 
 **叙述性综合 · Narrative synthesis**　用有结构的文字比较证据与差异。　[术语表](#zh-terms)
+
+![叙述性综合示意图，用有结构的文字比较证据与差异](figures/12-20.png)
 
 **适合**　写两句文献综述。
 
@@ -972,6 +1012,8 @@
 
 **通俗解释**　可用数据检验的预期关系。
 
+![研究假设示意图，可用数据检验的预期关系](figures/12-21.png)
+
 **初阶**
 
 ```text
@@ -1005,6 +1047,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　研究者观察既有暴露或分组。
+
+![观察性研究示意图，研究者观察既有暴露或分组](figures/12-22.png)
 
 **初阶**
 
@@ -1040,6 +1084,8 @@
 
 **通俗解释**　研究试图解释或预测的结果变量。
 
+![因变量示意图，研究试图解释或预测的结果变量](figures/12-23.png)
+
 **初阶**
 
 ```text
@@ -1073,6 +1119,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　按具有指定长期覆盖率的方法得到的参数区间。
+
+![置信区间示意图，按具有指定长期覆盖率的方法得到的参数区间](figures/12-24.png)
 
 **初阶**
 
@@ -1108,6 +1156,8 @@
 
 **通俗解释**　进入样本或分析的方式造成系统偏差。
 
+![选择偏差示意图，进入样本或分析的方式造成系统偏差](figures/12-25.png)
+
 **初阶**
 
 ```text
@@ -1141,6 +1191,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　直接报告数据收集或分析的研究。
+
+![原始研究示意图，直接报告数据收集或分析的研究](figures/12-26.png)
 
 **初阶**
 
@@ -1176,6 +1228,8 @@
 
 **通俗解释**　表示差异或关联强弱的量。
 
+![效应量示意图，表示差异或关联强弱的量](figures/12-27.png)
+
 **初阶**
 
 ```text
@@ -1209,6 +1263,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　分析中一并考虑的其他特征。
+
+![协变量示意图，分析中一并考虑的其他特征](figures/12-28.png)
 
 **初阶**
 
@@ -1244,6 +1300,8 @@
 
 **通俗解释**　决定哪些数据缺失的过程。
 
+![缺失机制示意图，决定哪些数据缺失的过程](figures/12-29.png)
+
 **初阶**
 
 ```text
@@ -1277,6 +1335,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　分析前公开或留存带时间戳的研究计划。
+
+![预注册示意图，分析前公开或留存带时间戳的研究计划](figures/12-30.png)
 
 **初阶**
 
@@ -1312,6 +1372,8 @@
 
 **通俗解释**　改变合理分析设定看结论能否保持。
 
+![稳健性检验示意图，改变合理分析设定看结论能否保持](figures/12-31.png)
+
 **初阶**
 
 ```text
@@ -1345,6 +1407,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　差异是否大到值得改变做法。
+
+![实际意义示意图，差异是否大到值得改变做法](figures/12-32.png)
 
 **初阶**
 
@@ -1484,6 +1548,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Descriptive statistics · 描述性统计**　Summarize observed data with counts or proportions.　[Glossary](#en-terms)
 
+![Descriptive statistics — Summarize observed data with counts or proportions](figures/12-01.png)
+
 **Use for**　Summarize the finding.
 
 **Beginner**
@@ -1524,6 +1590,8 @@ Explain the assumption introduced by replacing respondents with all students.
 
 **Voluntary response bias · 自愿应答偏差**　Volunteers may differ systematically from nonrespondents.　[Glossary](#en-terms)
 
+![Voluntary response bias — Volunteers may differ systematically from nonrespondents](figures/12-02.png)
+
 **Use for**　Check school-wide relevance.
 
 **Beginner**
@@ -1563,6 +1631,8 @@ Explain the assumption introduced by replacing respondents with all students.
 [简体中文](#zh-03) · [Contents](#english) · [Extract finding](#en-01)
 
 **Study limitations · 研究局限**　Conditions limiting interpretation and applicability.　[Glossary](#en-terms)
+
+![Study limitations — Conditions limiting interpretation and applicability](figures/12-03.png)
 
 **Use for**　Draft one slide.
 
@@ -1610,6 +1680,8 @@ Explain the assumption introduced by replacing respondents with all students.
 
 **Operationalization · 操作化**　Turn an abstract construct into measurable variables.　[Glossary](#en-terms)
 
+![Operationalization — Turn an abstract construct into measurable variables](figures/12-04.png)
+
 **Use for**　Form an answerable question.
 
 **Beginner**
@@ -1653,6 +1725,8 @@ priority.
 
 **Unit of allocation · 分配单位**　The unit assigned to a treatment condition.　[Glossary](#en-terms)
 
+![Unit of allocation — The unit assigned to a treatment condition](figures/12-05.png)
+
 **Use for**　Separate classes from students.
 
 **Beginner**
@@ -1693,6 +1767,8 @@ priority.
 [简体中文](#zh-06) · [Contents](#english) · [Outcome measures](03-指标含义.md#english) · [Identical items](#en-13)
 
 **Construct validity · 构念效度**　How well a measure supports interpretation of the intended construct.　[Glossary](#en-terms)
+
+![Construct validity — How well a measure supports interpretation of the intended construct](figures/12-06.png)
 
 **Use for**　Separate scores from ability.
 
@@ -1735,6 +1811,8 @@ priority.
 
 **Mean difference · 均值差**　Subtract group means in the original unit.　[Glossary](#en-terms)
 
+![Mean difference — Subtract group means in the original unit](figures/12-07.png)
+
 **Use for**　Compute the difference.
 
 **Beginner**
@@ -1775,6 +1853,8 @@ priority.
 [简体中文](#zh-08) · [Contents](#english) · [Causal reasoning](05-因果判断.md#english) · [Equal starting means](#en-15)
 
 **Confounding · 混杂**　A factor related to exposure and outcome distorts causal interpretation.　[Glossary](#en-terms)
+
+![Confounding — A factor related to exposure and outcome distorts causal interpretation](figures/12-08.png)
 
 **Use for**　Identify a rival explanation.
 
@@ -1819,6 +1899,8 @@ priority.
 
 **Evidence tracing · 证据溯源**　Link an interpretation to specific text or data.　[Glossary](#en-terms)
 
+![Evidence tracing — Link an interpretation to specific text or data](figures/12-09.png)
+
 **Use for**　Map claims to evidence.
 
 **Beginner**
@@ -1861,6 +1943,8 @@ priority.
 [简体中文](#zh-10) · [Contents](#english) · [Journal club](07-组会表达.md#english) · [Teacher decision](#en-17)
 
 **Critical appraisal · 批判性评价**　Examine design, credibility and relevance.　[Glossary](#en-terms)
+
+![Critical appraisal — Examine design, credibility and relevance](figures/12-10.png)
 
 **Use for**　Draft discussion questions.
 
@@ -1906,6 +1990,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Research question](01-研究问题.md#english) · [Variables](#en-04)
 
 **External validity · 外部效度**　How far findings generalize beyond the study setting.　[Glossary](#en-terms)
+
+![External validity — How far findings generalize beyond the study setting](figures/12-11.png)
 
 **Change**　Can this stand for the whole school?
 
@@ -1965,6 +2051,8 @@ Check recruitment, grades represented, nonparticipants and how the sample compar
 
 **Random allocation · 随机分配**　Use chance to assign participants to groups.　[Glossary](#en-terms)
 
+![Random allocation — Use chance to assign participants to groups](figures/12-12.png)
+
 **Change**　What if volunteers were assigned randomly?
 
 **Beginner**
@@ -2022,6 +2110,8 @@ Random assignment addresses differences due to choosing a group. Volunteers may 
 [简体中文](#zh-13) · [Contents](#english) · [Outcome measures](03-指标含义.md#english) · [Measurement fit](#en-06)
 
 **Practice effect · 练习效应**　A performance change due to familiarity with a test.　[Glossary](#en-terms)
+
+![Practice effect — A performance change due to familiarity with a test](figures/12-13.png)
 
 **Change**　What if the practice items and test are identical?
 
@@ -2081,6 +2171,8 @@ Familiarity could explain performance. Try a new set testing the same skill.
 
 **Standard deviation · SD · 标准差**　Measure spread around the mean in the original units.　[Glossary](#en-terms)
 
+![Standard deviation · SD — Measure spread around the mean in the original units](figures/12-14.png)
+
 **Change**　If standard deviations become available, what else matters?
 
 **Beginner**
@@ -2138,6 +2230,8 @@ Check independence, classroom clustering, repeated measures and missing observat
 [简体中文](#zh-15) · [Contents](#english) · [Causal reasoning](05-因果判断.md#english) · [Confounding](#en-08)
 
 **Baseline comparability · 基线可比性**　Similarity of important group characteristics before intervention.　[Glossary](#en-terms)
+
+![Baseline comparability — Similarity of important group characteristics before intervention](figures/12-15.png)
 
 **Change**　Would equal baseline means remove every concern?
 
@@ -2199,6 +2293,8 @@ No. Distributions, motivation and time outside class could still differ.
 
 **Methods appraisal · 方法学核查**　Inspect sampling, procedures and analysis in the methods.　[Glossary](#en-terms)
 
+![Methods appraisal — Inspect sampling, procedures and analysis in the methods](figures/12-16.png)
+
 **Change**　What can change after reading the methods?
 
 **Beginner**
@@ -2256,6 +2352,8 @@ Update claims you can locate, such as recruitment or baseline procedures. Leave 
 [简体中文](#zh-17) · [Contents](#english) · [Journal club](07-组会表达.md#english) · [Discussion](#en-10)
 
 **Applicability · 适用性**　How well study conditions match the intended use.　[Glossary](#en-terms)
+
+![Applicability — How well study conditions match the intended use](figures/12-17.png)
 
 **Change**　What would you add for a teacher eager to change the course?
 
@@ -2319,6 +2417,8 @@ Explain population and timing limits. Suggest a small trial with later assessmen
 
 **Outcome measure · 结局指标**　The specific measure used to evaluate an outcome.　[Glossary](#en-terms)
 
+![Outcome measure — The specific measure used to evaluate an outcome](figures/12-18.png)
+
 **Use for**　Make a two-row comparison.
 
 **Beginner**
@@ -2360,6 +2460,8 @@ narrows comparison.
 
 **Heterogeneity · 异质性**　Differences among studies in populations, methods or results.　[Glossary](#en-terms)
 
+![Heterogeneity — Differences among studies in populations, methods or results](figures/12-19.png)
+
 **Use for**　Discuss opposite directions.
 
 **Beginner**
@@ -2400,6 +2502,8 @@ narrows comparison.
 [简体中文](#zh-20) · [Contents](#english) · [Align endpoints](#en-18)
 
 **Narrative synthesis · 叙述性综合**　Compare evidence and differences in structured prose.　[Glossary](#en-terms)
+
+![Narrative synthesis — Compare evidence and differences in structured prose](figures/12-20.png)
 
 **Use for**　Draft two synthesis sentences.
 
@@ -2444,6 +2548,8 @@ narrows comparison.
 
 **Plain meaning**　Expected relationship that data can test.
 
+![Research hypothesis — Expected relationship that data can test](figures/12-21.png)
+
 **Beginner**
 
 ```text
@@ -2481,6 +2587,8 @@ decision about Research hypothesis and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Researchers observe existing exposures or groups.
+
+![Observational study — Researchers observe existing exposures or groups](figures/12-22.png)
 
 **Beginner**
 
@@ -2520,6 +2628,8 @@ study and the evidence behind it.
 
 **Plain meaning**　Outcome to explain or predict.
 
+![Dependent variable — Outcome to explain or predict](figures/12-23.png)
+
 **Beginner**
 
 ```text
@@ -2557,6 +2667,8 @@ variable and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Parameter interval from a procedure with stated long-run coverage.
+
+![Confidence interval — Parameter interval from a procedure with stated long-run coverage](figures/12-24.png)
 
 **Beginner**
 
@@ -2596,6 +2708,8 @@ about Confidence interval and the evidence behind it.
 
 **Plain meaning**　Systematic distortion from entry into a sample or analysis.
 
+![Selection bias — Systematic distortion from entry into a sample or analysis](figures/12-25.png)
+
 **Beginner**
 
 ```text
@@ -2633,6 +2747,8 @@ Explain one decision about Selection bias and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Study reporting original data collection or analysis.
+
+![Primary study — Study reporting original data collection or analysis](figures/12-26.png)
 
 **Beginner**
 
@@ -2672,6 +2788,8 @@ Primary study and the evidence behind it.
 
 **Plain meaning**　Measure of the magnitude of a difference or association.
 
+![Effect size — Measure of the magnitude of a difference or association](figures/12-27.png)
+
 **Beginner**
 
 ```text
@@ -2710,6 +2828,8 @@ Effect size and the evidence behind it.
 
 **Plain meaning**　Another characteristic included in an analysis.
 
+![Covariate — Another characteristic included in an analysis](figures/12-28.png)
+
 **Beginner**
 
 ```text
@@ -2746,6 +2866,8 @@ evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　The process governing which values go missing.
+
+![Missingness mechanism — The process governing which values go missing](figures/12-29.png)
 
 **Beginner**
 
@@ -2785,6 +2907,8 @@ Missingness mechanism and the evidence behind it.
 
 **Plain meaning**　A time-stamped plan recorded before analysis.
 
+![Preregistration — A time-stamped plan recorded before analysis](figures/12-30.png)
+
 **Beginner**
 
 ```text
@@ -2823,6 +2947,8 @@ Preregistration and the evidence behind it.
 
 **Plain meaning**　Checking a conclusion across reasonable analytic choices.
 
+![Robustness check — Checking a conclusion across reasonable analytic choices](figures/12-31.png)
+
 **Beginner**
 
 ```text
@@ -2860,6 +2986,8 @@ decision about Robustness check and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Whether a difference matters enough to change practice.
+
+![Practical significance — Whether a difference matters enough to change practice](figures/12-32.png)
 
 **Beginner**
 
