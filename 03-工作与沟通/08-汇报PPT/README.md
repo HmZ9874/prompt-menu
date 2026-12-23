@@ -1,0 +1,1752 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../08-汇报PPT.md)
+
+# 汇报PPT · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[通报进度](#zh-01) · [比较方案](#zh-02) · [申请资源](#zh-03)
+
+**拆开做一遍**　[决策句](#zh-04) · [证据链](#zh-05) · [结论标题](#zh-06) · [图形选择](#zh-07) · [反例页](#zh-08) · [控时](#zh-09) · [附录导航](#zh-10)
+
+**换条件再试**　[改为通报](#zh-11) · [听众知情](#zh-12) · [报名不等于到场](#zh-13) · [座位图标](#zh-14) · [滞留三人](#zh-15) · [被打断一分钟](#zh-16) · [客流未知](#zh-17)
+
+**交付前检查**　[指标命名](#zh-18) · [图表误读](#zh-19) · [口头答辩](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 场地情况介绍。 | 30座留18座给散客，余12座。若18人一起来还差6座。 | 标题直接交代约束、余量和风险。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [决策目标](01-决策目标.md) | [决策句](#zh-04) | [改为通报](#zh-11) |
+| [论证顺序](02-论证顺序.md) | [证据链](#zh-05) | [听众知情](#zh-12) |
+| [结论式标题](03-结论式标题.md) | [结论标题](#zh-06) | [报名不等于到场](#zh-13) |
+| [图表选择](04-图表选择.md) | [图形选择](#zh-07) | [座位图标](#zh-14) |
+| [方案与反例](05-方案与反例.md) | [反例页](#zh-08) | [滞留三人](#zh-15) |
+| [讲稿与控时](06-讲稿与控时.md) | [控时](#zh-09) | [被打断一分钟](#zh-16) |
+| [答疑与附录](07-答疑与附录.md) | [附录导航](#zh-10) | [客流未知](#zh-17) |
+
+## 从用途开始
+
+> **图书馆增开夜场汇报**　试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+
+<a id="zh-01"></a>
+
+### 01　通报进度
+
+[English](#en-01) · [本页目录](#zh) · [比较方案](#zh-02)
+
+**适合**　做一页试点概况。
+
+**初阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+做一页试点概况。
+```
+
+**中阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+做一页试点概况。分晚展示并写清人次含义。
+```
+
+**高阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+做一页试点概况。分晚展示并写清人次含义。
+给单页标题、图形和一句讲稿。
+若店主把50人次读成50位不同的读者，给一句台上更正。
+```
+
+**演示设计师为什么这样做**　合并会遮住晚间差异。听众只看标题也要明白结论边界。
+
+> **示例或检查点**　两晚共50人次。
+
+<a id="zh-02"></a>
+
+### 02　比较方案
+
+[English](#en-02) · [本页目录](#zh) · [申请资源](#zh-03)
+
+**适合**　比较保留一晚与两晚。
+
+**初阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+比较保留一晚与两晚。
+```
+
+**中阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+比较保留一晚与两晚。列缺失成本和重复需求，说明无法选优的原因。
+```
+
+**高阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+比较保留一晚与两晚。列缺失成本和重复需求，说明无法选优的原因。
+给单页标题、图形和一句讲稿。
+若店主把50人次读成50位不同的读者，给一句台上更正。
+```
+
+**演示设计师为什么这样做**　高客流不一定覆盖成本。听众只看标题也要明白结论边界。
+
+> **示例或检查点**　需补每晚人力成本。
+
+<a id="zh-03"></a>
+
+### 03　申请资源
+
+[English](#en-03) · [本页目录](#zh) · [通报进度](#zh-01)
+
+**适合**　申请再试一周。
+
+**初阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+申请再试一周。
+```
+
+**中阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+申请再试一周。提出授权上限与停止点，金额未知用空位。
+```
+
+**高阶**
+
+```text
+图书馆增开夜场汇报。试开两晚，单晚40座，首晚32人次，次晚18人次，无跨日去重。
+申请再试一周。提出授权上限与停止点，金额未知用空位。
+给单页标题、图形和一句讲稿。
+若店主把50人次读成50位不同的读者，给一句台上更正。
+```
+
+**演示设计师为什么这样做**　批准试点不代表常态化。听众只看标题也要明白结论边界。
+
+> **示例或检查点**　本次仅申请一周。
+
+## 拆开做一遍
+
+> **工坊增开班次**　每班8人，报名19人，现有两班，可借第三时段但费用未核。
+
+<a id="zh-04"></a>
+
+### 04　决策句
+
+[English](#en-04) · [本页目录](#zh) · [决策目标](01-决策目标.md) · [改为通报](#zh-11)
+
+**适合**　写主持人开场。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写主持人开场。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写主持人开场。明确先批准询价还是直接开班。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写主持人开场。明确先批准询价还是直接开班。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　费用缺失时只能做有限决策。容量风险随到场数变化。
+
+> **示例或检查点**　先决定是否询价。
+
+<a id="zh-05"></a>
+
+### 05　证据链
+
+[English](#en-05) · [本页目录](#zh) · [论证顺序](02-论证顺序.md) · [听众知情](#zh-12)
+
+**适合**　排三页论证。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+排三页论证。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+排三页论证。从需求到供给再到差额，注明每页承接问题。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+排三页论证。从需求到供给再到差额，注明每页承接问题。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　同一口径才能做减法。容量风险随到场数变化。
+
+> **示例或检查点**　19人减16座缺3座。
+
+<a id="zh-06"></a>
+
+### 06　结论标题
+
+[English](#en-06) · [本页目录](#zh) · [结论式标题](03-结论式标题.md) · [报名不等于到场](#zh-13)
+
+**适合**　改写容量分析。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+改写容量分析。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+改写容量分析。把假设和结论放同一句，不写必然超员。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+改写容量分析。把假设和结论放同一句，不写必然超员。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　报名不能直接当出席。容量风险随到场数变化。
+
+> **示例或检查点**　全员来则少三席。
+
+<a id="zh-07"></a>
+
+### 07　图形选择
+
+[English](#en-07) · [本页目录](#zh) · [图表选择](04-图表选择.md) · [座位图标](#zh-14)
+
+**适合**　画座位示意说明。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+画座位示意说明。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+画座位示意说明。按班分两排各八座，把溢出三人单列。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+画座位示意说明。按班分两排各八座，把溢出三人单列。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　离散座位比饼图易复核。容量风险随到场数变化。
+
+> **示例或检查点**　空心圆和实心圆配图例。
+
+<a id="zh-08"></a>
+
+### 08　反例页
+
+[English](#en-08) · [本页目录](#zh) · [方案与反例](05-方案与反例.md) · [滞留三人](#zh-15)
+
+**适合**　写不用加班次的情形。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写不用加班次的情形。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写不用加班次的情形。测三人退出与两人退出，逐项核算。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+写不用加班次的情形。测三人退出与两人退出，逐项核算。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　只差一人就会越界。容量风险随到场数变化。
+
+> **示例或检查点**　退出两人仍少一席。
+
+<a id="zh-09"></a>
+
+### 09　控时
+
+[English](#en-09) · [本页目录](#zh) · [讲稿与控时](06-讲稿与控时.md) · [被打断一分钟](#zh-16)
+
+**适合**　设计90秒口头汇报。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+设计90秒口头汇报。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+设计90秒口头汇报。留15秒请示，给各页秒数并加总。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+设计90秒口头汇报。留15秒请示，给各页秒数并加总。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　问答挤掉请示会导致会议无结论。容量风险随到场数变化。
+
+> **示例或检查点**　前三页各25秒，最后15秒。
+
+<a id="zh-10"></a>
+
+### 10　附录导航
+
+[English](#en-10) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [客流未知](#zh-17)
+
+**适合**　准备费用追问。
+
+**初阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+准备费用追问。
+```
+
+**中阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+准备费用追问。分已核数字、报价缺口、拿到报价后的重算公式。
+```
+
+**高阶**
+
+```text
+工坊增开班次。每班8人，报名19人，现有两班，可借第三时段但费用未核。
+准备费用追问。分已核数字、报价缺口、拿到报价后的重算公式。
+以全员出席为情境，另给一种出席变化。
+模拟台下追问第三班是否值得开，分开算席位问题和待核费用。
+```
+
+**演示设计师为什么这样做**　提前说明未知比用零填补更可信。容量风险随到场数变化。
+
+> **示例或检查点**　新增单人成本按新增费用除新增实际服务人数。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　改为通报
+
+[English](#en-11) · [本页目录](#zh) · [决策目标](01-决策目标.md) · [决策句](#zh-04)
+
+**变化**　若只做情况通报，首句该去掉哪个动词？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“请确认是否允许在保留 18 个散客席的前提下分批试办”。
+按以下新条件处理　若只做情况通报，首句该去掉哪个动词？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“请确认是否允许在保留 18 个散客席的前提下分批试办”。
+按以下新条件处理　若只做情况通报，首句该去掉哪个动词？
+给原版请求和通报式结尾，指出哪些词暗示审批。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“请确认是否允许在保留 18 个散客席的前提下分批试办”。
+按以下新条件处理　若只做情况通报，首句该去掉哪个动词？
+给原版请求和通报式结尾，指出哪些词暗示审批。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　“批准”会让听众按决策会议准备。通报先声明无需表决，讨论就能集中在事实缺口。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+删掉“批准”“授权”等决策动词，改为“本次同步场次安排和待核实条件”。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　听众知情
+
+[English](#en-12) · [本页目录](#zh) · [论证顺序](02-论证顺序.md) · [证据链](#zh-05)
+
+**变化**　店主已知道缺口时，可以压缩哪两页？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　先问“还剩几座”，再问“18 人同时来会怎样”。
+按以下新条件处理　店主已知道缺口时，可以压缩哪两页？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　先问“还剩几座”，再问“18 人同时来会怎样”。
+按以下新条件处理　店主已知道缺口时，可以压缩哪两页？
+把已知问题压成一页，同时保留座位计算供现场复核。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　先问“还剩几座”，再问“18 人同时来会怎样”。
+按以下新条件处理　店主已知道缺口时，可以压缩哪两页？
+把已知问题压成一页，同时保留座位计算供现场复核。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　听众已接受容量约束时，保留一行减法即可复核。把演示时间让给仍有分歧的代价。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+把容量限制与一次到场的缺口合在同一页，保留计算，省下的时间讲方案代价。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　报名不等于到场
+
+[English](#en-13) · [本页目录](#zh) · [结论式标题](03-结论式标题.md) · [结论标题](#zh-06)
+
+**变化**　若 18 人只是报名数，标题需增加什么限定？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“若 18 人同时到店，活动席位少 6 个”。
+按以下新条件处理　若 18 人只是报名数，标题需增加什么限定？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“若 18 人同时到店，活动席位少 6 个”。
+按以下新条件处理　若 18 人只是报名数，标题需增加什么限定？
+列全到与少到两种标题，标明哪一个数字仍属假设。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“若 18 人同时到店，活动席位少 6 个”。
+按以下新条件处理　若 18 人只是报名数，标题需增加什么限定？
+列全到与少到两种标题，标明哪一个数字仍属假设。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　报名是事前记录，座位压力取决于同时在场的人数。把假设留在标题，截图单传也能读懂。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+写“若 18 位报名者同时到场”。报名数据说明潜在需求，实际在场人数还会变。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　座位图标
+
+[English](#en-14) · [本页目录](#zh) · [图表选择](04-图表选择.md) · [图形选择](#zh-07)
+
+**变化**　改用座位小图标，每枚代表几座最容易核对？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　30 座拆为 18 预留加 12 可用，再将 12 与 18 需求同尺比较。
+按以下新条件处理　改用座位小图标，每枚代表几座最容易核对？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　30 座拆为 18 预留加 12 可用，再将 12 与 18 需求同尺比较。
+按以下新条件处理　改用座位小图标，每枚代表几座最容易核对？
+给图例、已留和剩余三组标记，复算总数。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　30 座拆为 18 预留加 12 可用，再将 12 与 18 需求同尺比较。
+按以下新条件处理　改用座位小图标，每枚代表几座最容易核对？
+给图例、已留和剩余三组标记，复算总数。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　一图一座能直接数出余量，按比例绘制的半个图标反而难与实际席位对应。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+这里每个图标代表一席，30 席可以整齐分组。图例写清哪些给散客，哪些给活动。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　滞留三人
+
+[English](#en-15) · [本页目录](#zh) · [方案与反例](05-方案与反例.md) · [反例页](#zh-08)
+
+**变化**　若只滞留三人，仍有多少缓冲？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　分两批各9人，原设想第一批滞留4人，第二批入场时要13席。
+按以下新条件处理　若只滞留三人，仍有多少缓冲？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　分两批各9人，原设想第一批滞留4人，第二批入场时要13席。
+按以下新条件处理　若只滞留三人，仍有多少缓冲？
+写第二批入座前的占用、空位和延迟放行触发条件。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　分两批各9人，原设想第一批滞留4人，第二批入场时要13席。
+按以下新条件处理　若只滞留三人，仍有多少缓冲？
+写第二批入座前的占用、空位和延迟放行触发条件。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　滞留占用的是下一批的容量。总数碰到上限时，后续多一人就需要等候机制。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+9 加 3 等于 12，恰好满座，活动席位余量为零。再来一人就要等候。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　被打断一分钟
+
+[English](#en-16) · [本页目录](#zh) · [讲稿与控时](06-讲稿与控时.md) · [控时](#zh-09)
+
+**变化**　若店主中途追问一分钟，哪一句必须回来补讲？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　三分钟可按 25、45、70、40 秒分配，排练后再调。
+按以下新条件处理　若店主中途追问一分钟，哪一句必须回来补讲？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　三分钟可按 25、45、70、40 秒分配，排练后再调。
+按以下新条件处理　若店主中途追问一分钟，哪一句必须回来补讲？
+压缩为剩余两分钟，逐页给预算并保留请示原句。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　三分钟可按 25、45、70、40 秒分配，排练后再调。
+按以下新条件处理　若店主中途追问一分钟，哪一句必须回来补讲？
+压缩为剩余两分钟，逐页给预算并保留请示原句。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　临场追问最容易吃掉结尾。先锁定必须回答的决策句，再决定跳过哪页证据。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+回到请求本身，例如“是否同意分两批试办，并按现场空席控制第二批入场？”
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　客流未知
+
+[English](#en-17) · [本页目录](#zh) · [答疑与附录](07-答疑与附录.md) · [附录导航](#zh-10)
+
+**变化**　若没有历史客流数据，哪句保证必须撤掉？
+
+**初阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“保留 18 席”是安排，能否满足散客需记录峰时占座和等位。
+按以下新条件处理　若没有历史客流数据，哪句保证必须撤掉？
+```
+
+**中阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“保留 18 席”是安排，能否满足散客需记录峰时占座和等位。
+按以下新条件处理　若没有历史客流数据，哪句保证必须撤掉？
+区分预留座位这个动作和保障散客体验这个结果。
+```
+
+**高阶**
+
+```text
+原任务　向店主做三分钟汇报，申请试办换书会。店里有 30 座，要保留 18 座给散客，
+预计活动来 18 人。先按每人一座估算。
+参考片段　“保留 18 席”是安排，能否满足散客需记录峰时占座和等位。
+按以下新条件处理　若没有历史客流数据，哪句保证必须撤掉？
+区分预留座位这个动作和保障散客体验这个结果。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+单列台上要说的话与只在追问时展示的依据，核对数字。
+```
+
+**演示设计师的判断依据**　预留席位属于计划，散客高峰属于未知需求。把承诺改成监测办法才能在现场验证。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+不能保证“不会影响散客”。能确认的是计划预留 18 席，是否够用要现场记录。
+
+</details>
+
+## 交付前检查
+
+> **门店试吃复盘**　发出60份试吃，现场售12盒，未记录购买人身份。
+
+<a id="zh-18"></a>
+
+### 18　指标命名
+
+[English](#en-18) · [本页目录](#zh) · [图表误读](#zh-19)
+
+**适合**　给两个数字命名。
+
+**初阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+给两个数字命名。
+```
+
+**中阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+给两个数字命名。分别标单位，删掉试吃转化率。
+```
+
+**高阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+给两个数字命名。分别标单位，删掉试吃转化率。
+给图注和现场可能被问的一句话。
+指出回答购买人数需要额外记录什么，避免把盒数当人数。
+```
+
+**演示设计师为什么这样做**　盒数不等于人数。图表中的并列容易暗示关联。
+
+> **示例或检查点**　60份和12盒分栏。
+
+<a id="zh-19"></a>
+
+### 19　图表误读
+
+[English](#en-19) · [本页目录](#zh) · [口头答辩](#zh-20)
+
+**适合**　检查漏斗图能否用。
+
+**初阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+检查漏斗图能否用。
+```
+
+**中阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+检查漏斗图能否用。说明是否同一批人，给替代画法。
+```
+
+**高阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+检查漏斗图能否用。说明是否同一批人，给替代画法。
+给图注和现场可能被问的一句话。
+指出回答购买人数需要额外记录什么，避免把盒数当人数。
+```
+
+**演示设计师为什么这样做**　漏斗默认后级来自前级。图表中的并列容易暗示关联。
+
+> **示例或检查点**　用两个独立数字卡。
+
+<a id="zh-20"></a>
+
+### 20　口头答辩
+
+[English](#en-20) · [本页目录](#zh) · [指标命名](#zh-18)
+
+**适合**　回应销量是否由试吃带动。
+
+**初阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+回应销量是否由试吃带动。
+```
+
+**中阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+回应销量是否由试吃带动。给已知、不能判断、下轮观察三句。
+```
+
+**高阶**
+
+```text
+门店试吃复盘。发出60份试吃，现场售12盒，未记录购买人身份。
+回应销量是否由试吃带动。给已知、不能判断、下轮观察三句。
+给图注和现场可能被问的一句话。
+指出回答购买人数需要额外记录什么，避免把盒数当人数。
+```
+
+**演示设计师为什么这样做**　没有对照无法分离自然销量。图表中的并列容易暗示关联。
+
+> **示例或检查点**　下轮记录同口径非试吃时段。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../08-汇报PPT.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../08-汇报PPT.md#english)
+
+# Presentation planning · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Inform](#en-01) · [Choose](#en-02) · [Approve](#en-03)
+
+**Work through one case**　[Decision sentence](#en-04) · [Argument chain](#en-05) · [Takeaway title](#en-06) · [Visual encoding](#en-07) · [Counterexample](#en-08) · [Timing](#en-09) · [Appendix](#en-10)
+
+**Change a constraint**　[Inform only](#en-11) · [Informed audience](#en-12) · [Registrations versus arrivals](#en-13) · [Seat icons](#en-14) · [Three lingerers](#en-15) · [Interrupted pitch](#en-16) · [Unknown traffic](#en-17)
+
+**Check before delivery**　[Metric naming](#en-18) · [Misleading visual](#en-19) · [Defense](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| Venue overview. | Reserve 18 of 30 seats for walk-ins. Twelve remain, six short if all 18 attend. | The title gives constraint, remainder and exposure. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Decision first](01-决策目标.md#english) | [Decision sentence](#en-04) | [Inform only](#en-11) |
+| [Argument order](02-论证顺序.md#english) | [Argument chain](#en-05) | [Informed audience](#en-12) |
+| [Takeaway titles](03-结论式标题.md#english) | [Takeaway title](#en-06) | [Registrations versus arrivals](#en-13) |
+| [Chart choice](04-图表选择.md#english) | [Visual encoding](#en-07) | [Seat icons](#en-14) |
+| [Stress-testing a plan](05-方案与反例.md#english) | [Counterexample](#en-08) | [Three lingerers](#en-15) |
+| [Timing the talk](06-讲稿与控时.md#english) | [Timing](#en-09) | [Interrupted pitch](#en-16) |
+| [Questions and evidence](07-答疑与附录.md#english) | [Appendix](#en-10) | [Unknown traffic](#en-17) |
+
+## Start with your goal
+
+> **Library evening pilot pitch**　Two trial evenings, 40 seats each. Attendance 32 then 18, no cross-day IDs.
+
+<a id="en-01"></a>
+
+### 01　Inform
+
+[简体中文](#zh-01) · [Contents](#english) · [Choose](#en-02)
+
+**Use for**　Summarize the trial.
+
+**Beginner**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Summarize the trial.
+```
+
+**Intermediate**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Summarize the trial. Show evenings separately and define visits.
+```
+
+**Advanced**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Summarize the trial. Show evenings separately and define visits.
+Give one slide title, visual and spoken line.
+Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
+```
+
+**Professional reasoning · Presentation designer**　Pooling hides variation. Even skimming readers need claim limits.
+
+> **Example or check**　50 visits over two evenings.
+
+<a id="en-02"></a>
+
+### 02　Choose
+
+[简体中文](#zh-02) · [Contents](#english) · [Approve](#en-03)
+
+**Use for**　Compare keeping one night or two.
+
+**Beginner**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Compare keeping one night or two.
+```
+
+**Intermediate**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Compare keeping one night or two. Flag cost and repeat demand before ranking.
+```
+
+**Advanced**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Compare keeping one night or two. Flag cost and repeat demand before ranking.
+Give one slide title, visual and spoken line.
+Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
+```
+
+**Professional reasoning · Presentation designer**　Attendance alone cannot establish value. Even skimming readers need claim limits.
+
+> **Example or check**　Get labor cost per evening.
+
+<a id="en-03"></a>
+
+### 03　Approve
+
+[简体中文](#zh-03) · [Contents](#english) · [Inform](#en-01)
+
+**Use for**　Request another trial week.
+
+**Beginner**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Request another trial week.
+```
+
+**Intermediate**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Request another trial week. Set approval cap and stopping point. Leave missing
+amounts blank.
+```
+
+**Advanced**
+
+```text
+Library evening pilot pitch. Two trial evenings, 40 seats each. Attendance 32 then
+18, no cross-day IDs.
+Request another trial week. Set approval cap and stopping point. Leave missing
+amounts blank.
+Give one slide title, visual and spoken line.
+Draft a spoken correction if 50 visits are mistaken for 50 unique readers.
+```
+
+**Professional reasoning · Presentation designer**　A pilot is not ongoing approval. Even skimming readers need claim limits.
+
+> **Example or check**　One week only.
+
+## Work through one case
+
+> **Workshop scheduling pitch**　Eight per class, 19 registrations, two classes. Third slot possible, fee unknown.
+
+<a id="en-04"></a>
+
+### 04　Decision sentence
+
+[简体中文](#zh-04) · [Contents](#english) · [Decision first](01-决策目标.md#english) · [Inform only](#en-11)
+
+**Use for**　Open the meeting.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Open the meeting.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Open the meeting. Distinguish authorizing a quote from adding a class.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Open the meeting. Distinguish authorizing a quote from adding a class.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Missing price limits approval. Capacity exposure changes with turnout.
+
+> **Example or check**　Decide whether to seek a quote.
+
+<a id="en-05"></a>
+
+### 05　Argument chain
+
+[简体中文](#zh-05) · [Contents](#english) · [Argument order](02-论证顺序.md#english) · [Informed audience](#en-12)
+
+**Use for**　Sequence three slides.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Sequence three slides.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Sequence three slides. Move demand to supply to gap. State the question each
+answers.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Sequence three slides. Move demand to supply to gap. State the question each
+answers.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Subtraction needs matching units. Capacity exposure changes with turnout.
+
+> **Example or check**　19 people minus 16 places leaves three.
+
+<a id="en-06"></a>
+
+### 06　Takeaway title
+
+[简体中文](#zh-06) · [Contents](#english) · [Takeaway titles](03-结论式标题.md#english) · [Registrations versus arrivals](#en-13)
+
+**Use for**　Replace Capacity analysis.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Replace Capacity analysis.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Replace Capacity analysis. Join condition and conclusion without predicting
+overflow.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Replace Capacity analysis. Join condition and conclusion without predicting
+overflow.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Signups cannot guarantee attendance. Capacity exposure changes with turnout.
+
+> **Example or check**　Three places short at full turnout.
+
+<a id="en-07"></a>
+
+### 07　Visual encoding
+
+[简体中文](#zh-07) · [Contents](#english) · [Chart choice](04-图表选择.md#english) · [Seat icons](#en-14)
+
+**Use for**　Specify a seat visual.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Specify a seat visual.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Specify a seat visual. Use two rows of eight and show overflow separately.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Specify a seat visual. Use two rows of eight and show overflow separately.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Countable places are easier to audit than pie slices. Capacity exposure changes with turnout.
+
+> **Example or check**　Label filled and empty circles.
+
+<a id="en-08"></a>
+
+### 08　Counterexample
+
+[简体中文](#zh-08) · [Contents](#english) · [Stress-testing a plan](05-方案与反例.md#english) · [Three lingerers](#en-15)
+
+**Use for**　Find a case needing no extra class.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Find a case needing no extra class.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Find a case needing no extra class. Test three cancellations against two.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Find a case needing no extra class. Test three cancellations against two.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　One attendee can change feasibility. Capacity exposure changes with turnout.
+
+> **Example or check**　Two cancellations still leave one short.
+
+<a id="en-09"></a>
+
+### 09　Timing
+
+[简体中文](#zh-09) · [Contents](#english) · [Timing the talk](06-讲稿与控时.md#english) · [Interrupted pitch](#en-16)
+
+**Use for**　Plan a 90-second pitch.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Plan a 90-second pitch.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Plan a 90-second pitch. Reserve 15 seconds for the ask and total slide times.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Plan a 90-second pitch. Reserve 15 seconds for the ask and total slide times.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Discussion can crowd out the decision. Capacity exposure changes with turnout.
+
+> **Example or check**　Three at 25 seconds then 15.
+
+<a id="en-10"></a>
+
+### 10　Appendix
+
+[简体中文](#zh-10) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Unknown traffic](#en-17)
+
+**Use for**　Prepare for a fee question.
+
+**Beginner**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Prepare for a fee question.
+```
+
+**Intermediate**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Prepare for a fee question. Separate verified counts, missing quote and
+recalculation.
+```
+
+**Advanced**
+
+```text
+Workshop scheduling pitch. Eight per class, 19 registrations, two classes. Third
+slot possible, fee unknown.
+Prepare for a fee question. Separate verified counts, missing quote and
+recalculation.
+Assume full turnout then vary attendance once.
+Answer whether the third class is worth running. Separate seat arithmetic from
+pending costs.
+```
+
+**Professional reasoning · Presentation designer**　Zero would imply a free slot. Capacity exposure changes with turnout.
+
+> **Example or check**　Divide added fee by extra attendees served.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Inform only
+
+[简体中文](#zh-11) · [Contents](#english) · [Decision first](01-决策目标.md#english) · [Decision sentence](#en-04)
+
+**Change**　What if you're just providing an update?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “Can we pilot two sessions while keeping 18 seats for walk-ins?”
+Apply this change — What if you're just providing an update?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “Can we pilot two sessions while keeping 18 seats for walk-ins?”
+Apply this change — What if you're just providing an update?
+Contrast request and information closes and flag approval verbs.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “Can we pilot two sessions while keeping 18 seats for walk-ins?”
+Apply this change — What if you're just providing an update?
+Contrast request and information closes and flag approval verbs.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　Approval language primes a vote. State that the update needs no decision so discussion can focus on missing facts.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Drop “approve” and “authorize.” Say what is planned and what is still uncertain.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Informed audience
+
+[简体中文](#zh-12) · [Contents](#english) · [Argument order](02-论证顺序.md#english) · [Argument chain](#en-05)
+
+**Change**　The owner knows the shortfall. What can you merge?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “How many seats remain?” leads to “What if all 18 arrive together?”
+Apply this change — The owner knows the shortfall. What can you merge?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “How many seats remain?” leads to “What if all 18 arrive together?”
+Apply this change — The owner knows the shortfall. What can you merge?
+Compress known context into one slide while keeping capacity arithmetic.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “How many seats remain?” leads to “What if all 18 arrive together?”
+Apply this change — The owner knows the shortfall. What can you merge?
+Compress known context into one slide while keeping capacity arithmetic.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　Once capacity is understood, one subtraction preserves auditability. Spend the time on contested costs.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Combine the constraint and calculation, then use the extra time for trade-offs.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Registrations versus arrivals
+
+[简体中文](#zh-13) · [Contents](#english) · [Takeaway titles](03-结论式标题.md#english) · [Takeaway title](#en-06)
+
+**Change**　What if 18 is only the number registered?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “If all 18 arrive together, we're six seats short.”
+Apply this change — What if 18 is only the number registered?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “If all 18 arrive together, we're six seats short.”
+Apply this change — What if 18 is only the number registered?
+Draft full and partial turnout titles and mark assumptions.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — “If all 18 arrive together, we're six seats short.”
+Apply this change — What if 18 is only the number registered?
+Draft full and partial turnout titles and mark assumptions.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　Signups precede attendance. Peak occupancy determines seating pressure, so keep the assumption in the title even on a shared slide.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Specify “If all 18 registrants attend at once.” Actual occupancy may differ.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Seat icons
+
+[简体中文](#zh-14) · [Contents](#english) · [Chart choice](04-图表选择.md#english) · [Visual encoding](#en-07)
+
+**Change**　How many seats should a chair icon represent?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Split 30 into 18 reserved and 12 available, then compare 12 against 18
+on one scale.
+Apply this change — How many seats should a chair icon represent?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Split 30 into 18 reserved and 12 available, then compare 12 against 18
+on one scale.
+Apply this change — How many seats should a chair icon represent?
+Provide legend, reserved and remaining seats and reconcile total.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Split 30 into 18 reserved and 12 available, then compare 12 against 18
+on one scale.
+Apply this change — How many seats should a chair icon represent?
+Provide legend, reserved and remaining seats and reconcile total.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　One symbol per seat makes the spare capacity countable. Fractional symbols complicate a small discrete count.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+One icon per seat is practical for 30. Label reservations and event seats.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Three lingerers
+
+[简体中文](#zh-15) · [Contents](#english) · [Stress-testing a plan](05-方案与反例.md#english) · [Counterexample](#en-08)
+
+**Change**　What if only three linger?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Two groups of nine with four lingering would require 13 seats on
+arrival of group two.
+Apply this change — What if only three linger?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Two groups of nine with four lingering would require 13 seats on
+arrival of group two.
+Apply this change — What if only three linger?
+Show occupancy, spare seats and delay threshold before wave two.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Two groups of nine with four lingering would require 13 seats on
+arrival of group two.
+Apply this change — What if only three linger?
+Show occupancy, spare seats and delay threshold before wave two.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　People staying behind use the next group's capacity. At the exact limit, the very next arrival needs a wait rule.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Nine plus three fills all 12 seats. There is no buffer.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Interrupted pitch
+
+[简体中文](#zh-16) · [Contents](#english) · [Timing the talk](06-讲稿与控时.md#english) · [Timing](#en-09)
+
+**Change**　What must you return to after a minute of questions?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Try 25, 45, 70 and 40 seconds. Adjust after rehearsing.
+Apply this change — What must you return to after a minute of questions?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Try 25, 45, 70 and 40 seconds. Adjust after rehearsing.
+Apply this change — What must you return to after a minute of questions?
+Use two remaining minutes, allocating time by slide and preserving the ask.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Try 25, 45, 70 and 40 seconds. Adjust after rehearsing.
+Apply this change — What must you return to after a minute of questions?
+Use two remaining minutes, allocating time by slide and preserving the ask.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　An interruption can erase the close. Protect the exact decision request before choosing which evidence slide to skip.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Restate the request to pilot two groups and manage entry by actual vacancies.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Unknown traffic
+
+[简体中文](#zh-17) · [Contents](#english) · [Questions and evidence](07-答疑与附录.md#english) · [Appendix](#en-10)
+
+**Change**　What assurance should you drop without footfall data?
+
+**Beginner**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Reserving 18 seats is a plan. Test it with occupancy and waiting
+times.
+Apply this change — What assurance should you drop without footfall data?
+```
+
+**Intermediate**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Reserving 18 seats is a plan. Test it with occupancy and waiting
+times.
+Apply this change — What assurance should you drop without footfall data?
+Separate reserving seats from guaranteeing walk-in experience.
+```
+
+**Advanced**
+
+```text
+Original task — Pitch a trial book swap to the café owner in three minutes. Keep
+18 of 30 seats for walk-ins. Expect 18 participants. Assume one seat each.
+Reference — Reserving 18 seats is a plan. Test it with occupancy and waiting
+times.
+Apply this change — What assurance should you drop without footfall data?
+Separate reserving seats from guaranteeing walk-in experience.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Separate spoken takeaways from backup evidence and verify figures.
+```
+
+**Professional reasoning · Presentation designer**　Reserved seats are a plan. Peak walk-in demand remains unknown. A monitoring plan gives the team something to verify.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Replace “No impact on regulars” with the reservation policy and what you'll monitor.
+
+</details>
+
+## Check before delivery
+
+> **Tasting recap**　60 samples handed out, 12 boxes sold. No buyer matching.
+
+<a id="en-18"></a>
+
+### 18　Metric naming
+
+[简体中文](#zh-18) · [Contents](#english) · [Misleading visual](#en-19)
+
+**Use for**　Name both measures.
+
+**Beginner**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Name both measures.
+```
+
+**Intermediate**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Name both measures. Show units and remove sample conversion rate.
+```
+
+**Advanced**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Name both measures. Show units and remove sample conversion rate.
+Give caption and likely audience question.
+Specify the record needed to count purchasers separately from boxes.
+```
+
+**Professional reasoning · Presentation designer**　Boxes are not buyers. Juxtaposition can imply linkage.
+
+> **Example or check**　Separate samples and boxes.
+
+<a id="en-19"></a>
+
+### 19　Misleading visual
+
+[简体中文](#zh-19) · [Contents](#english) · [Defense](#en-20)
+
+**Use for**　Review a funnel chart.
+
+**Beginner**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Review a funnel chart.
+```
+
+**Intermediate**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Review a funnel chart. Test cohort linkage and offer another chart.
+```
+
+**Advanced**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Review a funnel chart. Test cohort linkage and offer another chart.
+Give caption and likely audience question.
+Specify the record needed to count purchasers separately from boxes.
+```
+
+**Professional reasoning · Presentation designer**　A funnel assumes nested stages. Juxtaposition can imply linkage.
+
+> **Example or check**　Use separate metric cards.
+
+<a id="en-20"></a>
+
+### 20　Defense
+
+[简体中文](#zh-20) · [Contents](#english) · [Metric naming](#en-18)
+
+**Use for**　Answer whether samples drove sales.
+
+**Beginner**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Answer whether samples drove sales.
+```
+
+**Intermediate**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Answer whether samples drove sales. State knowns, limits and next observation.
+```
+
+**Advanced**
+
+```text
+Tasting recap. 60 samples handed out, 12 boxes sold. No buyer matching.
+Answer whether samples drove sales. State knowns, limits and next observation.
+Give caption and likely audience question.
+Specify the record needed to count purchasers separately from boxes.
+```
+
+**Professional reasoning · Presentation designer**　No comparison isolates baseline sales. Juxtaposition can imply linkage.
+
+> **Example or check**　Track comparable periods without sampling.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../08-汇报PPT.md#english)
