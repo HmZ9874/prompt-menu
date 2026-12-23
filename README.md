@@ -8,7 +8,9 @@
 
 **从你想做的事出发，学会把要求说清楚。**
 
-从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
+想从零做出一件作品，选 **61–90 项目工作室**，从准备材料走到交付验收。想练一个具体技能，选 **01–60 领域工作室** 里的 862 道练习。每个术语都有图解、白话解释、三级提示词和专业人士的判断依据。
+
+**[61–90 项目工作室 · 30 个实战项目](workbook/PROJECTS.md)**　·　[网站搭建](workbook/project-61.md)　·　[15 种网页风格](workbook/project-61.md#s06)　·　[549 个小分区与 2,088 张图解卡](workbook/PROJECTS.md)　·　[课程与论文](workbook/PROJECT-RESEARCH.md)
 
 **[60 个领域工作室 · 862 道双语练习](workbook/STUDIOS.md)**　·　[73 篇研究导读](workbook/STUDIO-RESEARCH.md)　·　[试读 SQL 课](workbook/studio-06.md#t06-09)　·　[课堂评议](workbook/STUDIOS.md#review)
 
@@ -125,7 +127,9 @@
 
 **Start with something you want to do. Learn what details a specialist would ask about.**
 
-Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
+Choose **project studios 61–90** to take a brief from first materials to handover. For a specific skill, try the **862 exercises in field studios 01–60**. Each term has an illustration, a plain explanation, three prompt levels and professional reasoning.
+
+**[Project studios 61–90 · 30 projects](workbook/PROJECTS.md)**　·　[Build a website](workbook/project-61.md)　·　[15 web styles](workbook/project-61.md#s06)　·　[549 units and 2,088 illustrated cards](workbook/PROJECTS.md)　·　[Courses and research](workbook/PROJECT-RESEARCH.md)
 
 **[60 field studios · 862 bilingual labs](workbook/STUDIOS.md)**　·　[73 research notes](workbook/STUDIO-RESEARCH.md)　·　[Try the SQL lab](workbook/studio-06.md#t06-09)　·　[Critique](workbook/STUDIOS.md#review)
 
