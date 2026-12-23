@@ -6,7 +6,7 @@
 
 # 工作与沟通
 
-> **按细节选提示词**　[工作周报 · 32 项](07-工作周报/README.md) · [汇报PPT · 32 项](08-汇报PPT/README.md) · [沟通消息 · 32 项](09-沟通消息/README.md)
+> **按细节选提示词**　[工作周报 · 63 项](07-工作周报/README.md) · [汇报PPT · 63 项](08-汇报PPT/README.md) · [沟通消息 · 60 项](09-沟通消息/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 # Work & communication
 
-> **Browse individual choices**　[Weekly updates · 32](07-工作周报/README.md#english) · [Presentation planning · 32](08-汇报PPT/README.md#english) · [Difficult messages · 32](09-沟通消息/README.md#english)
+> **Browse individual choices**　[Weekly updates · 63](07-工作周报/README.md#english) · [Presentation planning · 63](08-汇报PPT/README.md#english) · [Difficult messages · 60](09-沟通消息/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
