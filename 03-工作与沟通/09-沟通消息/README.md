@@ -104,6 +104,8 @@
 
 **明确拒绝 · Direct refusal**　直说无法接受的任务和时间范围。　[术语表](#zh-terms)
 
+![明确拒绝示意图，直说无法接受的任务和时间范围](figures/09-01.png)
+
 **适合**　写一句不能到场的回复。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **回复期限 · Response deadline**　对方最迟需要答复的时刻。　[术语表](#zh-terms)
 
+![回复期限示意图，对方最迟需要答复的时刻](figures/09-02.png)
+
 **适合**　问是否还要借。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [拒绝请求](#zh-01)
 
 **会话修复 · Conversational repair**　指出并纠正双方理解上的偏差。　[术语表](#zh-terms)
+
+![会话修复示意图，指出并纠正双方理解上的偏差](figures/09-03.png)
 
 **适合**　澄清借设备不等于到场。
 
@@ -219,6 +225,8 @@
 
 **澄清性问题 · Clarifying question**　请对方具体说明含糊的要求。　[术语表](#zh-terms)
 
+![澄清性问题示意图，请对方具体说明含糊的要求](figures/09-04.png)
+
 **适合**　问最优先修改的部分。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [关系与称呼](02-关系与称呼.md) · [经理收件](#zh-12)
 
 **礼貌策略 · Politeness strategy**　根据关系调整措辞以减少冒犯。　[术语表](#zh-terms)
+
+![礼貌策略示意图，根据关系调整措辞以减少冒犯](figures/09-05.png)
 
 **适合**　给熟客和新客各一版。
 
@@ -293,6 +303,8 @@
 
 **选择性披露 · Selective disclosure**　有意识地限定要分享的信息。　[术语表](#zh-terms)
 
+![选择性披露示意图，有意识地限定要分享的信息](figures/09-06.png)
+
 **适合**　解释只能交一版。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [承诺范围](04-承诺范围.md) · [额外询问一人](#zh-14)
 
 **工作范围 · Scope of work**　明确交付物、数量和不包含的服务。　[术语表](#zh-terms)
+
+![工作范围示意图，明确交付物、数量和不包含的服务](figures/09-07.png)
 
 **适合**　界定改一版指什么？
 
@@ -367,6 +381,8 @@
 
 **权衡 · Trade-off**　得到一项好处所要放弃的另一项好处。　[术语表](#zh-terms)
 
+![权衡示意图，得到一项好处所要放弃的另一项好处](figures/09-08.png)
+
 **适合**　给两个可行安排。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **异议处理 · Objection handling**　预想对方疑问并回应实际顾虑。　[术语表](#zh-terms)
 
+![异议处理示意图，预想对方疑问并回应实际顾虑](figures/09-09.png)
+
 **适合**　回应加急是否能做两版。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [省掉问句](#zh-17)
 
 **消歧 · Disambiguation**　给可能有多种理解的话加上明确边界。　[术语表](#zh-terms)
+
+![消歧示意图，给可能有多种理解的话加上明确边界](figures/09-10.png)
 
 **适合**　检查尽快给你这句话。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [对话目标](01-对话目标.md) · [确认需求](#zh-04)
 
 **条件承诺 · Conditional commitment**　说明承诺成立所需的条件。　[术语表](#zh-terms)
+
+![条件承诺示意图，说明承诺成立所需的条件](figures/09-11.png)
 
 **变化**　若我只是暂时不确定，需补一个什么时间点？
 
@@ -529,6 +551,8 @@
 
 **收件人分析 · Recipient analysis**　按对方职责筛选所需信息。　[术语表](#zh-terms)
 
+![收件人分析示意图，按对方职责筛选所需信息](figures/09-12.png)
+
 **变化**　换成发给排班经理，哪句可以更直接？
 
 **初阶**
@@ -575,6 +599,8 @@
 [English](#en-13) · [本页目录](#zh) · [隐私与理由](03-隐私与理由.md) · [理由边界](#zh-06)
 
 **最少必要信息 · Minimum necessary information**　只保留完成当前任务需要的内容。　[术语表](#zh-terms)
+
+![最少必要信息示意图，只保留完成当前任务需要的内容](figures/09-13.png)
 
 **变化**　如果对方只需确认时间范围，哪些细节仍可省略？
 
@@ -623,6 +649,8 @@
 
 **责任边界 · Responsibility boundaries**　区分自己控制的动作和依赖他人的结果。　[术语表](#zh-terms)
 
+![责任边界示意图，区分自己控制的动作和依赖他人的结果](figures/09-14.png)
+
 **变化**　若我愿意多问一位同事，如何限定新增动作？
 
 **初阶**
@@ -669,6 +697,8 @@
 [English](#en-15) · [本页目录](#zh) · [替代方案](05-替代方案.md) · [协商选项](#zh-08)
 
 **渠道选择 · Channel selection**　按信息敏感程度和受众选择公开或私下沟通。　[术语表](#zh-terms)
+
+![渠道选择示意图，按信息敏感程度和受众选择公开或私下沟通](figures/09-15.png)
 
 **变化**　若对方不想公开求助，应撤回哪一项建议？
 
@@ -717,6 +747,8 @@
 
 **范围变更 · Scope change**　新日期或新要求改变原先约定。　[术语表](#zh-terms)
 
+![范围变更示意图，新日期或新要求改变原先约定](figures/09-16.png)
+
 **变化**　换成对方询问周日，原先的答复能否直接沿用？
 
 **初阶**
@@ -763,6 +795,8 @@
 [English](#en-17) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [歧义审校](#zh-10)
 
 **明确同意 · Explicit consent**　对具体行动给出清楚肯定的回应。　[术语表](#zh-terms)
+
+![明确同意示意图，对具体行动给出清楚肯定的回应](figures/09-17.png)
 
 **变化**　去掉最后的问句，还需要对方批准转发吗？
 
@@ -815,6 +849,8 @@
 
 **失物招领启事 · Found-item notice**　公布足够让失主联系的物品线索。　[术语表](#zh-terms)
 
+![失物招领启事示意图，公布足够让失主联系的物品线索](figures/09-18.png)
+
 **适合**　写失物群公告。
 
 **初阶**
@@ -852,6 +888,8 @@
 
 **开放式提问 · Open-ended question**　让对方自行描述，避免泄露答案。　[术语表](#zh-terms)
 
+![开放式提问示意图，让对方自行描述，避免泄露答案](figures/09-19.png)
+
 **适合**　写一句核对问题。
 
 **初阶**
@@ -888,6 +926,8 @@
 [English](#en-20) · [本页目录](#zh) · [公开通知](#zh-18)
 
 **结案通知 · Closure notice**　告知事项已处理，停止后续重复行动。　[术语表](#zh-terms)
+
+![结案通知示意图，告知事项已处理，停止后续重复行动](figures/09-20.png)
 
 **适合**　拟归还后的群消息。
 
@@ -928,6 +968,8 @@
 
 **通俗解释**　通过一句话完成请求、拒绝或承诺。
 
+![言语行为示意图，通过一句话完成请求、拒绝或承诺](figures/09-21.png)
+
 **初阶**
 
 ```text
@@ -958,6 +1000,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用于称呼对方并表明关系的用语。
+
+![称谓示意图，用于称呼对方并表明关系的用语](figures/09-22.png)
 
 **初阶**
 
@@ -990,6 +1034,8 @@
 
 **通俗解释**　哪些内容允许向哪些对象透露。
 
+![信息边界示意图，哪些内容允许向哪些对象透露](figures/09-23.png)
+
 **初阶**
 
 ```text
@@ -1020,6 +1066,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　区分愿望、意向和确定执行的措辞。
+
+![承诺强度示意图，区分愿望、意向和确定执行的措辞](figures/09-24.png)
 
 **初阶**
 
@@ -1052,6 +1100,8 @@
 
 **通俗解释**　无法接受原请求时提供的另一做法。
 
+![备选方案示意图，无法接受原请求时提供的另一做法](figures/09-25.png)
+
 **初阶**
 
 ```text
@@ -1083,6 +1133,8 @@
 
 **通俗解释**　复述要点并请对方核对理解。
 
+![复述确认示意图，复述要点并请对方核对理解](figures/09-26.png)
+
 **初阶**
 
 ```text
@@ -1113,6 +1165,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　措辞允许多种合理理解。
+
+![歧义示意图，措辞允许多种合理理解](figures/09-27.png)
 
 **初阶**
 
@@ -1147,6 +1201,8 @@
 
 **通俗解释**　减轻拒绝生硬程度的表达。
 
+![缓和语示意图，减轻拒绝生硬程度的表达](figures/09-28.png)
+
 **初阶**
 
 ```text
@@ -1178,6 +1234,8 @@
 
 **通俗解释**　用有限答案确认一件事。
 
+![封闭式提问示意图，用有限答案确认一件事](figures/09-29.png)
+
 **初阶**
 
 ```text
@@ -1208,6 +1266,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　双方都已了解并接受的事实。
+
+![共同基础示意图，双方都已了解并接受的事实](figures/09-30.png)
 
 **初阶**
 
@@ -1242,6 +1302,8 @@
 
 **通俗解释**　说明已收到消息的简短回复。
 
+![回执确认示意图，说明已收到消息的简短回复](figures/09-31.png)
+
 **初阶**
 
 ```text
@@ -1272,6 +1334,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　不要求双方同时在线的交流。
+
+![异步沟通示意图，不要求双方同时在线的交流](figures/09-32.png)
 
 **初阶**
 
@@ -1408,6 +1472,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Direct refusal · 明确拒绝**　State which request and time cannot be accepted.　[Glossary](#en-terms)
 
+![Direct refusal — State which request and time cannot be accepted](figures/09-01.png)
+
 **Use for**　Decline attendance in one line.
 
 **Beginner**
@@ -1451,6 +1517,8 @@ deadline.
 
 **Response deadline · 回复期限**　The latest time a reply is needed.　[Glossary](#en-terms)
 
+![Response deadline — The latest time a reply is needed](figures/09-02.png)
+
 **Use for**　Ask if the loan is needed.
 
 **Beginner**
@@ -1491,6 +1559,8 @@ deadline.
 [简体中文](#zh-03) · [Contents](#english) · [Decline](#en-01)
 
 **Conversational repair · 会话修复**　Identify and correct a misunderstanding.　[Glossary](#en-terms)
+
+![Conversational repair — Identify and correct a misunderstanding](figures/09-03.png)
 
 **Use for**　Clarify loan versus attendance.
 
@@ -1537,6 +1607,8 @@ deadline.
 
 **Clarifying question · 澄清性问题**　Ask for specifics behind a vague request.　[Glossary](#en-terms)
 
+![Clarifying question — Ask for specifics behind a vague request](figures/09-04.png)
+
 **Use for**　Ask what matters first.
 
 **Beginner**
@@ -1577,6 +1649,8 @@ open.
 [简体中文](#zh-05) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Manager audience](#en-12)
 
 **Politeness strategy · 礼貌策略**　Adapt wording to the relationship to reduce friction.　[Glossary](#en-terms)
+
+![Politeness strategy — Adapt wording to the relationship to reduce friction](figures/09-05.png)
 
 **Use for**　Write for repeat and new clients.
 
@@ -1621,6 +1695,8 @@ open.
 
 **Selective disclosure · 选择性披露**　Deliberately limit what is shared.　[Glossary](#en-terms)
 
+![Selective disclosure — Deliberately limit what is shared](figures/09-06.png)
+
 **Use for**　Explain the one-version limit.
 
 **Beginner**
@@ -1662,6 +1738,8 @@ open.
 
 **Scope of work · 工作范围**　Define deliverables, quantities and exclusions.　[Glossary](#en-terms)
 
+![Scope of work — Define deliverables, quantities and exclusions](figures/09-07.png)
+
 **Use for**　Define one revision.
 
 **Beginner**
@@ -1702,6 +1780,8 @@ open.
 [简体中文](#zh-08) · [Contents](#english) · [Alternatives](05-替代方案.md#english) · [Private handling](#en-15)
 
 **Trade-off · 权衡**　What must be given up to obtain a benefit.　[Glossary](#en-terms)
+
+![Trade-off — What must be given up to obtain a benefit](figures/09-08.png)
 
 **Use for**　Offer two workable paths.
 
@@ -1746,6 +1826,8 @@ open.
 
 **Objection handling · 异议处理**　Anticipate questions and address the underlying concern.　[Glossary](#en-terms)
 
+![Objection handling — Anticipate questions and address the underlying concern](figures/09-09.png)
+
 **Use for**　Answer a rush request.
 
 **Beginner**
@@ -1786,6 +1868,8 @@ open.
 [简体中文](#zh-10) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Missing permission](#en-17)
 
 **Disambiguation · 消歧**　Clarify wording that supports multiple readings.　[Glossary](#en-terms)
+
+![Disambiguation — Clarify wording that supports multiple readings](figures/09-10.png)
 
 **Use for**　Review as soon as possible.
 
@@ -1831,6 +1915,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Desired outcome](01-对话目标.md#english) · [Clarify scope](#en-04)
 
 **Conditional commitment · 条件承诺**　State what must happen for a promise to apply.　[Glossary](#en-terms)
+
+![Conditional commitment — State what must happen for a promise to apply](figures/09-11.png)
 
 **Change**　What if you're genuinely unsure?
 
@@ -1883,6 +1969,8 @@ Commit to a reply time, such as Friday at 8 pm, without promising attendance.
 [简体中文](#zh-12) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Register](#en-05)
 
 **Recipient analysis · 收件人分析**　Select details based on the recipient's role.　[Glossary](#en-terms)
+
+![Recipient analysis — Select details based on the recipient's role](figures/09-12.png)
 
 **Change**　What can be more direct with a scheduling manager?
 
@@ -1939,6 +2027,8 @@ Start with “I'm unavailable Saturday. Please arrange other cover.” Offer hel
 
 **Minimum necessary information · 最少必要信息**　Retain only what the current task requires.　[Glossary](#en-terms)
 
+![Minimum necessary information — Retain only what the current task requires](figures/09-13.png)
+
 **Change**　What if they only need the time range?
 
 **Beginner**
@@ -1990,6 +2080,8 @@ Give the unavailable hours. Omit location, companions and reasons.
 [简体中文](#zh-14) · [Contents](#english) · [Scope of a promise](04-承诺范围.md#english) · [Version scope](#en-07)
 
 **Responsibility boundaries · 责任边界**　Separate controlled actions from outcomes dependent on others.　[Glossary](#en-terms)
+
+![Responsibility boundaries — Separate controlled actions from outcomes dependent on others](figures/09-14.png)
 
 **Change**　What if you can ask one more person?
 
@@ -2043,6 +2135,8 @@ Name the extra action and leave final confirmation with the requester.
 
 **Channel selection · 渠道选择**　Choose public or private communication for the audience and content.　[Glossary](#en-terms)
 
+![Channel selection — Choose public or private communication for the audience and content](figures/09-15.png)
+
 **Change**　What if they want privacy?
 
 **Beginner**
@@ -2094,6 +2188,8 @@ Withdraw the group offer. Ask before approaching anyone individually.
 [简体中文](#zh-16) · [Contents](#english) · [Follow-up replies](06-追问回应.md#english) · [Pushback](#en-09)
 
 **Scope change · 范围变更**　A new date or requirement changes the agreement.　[Glossary](#en-terms)
+
+![Scope change — A new date or requirement changes the agreement](figures/09-16.png)
 
 **Change**　What if they ask about Sunday?
 
@@ -2149,6 +2245,8 @@ Treat Sunday as a new request and check availability. Saturday's answer stands.
 [简体中文](#zh-17) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Ambiguity audit](#en-10)
 
 **Explicit consent · 明确同意**　Clear affirmative agreement to a specific action.　[Glossary](#en-terms)
+
+![Explicit consent — Clear affirmative agreement to a specific action](figures/09-17.png)
 
 **Change**　Can you drop the question and post anyway?
 
@@ -2209,6 +2307,8 @@ No. Establish what they agree to share. Removing a question mark doesn't create 
 
 **Found-item notice · 失物招领启事**　Publish enough clues for an owner to make contact.　[Glossary](#en-terms)
 
+![Found-item notice — Publish enough clues for an owner to make contact](figures/09-18.png)
+
 **Use for**　Write a group notice.
 
 **Beginner**
@@ -2248,6 +2348,8 @@ Reply to a bare ownership claim without revealing the verification detail.
 [简体中文](#zh-19) · [Contents](#english) · [Closure](#en-20)
 
 **Open-ended question · 开放式提问**　Let someone describe details without supplying the answer.　[Glossary](#en-terms)
+
+![Open-ended question — Let someone describe details without supplying the answer](figures/09-19.png)
 
 **Use for**　Write a verification question.
 
@@ -2291,6 +2393,8 @@ Reply to a bare ownership claim without revealing the verification detail.
 
 **Closure notice · 结案通知**　Report resolution to stop repeated follow-up.　[Glossary](#en-terms)
 
+![Closure notice — Report resolution to stop repeated follow-up](figures/09-20.png)
+
 **Use for**　Prepare a post-return note.
 
 **Beginner**
@@ -2333,6 +2437,8 @@ Reply to a bare ownership claim without revealing the verification detail.
 
 **Plain meaning**　An utterance performing a request, refusal or promise.
 
+![Speech act — An utterance performing a request, refusal or promise](figures/09-21.png)
+
 **Beginner**
 
 ```text
@@ -2367,6 +2473,8 @@ decision about Speech act and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Wording that addresses someone and signals relationship.
+
+![Form of address — Wording that addresses someone and signals relationship](figures/09-22.png)
 
 **Beginner**
 
@@ -2403,6 +2511,8 @@ pages. Explain one decision about Form of address and the evidence behind it.
 
 **Plain meaning**　What may be shared with which people.
 
+![Privacy boundary — What may be shared with which people](figures/09-23.png)
+
 **Beginner**
 
 ```text
@@ -2438,6 +2548,8 @@ decision about Privacy boundary and the evidence behind it.
 
 **Plain meaning**　Wording distinguishing wishes, intentions and firm commitments.
 
+![Degree of commitment — Wording distinguishing wishes, intentions and firm commitments](figures/09-24.png)
+
 **Beginner**
 
 ```text
@@ -2472,6 +2584,8 @@ Explain one decision about Degree of commitment and the evidence behind it.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Another plan when the original request cannot be met.
+
+![Alternative proposal — Another plan when the original request cannot be met](figures/09-25.png)
 
 **Beginner**
 
@@ -2509,6 +2623,8 @@ it.
 
 **Plain meaning**　Repeat essentials and ask for verification.
 
+![Check-back — Repeat essentials and ask for verification](figures/09-26.png)
+
 **Beginner**
 
 ```text
@@ -2543,6 +2659,8 @@ pages. Explain one decision about Check-back and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Wording permits multiple plausible interpretations.
+
+![Ambiguity — Wording permits multiple plausible interpretations](figures/09-27.png)
 
 **Beginner**
 
@@ -2579,6 +2697,8 @@ pages. Explain one decision about Ambiguity and the evidence behind it.
 
 **Plain meaning**　Wording that softens a refusal.
 
+![Mitigator — Wording that softens a refusal](figures/09-28.png)
+
 **Beginner**
 
 ```text
@@ -2613,6 +2733,8 @@ Mitigator and the evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A question with a narrow set of possible answers.
+
+![Closed question — A question with a narrow set of possible answers](figures/09-29.png)
 
 **Beginner**
 
@@ -2649,6 +2771,8 @@ decision about Closed question and the evidence behind it.
 
 **Plain meaning**　Facts both parties understand and accept.
 
+![Common ground — Facts both parties understand and accept](figures/09-30.png)
+
 **Beginner**
 
 ```text
@@ -2684,6 +2808,8 @@ decision about Common ground and the evidence behind it.
 
 **Plain meaning**　A brief signal of receipt.
 
+![Acknowledgment — A brief signal of receipt](figures/09-31.png)
+
 **Beginner**
 
 ```text
@@ -2718,6 +2844,8 @@ decision about Acknowledgment and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Communication without simultaneous presence.
+
+![Asynchronous communication — Communication without simultaneous presence](figures/09-32.png)
 
 **Beginner**
 

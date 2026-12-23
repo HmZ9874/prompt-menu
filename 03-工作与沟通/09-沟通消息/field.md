@@ -87,6 +87,8 @@
 
 **通俗解释**　事实和评价分开。
 
+![观察与评价示意图，事实和评价分开](figures/09-33.png)
+
 **初阶**
 
 ```text
@@ -118,6 +120,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　从自身感受和需要出发。
+
+![我信息示意图，从自身感受和需要出发](figures/09-34.png)
 
 **初阶**
 
@@ -151,6 +155,8 @@
 
 **通俗解释**　情境、动作、后果三段反馈。
 
+![情境行为影响示意图，情境、动作、后果三段反馈](figures/09-35.png)
+
 **初阶**
 
 ```text
@@ -182,6 +188,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　围绕观察、感受、需要、请求表达。
+
+![非暴力沟通示意图，围绕观察、感受、需要、请求表达](figures/09-36.png)
 
 **初阶**
 
@@ -215,6 +223,8 @@
 
 **通俗解释**　关注未来做法的反馈。
 
+![前馈示意图，关注未来做法的反馈](figures/09-37.png)
+
 **初阶**
 
 ```text
@@ -246,6 +256,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　通过回应验证理解。
+
+![积极倾听示意图，通过回应验证理解](figures/09-38.png)
 
 **初阶**
 
@@ -279,6 +291,8 @@
 
 **通俗解释**　认可感受的合理性。
 
+![情绪确认示意图，认可感受的合理性](figures/09-39.png)
+
 **初阶**
 
 ```text
@@ -310,6 +324,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　说明请求的背景原因。
+
+![请求理由示意图，说明请求的背景原因](figures/09-40.png)
 
 **初阶**
 
@@ -343,6 +359,8 @@
 
 **通俗解释**　保护对方公开形象。
 
+![面子维护示意图，保护对方公开形象](figures/09-41.png)
+
 **初阶**
 
 ```text
@@ -374,6 +392,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　明确提出的要求。
+
+![立场示意图，明确提出的要求](figures/09-42.png)
 
 **初阶**
 
@@ -407,6 +427,8 @@
 
 **通俗解释**　要求背后的真实需要。
 
+![利益示意图，要求背后的真实需要](figures/09-43.png)
+
 **初阶**
 
 ```text
@@ -438,6 +460,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　谈不成时最佳可行选择。
+
+![最佳替代方案示意图，谈不成时最佳可行选择](figures/09-44.png)
 
 **初阶**
 
@@ -471,6 +495,8 @@
 
 **通俗解释**　能接受的最差条件。
 
+![保留底线示意图，能接受的最差条件](figures/09-45.png)
+
 **初阶**
 
 ```text
@@ -502,6 +528,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　双方可接受条件的交集。
+
+![可协议区间示意图，双方可接受条件的交集](figures/09-46.png)
 
 **初阶**
 
@@ -535,6 +563,8 @@
 
 **通俗解释**　起始数字影响判断。
 
+![锚定示意图，起始数字影响判断](figures/09-47.png)
+
 **初阶**
 
 ```text
@@ -566,6 +596,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　让步与条件绑定。
+
+![条件交换示意图，让步与条件绑定](figures/09-48.png)
 
 **初阶**
 
@@ -599,6 +631,8 @@
 
 **通俗解释**　多个条件一起协商。
 
+![打包提案示意图，多个条件一起协商](figures/09-49.png)
+
 **初阶**
 
 ```text
@@ -630,6 +664,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　换个角度定义分歧。
+
+![重构问题示意图，换个角度定义分歧](figures/09-50.png)
 
 **初阶**
 
@@ -663,6 +699,8 @@
 
 **通俗解释**　双方可核验的依据。
 
+![客观标准示意图，双方可核验的依据](figures/09-51.png)
+
 **初阶**
 
 ```text
@@ -694,6 +732,8 @@
 [English](#en-p20) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　需要直接行动的人。
+
+![收件人栏示意图，需要直接行动的人](figures/09-52.png)
 
 **初阶**
 
@@ -727,6 +767,8 @@
 
 **通俗解释**　让旁人知情。
 
+![抄送示意图，让旁人知情](figures/09-53.png)
+
 **初阶**
 
 ```text
@@ -758,6 +800,8 @@
 [English](#en-p22) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　互不展示部分地址。
+
+![密送示意图，互不展示部分地址](figures/09-54.png)
 
 **初阶**
 
@@ -791,6 +835,8 @@
 
 **通俗解释**　概括行动的邮件标题。
 
+![主题行示意图，概括行动的邮件标题](figures/09-55.png)
+
 **初阶**
 
 ```text
@@ -822,6 +868,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　补回必要背景。
+
+![上下文恢复示意图，补回必要背景](figures/09-56.png)
 
 **初阶**
 
@@ -855,6 +903,8 @@
 
 **通俗解释**　发出、复述、再确认。
 
+![闭环沟通示意图，发出、复述、再确认](figures/09-57.png)
+
 **初阶**
 
 ```text
@@ -886,6 +936,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　汇总下一步安排。
+
+![行动摘要示意图，汇总下一步安排](figures/09-58.png)
 
 **初阶**
 
@@ -919,6 +971,8 @@
 
 **通俗解释**　首次回应前允许的时间。
 
+![响应时限示意图，首次回应前允许的时间](figures/09-59.png)
+
 **初阶**
 
 ```text
@@ -950,6 +1004,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　让有权限者介入。
+
+![升级沟通示意图，让有权限者介入](figures/09-60.png)
 
 **初阶**
 
@@ -1068,6 +1124,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Separate events from judgments.
 
+![Observation vs judgment — Separate events from judgments](figures/09-33.png)
+
 **Beginner**
 
 ```text
@@ -1101,6 +1159,8 @@ vs judgment” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Speaking from personal experience.
+
+![I-message — Speaking from personal experience](figures/09-34.png)
 
 **Beginner**
 
@@ -1136,6 +1196,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Situation, behavior and impact.
 
+![SBI feedback — Situation, behavior and impact](figures/09-35.png)
+
 **Beginner**
 
 ```text
@@ -1169,6 +1231,8 @@ and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Observation, feeling, need and request.
+
+![Nonviolent communication — Observation, feeling, need and request](figures/09-36.png)
 
 **Beginner**
 
@@ -1204,6 +1268,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Future-focused suggestion.
 
+![Feedforward — Future-focused suggestion](figures/09-37.png)
+
 **Beginner**
 
 ```text
@@ -1237,6 +1303,8 @@ and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Checking understanding through response.
+
+![Active listening — Checking understanding through response](figures/09-38.png)
 
 **Beginner**
 
@@ -1272,6 +1340,8 @@ listening” and show where this rule could fail.
 
 **Plain meaning**　Acknowledging feelings.
 
+![Validation — Acknowledging feelings](figures/09-39.png)
+
 **Beginner**
 
 ```text
@@ -1305,6 +1375,8 @@ and show where this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Explanation supporting a request.
+
+![Account giving — Explanation supporting a request](figures/09-40.png)
 
 **Beginner**
 
@@ -1340,6 +1412,8 @@ giving” and show where this rule could fail.
 
 **Plain meaning**　Protecting social standing.
 
+![Facework — Protecting social standing](figures/09-41.png)
+
 **Beginner**
 
 ```text
@@ -1373,6 +1447,8 @@ show where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Stated demand.
+
+![Position — Stated demand](figures/09-42.png)
 
 **Beginner**
 
@@ -1408,6 +1484,8 @@ could fail.
 
 **Plain meaning**　Need behind a demand.
 
+![Interest — Need behind a demand](figures/09-43.png)
+
 **Beginner**
 
 ```text
@@ -1441,6 +1519,8 @@ could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Best alternative without agreement.
+
+![BATNA — Best alternative without agreement](figures/09-44.png)
 
 **Beginner**
 
@@ -1476,6 +1556,8 @@ could fail.
 
 **Plain meaning**　Least acceptable outcome.
 
+![Reservation point — Least acceptable outcome](figures/09-45.png)
+
 **Beginner**
 
 ```text
@@ -1509,6 +1591,8 @@ this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Overlap of acceptable terms.
+
+![ZOPA — Overlap of acceptable terms](figures/09-46.png)
 
 **Beginner**
 
@@ -1544,6 +1628,8 @@ could fail.
 
 **Plain meaning**　Initial numbers shape estimates.
 
+![Anchoring — Initial numbers shape estimates](figures/09-47.png)
+
 **Beginner**
 
 ```text
@@ -1577,6 +1663,8 @@ could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Concession tied to a condition.
+
+![Conditional concession — Concession tied to a condition](figures/09-48.png)
 
 **Beginner**
 
@@ -1612,6 +1700,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Bundled terms.
 
+![Package offer — Bundled terms](figures/09-49.png)
+
 **Beginner**
 
 ```text
@@ -1645,6 +1735,8 @@ show where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Redefining a dispute.
+
+![Reframing — Redefining a dispute](figures/09-50.png)
 
 **Beginner**
 
@@ -1680,6 +1772,8 @@ this rule could fail.
 
 **Plain meaning**　Mutually verifiable reference.
 
+![Objective criteria — Mutually verifiable reference](figures/09-51.png)
+
 **Beginner**
 
 ```text
@@ -1713,6 +1807,8 @@ where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Direct addressee.
+
+![To field — Direct addressee](figures/09-52.png)
 
 **Beginner**
 
@@ -1748,6 +1844,8 @@ show where this rule could fail.
 
 **Plain meaning**　Visible information copy.
 
+![CC — Visible information copy](figures/09-53.png)
+
 **Beginner**
 
 ```text
@@ -1781,6 +1879,8 @@ this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Hidden address copies.
+
+![BCC — Hidden address copies](figures/09-54.png)
 
 **Beginner**
 
@@ -1816,6 +1916,8 @@ where this rule could fail.
 
 **Plain meaning**　Mail heading summarizing action.
 
+![Subject line — Mail heading summarizing action](figures/09-55.png)
+
 **Beginner**
 
 ```text
@@ -1850,6 +1952,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Restoring essential context.
 
+![Context recap — Restoring essential context](figures/09-56.png)
+
 **Beginner**
 
 ```text
@@ -1883,6 +1987,8 @@ and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Send, repeat, confirm.
+
+![Closed-loop communication — Send, repeat, confirm](figures/09-57.png)
 
 **Beginner**
 
@@ -1919,6 +2025,8 @@ communication” and show where this rule could fail.
 
 **Plain meaning**　Summary of next actions.
 
+![Action recap — Summary of next actions](figures/09-58.png)
+
 **Beginner**
 
 ```text
@@ -1953,6 +2061,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Time allowed for acknowledgment.
 
+![Response time — Time allowed for acknowledgment](figures/09-59.png)
+
 **Beginner**
 
 ```text
@@ -1986,6 +2096,8 @@ follow-up log specifying who must answer what. Explain the choice of
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Involving decision authority.
+
+![Escalation — Involving decision authority](figures/09-60.png)
 
 **Beginner**
 
