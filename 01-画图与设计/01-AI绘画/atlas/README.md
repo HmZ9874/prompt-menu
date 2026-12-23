@@ -4,13 +4,13 @@
 
 [绘画入门](../README.md) · [原速查表](../../../AI绘画菜单.md) · [对照图](gallery.md)
 
-# AI 绘画 · 248 项分级菜单
+# AI 绘画 · 437 项分级菜单
 
 > [**中英专业术语索引**](../../../TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](camera.md#zh)
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
 
-先挑想改变的效果。每项有三段可以独立复制的提示词。初阶试方向，中阶说明画面变化，高阶安排画面里各个部分的关系。每项后面都有选择理由和调整建议。
+先挑想改变的效果。每项有三段可以独立复制的提示词。初阶试方向，中阶说明画面变化，高阶安排画面里各个部分的关系。每项后面都说明专业判断，扩展术语可从各章页首直接进入。
 
 **第一次用？** 试试这三条路线。先复制一项，换成自己的主体。跨章节搭配时，只把有关光线、机位或材质的句子加回去，别把不同案例的主角一起复制。
 
@@ -26,26 +26,26 @@
 
 | 模块 | 项数 | 从问题开始 |
 | --- | ---: | --- |
-| [艺术风格](01-art.md) | 10 | 怎样让一件普通物品看起来属于另一个世界？ |
-| [绘画媒介](02-media.md) | 19 | 怎样让画法落实到纸纹、边缘和笔触？ |
-| [摄影风格](03-photography.md) | 7 | 同一地点，摄影师为什么会选择不同的瞬间？ |
-| [构图与画幅](04-composition.md) | 36 | 观众先看到什么，视线接着去哪里？ |
-| [镜头](05-lenses.md) | 10 | 站位怎样改变近处和远处的大小关系？ |
+| [艺术风格](01-art.md) | 25 | 怎样让一件普通物品看起来属于另一个世界？ |
+| [绘画媒介](02-media.md) | 31 | 怎样让画法落实到纸纹、边缘和笔触？ |
+| [摄影风格](03-photography.md) | 16 | 同一地点，摄影师为什么会选择不同的瞬间？ |
+| [构图与画幅](04-composition.md) | 49 | 观众先看到什么，视线接着去哪里？ |
+| [镜头](05-lenses.md) | 23 | 站位怎样改变近处和远处的大小关系？ |
 | [摄影机位](06-viewpoint.md) | 13 | 观众在场景中扮演谁？ |
-| [景别](07-shots.md) | 7 | 要看懂地点、动作，还是触感？ |
-| [光源与时段](08-sources.md) | 16 | 哪些表面告诉观众光从哪里来？ |
-| [布光与方向](09-lighting.md) | 13 | 光要落在哪一块脸上才有效？ |
-| [光质与光效](10-quality.md) | 20 | 怎样区分影子的软硬、明暗反差和整体亮度？ |
-| [色彩理论](11-color.md) | 14 | 怎么配色才看得清主角？ |
-| [电影调色与成像](12-grading.md) | 8 | 如何改变年代感，又保留画面的关键线索？ |
-| [人物设计与动作](13-character.md) | 10 | 如何用一个瞬间交代职业、个性和动作？ |
-| [环境与天气](14-environment.md) | 8 | 如何让不同距离的景物属于同一片天气？ |
-| [材质表现](15-materials.md) | 10 | 不用写材质名，靠什么让人认出表面？ |
-| [情绪与叙事](16-mood.md) | 10 | 不写情绪词，怎样让人读懂画面？ |
-| [画面控制](17-controls.md) | 15 | 哪里清楚、清楚多少、时间停多久？ |
-| [商业应用](18-briefs.md) | 6 | 投放位置怎样改变构图与验收？ |
-| [负面提示与修正](19-repairs.md) | 8 | 画错以后先改哪一句？ |
-| [模型适配](20-tools.md) | 8 | 同一个创意，怎样写成不同工具接受的输入？ |
+| [景别](07-shots.md) | 16 | 要看懂地点、动作，还是触感？ |
+| [光源与时段](08-sources.md) | 25 | 哪些表面告诉观众光从哪里来？ |
+| [布光与方向](09-lighting.md) | 26 | 光要落在哪一块脸上才有效？ |
+| [光质与光效](10-quality.md) | 29 | 怎样区分影子的软硬、明暗反差和整体亮度？ |
+| [色彩理论](11-color.md) | 24 | 怎么配色才看得清主角？ |
+| [电影调色与成像](12-grading.md) | 17 | 如何改变年代感，又保留画面的关键线索？ |
+| [人物设计与动作](13-character.md) | 19 | 如何用一个瞬间交代职业、个性和动作？ |
+| [环境与天气](14-environment.md) | 16 | 如何让不同距离的景物属于同一片天气？ |
+| [材质表现](15-materials.md) | 19 | 不用写材质名，靠什么让人认出表面？ |
+| [情绪与叙事](16-mood.md) | 18 | 不写情绪词，怎样让人读懂画面？ |
+| [画面控制](17-controls.md) | 25 | 哪里清楚、清楚多少、时间停多久？ |
+| [商业应用](18-briefs.md) | 14 | 投放位置怎样改变构图与验收？ |
+| [负面提示与修正](19-repairs.md) | 16 | 画错以后先改哪一句？ |
+| [模型适配](20-tools.md) | 16 | 同一个创意，怎样写成不同工具接受的输入？ |
 
 ## 直接跳到选项
 
@@ -108,13 +108,13 @@
 
 [Illustration basics](../README.md#english) · [Quick reference](../../../AI绘画菜单.md#english) · [Comparisons](gallery.md#english)
 
-# AI illustration · 248 choices at three levels
+# AI illustration · 437 choices at three levels
 
 > [**Bilingual terminology index**](../../../TERMS.md#english) · [**60 camera terms and examples**](camera.md#english)
 >
 > Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
-Pick an effect. Each entry offers three standalone prompts. Start with a direction, specify a visible change, then control relationships within the frame. Read the reasoning and adjustment after each set.
+Pick an effect. Each entry offers three standalone prompts. Start with a direction, specify a visible change, then control relationships within the frame. Read the reasoning after each set. Use the chapter shortcuts to find the additional terms.
 
 **First visit?** Try one route below. Replace the subject in one prompt. Borrow only the relevant lighting, viewpoint or material phrase from the next example so you keep one subject.
 
@@ -130,26 +130,26 @@ Watch the shaded cheek from left to right. High frontal light illuminates both c
 
 | Chapter | Choices | Start with a question |
 | --- | ---: | --- |
-| [Art direction](01-art.md#english) | 10 | How can a familiar object belong to another world? |
-| [Media and mark making](02-media.md#english) | 19 | How do edges, surfaces and marks reveal the medium? |
-| [Photographic approaches](03-photography.md#english) | 7 | Which moment would a photographer wait for? |
-| [Composition and framing](04-composition.md#english) | 36 | Where does the eye land and where does it travel? |
-| [Lens choices](05-lenses.md#english) | 10 | How does camera position change relative sizes? |
+| [Art direction](01-art.md#english) | 25 | How can a familiar object belong to another world? |
+| [Media and mark making](02-media.md#english) | 31 | How do edges, surfaces and marks reveal the medium? |
+| [Photographic approaches](03-photography.md#english) | 16 | Which moment would a photographer wait for? |
+| [Composition and framing](04-composition.md#english) | 49 | Where does the eye land and where does it travel? |
+| [Lens choices](05-lenses.md#english) | 23 | How does camera position change relative sizes? |
 | [Viewpoint and angle](06-viewpoint.md#english) | 13 | Who is watching the scene? |
-| [Shot sizes](07-shots.md#english) | 7 | Do we need place, action or touch? |
-| [Sources and time of day](08-sources.md#english) | 16 | Which surfaces reveal the source? |
-| [Lighting patterns and direction](09-lighting.md#english) | 13 | Which part of the face should catch the light? |
-| [Light quality and effects](10-quality.md#english) | 20 | How do edge softness, contrast and overall brightness differ? |
-| [Color relationships](11-color.md#english) | 14 | How does a palette separate the subject? |
-| [Grading and finish](12-grading.md#english) | 8 | How do you shift period while keeping the story legible? |
-| [Character and gesture](13-character.md#english) | 10 | How does one instant convey work, personality and movement? |
-| [Place and weather](14-environment.md#english) | 8 | How do different distances share one climate? |
-| [Material studies](15-materials.md#english) | 10 | Which visual clues identify a surface? |
-| [Mood and visual storytelling](16-mood.md#english) | 10 | Which visible clues convey emotion without naming it? |
-| [Focus, motion and exposure](17-controls.md#english) | 15 | What is sharp, over what depth and for how long? |
-| [Production briefs](18-briefs.md#english) | 6 | How does delivery change composition and review? |
-| [Exclusions and repairs](19-repairs.md#english) | 8 | Which instruction should change first? |
-| [Adapting to tools](20-tools.md#english) | 8 | How do you translate one brief across tools? |
+| [Shot sizes](07-shots.md#english) | 16 | Do we need place, action or touch? |
+| [Sources and time of day](08-sources.md#english) | 25 | Which surfaces reveal the source? |
+| [Lighting patterns and direction](09-lighting.md#english) | 26 | Which part of the face should catch the light? |
+| [Light quality and effects](10-quality.md#english) | 29 | How do edge softness, contrast and overall brightness differ? |
+| [Color relationships](11-color.md#english) | 24 | How does a palette separate the subject? |
+| [Grading and finish](12-grading.md#english) | 17 | How do you shift period while keeping the story legible? |
+| [Character and gesture](13-character.md#english) | 19 | How does one instant convey work, personality and movement? |
+| [Place and weather](14-environment.md#english) | 16 | How do different distances share one climate? |
+| [Material studies](15-materials.md#english) | 19 | Which visual clues identify a surface? |
+| [Mood and visual storytelling](16-mood.md#english) | 18 | Which visible clues convey emotion without naming it? |
+| [Focus, motion and exposure](17-controls.md#english) | 25 | What is sharp, over what depth and for how long? |
+| [Production briefs](18-briefs.md#english) | 14 | How does delivery change composition and review? |
+| [Exclusions and repairs](19-repairs.md#english) | 16 | Which instruction should change first? |
+| [Adapting to tools](20-tools.md#english) | 16 | How do you translate one brief across tools? |
 
 ## Jump to a choice
 

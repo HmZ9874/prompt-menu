@@ -6,7 +6,7 @@
 
 # 16　情绪与叙事
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-16-01) · [全库术语索引](../../../TERMS.md#zh-a16)
+> [本页术语表](#zh-terms) · [扩展术语 · 8 项](#zh-more) · [直接看提示词](#zh-16-01) · [全库术语索引](../../../TERMS.md#zh-a16)
 
 不写情绪词，怎样让人读懂画面？
 
@@ -33,14 +33,18 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 8 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 潜台词 | Subtext | 通过动作和物件暗示未明说的意义。 |
-| 伏笔 | Foreshadowing | 先放置指向后续事件的线索。 |
-| 母题 | Motif | 反复出现并积累含义的形象或元素。 |
-| 并置 | Juxtaposition | 放在一起的两个元素产生新的联想。 |
+| [潜台词](#zh-x01) | Subtext | 通过动作和物件暗示未明说的意义。 |
+| [伏笔](#zh-x02) | Foreshadowing | 先放置指向后续事件的线索。 |
+| [母题](#zh-x03) | Motif | 反复出现并积累含义的形象或元素。 |
+| [并置](#zh-x04) | Juxtaposition | 放在一起的两个元素产生新的联想。 |
+| [画外空间](#zh-x05) | Offscreen space | 用画内线索暗示框外事件。 |
+| [时间省略](#zh-x06) | Ellipsis | 跳过中间过程让前后画面暗示变化。 |
+| [悬念](#zh-x07) | Suspense | 让观众预见可能发生的事却暂缓结果。 |
+| [视觉反差](#zh-x08) | Visual contrast | 并列明显不同的视觉特征以突出关系。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a16)
 
@@ -380,6 +384,240 @@
 
 **调整与取舍**　像合作就拉开身体朝向。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　潜台词 · Subtext
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　通过动作和物件暗示未明说的意义。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「潜台词」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「潜台词」。空椅上搭着外套。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「潜台词」。空椅上搭着外套。近杯冒热气，
+远杯没有动过，人物不哭。
+```
+
+**美术指导为什么这样做**　物件差异让观众自己推断关系。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　伏笔 · Foreshadowing
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　先放置指向后续事件的线索。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「伏笔」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「伏笔」。窗台放一张单程票。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「伏笔」。窗台放一张单程票。
+下一格让窗外列车远去，票位已空。
+```
+
+**美术指导为什么这样做**　线索需要后续兑现。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　母题 · Motif
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　反复出现并积累含义的形象或元素。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「母题」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「母题」。三格都出现一只蓝碗。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「母题」。三格都出现一只蓝碗。
+从两人之间移到柜内再到纸箱。
+```
+
+**美术指导为什么这样做**　重复物件把时间变化串在一起。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　并置 · Juxtaposition
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　放在一起的两个元素产生新的联想。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「并置」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「并置」。窗外聚会，室内空座。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「并置」。窗外聚会，室内空座。
+让室内椅背与窗外成双座位同高。
+```
+
+**美术指导为什么这样做**　相似轮廓突出数量差异。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　画外空间 · Offscreen space
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用画内线索暗示框外事件。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「画外空间」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「画外空间」。半扇门外拖出箱影。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「画外空间」。半扇门外拖出箱影。
+箱子留在画外，影子指向出口。
+```
+
+**美术指导为什么这样做**　不出现本体也能表达去向。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　时间省略 · Ellipsis
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　跳过中间过程让前后画面暗示变化。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「时间省略」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「时间省略」。两格只画热茶和冷茶。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「时间省略」。两格只画热茶和冷茶。固定机位，
+阳光从桌面移到墙上。
+```
+
+**美术指导为什么这样做**　光位变化能替代时间字幕。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　悬念 · Suspense
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让观众预见可能发生的事却暂缓结果。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「悬念」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「悬念」。桌边留下将落未落的杯子。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「悬念」。桌边留下将落未落的杯子。
+只露一只靠近的手，杯子仍未倾倒。
+```
+
+**美术指导为什么这样做**　结果未定才保留紧张感。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　视觉反差 · Visual contrast
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　并列明显不同的视觉特征以突出关系。
+
+**初阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「视觉反差」。
+```
+
+**中阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「视觉反差」。室外明亮，屋内昏暗。
+```
+
+**高阶**
+
+```text
+画一幅离别后的双人餐桌。重点表现「视觉反差」。室外明亮，屋内昏暗。
+亮窗不抢空椅轮廓，保留靠背亮边。
+```
+
+**美术指导为什么这样做**　气氛对比仍要服务主体识别。
+
 [材质表现](15-materials.md) · [全部选项](README.md) · [画面控制](17-controls.md)
 
 ---
@@ -392,7 +630,7 @@
 
 # 16　Mood and visual storytelling
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-16-01) · [All terms](../../../TERMS.md#en-a16)
+> [Glossary](#en-terms) · [8 additional terms](#en-more) · [Jump to prompts](#en-16-01) · [All terms](../../../TERMS.md#en-a16)
 
 Which visible clues convey emotion without naming it?
 
@@ -419,14 +657,18 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**8 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Subtext | 潜台词 | Implied meaning carried by gestures or objects. |
-| Foreshadowing | 伏笔 | An early clue pointing toward later events. |
-| Motif | 母题 | A recurring element that accumulates meaning. |
-| Juxtaposition | 并置 | Placing elements together creates a new association. |
+| [Subtext](#en-x01) | 潜台词 | Implied meaning carried by gestures or objects. |
+| [Foreshadowing](#en-x02) | 伏笔 | An early clue pointing toward later events. |
+| [Motif](#en-x03) | 母题 | A recurring element that accumulates meaning. |
+| [Juxtaposition](#en-x04) | 并置 | Placing elements together creates a new association. |
+| [Offscreen space](#en-x05) | 画外空间 | Visible clues imply action beyond the frame. |
+| [Ellipsis](#en-x06) | 时间省略 | Omit elapsed action between views. |
+| [Suspense](#en-x07) | 悬念 | Anticipate a possible outcome while delaying resolution. |
+| [Visual contrast](#en-x08) | 视觉反差 | Juxtapose unlike visual properties. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a16)
 
@@ -795,5 +1037,250 @@ central strap.
 **Why it works**　Opposed forces show disagreement. Planted heels and a taut strap corroborate opposing pulls.
 
 **Adjust or reconsider**　Turn bodies apart if cooperative.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Subtext · 潜台词
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Implied meaning carried by gestures or objects.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Subtext.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Subtext. Drape a coat on
+an empty chair.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Subtext. Drape a coat on
+an empty chair. Steam from the near cup and leave the other untouched without
+tears.
+```
+
+**Professional reasoning · Art director**　Contrasting props invite inference.
+
+<a id="en-x02"></a>
+
+### Extension 02　Foreshadowing · 伏笔
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An early clue pointing toward later events.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Foreshadowing.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Foreshadowing. Leave a
+one-way ticket by the window.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Foreshadowing. Leave a
+one-way ticket by the window. Show a departing train next and clear the sill.
+```
+
+**Professional reasoning · Art director**　A clue needs a later payoff.
+
+<a id="en-x03"></a>
+
+### Extension 03　Motif · 母题
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A recurring element that accumulates meaning.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Motif.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Motif. Repeat a blue
+bowl in three frames.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Motif. Repeat a blue
+bowl in three frames. Move it from table to cupboard to carton.
+```
+
+**Professional reasoning · Art director**　A repeated object joins time shifts.
+
+<a id="en-x04"></a>
+
+### Extension 04　Juxtaposition · 并置
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Placing elements together creates a new association.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Juxtaposition.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Juxtaposition. Contrast
+a party outside with a vacant seat.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Juxtaposition. Contrast
+a party outside with a vacant seat. Align the lone chair with paired chairs
+outside.
+```
+
+**Professional reasoning · Art director**　Matching outlines highlight the missing pair.
+
+<a id="en-x05"></a>
+
+### Extension 05　Offscreen space · 画外空间
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Visible clues imply action beyond the frame.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Offscreen space.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Offscreen space. Cast a
+suitcase shadow through a door.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Offscreen space. Cast a
+suitcase shadow through a door. Hide the case and aim its shadow at the exit.
+```
+
+**Professional reasoning · Art director**　A trace can convey departure.
+
+<a id="en-x06"></a>
+
+### Extension 06　Ellipsis · 时间省略
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Omit elapsed action between views.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Ellipsis.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Ellipsis. Pair fresh tea
+with cold tea.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Ellipsis. Pair fresh tea
+with cold tea. Lock the camera and move sunlight onto the wall.
+```
+
+**Professional reasoning · Art director**　Moving light conveys elapsed time.
+
+<a id="en-x07"></a>
+
+### Extension 07　Suspense · 悬念
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Anticipate a possible outcome while delaying resolution.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Suspense.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Suspense. Balance a cup
+at the edge.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Suspense. Balance a cup
+at the edge. Show an approaching hand before the fall.
+```
+
+**Professional reasoning · Art director**　Unresolved action sustains tension.
+
+<a id="en-x08"></a>
+
+### Extension 08　Visual contrast · 视觉反差
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Juxtapose unlike visual properties.
+
+**Beginner**
+
+```text
+Illustrate a table for two after a farewell. Focus on Visual contrast.
+```
+
+**Intermediate**
+
+```text
+Illustrate a table for two after a farewell. Focus on Visual contrast. Set
+bright outdoors against a dim room.
+```
+
+**Advanced**
+
+```text
+Illustrate a table for two after a farewell. Focus on Visual contrast. Set
+bright outdoors against a dim room. Preserve a rim on the chair against the
+window.
+```
+
+**Professional reasoning · Art director**　Atmosphere should preserve recognition.
 
 [Material studies](15-materials.md#english) · [All options](README.md#english) · [Focus, motion and exposure](17-controls.md#english)

@@ -6,7 +6,7 @@
 
 # 19　负面提示与修正
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-19-01) · [全库术语索引](../../../TERMS.md#zh-a19)
+> [本页术语表](#zh-terms) · [扩展术语 · 8 项](#zh-more) · [直接看提示词](#zh-19-01) · [全库术语索引](../../../TERMS.md#zh-a19)
 
 画错以后先改哪一句？
 
@@ -31,14 +31,18 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 8 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 遮罩 | Mask | 指定哪些区域应修改或保留。 |
-| 扩图 | Outpainting | 在原有边框外补充场景。 |
-| 透视一致性 | Perspective consistency | 同一空间的物体共享合理的视点与消失线。 |
-| 解剖结构 | Anatomy | 检查关节位置、连接与活动方向。 |
+| [遮罩](#zh-x01) | Mask | 指定哪些区域应修改或保留。 |
+| [扩图](#zh-x02) | Outpainting | 在原有边框外补充场景。 |
+| [透视一致性](#zh-x03) | Perspective consistency | 同一空间的物体共享合理的视点与消失线。 |
+| [解剖结构](#zh-x04) | Anatomy | 检查关节位置、连接与活动方向。 |
+| [接缝融合](#zh-x05) | Seam blending | 让补绘边界的色调与纹理连贯。 |
+| [局部对比](#zh-x06) | Local contrast | 相邻细节间的明暗差。 |
+| [结构锁定](#zh-x07) | Structure preservation | 编辑时保留已正确的形状和位置。 |
+| [分步修复](#zh-x08) | Sequential editing | 把多个问题拆成可独立检查的修改。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a19)
 
@@ -324,6 +328,258 @@
 
 **调整与取舍**　边界明显就连同琴盒投影一起修。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　遮罩 · Mask
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　指定哪些区域应修改或保留。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「遮罩」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「遮罩」。圈出需要重画的手。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「遮罩」。圈出需要重画的手。覆盖到腕部与握把接缝，锁住袖标。
+```
+
+**修图师为什么这样做**　只遮多余手指可能留下错误关节。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　扩图 · Outpainting
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在原有边框外补充场景。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「扩图」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「扩图」。向右扩出车把。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「扩图」。向右扩出车把。沿原车架方向补齐，车轮和人不缩放。
+```
+
+**修图师为什么这样做**　随意缩放会改变全图比例。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　透视一致性 · Perspective consistency
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一空间的物体共享合理的视点与消失线。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「透视一致性」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「透视一致性」。检查轮子是否真画错。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「透视一致性」。检查轮子是否真画错。先确认轮面与相机夹角，
+核对轮毂和车轴再改。
+```
+
+**修图师为什么这样做**　斜看的圆自然呈椭圆。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　解剖结构 · Anatomy
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　检查关节位置、连接与活动方向。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「解剖结构」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「解剖结构」。重画握把姿势。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「解剖结构」。重画握把姿势。拇指与四指对握，被挡手指不强行露出。
+```
+
+**修图师为什么这样做**　露出全部手指可能破坏握持关系。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　接缝融合 · Seam blending
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让补绘边界的色调与纹理连贯。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「接缝融合」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「接缝融合」。找出手腕接缝。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「接缝融合」。找出手腕接缝。沿袖口统一阴影方向和颗粒大小。
+```
+
+**修图师为什么这样做**　接缝常因质感差异暴露。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　局部对比 · Local contrast
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相邻细节间的明暗差。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「局部对比」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「局部对比」。加强车把与手的分界。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「局部对比」。加强车把与手的分界。只加强接触缝，避免手指发白描边。
+```
+
+**修图师为什么这样做**　描边会让手像贴上去的。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　结构锁定 · Structure preservation
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　编辑时保留已正确的形状和位置。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「结构锁定」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「结构锁定」。列出不能改变的部分。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「结构锁定」。列出不能改变的部分。以车架三处接点为锚，改后逐点核对。
+```
+
+**修图师为什么这样做**　固定点能发现意外漂移。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　分步修复 · Sequential editing
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把多个问题拆成可独立检查的修改。
+
+**初阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「分步修复」。
+```
+
+**中阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「分步修复」。给出修改顺序。
+```
+
+**高阶**
+
+```text
+给一张画稿写修图指令，骑手多一根手指，车轮变椭圆，右边缺半截车把。
+重点表现「分步修复」。给出修改顺序。先补车把，再校轮面，
+最后修握姿并保存版本。
+```
+
+**修图师为什么这样做**　手势依赖完整的车把位置。
+
 [商业应用](18-briefs.md) · [全部选项](README.md) · [模型适配](20-tools.md)
 
 ---
@@ -336,7 +592,7 @@
 
 # 19　Exclusions and repairs
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-19-01) · [All terms](../../../TERMS.md#en-a19)
+> [Glossary](#en-terms) · [8 additional terms](#en-more) · [Jump to prompts](#en-19-01) · [All terms](../../../TERMS.md#en-a19)
 
 Which instruction should change first?
 
@@ -361,14 +617,18 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**8 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Mask | 遮罩 | Select areas to change or preserve. |
-| Outpainting | 扩图 | Extend the scene beyond its original edges. |
-| Perspective consistency | 透视一致性 | Objects share a coherent viewpoint and perspective. |
-| Anatomy | 解剖结构 | Check joint locations, connections and motion. |
+| [Mask](#en-x01) | 遮罩 | Select areas to change or preserve. |
+| [Outpainting](#en-x02) | 扩图 | Extend the scene beyond its original edges. |
+| [Perspective consistency](#en-x03) | 透视一致性 | Objects share a coherent viewpoint and perspective. |
+| [Anatomy](#en-x04) | 解剖结构 | Check joint locations, connections and motion. |
+| [Seam blending](#en-x05) | 接缝融合 | Match tone and texture across an edit boundary. |
+| [Local contrast](#en-x06) | 局部对比 | Brightness differences between nearby features. |
+| [Structure preservation](#en-x07) | 结构锁定 | Keep correct geometry and placement during editing. |
+| [Sequential editing](#en-x08) | 分步修复 | Split problems into independently checked edits. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a19)
 
@@ -685,5 +945,264 @@ shadow.
 **Why it works**　Preservation cues limit drift. Removing an object requires rebuilding hidden lines and tonal transitions.
 
 **Adjust or reconsider**　Include case shadow if seams remain.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Mask · 遮罩
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Select areas to change or preserve.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Mask.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Mask. Mask the hand.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Mask. Mask the hand. Include wrist and grip
+junction while protecting the badge.
+```
+
+**Professional reasoning · Retoucher**　Masking one finger can leave broken joints.
+
+<a id="en-x02"></a>
+
+### Extension 02　Outpainting · 扩图
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Extend the scene beyond its original edges.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Outpainting.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Outpainting. Extend the handlebar to the right.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Outpainting. Extend the handlebar to the right.
+Continue the frame geometry without resizing rider or wheel.
+```
+
+**Professional reasoning · Retoucher**　Rescaling changes the entire composition.
+
+<a id="en-x03"></a>
+
+### Extension 03　Perspective consistency · 透视一致性
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Objects share a coherent viewpoint and perspective.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Perspective consistency.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Perspective consistency. Check if the oval is
+justified.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Perspective consistency. Check if the oval is
+justified. Check wheel orientation, hub and axle before correcting.
+```
+
+**Professional reasoning · Retoucher**　A circle seen obliquely projects as an ellipse.
+
+<a id="en-x04"></a>
+
+### Extension 04　Anatomy · 解剖结构
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Check joint locations, connections and motion.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Anatomy.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Anatomy. Reconstruct the grip.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Anatomy. Reconstruct the grip. Oppose thumb to
+fingers and allow hidden fingers.
+```
+
+**Professional reasoning · Retoucher**　Forcing all digits visible breaks the grip.
+
+<a id="en-x05"></a>
+
+### Extension 05　Seam blending · 接缝融合
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Match tone and texture across an edit boundary.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Seam blending.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Seam blending. Find the wrist seam.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Seam blending. Find the wrist seam. Match shadow
+direction and grain at the cuff.
+```
+
+**Professional reasoning · Retoucher**　Texture mismatches reveal edits.
+
+<a id="en-x06"></a>
+
+### Extension 06　Local contrast · 局部对比
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Brightness differences between nearby features.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Local contrast.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Local contrast. Separate grip from hand.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Local contrast. Separate grip from hand. Deepen
+the contact gap without white outlines.
+```
+
+**Professional reasoning · Retoucher**　Outlines make the hand look pasted on.
+
+<a id="en-x07"></a>
+
+### Extension 07　Structure preservation · 结构锁定
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Keep correct geometry and placement during editing.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Structure preservation.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Structure preservation. List invariants.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Structure preservation. List invariants. Check
+three frame junctions before and after.
+```
+
+**Professional reasoning · Retoucher**　Anchors expose unintended drift.
+
+<a id="en-x08"></a>
+
+### Extension 08　Sequential editing · 分步修复
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Split problems into independently checked edits.
+
+**Beginner**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Sequential editing.
+```
+
+**Intermediate**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Sequential editing. Order the edits.
+```
+
+**Advanced**
+
+```text
+Draft edit instructions for a rider with an extra finger, oval wheel and
+cropped handlebar. Focus on Sequential editing. Order the edits. Extend bar,
+check wheel plane and repair grip with saved stages.
+```
+
+**Professional reasoning · Retoucher**　The hand depends on final grip geometry.
 
 [Production briefs](18-briefs.md#english) · [All options](README.md#english) · [Adapting to tools](20-tools.md#english)

@@ -6,7 +6,7 @@
 
 # 20　模型适配
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-20-01) · [全库术语索引](../../../TERMS.md#zh-a20)
+> [本页术语表](#zh-terms) · [扩展术语 · 8 项](#zh-more) · [直接看提示词](#zh-20-01) · [全库术语索引](../../../TERMS.md#zh-a20)
 
 同一个创意，怎样写成不同工具接受的输入？
 
@@ -35,14 +35,18 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 8 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 图生图 | Image-to-image | 根据输入图像生成相关的新版本。 |
-| 条件控制 | Conditioning | 用文字或参考信息引导生成。 |
-| 采样步数 | Sampling steps | 在支持的生成流程中执行的迭代次数。 |
-| 消融对照 | Ablation | 只移除一个条件观察它的影响。 |
+| [图生图](#zh-x01) | Image-to-image | 根据输入图像生成相关的新版本。 |
+| [条件控制](#zh-x02) | Conditioning | 用文字或参考信息引导生成。 |
+| [采样步数](#zh-x03) | Sampling steps | 在支持的生成流程中执行的迭代次数。 |
+| [消融对照](#zh-x04) | Ablation | 只移除一个条件观察它的影响。 |
+| [采样器](#zh-x05) | Sampler | 生成流程逐步更新样本所用的方法。 |
+| [降噪强度](#zh-x06) | Denoising strength | 部分图生图流程中影响改动幅度的设置。 |
+| [种子组](#zh-x07) | Seed sweep | 保持其他设置不变只换多个随机种子。 |
+| [盲评](#zh-x08) | Blind evaluation | 隐藏方案身份后再评价结果。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a20)
 
@@ -332,6 +336,261 @@
 
 **调整与取舍**　换模型后相同种子不保证同图。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　图生图 · Image-to-image
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　根据输入图像生成相关的新版本。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「图生图」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「图生图」。以原图为起点。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「图生图」。以原图为起点。对比小改和大改两版，逐项核对壶嘴角度。
+```
+
+**图像制作师为什么这样做**　变化幅度过大可能偏离原结构。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　条件控制 · Conditioning
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用文字或参考信息引导生成。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「条件控制」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「条件控制」。给轮廓和颜色分配参考。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「条件控制」。给轮廓和颜色分配参考。若工具支持，先只用轮廓再加颜色，
+记录冲突。
+```
+
+**图像制作师为什么这样做**　分步加条件能找到冲突来源。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　采样步数 · Sampling steps
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在支持的生成流程中执行的迭代次数。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样步数」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样步数」。设计三档步数。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样步数」。设计三档步数。在支持的流程中固定模型、采样器和种子，
+比较细节与耗时。
+```
+
+**图像制作师为什么这样做**　更多迭代的收益可能递减。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　消融对照 · Ablation
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　只移除一个条件观察它的影响。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「消融对照」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「消融对照」。只撤掉一项要求。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「消融对照」。只撤掉一项要求。比较有无保留壶嘴这句时的轮廓差异。
+```
+
+**图像制作师为什么这样做**　同时改两处无法定位影响。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　采样器 · Sampler
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　生成流程逐步更新样本所用的方法。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样器」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样器」。比较两种可用采样器。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「采样器」。比较两种可用采样器。保持步数和尺寸，
+记录不同方法耗时与形变。
+```
+
+**图像制作师为什么这样做**　同一步数未必意味着同等计算量。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　降噪强度 · Denoising strength
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　部分图生图流程中影响改动幅度的设置。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「降噪强度」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「降噪强度」。设计弱、中、强三档。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「降噪强度」。设计弱、中、强三档。注明仅限支持此设置的工具，
+评估壶嘴和背景各自变化。
+```
+
+**图像制作师为什么这样做**　改得多与保得准需要分别评价。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　种子组 · Seed sweep
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　保持其他设置不变只换多个随机种子。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「种子组」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「种子组」。用三组种子复测。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「种子组」。用三组种子复测。每个候选写法用同一组种子，保留失败例。
+```
+
+**图像制作师为什么这样做**　单个幸运结果不能说明稳定性。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　盲评 · Blind evaluation
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　隐藏方案身份后再评价结果。
+
+**初阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「盲评」。
+```
+
+**中阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「盲评」。打乱两组结果顺序。
+```
+
+**高阶**
+
+```text
+为一张自制蓝壶参考图设计生成对照实验，目标是换背景并保留壶嘴，只列方案。
+重点表现「盲评」。打乱两组结果顺序。先判壶嘴是否一致再评背景，
+结束后揭晓分组。
+```
+
+**图像制作师为什么这样做**　知道参数容易产生预期偏差。
+
 [负面提示与修正](19-repairs.md) · [全部选项](README.md)
 
 ---
@@ -344,7 +603,7 @@
 
 # 20　Adapting to tools
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-20-01) · [All terms](../../../TERMS.md#en-a20)
+> [Glossary](#en-terms) · [8 additional terms](#en-more) · [Jump to prompts](#en-20-01) · [All terms](../../../TERMS.md#en-a20)
 
 How do you translate one brief across tools?
 
@@ -373,14 +632,18 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**8 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Image-to-image | 图生图 | Generate a variant conditioned on a source image. |
-| Conditioning | 条件控制 | Guide generation with text or other references. |
-| Sampling steps | 采样步数 | Iteration count in a compatible generation process. |
-| Ablation | 消融对照 | Remove one condition to examine its effect. |
+| [Image-to-image](#en-x01) | 图生图 | Generate a variant conditioned on a source image. |
+| [Conditioning](#en-x02) | 条件控制 | Guide generation with text or other references. |
+| [Sampling steps](#en-x03) | 采样步数 | Iteration count in a compatible generation process. |
+| [Ablation](#en-x04) | 消融对照 | Remove one condition to examine its effect. |
+| [Sampler](#en-x05) | 采样器 | Method for updating a sample across generation steps. |
+| [Denoising strength](#en-x06) | 降噪强度 | Setting affecting edit amount in some image workflows. |
+| [Seed sweep](#en-x07) | 种子组 | Compare multiple seeds under fixed settings. |
+| [Blind evaluation](#en-x08) | 盲评 | Hide variant identity before judging. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a20)
 
@@ -705,5 +968,275 @@ In Diffusers reset the generator for each run, e.g. `torch.Generator(device="cpu
 **Why it works**　A shared initial condition aids comparison. Hold sampling process and resolution too before attributing changes to light direction.
 
 **Adjust or reconsider**　Seeds do not guarantee matches across models.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Image-to-image · 图生图
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Generate a variant conditioned on a source image.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Image-to-image.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Image-to-image. Start from the
+supplied image.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Image-to-image. Start from the
+supplied image. Compare subtle and strong edits and inspect spout angle.
+```
+
+**Professional reasoning · Image producer**　Large edits can drift from the source.
+
+<a id="en-x02"></a>
+
+### Extension 02　Conditioning · 条件控制
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Guide generation with text or other references.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Conditioning.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Conditioning. Specify shape
+and color references.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Conditioning. Specify shape
+and color references. Where supported add color after contour and note
+conflicts.
+```
+
+**Professional reasoning · Image producer**　Staging constraints identifies conflict sources.
+
+<a id="en-x03"></a>
+
+### Extension 03　Sampling steps · 采样步数
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Iteration count in a compatible generation process.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampling steps.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampling steps. Test three
+step counts.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampling steps. Test three
+step counts. Fix model, sampler and seed where supported and compare detail
+and runtime.
+```
+
+**Professional reasoning · Image producer**　Iteration gains may diminish.
+
+<a id="en-x04"></a>
+
+### Extension 04　Ablation · 消融对照
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Remove one condition to examine its effect.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Ablation.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Ablation. Remove one
+instruction.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Ablation. Remove one
+instruction. Compare outlines with and without spout preservation.
+```
+
+**Professional reasoning · Image producer**　Two changes confound attribution.
+
+<a id="en-x05"></a>
+
+### Extension 05　Sampler · 采样器
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Method for updating a sample across generation steps.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampler.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampler. Compare two supported
+samplers.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Sampler. Compare two supported
+samplers. Match steps and size and log time and deformation.
+```
+
+**Professional reasoning · Image producer**　Step counts need not imply equal compute.
+
+<a id="en-x06"></a>
+
+### Extension 06　Denoising strength · 降噪强度
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Setting affecting edit amount in some image workflows.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Denoising strength.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Denoising strength. Plan low,
+middle and high settings.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Denoising strength. Plan low,
+middle and high settings. Limit to supported tools and score spout and
+backdrop separately.
+```
+
+**Professional reasoning · Image producer**　Change and preservation need separate scores.
+
+<a id="en-x07"></a>
+
+### Extension 07　Seed sweep · 种子组
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Compare multiple seeds under fixed settings.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Seed sweep.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Seed sweep. Retest with three
+seeds.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Seed sweep. Retest with three
+seeds. Pair prompts on the same seeds and retain failures.
+```
+
+**Professional reasoning · Image producer**　One lucky output cannot establish consistency.
+
+<a id="en-x08"></a>
+
+### Extension 08　Blind evaluation · 盲评
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Hide variant identity before judging.
+
+**Beginner**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Blind evaluation.
+```
+
+**Intermediate**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Blind evaluation. Shuffle
+outputs from two variants.
+```
+
+**Advanced**
+
+```text
+Plan a generation comparison for an original blue pot reference, changing
+background while preserving the spout. Focus on Blind evaluation. Shuffle
+outputs from two variants. Score spout first, then background and reveal
+labels last.
+```
+
+**Professional reasoning · Image producer**　Settings can bias expectations.
 
 [Exclusions and repairs](19-repairs.md#english) · [All options](README.md#english)

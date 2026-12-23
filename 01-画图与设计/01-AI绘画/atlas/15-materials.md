@@ -6,7 +6,7 @@
 
 # 15　材质表现
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-15-01) · [全库术语索引](../../../TERMS.md#zh-a15)
+> [本页术语表](#zh-terms) · [扩展术语 · 9 项](#zh-more) · [直接看提示词](#zh-15-01) · [全库术语索引](../../../TERMS.md#zh-a15)
 
 不用写材质名，靠什么让人认出表面？
 
@@ -35,15 +35,19 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 9 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 反照率 | Albedo | 入射光中被表面反射的比例。 |
-| 法线贴图 | Normal map | 改变局部表面朝向的着色计算来模拟细节。 |
-| 置换贴图 | Displacement map | 用贴图数据改变实际表面几何高度。 |
-| 透明度 | Transparency | 能透过材料看到后方景物的程度。 |
-| 半透明 | Translucency | 能透光但不能清楚看见后方细节。 |
+| [反照率](#zh-x01) | Albedo | 入射光中被表面反射的比例。 |
+| [法线贴图](#zh-x02) | Normal map | 改变局部表面朝向的着色计算来模拟细节。 |
+| [置换贴图](#zh-x03) | Displacement map | 用贴图数据改变实际表面几何高度。 |
+| [透明度](#zh-x04) | Transparency | 能透过材料看到后方景物的程度。 |
+| [半透明](#zh-x05) | Translucency | 能透光但不能清楚看见后方细节。 |
+| [漫反射](#zh-x06) | Diffuse reflection | 光向多个方向反射。 |
+| [釉层](#zh-x07) | Clear coat | 底材上额外覆盖的透明反光层。 |
+| [凹凸贴图](#zh-x08) | Bump mapping | 依据高度变化模拟表面细小起伏。 |
+| [环境遮蔽](#zh-x09) | Ambient occlusion · AO | 狭缝接收环境光较少而显暗。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a15)
 
@@ -389,6 +393,269 @@
 
 **调整与取舍**　像实心块就保留透视背景。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　反照率 · Albedo
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　入射光中被表面反射的比例。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「反照率」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「反照率」。比较浅砖和深砖。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「反照率」。比较浅砖和深砖。
+锁定粗糙度和照度，只调漫反射底色。
+```
+
+**材质艺术家为什么这样做**　不锁照明就难分清颜色与阴影。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　法线贴图 · Normal map
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　改变局部表面朝向的着色计算来模拟细节。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「法线贴图」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「法线贴图」。给砖面模拟细坑。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「法线贴图」。给砖面模拟细坑。
+掠射光下有明暗但边缘轮廓保持平直。
+```
+
+**材质艺术家为什么这样做**　法线影响着色，不改变几何外形。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　置换贴图 · Displacement map
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用贴图数据改变实际表面几何高度。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「置换贴图」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「置换贴图」。把砖雕花纹做成立体。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「置换贴图」。把砖雕花纹做成立体。
+侧视可见轮廓起伏和小投影。
+```
+
+**材质艺术家为什么这样做**　从边缘能直接检验是否真有高度。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　透明度 · Transparency
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能透过材料看到后方景物的程度。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「透明度」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「透明度」。换成透明玻璃砖。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「透明度」。换成透明玻璃砖。
+背后方格能辨认，边缘允许折射位移。
+```
+
+**材质艺术家为什么这样做**　参照线能展示透过材料看清细节的程度。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　半透明 · Translucency
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能透光但不能清楚看见后方细节。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「半透明」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「半透明」。换成乳白透光砖。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「半透明」。换成乳白透光砖。
+后方灯亮而方格消失。
+```
+
+**材质艺术家为什么这样做**　透光与看清图案是两种能力。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　漫反射 · Diffuse reflection
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　光向多个方向反射。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「漫反射」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「漫反射」。未上釉砖面光泽弱。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「漫反射」。未上釉砖面光泽弱。
+保留宽阔明暗变化，不画清楚灯影。
+```
+
+**材质艺术家为什么这样做**　漫反射仍会受表面朝向影响。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　釉层 · Clear coat
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　底材上额外覆盖的透明反光层。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「釉层」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「釉层」。半块上釉半块未上釉。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「釉层」。半块上釉半块未上釉。
+跨边界花色连续，窗影只在釉面清晰。
+```
+
+**材质艺术家为什么这样做**　同底色便于看出表层差异。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　凹凸贴图 · Bump mapping
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　依据高度变化模拟表面细小起伏。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「凹凸贴图」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「凹凸贴图」。做细砂质感。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「凹凸贴图」。做细砂质感。
+只让局部明暗起伏，保持砖边笔直。
+```
+
+**材质艺术家为什么这样做**　细节无需改变整体外形。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　环境遮蔽 · Ambient occlusion · AO
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　狭缝接收环境光较少而显暗。
+
+**初阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「环境遮蔽」。
+```
+
+**中阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「环境遮蔽」。压暗砖缝与接触角。
+```
+
+**高阶**
+
+```text
+做一组同灯位的陶砖材质样片。重点表现「环境遮蔽」。压暗砖缝与接触角。
+缝心最暗，宽面不加均匀黑边。
+```
+
+**材质艺术家为什么这样做**　遮蔽随空间封闭程度变化。
+
 [环境与天气](14-environment.md) · [全部选项](README.md) · [情绪与叙事](16-mood.md)
 
 ---
@@ -401,7 +668,7 @@
 
 # 15　Material studies
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-15-01) · [All terms](../../../TERMS.md#en-a15)
+> [Glossary](#en-terms) · [9 additional terms](#en-more) · [Jump to prompts](#en-15-01) · [All terms](../../../TERMS.md#en-a15)
 
 Which visual clues identify a surface?
 
@@ -430,15 +697,19 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**9 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Albedo | 反照率 | Fraction of incident light reflected by a surface. |
-| Normal map | 法线贴图 | Alter shading normals to simulate small surface detail. |
-| Displacement map | 置换贴图 | Modify surface geometry using mapped height data. |
-| Transparency | 透明度 | How clearly objects can be seen through material. |
-| Translucency | 半透明 | Light passes through without a clear view beyond. |
+| [Albedo](#en-x01) | 反照率 | Fraction of incident light reflected by a surface. |
+| [Normal map](#en-x02) | 法线贴图 | Alter shading normals to simulate small surface detail. |
+| [Displacement map](#en-x03) | 置换贴图 | Modify surface geometry using mapped height data. |
+| [Transparency](#en-x04) | 透明度 | How clearly objects can be seen through material. |
+| [Translucency](#en-x05) | 半透明 | Light passes through without a clear view beyond. |
+| [Diffuse reflection](#en-x06) | 漫反射 | Light scatters in many directions. |
+| [Clear coat](#en-x07) | 釉层 | A reflective transparent layer over a base. |
+| [Bump mapping](#en-x08) | 凹凸贴图 | Use height variation to perturb surface shading. |
+| [Ambient occlusion · AO](#en-x09) | 环境遮蔽 | Recesses receive less ambient illumination. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a15)
 
@@ -813,5 +1084,285 @@ threads below it and bend light onto the table.
 **Why it works**　Refraction reveals clear water. Offset only what is seen through water, restoring the background above the line.
 
 **Adjust or reconsider**　Restore the visible background if solid.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Albedo · 反照率
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Fraction of incident light reflected by a surface.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Albedo.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Albedo. Compare
+pale and dark tiles.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Albedo. Compare
+pale and dark tiles. Hold roughness and light fixed and change diffuse base
+color.
+```
+
+**Professional reasoning · Material artist**　Light changes confound surface color.
+
+<a id="en-x02"></a>
+
+### Extension 02　Normal map · 法线贴图
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Alter shading normals to simulate small surface detail.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Normal map.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Normal map.
+Simulate small surface pits.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Normal map.
+Simulate small surface pits. Show relief under grazing light with a straight
+silhouette.
+```
+
+**Professional reasoning · Material artist**　Normals affect shading without moving geometry.
+
+<a id="en-x03"></a>
+
+### Extension 03　Displacement map · 置换贴图
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Modify surface geometry using mapped height data.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Displacement map.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Displacement map.
+Raise a relief pattern.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Displacement map.
+Raise a relief pattern. Show profile changes and small cast shadows.
+```
+
+**Professional reasoning · Material artist**　The silhouette tests geometric height.
+
+<a id="en-x04"></a>
+
+### Extension 04　Transparency · 透明度
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How clearly objects can be seen through material.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Transparency.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Transparency.
+Switch to transparent glass tiles.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Transparency.
+Switch to transparent glass tiles. Keep a grid visible behind with edge
+refraction.
+```
+
+**Professional reasoning · Material artist**　A reference grid reveals clarity.
+
+<a id="en-x05"></a>
+
+### Extension 05　Translucency · 半透明
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light passes through without a clear view beyond.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Translucency.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Translucency. Use
+milky translucent tile.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Translucency. Use
+milky translucent tile. Transmit lamp glow while obscuring grid lines.
+```
+
+**Professional reasoning · Material artist**　Light transmission differs from image clarity.
+
+<a id="en-x06"></a>
+
+### Extension 06　Diffuse reflection · 漫反射
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Light scatters in many directions.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Diffuse
+reflection.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Diffuse
+reflection. Use matte unglazed clay.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Diffuse
+reflection. Use matte unglazed clay. Retain broad shading without a sharp lamp
+image.
+```
+
+**Professional reasoning · Material artist**　Orientation still affects diffuse shading.
+
+<a id="en-x07"></a>
+
+### Extension 07　Clear coat · 釉层
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A reflective transparent layer over a base.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Clear coat.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Clear coat. Glaze
+only half the tile.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Clear coat. Glaze
+only half the tile. Continue pigment across the boundary and reflect windows
+on glaze.
+```
+
+**Professional reasoning · Material artist**　Matched pigment reveals coating behavior.
+
+<a id="en-x08"></a>
+
+### Extension 08　Bump mapping · 凹凸贴图
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Use height variation to perturb surface shading.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Bump mapping.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Bump mapping.
+Simulate fine grit.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Bump mapping.
+Simulate fine grit. Vary local shading without breaking edges.
+```
+
+**Professional reasoning · Material artist**　Fine relief can be suggested without geometry.
+
+<a id="en-x09"></a>
+
+### Extension 09　Ambient occlusion · AO · 环境遮蔽
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Recesses receive less ambient illumination.
+
+**Beginner**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Ambient occlusion
+· AO.
+```
+
+**Intermediate**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Ambient occlusion
+· AO. Darken joints and inside corners.
+```
+
+**Advanced**
+
+```text
+Make ceramic tile studies under identical lighting. Focus on Ambient occlusion
+· AO. Darken joints and inside corners. Deepen narrow recesses without
+outlining flat faces.
+```
+
+**Professional reasoning · Material artist**　Occlusion follows enclosure.
 
 [Place and weather](14-environment.md#english) · [All options](README.md#english) · [Mood and visual storytelling](16-mood.md#english)

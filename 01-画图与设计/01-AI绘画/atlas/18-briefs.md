@@ -6,7 +6,7 @@
 
 # 18　商业应用
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-18-01) · [全库术语索引](../../../TERMS.md#zh-a18)
+> [本页术语表](#zh-terms) · [扩展术语 · 8 项](#zh-more) · [直接看提示词](#zh-18-01) · [全库术语索引](../../../TERMS.md#zh-a18)
 
 投放位置怎样改变构图与验收？
 
@@ -29,14 +29,18 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 8 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 创意简报 | Creative brief | 约定目标、用户、场景和交付物。 |
-| 品牌一致性 | Brand consistency | 让同一品牌在不同版面仍可被识别。 |
-| 出血 | Bleed | 把印刷背景延伸到裁切线之外。 |
-| 视觉焦点 | Focal point | 最先吸引目光的局部。 |
+| [创意简报](#zh-x01) | Creative brief | 约定目标、用户、场景和交付物。 |
+| [品牌一致性](#zh-x02) | Brand consistency | 让同一品牌在不同版面仍可被识别。 |
+| [出血](#zh-x03) | Bleed | 把印刷背景延伸到裁切线之外。 |
+| [视觉焦点](#zh-x04) | Focal point | 最先吸引目光的局部。 |
+| [品牌色](#zh-x05) | Brand color | 品牌反复使用的指定颜色。 |
+| [主图与场景图](#zh-x06) | Hero and lifestyle images | 分别展示外形与实际用途。 |
+| [交付规格](#zh-x07) | Delivery specifications | 文件格式、尺寸和版本要求。 |
+| [样张校对](#zh-x08) | Proof review | 在正式发布或印刷前检查样稿。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a18)
 
@@ -244,6 +248,258 @@
 
 **调整与取舍**　标题拥堵时收缩声波。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　创意简报 · Creative brief
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　约定目标、用户、场景和交付物。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「创意简报」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「创意简报」。写用户和使用时刻。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「创意简报」。写用户和使用时刻。分开已知规格、待核卖点和交付尺寸。
+```
+
+**电商美术指导为什么这样做**　定需求能减少方向性返工。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　品牌一致性 · Brand consistency
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让同一品牌在不同版面仍可被识别。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌一致性」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌一致性」。同款瓶做横竖两版。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌一致性」。同款瓶做横竖两版。瓶型、蓝色与商标位置不动，
+背景按画幅扩展。
+```
+
+**电商美术指导为什么这样做**　识别点不应随渠道改变。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　出血 · Bleed
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把印刷背景延伸到裁切线之外。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「出血」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「出血」。给印刷稿标裁切范围。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「出血」。给印刷稿标裁切范围。底色延展，数值留待印厂确认，
+瓶盖退入安全区。
+```
+
+**电商美术指导为什么这样做**　切边误差会露白或切主体。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　视觉焦点 · Focal point
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　最先吸引目光的局部。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「视觉焦点」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「视觉焦点」。让瓶盖先被看见。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「视觉焦点」。让瓶盖先被看见。高光沿瓶盖开口，压低桌面水珠亮度。
+```
+
+**电商美术指导为什么这样做**　最亮细节会吸走注意。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　品牌色 · Brand color
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　品牌反复使用的指定颜色。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌色」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌色」。留一个蓝色色样位。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「品牌色」。留一个蓝色色样位。实物色值待提供，禁止自行定为官方色。
+```
+
+**电商美术指导为什么这样做**　示意色不能替代品牌规范。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　主图与场景图 · Hero and lifestyle images
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　分别展示外形与实际用途。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「主图与场景图」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「主图与场景图」。画正面与背包侧袋两版。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「主图与场景图」。画正面与背包侧袋两版。标注适配仅为示意，尺寸未知。
+```
+
+**电商美术指导为什么这样做**　合成画面可能被当作兼容保证。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　交付规格 · Delivery specifications
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　文件格式、尺寸和版本要求。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「交付规格」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「交付规格」。列渠道交付表。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「交付规格」。列渠道交付表。分别标明待定尺寸、可编辑源稿和导出稿。
+```
+
+**电商美术指导为什么这样做**　源稿便于后续修图和改字。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　样张校对 · Proof review
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　在正式发布或印刷前检查样稿。
+
+**初阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「样张校对」。
+```
+
+**中阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「样张校对」。列样张检查点。
+```
+
+**高阶**
+
+```text
+为虚构品牌“山岚”的蓝色保温瓶写主图方案，容量500毫升，未测保温时长。
+重点表现「样张校对」。列样张检查点。核对容量单位、瓶色和未经验证的保温字样。
+```
+
+**电商美术指导为什么这样做**　外观正确也可能传递错误信息。
+
 [画面控制](17-controls.md) · [全部选项](README.md) · [负面提示与修正](19-repairs.md)
 
 ---
@@ -256,7 +512,7 @@
 
 # 18　Production briefs
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-18-01) · [All terms](../../../TERMS.md#en-a18)
+> [Glossary](#en-terms) · [8 additional terms](#en-more) · [Jump to prompts](#en-18-01) · [All terms](../../../TERMS.md#en-a18)
 
 How does delivery change composition and review?
 
@@ -279,14 +535,18 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**8 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Creative brief | 创意简报 | Define objectives, audience, use and deliverables. |
-| Brand consistency | 品牌一致性 | Keep a brand recognizable across formats. |
-| Bleed | 出血 | Extend printed backgrounds beyond trim. |
-| Focal point | 视觉焦点 | First area that draws attention. |
+| [Creative brief](#en-x01) | 创意简报 | Define objectives, audience, use and deliverables. |
+| [Brand consistency](#en-x02) | 品牌一致性 | Keep a brand recognizable across formats. |
+| [Bleed](#en-x03) | 出血 | Extend printed backgrounds beyond trim. |
+| [Focal point](#en-x04) | 视觉焦点 | First area that draws attention. |
+| [Brand color](#en-x05) | 品牌色 | A specified color used consistently by a brand. |
+| [Hero and lifestyle images](#en-x06) | 主图与场景图 | Separate appearance from in-use context. |
+| [Delivery specifications](#en-x07) | 交付规格 | File formats, sizes and versions. |
+| [Proof review](#en-x08) | 样张校对 | Check a proof before release. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a18)
 
@@ -516,5 +776,263 @@ clear. Curve sound rings around handle and typeset separately.
 **Why it works**　Space supports layout revisions. Open title space accommodates language length and multiline copy.
 
 **Adjust or reconsider**　Shrink rings if title crowds.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Creative brief · 创意简报
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Define objectives, audience, use and deliverables.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Creative brief.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Creative brief. Identify user and occasion.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Creative brief. Identify user and occasion. Separate facts,
+unverified claims and required dimensions.
+```
+
+**Professional reasoning · Art director**　An agreed brief prevents redesign.
+
+<a id="en-x02"></a>
+
+### Extension 02　Brand consistency · 品牌一致性
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Keep a brand recognizable across formats.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand consistency.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand consistency. Plan landscape and portrait crops.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand consistency. Plan landscape and portrait crops. Preserve
+profile, blue and mark position while extending backgrounds.
+```
+
+**Professional reasoning · Art director**　Brand cues should survive channel changes.
+
+<a id="en-x03"></a>
+
+### Extension 03　Bleed · 出血
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Extend printed backgrounds beyond trim.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Bleed.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Bleed. Mark trim on a print proof.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Bleed. Mark trim on a print proof. Extend background, request
+printer specs and inset the cap.
+```
+
+**Professional reasoning · Art director**　Trim variation can expose paper or clip the product.
+
+<a id="en-x04"></a>
+
+### Extension 04　Focal point · 视觉焦点
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　First area that draws attention.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Focal point.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Focal point. Prioritize the cap.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Focal point. Prioritize the cap. Light the opening and mute
+tabletop droplets.
+```
+
+**Professional reasoning · Art director**　The brightest detail attracts the first look.
+
+<a id="en-x05"></a>
+
+### Extension 05　Brand color · 品牌色
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A specified color used consistently by a brand.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand color.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand color. Reserve a blue swatch.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Brand color. Reserve a blue swatch. Flag missing values and
+avoid declaring an official color.
+```
+
+**Professional reasoning · Art director**　A mock color is not a standard.
+
+<a id="en-x06"></a>
+
+### Extension 06　Hero and lifestyle images · 主图与场景图
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Separate appearance from in-use context.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Hero and lifestyle images.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Hero and lifestyle images. Plan front and bag-pocket views.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Hero and lifestyle images. Plan front and bag-pocket views.
+Mark fit illustrative pending dimensions.
+```
+
+**Professional reasoning · Art director**　A mockup may imply guaranteed fit.
+
+<a id="en-x07"></a>
+
+### Extension 07　Delivery specifications · 交付规格
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　File formats, sizes and versions.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Delivery specifications.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Delivery specifications. List channel deliverables.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Delivery specifications. List channel deliverables. Separate
+pending sizes, editable master and exports.
+```
+
+**Professional reasoning · Art director**　Editable masters support later revisions.
+
+<a id="en-x08"></a>
+
+### Extension 08　Proof review · 样张校对
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Check a proof before release.
+
+**Beginner**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Proof review.
+```
+
+**Intermediate**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Proof review. List proof checks.
+```
+
+**Advanced**
+
+```text
+Plan a hero image for a fictional blue Mist flask, 500 mL, with no thermal
+test. Focus on Proof review. List proof checks. Check volume units, body color
+and unverified thermal wording.
+```
+
+**Professional reasoning · Art director**　Good imagery can still carry false claims.
 
 [Focus, motion and exposure](17-controls.md#english) · [All options](README.md#english) · [Exclusions and repairs](19-repairs.md#english)

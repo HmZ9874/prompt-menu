@@ -6,7 +6,7 @@
 
 # 17　画面控制
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-17-01) · [全库术语索引](../../../TERMS.md#zh-a17)
+> [本页术语表](#zh-terms) · [扩展术语 · 10 项](#zh-more) · [直接看提示词](#zh-17-01) · [全库术语索引](../../../TERMS.md#zh-a17)
 
 > [**摄影机位与运镜 · 60 个术语**](camera.md#zh)
 
@@ -42,16 +42,20 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 10 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 |
+| 扩展术语 | English | 白话解释 |
 | --- | --- | --- |
-| 快门速度 | Shutter speed | 相机记录一次曝光的时长。 |
-| 光圈值 | F-number | 焦距与入瞳直径之比，较小的值表示较大相对孔径。 |
-| 感光度设置 | ISO setting | 影响影像亮度与噪声表现的曝光相关设置。 |
-| 焦点转移 | Rack focus | 同一镜头内把清晰位置从一层移到另一层。 |
-| 焦点堆栈 | Focus stacking | 合成不同对焦距离的多张图来扩大清晰范围。 |
-| 运动模糊 | Motion blur | 相机与主体在曝光中的相对移动形成拖影。 |
+| [快门速度](#zh-x01) | Shutter speed | 相机记录一次曝光的时长。 |
+| [光圈值](#zh-x02) | F-number | 焦距与入瞳直径之比，较小的值表示较大相对孔径。 |
+| [感光度设置](#zh-x03) | ISO setting | 影响影像亮度与噪声表现的曝光相关设置。 |
+| [焦点转移](#zh-x04) | Rack focus | 同一镜头内把清晰位置从一层移到另一层。 |
+| [焦点堆栈](#zh-x05) | Focus stacking | 合成不同对焦距离的多张图来扩大清晰范围。 |
+| [运动模糊](#zh-x06) | Motion blur | 相机与主体在曝光中的相对移动形成拖影。 |
+| [曝光补偿](#zh-x07) | Exposure compensation | 请求测光系统把目标亮度调高或调低。 |
+| [动态范围](#zh-x08) | Dynamic range | 能同时分辨细节的明暗跨度。 |
+| [对焦跟踪](#zh-x09) | Focus tracking | 主体移动时连续调节焦点。 |
+| [曝光包围](#zh-x10) | Exposure bracketing | 对同一构图记录多档曝光。 |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a17)
 
@@ -562,6 +566,302 @@
 
 **调整与取舍**　反差太大就减弱正面强光。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　快门速度 · Shutter speed
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相机记录一次曝光的时长。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「快门速度」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「快门速度」。
+对比短曝光与长一点的曝光。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「快门速度」。
+对比短曝光与长一点的曝光。固定机位并补偿亮度，只比较辐条拖影。
+```
+
+**摄影师为什么这样做**　不同亮度会干扰运动判断。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　光圈值 · F-number
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　焦距与入瞳直径之比，较小的值表示较大相对孔径。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「光圈值」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「光圈值」。对比大光圈与收小光圈。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「光圈值」。对比大光圈与收小光圈。
+同焦段和距离对准眼睛，检查花摊清晰范围。
+```
+
+**摄影师为什么这样做**　景深还受距离与焦距影响。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　感光度设置 · ISO setting
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　影响影像亮度与噪声表现的曝光相关设置。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「感光度设置」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「感光度设置」。
+比较明亮和弱光下的高感画面。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「感光度设置」。
+比较明亮和弱光下的高感画面。注明模拟，弱光版阴影出现噪点但不抹掉织物。
+```
+
+**摄影师为什么这样做**　噪声也取决于捕获的光量。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　焦点转移 · Rack focus
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一镜头内把清晰位置从一层移到另一层。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点转移」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点转移」。画前后两帧。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点转移」。画前后两帧。镜头固定，
+先清楚前景花束再切清骑手。
+```
+
+**摄影师为什么这样做**　改变清晰层能转移叙事重点。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　焦点堆栈 · Focus stacking
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　合成不同对焦距离的多张图来扩大清晰范围。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点堆栈」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点堆栈」。
+改拍停放的车和静止花束。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「焦点堆栈」。
+改拍停放的车和静止花束。分列前中后三个焦点和合成预期，检查辐条重影。
+```
+
+**摄影师为什么这样做**　运动会造成多帧对不齐。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　运动模糊 · Motion blur
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　相机与主体在曝光中的相对移动形成拖影。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「运动模糊」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「运动模糊」。骑手横向拖影。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「运动模糊」。骑手横向拖影。
+招牌固定，手脚和轮缘保留不同轨迹。
+```
+
+**摄影师为什么这样做**　统一糊全图会失去速度参照。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　曝光补偿 · Exposure compensation
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　请求测光系统把目标亮度调高或调低。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光补偿」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光补偿」。逆光条件下做明暗三档。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光补偿」。逆光条件下做明暗三档。
+比较脸部和天空纹理，标出哪一档能保住重点。
+```
+
+**摄影师为什么这样做**　提亮脸可能丢失天空信息。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　动态范围 · Dynamic range
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能同时分辨细节的明暗跨度。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「动态范围」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「动态范围」。同时展示棚下和日照区。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「动态范围」。同时展示棚下和日照区。
+检查暗花篮和白车身是否仍有纹理。
+```
+
+**摄影师为什么这样做**　两个极端比中间调更能检验范围。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　对焦跟踪 · Focus tracking
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主体移动时连续调节焦点。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「对焦跟踪」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「对焦跟踪」。三格拍骑手靠近。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「对焦跟踪」。三格拍骑手靠近。
+眼睛持续清楚，背景不抢焦。
+```
+
+**摄影师为什么这样做**　主体距离变化时固定焦点容易丢失清晰度。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　曝光包围 · Exposure bracketing
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　对同一构图记录多档曝光。
+
+**初阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光包围」。
+```
+
+**中阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光包围」。
+骑手停下后出三幅亮度稿。
+```
+
+**高阶**
+
+```text
+做骑手经过路边花摊的摄影示意图。重点表现「曝光包围」。
+骑手停下后出三幅亮度稿。保持构图与白平衡，标欠、基准、过三档。
+```
+
+**摄影师为什么这样做**　构图一致才能比较取舍。
+
 [情绪与叙事](16-mood.md) · [全部选项](README.md) · [商业应用](18-briefs.md)
 
 ---
@@ -574,7 +874,7 @@
 
 # 17　Focus, motion and exposure
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-17-01) · [All terms](../../../TERMS.md#en-a17)
+> [Glossary](#en-terms) · [10 additional terms](#en-more) · [Jump to prompts](#en-17-01) · [All terms](../../../TERMS.md#en-a17)
 
 > [**Camera placement and movement · 60 terms**](camera.md#english)
 
@@ -610,16 +910,20 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**10 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning |
+| Additional term | 中文 | Plain meaning |
 | --- | --- | --- |
-| Shutter speed | 快门速度 | Duration of an exposure. |
-| F-number | 光圈值 | Focal length divided by entrance pupil diameter. Smaller values mean wider relative openings. |
-| ISO setting | 感光度设置 | A camera setting affecting rendered brightness and noise. |
-| Rack focus | 焦点转移 | Shift focus between depth planes during a shot. |
-| Focus stacking | 焦点堆栈 | Merge differently focused images to extend apparent depth. |
-| Motion blur | 运动模糊 | Relative motion during exposure produces streaking. |
+| [Shutter speed](#en-x01) | 快门速度 | Duration of an exposure. |
+| [F-number](#en-x02) | 光圈值 | Focal length divided by entrance pupil diameter. Smaller values mean wider relative openings. |
+| [ISO setting](#en-x03) | 感光度设置 | A camera setting affecting rendered brightness and noise. |
+| [Rack focus](#en-x04) | 焦点转移 | Shift focus between depth planes during a shot. |
+| [Focus stacking](#en-x05) | 焦点堆栈 | Merge differently focused images to extend apparent depth. |
+| [Motion blur](#en-x06) | 运动模糊 | Relative motion during exposure produces streaking. |
+| [Exposure compensation](#en-x07) | 曝光补偿 | Shift the metered brightness target. |
+| [Dynamic range](#en-x08) | 动态范围 | Range of brightness with recoverable detail. |
+| [Focus tracking](#en-x09) | 对焦跟踪 | Keep adjusting focus as a subject moves. |
+| [Exposure bracketing](#en-x10) | 曝光包围 | Record several exposures of one composition. |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a17)
 
@@ -1174,5 +1478,327 @@ gray planes and hold tread in black tires.
 **Why it works**　Prioritize essential detail. A helmet needs pale transitions around its brightest point to read as curved.
 
 **Adjust or reconsider**　Reduce frontal intensity if contrast clips.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Shutter speed · 快门速度
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Duration of an exposure.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Shutter speed.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Shutter speed. Compare short and longer exposures.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Shutter speed. Compare short and longer exposures. Lock viewpoint and match
+brightness to compare spoke trails.
+```
+
+**Professional reasoning · Photographer**　Brightness differences distract from blur.
+
+<a id="en-x02"></a>
+
+### Extension 02　F-number · 光圈值
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Focal length divided by entrance pupil diameter. Smaller values mean wider relative openings.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+F-number.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+F-number. Compare wide and stopped-down apertures.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+F-number. Compare wide and stopped-down apertures. Match distance and lens,
+focus on the eyes and compare stall clarity.
+```
+
+**Professional reasoning · Photographer**　Distance and focal length also affect depth.
+
+<a id="en-x03"></a>
+
+### Extension 03　ISO setting · 感光度设置
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A camera setting affecting rendered brightness and noise.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on ISO
+setting.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on ISO
+setting. Compare bright and dim high-ISO examples.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on ISO
+setting. Compare bright and dim high-ISO examples. Label simulations and
+retain fabric under dim shadow noise.
+```
+
+**Professional reasoning · Photographer**　Noise also depends on captured light.
+
+<a id="en-x04"></a>
+
+### Extension 04　Rack focus · 焦点转移
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Shift focus between depth planes during a shot.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Rack
+focus.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Rack
+focus. Draw two successive frames.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Rack
+focus. Draw two successive frames. Fix framing and move focus from flowers to
+rider.
+```
+
+**Professional reasoning · Photographer**　Focus directs the narrative handoff.
+
+<a id="en-x05"></a>
+
+### Extension 05　Focus stacking · 焦点堆栈
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Merge differently focused images to extend apparent depth.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+stacking.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+stacking. Use a parked bicycle and still flowers.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+stacking. Use a parked bicycle and still flowers. Show near, middle and far
+focus and check merged spokes for ghosts.
+```
+
+**Professional reasoning · Photographer**　Movement misaligns source frames.
+
+<a id="en-x06"></a>
+
+### Extension 06　Motion blur · 运动模糊
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Relative motion during exposure produces streaking.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Motion
+blur.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Motion
+blur. Blur the rider laterally.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Motion
+blur. Blur the rider laterally. Fix the sign and distinguish limb and wheel
+trails.
+```
+
+**Professional reasoning · Photographer**　Global blur removes the speed reference.
+
+<a id="en-x07"></a>
+
+### Extension 07　Exposure compensation · 曝光补偿
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Shift the metered brightness target.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure compensation.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure compensation. Bracket a backlit scene.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure compensation. Bracket a backlit scene. Compare sky texture and face
+detail to pick a priority.
+```
+
+**Professional reasoning · Photographer**　Lifting faces can sacrifice skies.
+
+<a id="en-x08"></a>
+
+### Extension 08　Dynamic range · 动态范围
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Range of brightness with recoverable detail.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Dynamic range.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Dynamic range. Show shade and sun together.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Dynamic range. Show shade and sun together. Inspect dark baskets and white
+paint for texture.
+```
+
+**Professional reasoning · Photographer**　Extremes reveal range limits.
+
+<a id="en-x09"></a>
+
+### Extension 09　Focus tracking · 对焦跟踪
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Keep adjusting focus as a subject moves.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+tracking.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+tracking. Show the rider approaching in three panels.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on Focus
+tracking. Show the rider approaching in three panels. Keep eyes sharp without
+shifting to the stall.
+```
+
+**Professional reasoning · Photographer**　A fixed focus distance can lose an approaching rider.
+
+<a id="en-x10"></a>
+
+### Extension 10　Exposure bracketing · 曝光包围
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Record several exposures of one composition.
+
+**Beginner**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure bracketing.
+```
+
+**Intermediate**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure bracketing. Stop the rider for three brightness variants.
+```
+
+**Advanced**
+
+```text
+Make a photographic study of a cyclist passing a flower stall. Focus on
+Exposure bracketing. Stop the rider for three brightness variants. Keep
+framing and white balance and label lower, reference and higher.
+```
+
+**Professional reasoning · Photographer**　Consistent framing permits comparison.
 
 [Mood and visual storytelling](16-mood.md#english) · [All options](README.md#english) · [Production briefs](18-briefs.md#english)
