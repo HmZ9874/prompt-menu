@@ -6,9 +6,42 @@
 
 # 12　电影调色与成像
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-12-01) · [全库术语索引](../../../TERMS.md#zh-a12)
+
 如何改变年代感，又保留画面的关键线索？
 
 **做一版调色前后对照**　[复古胶片](#zh-12-01) · [低饱和调色](#zh-12-02) · [高反差调色](#zh-12-03) · [青橙调色](#zh-12-04) · [干净锐利](#zh-12-05) · [细微胶片颗粒](#zh-12-06) · [柔焦](#zh-12-07) · [旧相纸褪色](#zh-12-08)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [胶片模拟](#zh-12-01) | Film emulation | 模拟特定感光材料的色彩与明暗响应。 | 复古胶片 |
+| [去饱和](#zh-12-02) | Desaturation | 减弱颜色强度，保留明暗结构。 | 低饱和调色 |
+| [反差曲线](#zh-12-03) | Contrast curve | 重新分配输入与输出明度，拉开或压缩特定区间。 | 高反差调色 |
+| [青橙调色](#zh-12-04) | Teal and orange grading | 让冷青区域与暖橙区域形成色彩分离。 | 青橙调色 |
+| [边缘锐度](#zh-12-05) | Acutance | 物体边界的局部反差带来的清晰感。 | 干净锐利 |
+| [胶片颗粒](#zh-12-06) | Film grain | 胶片影像中可见的随机细粒纹理。 | 细微胶片颗粒 |
+| [柔焦](#zh-12-07) | Soft focus | 清晰轮廓上叠有柔化和高光扩散感。 | 柔焦 |
+| [褪色](#zh-12-08) | Color fading | 色料减弱导致颜色变淡或产生偏色。 | 旧相纸褪色 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 白平衡 | White balance | 调整颜色让指定参照白呈中性。 |
+| 色偏 | Color cast | 整幅影像出现共同的颜色倾向。 |
+| 黑位 | Black level | 影像中被映射为黑色的亮度基准。 |
+| 分离色调 | Split toning | 分别为高光和阴影添加色彩。 |
+| 查找表 | Look-up table · LUT | 按预设关系转换输入和输出色值。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a12)
 
 ## 末班车上的乘客
 
@@ -21,6 +54,8 @@
 ### 12-01　复古胶片
 
 [English](#en-12-01) · [本章目录](#zh)
+
+**胶片模拟 · Film emulation**　模拟特定感光材料的色彩与明暗响应。　[术语表](#zh-terms)
 
 **怎么选**　黑位略抬，灯边微晕。想换成「暗色变浅，纸底微黄」，看[旧相纸褪色](12-grading.md#zh-12-08)。
 
@@ -53,6 +88,8 @@
 
 [English](#en-12-02) · [本章目录](#zh)
 
+**去饱和 · Desaturation**　减弱颜色强度，保留明暗结构。　[术语表](#zh-terms)
+
 **怎么选**　压低车厢杂色。想换成「暗部偏青，面部暖橙」，看[青橙调色](12-grading.md#zh-12-04)。
 
 **初阶**
@@ -83,6 +120,8 @@
 ### 12-03　高反差调色
 
 [English](#en-12-03) · [本章目录](#zh)
+
+**反差曲线 · Contrast curve**　重新分配输入与输出明度，拉开或压缩特定区间。　[术语表](#zh-terms)
 
 **怎么选**　压深座位，提亮侧脸。想换成「压低车厢杂色」，看[低饱和调色](12-grading.md#zh-12-02)。
 
@@ -115,6 +154,8 @@
 
 [English](#en-12-04) · [本章目录](#zh)
 
+**青橙调色 · Teal and orange grading**　让冷青区域与暖橙区域形成色彩分离。　[术语表](#zh-terms)
+
 **怎么选**　暗部偏青，面部暖橙。想换成「压低车厢杂色」，看[低饱和调色](12-grading.md#zh-12-02)。
 
 **初阶**
@@ -145,6 +186,8 @@
 ### 12-05　干净锐利
 
 [English](#en-12-05) · [本章目录](#zh)
+
+**边缘锐度 · Acutance**　物体边界的局部反差带来的清晰感。　[术语表](#zh-terms)
 
 **怎么选**　看清票角与睫毛。想换成「亮处轻柔扩散，眼线仍清楚」，看[柔焦](12-grading.md#zh-12-07)。
 
@@ -177,6 +220,8 @@
 
 [English](#en-12-06) · [本章目录](#zh)
 
+**胶片颗粒 · Film grain**　胶片影像中可见的随机细粒纹理。　[术语表](#zh-terms)
+
 **怎么选**　中灰里有细颗粒。想换成「暗色变浅，纸底微黄」，看[旧相纸褪色](12-grading.md#zh-12-08)。
 
 **初阶**
@@ -208,6 +253,8 @@
 
 [English](#en-12-07) · [本章目录](#zh)
 
+**柔焦 · Soft focus**　清晰轮廓上叠有柔化和高光扩散感。　[术语表](#zh-terms)
+
 **怎么选**　亮处轻柔扩散，眼线仍清楚。想换成「看清票角与睫毛」，看[干净锐利](12-grading.md#zh-12-05)。
 
 **初阶**
@@ -238,6 +285,8 @@
 ### 12-08　旧相纸褪色
 
 [English](#en-12-08) · [本章目录](#zh)
+
+**褪色 · Color fading**　色料减弱导致颜色变淡或产生偏色。　[术语表](#zh-terms)
 
 **怎么选**　暗色变浅，纸底微黄。想换成「黑位略抬，灯边微晕」，看[复古胶片](12-grading.md#zh-12-01)。
 
@@ -276,9 +325,42 @@
 
 # 12　Grading and finish
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-12-01) · [All terms](../../../TERMS.md#en-a12)
+
 How do you shift period while keeping the story legible?
 
 **Compare before and after a grade**　[Vintage film](#en-12-01) · [Muted grade](#en-12-02) · [High-contrast grade](#en-12-03) · [Teal and orange](#en-12-04) · [Clean detail](#en-12-05) · [Fine grain](#en-12-06) · [Soft focus](#en-12-07) · [Faded print](#en-12-08)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Film emulation](#en-12-01) | 胶片模拟 | Approximate a film stock's tonal and color response. | Vintage film |
+| [Desaturation](#en-12-02) | 去饱和 | Reduce color intensity while retaining tonal structure. | Muted grade |
+| [Contrast curve](#en-12-03) | 反差曲线 | Remap tones to expand or compress selected ranges. | High-contrast grade |
+| [Teal and orange grading](#en-12-04) | 青橙调色 | Separate cool teal regions from warm orange ones. | Teal and orange |
+| [Acutance](#en-12-05) | 边缘锐度 | Perceived crispness from contrast along edges. | Clean detail |
+| [Film grain](#en-12-06) | 胶片颗粒 | Fine irregular texture visible in film images. | Fine grain |
+| [Soft focus](#en-12-07) | 柔焦 | Softened detail and diffused highlights overlay recognizable forms. | Soft focus |
+| [Color fading](#en-12-08) | 褪色 | Weakened dyes reduce color strength or shift the balance. | Faded print |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| White balance | 白平衡 | Adjust color to render a chosen white neutral. |
+| Color cast | 色偏 | A general tint across an image. |
+| Black level | 黑位 | The reference level rendered as black. |
+| Split toning | 分离色调 | Tint highlights and shadows separately. |
+| Look-up table · LUT | 查找表 | Remap color values using a stored transformation. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a12)
 
 ## A passenger on the last bus
 
@@ -291,6 +373,8 @@ Keep a neutral master and test one change. Teal and orange allocate hue, grain c
 ### 12-01　Vintage film
 
 [中文](#zh-12-01) · [Chapter menu](#english)
+
+**Film emulation · 胶片模拟**　Approximate a film stock's tonal and color response.　[Glossary](#en-terms)
 
 **Choose by effect**　Lift blacks slightly and soften lamp edges. For “Lift darks over yellowing paper” try [Faded print](12-grading.md#en-12-08).
 
@@ -326,6 +410,8 @@ a warm ticket and bleed red lamp edges slightly.
 
 [中文](#zh-12-02) · [Chapter menu](#english)
 
+**Desaturation · 去饱和**　Reduce color intensity while retaining tonal structure.　[Glossary](#en-terms)
+
 **Choose by effect**　Mute cabin colors. For “Teal shade and warm skin” try [Teal and orange](12-grading.md#en-12-04).
 
 **Beginner**
@@ -358,6 +444,8 @@ ticket neutral.
 ### 12-03　High-contrast grade
 
 [中文](#zh-12-03) · [Chapter menu](#english)
+
+**Contrast curve · 反差曲线**　Remap tones to expand or compress selected ranges.　[Glossary](#en-terms)
 
 **Choose by effect**　Deepen seats and lift the cheek. For “Mute cabin colors” try [Muted grade](12-grading.md#en-12-02).
 
@@ -393,6 +481,8 @@ separation and retain ticket creases.
 
 [中文](#zh-12-04) · [Chapter menu](#english)
 
+**Teal and orange grading · 青橙调色**　Separate cool teal regions from warm orange ones.　[Glossary](#en-terms)
+
 **Choose by effect**　Teal shade and warm skin. For “Mute cabin colors” try [Muted grade](12-grading.md#en-12-02).
 
 **Beginner**
@@ -425,6 +515,8 @@ only and keep eye whites neutral.
 ### 12-05　Clean detail
 
 [中文](#zh-12-05) · [Chapter menu](#english)
+
+**Acutance · 边缘锐度**　Perceived crispness from contrast along edges.　[Glossary](#en-terms)
 
 **Choose by effect**　Resolve ticket edges and lashes. For “Diffuse light while retaining lash lines” try [Soft focus](12-grading.md#en-12-07).
 
@@ -459,6 +551,8 @@ hair free of halos and distance soft.
 
 [中文](#zh-12-06) · [Chapter menu](#english)
 
+**Film grain · 胶片颗粒**　Fine irregular texture visible in film images.　[Glossary](#en-terms)
+
 **Choose by effect**　Add fine grain in midtones. For “Lift darks over yellowing paper” try [Faded print](12-grading.md#en-12-08).
 
 **Beginner**
@@ -491,6 +585,8 @@ ease grain on the ticket.
 ### 12-07　Soft focus
 
 [中文](#zh-12-07) · [Chapter menu](#english)
+
+**Soft focus · 柔焦**　Softened detail and diffused highlights overlay recognizable forms.　[Glossary](#en-terms)
 
 **Choose by effect**　Diffuse light while retaining lash lines. For “Resolve ticket edges and lashes” try [Clean detail](12-grading.md#en-12-05).
 
@@ -525,6 +621,8 @@ keeping a dark defined pupil.
 ### 12-08　Faded print
 
 [中文](#zh-12-08) · [Chapter menu](#english)
+
+**Color fading · 褪色**　Weakened dyes reduce color strength or shift the balance.　[Glossary](#en-terms)
 
 **Choose by effect**　Lift darks over yellowing paper. For “Lift blacks slightly and soften lamp edges” try [Vintage film](12-grading.md#en-12-01).
 

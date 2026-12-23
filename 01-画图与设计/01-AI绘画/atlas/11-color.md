@@ -6,9 +6,49 @@
 
 # 11　色彩理论
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-11-01) · [全库术语索引](../../../TERMS.md#zh-a11)
+
 怎么配色才看得清主角？
 
 **把主色放在正确面积**　[互补色](#zh-11-01) · [类似色](#zh-11-02) · [分裂互补色](#zh-11-03) · [冷暖对比](#zh-11-04) · [蓝灰与琥珀黄](#zh-11-05) · [墨绿与酒红](#zh-11-06) · [奶油白与浅棕](#zh-11-07) · [靛蓝与霓虹粉](#zh-11-08) · [黑白灰](#zh-11-09) · [黑白中只留黄雨衣](#zh-11-10) · [接近灰色](#zh-11-11) · [整体低饱和、主角鲜明](#zh-11-12) · [自然色彩](#zh-11-13) · [浓烈鲜艳](#zh-11-14)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [互补色](#zh-11-01) | Complementary colors | 所用色环上彼此相对的两种色相。 | 互补色 |
+| [类似色](#zh-11-02) | Analogous colors | 选取色环上彼此相邻的色相。 | 类似色 |
+| [分裂互补](#zh-11-03) | Split complement | 用主色及其补色两侧的邻近色配色。 | 分裂互补色 |
+| [冷暖对比](#zh-11-04) | Warm–cool contrast | 用相对偏冷与偏暖的色域分开区域。 | 冷暖对比 |
+| [强调色](#zh-11-05) | Accent color | 用少量区别于基调的颜色抓住视线。 | 蓝灰与琥珀黄 |
+| [低明度配色](#zh-11-06) | Dark color palette | 用较深的颜色构成主调，靠色相差异区分区域。 | 墨绿与酒红 |
+| [自然色系](#zh-11-07) | Earth tones | 用接近土壤、树皮和植被的颜色建立联系。 | 奶油白与浅棕 |
+| [霓虹配色](#zh-11-08) | Neon palette | 让高彩度亮色在较暗底色上呈发光感。 | 靛蓝与霓虹粉 |
+| [无彩色](#zh-11-09) | Achromatic palette | 用黑、白和中性灰组织明暗。 | 黑白灰 |
+| [局部留色](#zh-11-10) | Selective color | 大部分画面去色，仅保留选定区域的颜色。 | 黑白中只留黄雨衣 |
+| [近中性色](#zh-11-11) | Near neutrals | 接近灰色但仍带微弱色相倾向。 | 接近灰色 |
+| [饱和度对比](#zh-11-12) | Saturation contrast | 用鲜艳程度的差异引导注意。 | 整体低饱和、主角鲜明 |
+| [固有色](#zh-11-13) | Local color | 描述物体在相对中性照明下的典型颜色。 | 自然色彩 |
+| [高饱和度](#zh-11-14) | High saturation | 颜色显得鲜明纯浓，明度仍可高可低。 | 浓烈鲜艳 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 色相 | Hue | 颜色属于红、绿、蓝等哪一类。 |
+| 明度 | Value | 颜色看起来有多亮或多暗。 |
+| 饱和度 | Saturation | 颜色看起来鲜明还是灰淡。 |
+| 单色配色 | Monochromatic scheme | 同一色相变化明度与饱和度。 |
+| 三等分配色 | Triadic scheme | 在色环上选取近似等间距的三色。 |
+| 双互补色 | Tetradic scheme | 用两组互补色安排四种色相。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a11)
 
 ## 橱窗里的连衣裙和手袋
 
@@ -21,6 +61,8 @@
 ### 11-01　互补色
 
 [English](#en-11-01) · [本章目录](#zh)
+
+**互补色 · Complementary colors**　所用色环上彼此相对的两种色相。　[术语表](#zh-terms)
 
 **怎么选**　蓝裙配橙袋。想换成「蓝色配黄橙和红橙」，看[分裂互补色](11-color.md#zh-11-03)。
 
@@ -53,6 +95,8 @@
 
 [English](#en-11-02) · [本章目录](#zh)
 
+**类似色 · Analogous colors**　选取色环上彼此相邻的色相。　[术语表](#zh-terms)
+
 **怎么选**　黄绿、绿和蓝绿相邻。想换成「暖裙靠冷墙」，看[冷暖对比](11-color.md#zh-11-04)。
 
 **初阶**
@@ -83,6 +127,8 @@
 ### 11-03　分裂互补色
 
 [English](#en-11-03) · [本章目录](#zh)
+
+**分裂互补 · Split complement**　用主色及其补色两侧的邻近色配色。　[术语表](#zh-terms)
 
 **怎么选**　蓝色配黄橙和红橙。想换成「蓝裙配橙袋」，看[互补色](11-color.md#zh-11-01)。
 
@@ -115,6 +161,8 @@
 
 [English](#en-11-04) · [本章目录](#zh)
 
+**冷暖对比 · Warm–cool contrast**　用相对偏冷与偏暖的色域分开区域。　[术语表](#zh-terms)
+
 **怎么选**　暖裙靠冷墙。想换成「黄绿、绿和蓝绿相邻」，看[类似色](11-color.md#zh-11-02)。
 
 **初阶**
@@ -145,6 +193,8 @@
 ### 11-05　蓝灰与琥珀黄
 
 [English](#en-11-05) · [本章目录](#zh)
+
+**强调色 · Accent color**　用少量区别于基调的颜色抓住视线。　[术语表](#zh-terms)
 
 **怎么选**　蓝灰裙，蜜色手袋。想换成「暖裙靠冷墙」，看[冷暖对比](11-color.md#zh-11-04)。
 
@@ -177,6 +227,8 @@
 
 [English](#en-11-06) · [本章目录](#zh)
 
+**低明度配色 · Dark color palette**　用较深的颜色构成主调，靠色相差异区分区域。　[术语表](#zh-terms)
+
 **怎么选**　绿绒裙配酒红包。想换成「蓝裙配橙袋」，看[互补色](11-color.md#zh-11-01)。
 
 **初阶**
@@ -207,6 +259,8 @@
 ### 11-07　奶油白与浅棕
 
 [English](#en-11-07) · [本章目录](#zh)
+
+**自然色系 · Earth tones**　用接近土壤、树皮和植被的颜色建立联系。　[术语表](#zh-terms)
 
 **怎么选**　米白裙和浅棕皮袋。想换成「黄绿、绿和蓝绿相邻」，看[类似色](11-color.md#zh-11-02)。
 
@@ -239,6 +293,8 @@
 
 [English](#en-11-08) · [本章目录](#zh)
 
+**霓虹配色 · Neon palette**　让高彩度亮色在较暗底色上呈发光感。　[术语表](#zh-terms)
+
 **怎么选**　靛蓝底上点粉。想换成「蓝灰裙，蜜色手袋」，看[蓝灰与琥珀黄](11-color.md#zh-11-05)。
 
 **初阶**
@@ -269,6 +325,8 @@
 ### 11-09　黑白灰
 
 [English](#en-11-09) · [本章目录](#zh)
+
+**无彩色 · Achromatic palette**　用黑、白和中性灰组织明暗。　[术语表](#zh-terms)
 
 **怎么选**　纯黑白灰展示版型。想换成「改为黄雨衣，其他全部灰阶」，看[黑白中只留黄雨衣](11-color.md#zh-11-10)。
 
@@ -301,6 +359,8 @@
 
 [English](#en-11-10) · [本章目录](#zh)
 
+**局部留色 · Selective color**　大部分画面去色，仅保留选定区域的颜色。　[术语表](#zh-terms)
+
 **怎么选**　改为黄雨衣，其他全部灰阶。想换成「纯黑白灰展示版型」，看[黑白灰](11-color.md#zh-11-09)。
 
 **初阶**
@@ -331,6 +391,8 @@
 ### 11-11　接近灰色
 
 [English](#en-11-11) · [本章目录](#zh)
+
+**近中性色 · Near neutrals**　接近灰色但仍带微弱色相倾向。　[术语表](#zh-terms)
 
 **怎么选**　仅留微弱色相。想换成「纯黑白灰展示版型」，看[黑白灰](11-color.md#zh-11-09)。
 
@@ -363,6 +425,8 @@
 
 [English](#en-11-12) · [本章目录](#zh)
 
+**饱和度对比 · Saturation contrast**　用鲜艳程度的差异引导注意。　[术语表](#zh-terms)
+
 **怎么选**　灰调橱窗突出红裙。想换成「宝蓝裙配鲜红袋」，看[浓烈鲜艳](11-color.md#zh-11-14)。
 
 **初阶**
@@ -394,6 +458,8 @@
 
 [English](#en-11-13) · [本章目录](#zh)
 
+**固有色 · Local color**　描述物体在相对中性照明下的典型颜色。　[术语表](#zh-terms)
+
 **怎么选**　白墙中性，面料如日光下。想换成「灰调橱窗突出红裙」，看[整体低饱和、主角鲜明](11-color.md#zh-11-12)。
 
 **初阶**
@@ -424,6 +490,8 @@
 ### 11-14　浓烈鲜艳
 
 [English](#en-11-14) · [本章目录](#zh)
+
+**高饱和度 · High saturation**　颜色显得鲜明纯浓，明度仍可高可低。　[术语表](#zh-terms)
 
 **怎么选**　宝蓝裙配鲜红袋。想换成「白墙中性，面料如日光下」，看[自然色彩](11-color.md#zh-11-13)。
 
@@ -462,9 +530,49 @@
 
 # 11　Color relationships
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-11-01) · [All terms](../../../TERMS.md#en-a11)
+
 How does a palette separate the subject?
 
 **Assign color by area**　[Complementary](#en-11-01) · [Analogous](#en-11-02) · [Split complementary](#en-11-03) · [Warm and cool](#en-11-04) · [Slate and amber](#en-11-05) · [Forest and wine](#en-11-06) · [Cream and tan](#en-11-07) · [Indigo and neon pink](#en-11-08) · [Grayscale](#en-11-09) · [Selective yellow](#en-11-10) · [Near gray](#en-11-11) · [Muted scene, vivid subject](#en-11-12) · [Natural color](#en-11-13) · [High saturation](#en-11-14)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Complementary colors](#en-11-01) | 互补色 | Hues opposite each other on the chosen color wheel. | Complementary |
+| [Analogous colors](#en-11-02) | 类似色 | Hues selected from neighboring positions on a color wheel. | Analogous |
+| [Split complement](#en-11-03) | 分裂互补 | Combine a hue with neighbors of its complement. | Split complementary |
+| [Warm–cool contrast](#en-11-04) | 冷暖对比 | Separate regions through relative warmth and coolness. | Warm and cool |
+| [Accent color](#en-11-05) | 强调色 | A small contrasting color attracts attention. | Slate and amber |
+| [Dark color palette](#en-11-06) | 低明度配色 | Deep colors dominate with hue differences separating areas. | Forest and wine |
+| [Earth tones](#en-11-07) | 自然色系 | Connect colors drawn from soil, bark and foliage. | Cream and tan |
+| [Neon palette](#en-11-08) | 霓虹配色 | Vivid highlights appear luminous against a dark base. | Indigo and neon pink |
+| [Achromatic palette](#en-11-09) | 无彩色 | Use only black, white and neutral grays. | Grayscale |
+| [Selective color](#en-11-10) | 局部留色 | Desaturate most of the image while retaining chosen colors. | Selective yellow |
+| [Near neutrals](#en-11-11) | 近中性色 | Subtle hue remains in otherwise gray colors. | Near gray |
+| [Saturation contrast](#en-11-12) | 饱和度对比 | Differences in vividness direct attention. | Muted scene, vivid subject |
+| [Local color](#en-11-13) | 固有色 | An object's characteristic color under relatively neutral light. | Natural color |
+| [High saturation](#en-11-14) | 高饱和度 | Colors appear vivid at either dark or light values. | High saturation |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Hue | 色相 | Color family such as red, green or blue. |
+| Value | 明度 | How light or dark a color appears. |
+| Saturation | 饱和度 | How vivid or muted a color appears. |
+| Monochromatic scheme | 单色配色 | Vary value and saturation within a hue. |
+| Triadic scheme | 三等分配色 | Choose three evenly spaced hues on a color wheel. |
+| Tetradic scheme | 双互补色 | Organize four hues in two complementary pairs. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a11)
 
 ## A dress and bag in a boutique window
 
@@ -477,6 +585,8 @@ Set tone with a large field and draw the eye with a small vivid accent. Use neut
 ### 11-01　Complementary
 
 [中文](#zh-11-01) · [Chapter menu](#english)
+
+**Complementary colors · 互补色**　Hues opposite each other on the chosen color wheel.　[Glossary](#en-terms)
 
 **Choose by effect**　Pair blue dress with orange bag. For “Use blue with yellow-orange and red-orange” try [Split complementary](11-color.md#en-11-03).
 
@@ -512,6 +622,8 @@ flap against neutral walls.
 
 [中文](#zh-11-02) · [Chapter menu](#english)
 
+**Analogous colors · 类似色**　Hues selected from neighboring positions on a color wheel.　[Glossary](#en-terms)
+
 **Choose by effect**　Pair lime, green and teal. For “Warm dress against a cool wall” try [Warm and cool](11-color.md#en-11-04).
 
 **Beginner**
@@ -544,6 +656,8 @@ bag.
 ### 11-03　Split complementary
 
 [中文](#zh-11-03) · [Chapter menu](#english)
+
+**Split complement · 分裂互补**　Combine a hue with neighbors of its complement.　[Glossary](#en-terms)
 
 **Choose by effect**　Use blue with yellow-orange and red-orange. For “Pair blue dress with orange bag” try [Complementary](11-color.md#en-11-01).
 
@@ -579,6 +693,8 @@ narrow vermilion strap.
 
 [中文](#zh-11-04) · [Chapter menu](#english)
 
+**Warm–cool contrast · 冷暖对比**　Separate regions through relative warmth and coolness.　[Glossary](#en-terms)
+
 **Choose by effect**　Warm dress against a cool wall. For “Pair lime, green and teal” try [Analogous](11-color.md#en-11-02).
 
 **Beginner**
@@ -613,6 +729,8 @@ reflect the wall into shadows.
 
 [中文](#zh-11-05) · [Chapter menu](#english)
 
+**Accent color · 强调色**　A small contrasting color attracts attention.　[Glossary](#en-terms)
+
 **Choose by effect**　Slate dress with honey bag. For “Warm dress against a cool wall” try [Warm and cool](11-color.md#en-11-04).
 
 **Beginner**
@@ -645,6 +763,8 @@ Slate dress with honey bag. Brightest clasp, lighter wall and blue folds.
 ### 11-06　Forest and wine
 
 [中文](#zh-11-06) · [Chapter menu](#english)
+
+**Dark color palette · 低明度配色**　Deep colors dominate with hue differences separating areas.　[Glossary](#en-terms)
 
 **Choose by effect**　Green velvet and wine leather. For “Pair blue dress with orange bag” try [Complementary](11-color.md#en-11-01).
 
@@ -680,6 +800,8 @@ burgundy leather on gray.
 
 [中文](#zh-11-07) · [Chapter menu](#english)
 
+**Earth tones · 自然色系**　Connect colors drawn from soil, bark and foliage.　[Glossary](#en-terms)
+
 **Choose by effect**　Ivory dress and tan leather. For “Pair lime, green and teal” try [Analogous](11-color.md#en-11-02).
 
 **Beginner**
@@ -713,6 +835,8 @@ to bag.
 ### 11-08　Indigo and neon pink
 
 [中文](#zh-11-08) · [Chapter menu](#english)
+
+**Neon palette · 霓虹配色**　Vivid highlights appear luminous against a dark base.　[Glossary](#en-terms)
 
 **Choose by effect**　Accent indigo with hot pink. For “Slate dress with honey bag” try [Slate and amber](11-color.md#en-11-05).
 
@@ -748,6 +872,8 @@ indigo folds.
 
 [中文](#zh-11-09) · [Chapter menu](#english)
 
+**Achromatic palette · 无彩色**　Use only black, white and neutral grays.　[Glossary](#en-terms)
+
 **Choose by effect**　Show cut in grayscale. For “Replace the dress with a yellow raincoat in grayscale surroundings” try [Selective yellow](11-color.md#en-11-10).
 
 **Beginner**
@@ -780,6 +906,8 @@ distinct dark folds.
 ### 11-10　Selective yellow
 
 [中文](#zh-11-10) · [Chapter menu](#english)
+
+**Selective color · 局部留色**　Desaturate most of the image while retaining chosen colors.　[Glossary](#en-terms)
 
 **Choose by effect**　Replace the dress with a yellow raincoat in grayscale surroundings. For “Show cut in grayscale” try [Grayscale](11-color.md#en-11-09).
 
@@ -815,6 +943,8 @@ buttons, reflections and bag.
 
 [中文](#zh-11-11) · [Chapter menu](#english)
 
+**Near neutrals · 近中性色**　Subtle hue remains in otherwise gray colors.　[Glossary](#en-terms)
+
 **Choose by effect**　Retain a trace of hue. For “Show cut in grayscale” try [Grayscale](11-color.md#en-11-09).
 
 **Beginner**
@@ -847,6 +977,8 @@ neutral gray.
 ### 11-12　Muted scene, vivid subject
 
 [中文](#zh-11-12) · [Chapter menu](#english)
+
+**Saturation contrast · 饱和度对比**　Differences in vividness direct attention.　[Glossary](#en-terms)
 
 **Choose by effect**　Isolate a red dress in muted surroundings. For “Cobalt dress with scarlet bag” try [High saturation](11-color.md#en-11-14).
 
@@ -882,6 +1014,8 @@ through fabric folds.
 
 [中文](#zh-11-13) · [Chapter menu](#english)
 
+**Local color · 固有色**　An object's characteristic color under relatively neutral light.　[Glossary](#en-terms)
+
 **Choose by effect**　Neutral whites and daylight fabric. For “Isolate a red dress in muted surroundings” try [Muted scene, vivid subject](11-color.md#en-11-12).
 
 **Beginner**
@@ -915,6 +1049,8 @@ reflections.
 ### 11-14　High saturation
 
 [中文](#zh-11-14) · [Chapter menu](#english)
+
+**High saturation · 高饱和度**　Colors appear vivid at either dark or light values.　[Glossary](#en-terms)
 
 **Choose by effect**　Cobalt dress with scarlet bag. For “Neutral whites and daylight fabric” try [Natural color](11-color.md#en-11-13).
 

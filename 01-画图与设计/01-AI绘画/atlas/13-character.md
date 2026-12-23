@@ -6,11 +6,46 @@
 
 # 13　人物设计与动作
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-13-01) · [全库术语索引](../../../TERMS.md#zh-a13)
+
 如何用一个瞬间交代职业、个性和动作？
 
 **让人物跨图可认**　[五官比例](#zh-13-01) · [表情](#zh-13-02) · [发型](#zh-13-03) · [服装](#zh-13-04) · [姿态](#zh-13-05)
 
 **表现动作前后关系**　[正伸手](#zh-13-06) · [门刚推开一条缝](#zh-13-07) · [回头看街道](#zh-13-08) · [收伞](#zh-13-09) · [抖落雨水](#zh-13-10)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [面部比例](#zh-13-01) | Facial proportions | 用眼距、鼻长等相对尺度维持人物特征。 | 五官比例 |
+| [面部表情](#zh-13-02) | Facial expression | 用眉眼和嘴部变化表达情绪。 | 表情 |
+| [剪影设计](#zh-13-03) | Silhouette design | 让外轮廓在细节消失时仍可辨认。 | 发型 |
+| [服装设计](#zh-13-04) | Costume design | 通过材质、剪裁和磨损交代身份与经历。 | 服装 |
+| [动态线](#zh-13-05) | Line of action | 串起头、躯干与重心走势的主曲线。 | 姿态 |
+| [透视缩短](#zh-13-06) | Foreshortening | 向镜头伸出的肢体在平面上显得较短。 | 正伸手 |
+| [动作相位](#zh-13-07) | Action phase | 指定动作过程中一个可以停住的瞬间。 | 门刚推开一条缝 |
+| [躯干扭转](#zh-13-08) | Torso twist | 肩线和胯线转向不同方向。 | 回头看街道 |
+| [动作分解](#zh-13-09) | Action breakdown | 把连续操作拆为可分别描述的姿态。 | 收伞 |
+| [跟随动作](#zh-13-10) | Follow-through | 主体停下后，衣摆或水滴因惯性继续运动。 | 抖落雨水 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 角色转面图 | Character turnaround | 用多个固定方向记录同一角色造型。 |
+| 设定表 | Model sheet | 汇总比例、配色和不可变的识别特征。 |
+| 对立式平衡 | Contrapposto | 重心落在一腿，肩胯产生相反倾斜。 |
+| 预备动作 | Anticipation | 主要动作前显示发力准备的姿态。 |
+| 重心 | Center of gravity | 判断人物姿态能否由支撑点稳定承托的参考。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a13)
 
 ## 年轻成年修表师
 
@@ -23,6 +58,8 @@
 ### 13-01　五官比例
 
 [English](#en-13-01) · [本章目录](#zh)
+
+**面部比例 · Facial proportions**　用眼距、鼻长等相对尺度维持人物特征。　[术语表](#zh-terms)
 
 **怎么选**　长脸、平眉、窄下巴。想换成「刚松一口气」，看[表情](13-character.md#zh-13-02)。
 
@@ -55,6 +92,8 @@
 
 [English](#en-13-02) · [本章目录](#zh)
 
+**面部表情 · Facial expression**　用眉眼和嘴部变化表达情绪。　[术语表](#zh-terms)
+
 **怎么选**　刚松一口气。想换成「长脸、平眉、窄下巴」，看[五官比例](13-character.md#zh-13-01)。
 
 **初阶**
@@ -85,6 +124,8 @@
 ### 13-03　发型
 
 [English](#en-13-03) · [本章目录](#zh)
+
+**剪影设计 · Silhouette design**　让外轮廓在细节消失时仍可辨认。　[术语表](#zh-terms)
 
 **怎么选**　短卷发扎起半束。想换成「卷袖衬衫和旧围裙」，看[服装](13-character.md#zh-13-04)。
 
@@ -117,6 +158,8 @@
 
 [English](#en-13-04) · [本章目录](#zh)
 
+**服装设计 · Costume design**　通过材质、剪裁和磨损交代身份与经历。　[术语表](#zh-terms)
+
 **怎么选**　卷袖衬衫和旧围裙。想换成「短卷发扎起半束」，看[发型](13-character.md#zh-13-03)。
 
 **初阶**
@@ -147,6 +190,8 @@
 ### 13-05　姿态
 
 [English](#en-13-05) · [本章目录](#zh)
+
+**动态线 · Line of action**　串起头、躯干与重心走势的主曲线。　[术语表](#zh-terms)
 
 **怎么选**　俯身稳住双手。想换成「刚松一口气」，看[表情](13-character.md#zh-13-02)。
 
@@ -185,6 +230,8 @@
 
 [English](#en-13-06) · [本章目录](#zh)
 
+**透视缩短 · Foreshortening**　向镜头伸出的肢体在平面上显得较短。　[术语表](#zh-terms)
+
 **怎么选**　手指离门铃一点距离。想换成「掌根压门，门内漏光」，看[门刚推开一条缝](13-character.md#zh-13-07)。
 
 **初阶**
@@ -215,6 +262,8 @@
 ### 13-07　门刚推开一条缝
 
 [English](#en-13-07) · [本章目录](#zh)
+
+**动作相位 · Action phase**　指定动作过程中一个可以停住的瞬间。　[术语表](#zh-terms)
 
 **怎么选**　掌根压门，门内漏光。想换成「手指离门铃一点距离」，看[正伸手](13-character.md#zh-13-06)。
 
@@ -247,6 +296,8 @@
 
 [English](#en-13-08) · [本章目录](#zh)
 
+**躯干扭转 · Torso twist**　肩线和胯线转向不同方向。　[术语表](#zh-terms)
+
 **怎么选**　身体朝门，眼睛回望街口。想换成「掌根压门，门内漏光」，看[门刚推开一条缝](13-character.md#zh-13-07)。
 
 **初阶**
@@ -278,6 +329,8 @@
 
 [English](#en-13-09) · [本章目录](#zh)
 
+**动作分解 · Action breakdown**　把连续操作拆为可分别描述的姿态。　[术语表](#zh-terms)
+
 **怎么选**　一手持柄，另一手拉下滑套。想换成「甩动湿袖」，看[抖落雨水](13-character.md#zh-13-10)。
 
 **初阶**
@@ -308,6 +361,8 @@
 ### 13-10　抖落雨水
 
 [English](#en-13-10) · [本章目录](#zh)
+
+**跟随动作 · Follow-through**　主体停下后，衣摆或水滴因惯性继续运动。　[术语表](#zh-terms)
 
 **怎么选**　甩动湿袖。想换成「一手持柄，另一手拉下滑套」，看[收伞](13-character.md#zh-13-09)。
 
@@ -346,11 +401,46 @@
 
 # 13　Character and gesture
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-13-01) · [All terms](../../../TERMS.md#en-a13)
+
 How does one instant convey work, personality and movement?
 
 **Preserve character identity**　[Facial proportions](#en-13-01) · [Expression](#en-13-02) · [Hair silhouette](#en-13-03) · [Costume](#en-13-04) · [Pose](#en-13-05)
 
 **Imply before and after**　[Reaching](#en-13-06) · [Opening a crack](#en-13-07) · [Looking back](#en-13-08) · [Folding an umbrella](#en-13-09) · [Shaking off rain](#en-13-10)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Facial proportions](#en-13-01) | 面部比例 | Relative feature spacing and size preserve identity. | Facial proportions |
+| [Facial expression](#en-13-02) | 面部表情 | Changes around eyes, brows and mouth convey emotion. | Expression |
+| [Silhouette design](#en-13-03) | 剪影设计 | Make the outer contour recognizable without internal detail. | Hair silhouette |
+| [Costume design](#en-13-04) | 服装设计 | Fabric, cut and wear suggest role and history. | Costume |
+| [Line of action](#en-13-05) | 动态线 | A dominant curve tracks posture through head and torso. | Pose |
+| [Foreshortening](#en-13-06) | 透视缩短 | A limb reaching toward camera appears shorter in projection. | Reaching |
+| [Action phase](#en-13-07) | 动作相位 | Choose one visible instant within an action. | Opening a crack |
+| [Torso twist](#en-13-08) | 躯干扭转 | Shoulders and hips turn in different directions. | Looking back |
+| [Action breakdown](#en-13-09) | 动作分解 | Divide continuous movement into identifiable poses. | Folding an umbrella |
+| [Follow-through](#en-13-10) | 跟随动作 | Loose fabric or droplets continue after the main motion stops. | Shaking off rain |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Character turnaround | 角色转面图 | Document a character from several consistent directions. |
+| Model sheet | 设定表 | Record proportions, palette and defining features. |
+| Contrapposto | 对立式平衡 | Weight on one leg creates opposing shoulder and hip tilts. |
+| Anticipation | 预备动作 | A preparatory pose leading into an action. |
+| Center of gravity | 重心 | A reference for judging balance over the support area. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a13)
 
 ## A young adult watchmaker
 
@@ -363,6 +453,8 @@ Check front, three-quarter and profile. Hair carries silhouette, brows and tools
 ### 13-01　Facial proportions
 
 [中文](#zh-13-01) · [Chapter menu](#english)
+
+**Facial proportions · 面部比例**　Relative feature spacing and size preserve identity.　[Glossary](#en-terms)
 
 **Choose by effect**　Long face, straight brows and narrow chin. For “Show sudden relief” try [Expression](13-character.md#en-13-02).
 
@@ -398,6 +490,8 @@ eye, overlap far cheek with nose and keep a right brow notch.
 
 [中文](#zh-13-02) · [Chapter menu](#english)
 
+**Facial expression · 面部表情**　Changes around eyes, brows and mouth convey emotion.　[Glossary](#en-terms)
+
 **Choose by effect**　Show sudden relief. For “Long face, straight brows and narrow chin” try [Facial proportions](13-character.md#en-13-01).
 
 **Beginner**
@@ -431,6 +525,8 @@ corners and draw tips away from the movement.
 ### 13-03　Hair silhouette
 
 [中文](#zh-13-03) · [Chapter menu](#english)
+
+**Silhouette design · 剪影设计**　Make the outer contour recognizable without internal detail.　[Glossary](#en-terms)
 
 **Choose by effect**　Tie short curls half up. For “Rolled shirt sleeves and worn apron” try [Costume](13-character.md#en-13-04).
 
@@ -466,6 +562,8 @@ clear of the lens.
 
 [中文](#zh-13-04) · [Chapter menu](#english)
 
+**Costume design · 服装设计**　Fabric, cut and wear suggest role and history.　[Glossary](#en-terms)
+
 **Choose by effect**　Rolled shirt sleeves and worn apron. For “Tie short curls half up” try [Hair silhouette](13-character.md#en-13-03).
 
 **Beginner**
@@ -499,6 +597,8 @@ in the pocket and darken apron edges with oil.
 ### 13-05　Pose
 
 [中文](#zh-13-05) · [Chapter menu](#english)
+
+**Line of action · 动态线**　A dominant curve tracks posture through head and torso.　[Glossary](#en-terms)
 
 **Choose by effect**　Lean forward to steady both hands. For “Show sudden relief” try [Expression](13-character.md#en-13-02).
 
@@ -540,6 +640,8 @@ A 35 mm side view separates hand and door. Keep a gap before touch, show pressur
 
 [中文](#zh-13-06) · [Chapter menu](#english)
 
+**Foreshortening · 透视缩短**　A limb reaching toward camera appears shorter in projection.　[Glossary](#en-terms)
+
 **Choose by effect**　Stop fingers just short of the bell. For “Press the door and reveal a slit of light” try [Opening a crack](13-character.md#en-13-07).
 
 **Beginner**
@@ -573,6 +675,8 @@ bright sliver between fingertip and button.
 ### 13-07　Opening a crack
 
 [中文](#zh-13-07) · [Chapter menu](#english)
+
+**Action phase · 动作相位**　Choose one visible instant within an action.　[Glossary](#en-terms)
 
 **Choose by effect**　Press the door and reveal a slit of light. For “Stop fingers just short of the bell” try [Reaching](13-character.md#en-13-06).
 
@@ -608,6 +712,8 @@ side one palm and cast a stripe across the arm.
 
 [中文](#zh-13-08) · [Chapter menu](#english)
 
+**Torso twist · 躯干扭转**　Shoulders and hips turn in different directions.　[Glossary](#en-terms)
+
 **Choose by effect**　Face door with eyes toward street. For “Press the door and reveal a slit of light” try [Opening a crack](13-character.md#en-13-07).
 
 **Beginner**
@@ -641,6 +747,8 @@ shoulder and strap pulled diagonally.
 ### 13-09　Folding an umbrella
 
 [中文](#zh-13-09) · [Chapter menu](#english)
+
+**Action breakdown · 动作分解**　Divide continuous movement into identifiable poses.　[Glossary](#en-terms)
 
 **Choose by effect**　Hold shaft and draw runner down with other hand. For “Flick a wet sleeve” try [Shaking off rain](13-character.md#en-13-10).
 
@@ -676,6 +784,8 @@ wet fabric pleat and drip at tips.
 ### 13-10　Shaking off rain
 
 [中文](#zh-13-10) · [Chapter menu](#english)
+
+**Follow-through · 跟随动作**　Loose fabric or droplets continue after the main motion stops.　[Glossary](#en-terms)
 
 **Choose by effect**　Flick a wet sleeve. For “Hold shaft and draw runner down with other hand” try [Folding an umbrella](13-character.md#en-13-09).
 

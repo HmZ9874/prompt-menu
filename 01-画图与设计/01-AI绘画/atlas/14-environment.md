@@ -6,9 +6,41 @@
 
 # 14　环境与天气
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-14-01) · [全库术语索引](../../../TERMS.md#zh-a14)
+
 如何让不同距离的景物属于同一片天气？
 
 **让空气和地形连贯**　[建筑](#zh-14-01) · [地形](#zh-14-02) · [植被](#zh-14-03) · [毛毛雨](#zh-14-04) · [暴雨](#zh-14-05) · [雨后薄雾](#zh-14-06) · [雨刚停、屋檐滴水](#zh-14-07) · [风把雨吹斜](#zh-14-08)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [建筑形态](#zh-14-01) | Architectural form | 用体块、屋顶和开口表达建筑特征。 | 建筑 |
+| [地形起伏](#zh-14-02) | Relief | 空间中地面高度的变化。 | 地形 |
+| [植被层次](#zh-14-03) | Vegetation layers | 用地被、灌木和乔木区分高度。 | 植被 |
+| [毛毛雨](#zh-14-04) | Drizzle | 细小密集的水滴形成轻薄雨幕。 | 毛毛雨 |
+| [雨幕](#zh-14-05) | Rain curtain | 密集雨丝共同降低远景可见度。 | 暴雨 |
+| [薄雾](#zh-14-06) | Mist | 悬浮水滴让远景变浅、边缘变软。 | 雨后薄雾 |
+| [残留水迹](#zh-14-07) | Residual moisture | 通过滴水和湿斑暗示刚刚结束的降雨。 | 雨刚停、屋檐滴水 |
+| [风向线索](#zh-14-08) | Wind cues | 用雨丝、衣摆和树枝的共同倾向表达风向。 | 风把雨吹斜 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 |
+| --- | --- | --- |
+| 地平轮廓 | Skyline | 建筑或地形与天空交界的连续外形。 |
+| 尺度参照 | Scale reference | 用已知大小的物体交代环境尺度。 |
+| 能见度 | Visibility | 当前条件下可以辨识物体的距离。 |
+| 积云 | Cumulus | 底部相对平坦、顶部呈团块的云。 |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../../TERMS.md#zh-a14)
 
 ## 河谷里的小村庄
 
@@ -21,6 +53,8 @@
 ### 14-01　建筑
 
 [English](#en-14-01) · [本章目录](#zh)
+
+**建筑形态 · Architectural form**　用体块、屋顶和开口表达建筑特征。　[术语表](#zh-terms)
 
 **怎么选**　石屋沿坡分层。想换成「河流沿谷底弯曲」，看[地形](14-environment.md#zh-14-02)。
 
@@ -53,6 +87,8 @@
 
 [English](#en-14-02) · [本章目录](#zh)
 
+**地形起伏 · Relief**　空间中地面高度的变化。　[术语表](#zh-terms)
+
 **怎么选**　河流沿谷底弯曲。想换成「石屋沿坡分层」，看[建筑](14-environment.md#zh-14-01)。
 
 **初阶**
@@ -83,6 +119,8 @@
 ### 14-03　植被
 
 [English](#en-14-03) · [本章目录](#zh)
+
+**植被层次 · Vegetation layers**　用地被、灌木和乔木区分高度。　[术语表](#zh-terms)
 
 **怎么选**　柳树沿水岸成群。想换成「河流沿谷底弯曲」，看[地形](14-environment.md#zh-14-02)。
 
@@ -115,6 +153,8 @@
 
 [English](#en-14-04) · [本章目录](#zh)
 
+**毛毛雨 · Drizzle**　细小密集的水滴形成轻薄雨幕。　[术语表](#zh-terms)
+
 **怎么选**　暗树前有细短雨线。想换成「屋檐连成水帘」，看[暴雨](14-environment.md#zh-14-05)。
 
 **初阶**
@@ -145,6 +185,8 @@
 ### 14-05　暴雨
 
 [English](#en-14-05) · [本章目录](#zh)
+
+**雨幕 · Rain curtain**　密集雨丝共同降低远景可见度。　[术语表](#zh-terms)
 
 **怎么选**　屋檐连成水帘。想换成「暗树前有细短雨线」，看[毛毛雨](14-environment.md#zh-14-04)。
 
@@ -177,6 +219,8 @@
 
 [English](#en-14-06) · [本章目录](#zh)
 
+**薄雾 · Mist**　悬浮水滴让远景变浅、边缘变软。　[术语表](#zh-terms)
+
 **怎么选**　雾贴着河面飘。想换成「雨停后瓦尖仍滴水」，看[雨刚停、屋檐滴水](14-environment.md#zh-14-07)。
 
 **初阶**
@@ -208,6 +252,8 @@
 
 [English](#en-14-07) · [本章目录](#zh)
 
+**残留水迹 · Residual moisture**　通过滴水和湿斑暗示刚刚结束的降雨。　[术语表](#zh-terms)
+
 **怎么选**　雨停后瓦尖仍滴水。想换成「雾贴着河面飘」，看[雨后薄雾](14-environment.md#zh-14-06)。
 
 **初阶**
@@ -238,6 +284,8 @@
 ### 14-08　风把雨吹斜
 
 [English](#en-14-08) · [本章目录](#zh)
+
+**风向线索 · Wind cues**　用雨丝、衣摆和树枝的共同倾向表达风向。　[术语表](#zh-terms)
 
 **怎么选**　雨向右下飞。想换成「暗树前有细短雨线」，看[毛毛雨](14-environment.md#zh-14-04)。
 
@@ -276,9 +324,41 @@
 
 # 14　Place and weather
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-14-01) · [All terms](../../../TERMS.md#en-a14)
+
 How do different distances share one climate?
 
 **Connect terrain and atmosphere**　[Architecture](#en-14-01) · [Terrain](#en-14-02) · [Vegetation](#en-14-03) · [Drizzle](#en-14-04) · [Downpour](#en-14-05) · [Mist after rain](#en-14-06) · [Dripping eaves](#en-14-07) · [Windblown rain](#en-14-08)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Architectural form](#en-14-01) | 建筑形态 | Masses, roofs and openings identify a building. | Architecture |
+| [Relief](#en-14-02) | 地形起伏 | Changes in ground elevation across space. | Terrain |
+| [Vegetation layers](#en-14-03) | 植被层次 | Ground cover, shrubs and trees create height bands. | Vegetation |
+| [Drizzle](#en-14-04) | 毛毛雨 | Fine closely spaced droplets form a light veil. | Drizzle |
+| [Rain curtain](#en-14-05) | 雨幕 | Dense rain streaks obscure distant forms. | Downpour |
+| [Mist](#en-14-06) | 薄雾 | Suspended droplets soften edges and lighten distant forms. | Mist after rain |
+| [Residual moisture](#en-14-07) | 残留水迹 | Drips and damp patches suggest rain that has ended. | Dripping eaves |
+| [Wind cues](#en-14-08) | 风向线索 | Rain, fabric and branches lean consistently to show wind. | Windblown rain |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning |
+| --- | --- | --- |
+| Skyline | 地平轮廓 | Boundary between the sky and buildings or terrain. |
+| Scale reference | 尺度参照 | Show environmental scale through a familiar object. |
+| Visibility | 能见度 | Distance at which objects remain discernible. |
+| Cumulus | 积云 | Clouds with rounded tops and relatively flat bases. |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../../TERMS.md#en-a14)
 
 ## A village in a river valley
 
@@ -291,6 +371,8 @@ Map terrain from above and inspect rain at the bridge. Match visibility, moistur
 ### 14-01　Architecture
 
 [中文](#zh-14-01) · [Chapter menu](#english)
+
+**Architectural form · 建筑形态**　Masses, roofs and openings identify a building.　[Glossary](#en-terms)
 
 **Choose by effect**　Step stone houses uphill. For “Wind the river along the valley floor” try [Terrain](14-environment.md#en-14-02).
 
@@ -326,6 +408,8 @@ walls at flood level.
 
 [中文](#zh-14-02) · [Chapter menu](#english)
 
+**Relief · 地形起伏**　Changes in ground elevation across space.　[Glossary](#en-terms)
+
 **Choose by effect**　Wind the river along the valley floor. For “Step stone houses uphill” try [Architecture](14-environment.md#en-14-01).
 
 **Beginner**
@@ -359,6 +443,8 @@ inside bends and overlap spurs.
 ### 14-03　Vegetation
 
 [中文](#zh-14-03) · [Chapter menu](#english)
+
+**Vegetation layers · 植被层次**　Ground cover, shrubs and trees create height bands.　[Glossary](#en-terms)
 
 **Choose by effect**　Cluster willows by the water. For “Wind the river along the valley floor” try [Terrain](14-environment.md#en-14-02).
 
@@ -394,6 +480,8 @@ near leaves and distant masses.
 
 [中文](#zh-14-04) · [Chapter menu](#english)
 
+**Drizzle · 毛毛雨**　Fine closely spaced droplets form a light veil.　[Glossary](#en-terms)
+
 **Choose by effect**　Show short fine streaks against dark trees. For “Sheet water from eaves” try [Downpour](14-environment.md#en-14-05).
 
 **Beginner**
@@ -427,6 +515,8 @@ hills. Lose streaks against sky.
 ### 14-05　Downpour
 
 [中文](#zh-14-05) · [Chapter menu](#english)
+
+**Rain curtain · 雨幕**　Dense rain streaks obscure distant forms.　[Glossary](#en-terms)
 
 **Choose by effect**　Sheet water from eaves. For “Show short fine streaks against dark trees” try [Drizzle](14-environment.md#en-14-04).
 
@@ -462,6 +552,8 @@ retain a sharp near canopy.
 
 [中文](#zh-14-06) · [Chapter menu](#english)
 
+**Mist · 薄雾**　Suspended droplets soften edges and lighten distant forms.　[Glossary](#en-terms)
+
 **Choose by effect**　Float low mist above the river. For “Let tiles drip after rain stops” try [Dripping eaves](14-environment.md#en-14-07).
 
 **Beginner**
@@ -496,6 +588,8 @@ leaves in rain-free air.
 
 [中文](#zh-14-07) · [Chapter menu](#english)
 
+**Residual moisture · 残留水迹**　Drips and damp patches suggest rain that has ended.　[Glossary](#en-terms)
+
 **Choose by effect**　Let tiles drip after rain stops. For “Float low mist above the river” try [Mist after rain](14-environment.md#en-14-06).
 
 **Beginner**
@@ -529,6 +623,8 @@ otherwise still reflections.
 ### 14-08　Windblown rain
 
 [中文](#zh-14-08) · [Chapter menu](#english)
+
+**Wind cues · 风向线索**　Rain, fabric and branches lean consistently to show wind.　[Glossary](#en-terms)
 
 **Choose by effect**　Slant rain down right. For “Show short fine streaks against dark trees” try [Drizzle](14-environment.md#en-14-04).
 
