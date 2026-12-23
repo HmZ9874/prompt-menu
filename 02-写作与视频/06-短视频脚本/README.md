@@ -6,6 +6,12 @@
 
 # 短视频脚本 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t06)
+
+> [**摄影机位与运镜 · 60 个术语**](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh)
+>
+> [机身高度](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g1) · [俯仰与横滚](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g2) · [水平拍摄方位](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g3) · [叙事视点与人物取景](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g4) · [对话覆盖与轴线](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g5) · [特殊拍摄位置](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g6) · [机位移动与镜头变化](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-g7)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[本人出镜](#zh-01) · [只拍手和物](#zh-02) · [录屏加旁白](#zh-03)
@@ -15,6 +21,53 @@
 **换条件再试**　[单手叙事](#zh-11) · [压到十二秒](#zh-12) · [固定顶拍](#zh-13) · [反打方向](#zh-14) · [口播晚到](#zh-15) · [无配乐识别](#zh-16) · [十分钟拍摄](#zh-17)
 
 **交付前检查**　[循环衔接](#zh-18) · [静音验收](#zh-19) · [横竖改版](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [出镜口播](#zh-01) | Piece to camera | 出镜者直接向镜头讲述。 | 本人出镜 |
+| [俯拍演示](#zh-02) | Overhead demonstration | 从上方向下拍手部操作和物件。 | 只拍手和物 |
+| [画外解说](#zh-03) | Voice-over · VO | 画面外的声音补充可见信息。 | 录屏加旁白 |
+| [冷开场](#zh-04) | Cold open | 在片头说明前直接进入关键画面。 | 结果前置 |
+| [节拍表](#zh-05) | Beat sheet | 按顺序列出每次动作或信息转变。 | 节奏预算 |
+| [插入镜头](#zh-06) | Insert shot | 切入主场景内的重要局部。 | 细节插镜 |
+| [银幕方向](#zh-07) | Screen direction | 角色或物件在画面中移动的方向。 | 左右连续 |
+| [字幕安全区](#zh-08) | Title-safe area | 避开裁切和界面遮挡的文字区域。 | 字幕避让 |
+| [声画同步](#zh-09) | Sound synchronization | 把声音起点对齐可见的动作时刻。 | 动作声定位 |
+| [拍摄清单](#zh-10) | Shot list | 逐镜记录机位、动作和所需素材。 | 拍摄顺序 |
+| [动作调度](#zh-11) | Blocking | 安排人物和道具在空间中的位置与运动。 | 单手叙事 |
+| [短版剪辑](#zh-12) | Cutdown | 缩短成片同时保留核心动作。 | 压到十二秒 |
+| [固定顶拍](#zh-13) | Locked overhead shot | 相机在正上方保持位置和朝向。 | 固定顶拍 |
+| [轴线原则](#zh-14) | 180-degree rule | 连续镜头通常留在动作线同一侧。 | 反打方向 |
+| [口播时长](#zh-15) | Read time | 按实际语速念完台词需要的时间。 | 口播晚到 |
+| [现场声](#zh-16) | Production sound | 拍摄现场同步收录的声音。 | 无配乐识别 |
+| [保底主镜头](#zh-17) | Master shot | 用一个完整镜头覆盖主要动作。 | 十分钟拍摄 |
+| [无缝循环](#zh-18) | Seamless loop | 让尾帧和首帧自然衔接。 | 循环衔接 |
+| [视觉叙事](#zh-19) | Visual storytelling | 靠画面顺序和动作让观众看懂事件。 | 静音验收 |
+| [重新取景](#zh-20) | Reframing | 改变画幅后重选画内保留的区域。 | 横竖改版 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 开场钩子 | Hook | 开头迅速建立期待的动作或问题。 | [前三秒](01-前三秒.md#zh) |
+| 动作节拍 | Action beat | 改变动作或信息状态的最小叙事段落。 | [节拍分配](02-节拍分配.md#zh) |
+| 辅助画面 | B-roll | 补充主叙述的环境或细节镜头。 | [景别组合](03-景别组合.md#zh) |
+| 动作匹配剪辑 | Match on action | 在同一动作中换角度而保持运动连贯。 | [动作连续性](04-动作连续性.md#zh) |
+| 字幕时长 | Caption duration | 一条字幕从出现到消失的时间。 | [口播与字幕](05-口播与字幕.md#zh) |
+| 拟音 | Foley | 后期配合画面重现的动作声音。 | [声音设计](06-声音设计.md#zh) |
+| 分镜图 | Storyboard | 按镜头顺序画出的构图和动作草图。 | [拍摄计划](07-拍摄计划.md#zh) |
+
+**延伸阅读**　[Learn About Film · Eyeline and axis](https://learnaboutfilm.com/film-language/sequence/180-degree-rule/)
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t06)
 
 ## 先看一处修改
 
@@ -43,6 +96,8 @@
 ### 01　本人出镜
 
 [English](#en-01) · [本页目录](#zh) · [只拍手和物](#zh-02)
+
+**出镜口播 · Piece to camera**　出镜者直接向镜头讲述。　[术语表](#zh-terms) · [机位示例 31](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c31)
 
 **适合**　写一人口播脚本。
 
@@ -79,6 +134,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [录屏加旁白](#zh-03)
 
+**俯拍演示 · Overhead demonstration**　从上方向下拍手部操作和物件。　[术语表](#zh-terms) · [机位示例 16](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c16)
+
 **适合**　用三张纸卡演示。
 
 **初阶**
@@ -113,6 +170,8 @@
 ### 03　录屏加旁白
 
 [English](#en-03) · [本页目录](#zh) · [本人出镜](#zh-01)
+
+**画外解说 · Voice-over · VO**　画面外的声音补充可见信息。　[术语表](#zh-terms)
 
 **适合**　列录屏顺序。
 
@@ -153,6 +212,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [前三秒](01-前三秒.md) · [单手叙事](#zh-11)
 
+**冷开场 · Cold open**　在片头说明前直接进入关键画面。　[术语表](#zh-terms)
+
 **适合**　设计两秒开场。
 
 **初阶**
@@ -187,6 +248,8 @@
 ### 05　节奏预算
 
 [English](#en-05) · [本页目录](#zh) · [节拍分配](02-节拍分配.md) · [压到十二秒](#zh-12)
+
+**节拍表 · Beat sheet**　按顺序列出每次动作或信息转变。　[术语表](#zh-terms)
 
 **适合**　把24秒拆给演示和复看。
 
@@ -223,6 +286,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [景别组合](03-景别组合.md) · [固定顶拍](#zh-13)
 
+**插入镜头 · Insert shot**　切入主场景内的重要局部。　[术语表](#zh-terms)
+
 **适合**　安排一次折角特写。
 
 **初阶**
@@ -257,6 +322,8 @@
 ### 07　左右连续
 
 [English](#en-07) · [本页目录](#zh) · [动作连续性](04-动作连续性.md) · [反打方向](#zh-14)
+
+**银幕方向 · Screen direction**　角色或物件在画面中移动的方向。　[术语表](#zh-terms) · [机位示例 37](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c37)
 
 **适合**　检查手与纸的朝向。
 
@@ -293,6 +360,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [口播与字幕](05-口播与字幕.md) · [口播晚到](#zh-15)
 
+**字幕安全区 · Title-safe area**　避开裁切和界面遮挡的文字区域。　[术语表](#zh-terms)
+
 **适合**　写每步动作字幕。
 
 **初阶**
@@ -328,6 +397,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [声音设计](06-声音设计.md) · [无配乐识别](#zh-16)
 
+**声画同步 · Sound synchronization**　把声音起点对齐可见的动作时刻。　[术语表](#zh-terms)
+
 **适合**　标出需要收录的纸声。
 
 **初阶**
@@ -362,6 +433,8 @@
 ### 10　拍摄顺序
 
 [English](#en-10) · [本页目录](#zh) · [拍摄计划](07-拍摄计划.md) · [十分钟拍摄](#zh-17)
+
+**拍摄清单 · Shot list**　逐镜记录机位、动作和所需素材。　[术语表](#zh-terms)
 
 **适合**　列桌面拍摄清单。
 
@@ -401,6 +474,8 @@
 ### 11　单手叙事
 
 [English](#en-11) · [本页目录](#zh) · [前三秒](01-前三秒.md) · [结果前置](#zh-04)
+
+**动作调度 · Blocking**　安排人物和道具在空间中的位置与运动。　[术语表](#zh-terms)
 
 **变化**　只保留一只手，怎么避免看起来像在整理书？
 
@@ -450,6 +525,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [节拍分配](02-节拍分配.md) · [节奏预算](#zh-05)
 
+**短版剪辑 · Cutdown**　缩短成片同时保留核心动作。　[术语表](#zh-terms)
+
 **变化**　总长缩到 12 秒，保留哪一个动作？
 
 **初阶**
@@ -497,6 +574,8 @@
 ### 13　固定顶拍
 
 [English](#en-13) · [本页目录](#zh) · [景别组合](03-景别组合.md) · [细节插镜](#zh-06)
+
+**固定顶拍 · Locked overhead shot**　相机在正上方保持位置和朝向。　[术语表](#zh-terms) · [机位示例 49](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c49)
 
 **变化**　只用固定顶拍，怎样用物品距离表现重点？
 
@@ -546,6 +625,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [动作连续性](04-动作连续性.md) · [左右连续](#zh-07)
 
+**轴线原则 · 180-degree rule**　连续镜头通常留在动作线同一侧。　[术语表](#zh-terms) · [机位示例 35](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c35)
+
 **变化**　把第二镜移到桌子对面，检查左右有没有颠倒。
 
 **初阶**
@@ -593,6 +674,8 @@
 ### 15　口播晚到
 
 [English](#en-15) · [本页目录](#zh) · [口播与字幕](05-口播与字幕.md) · [字幕避让](#zh-08)
+
+**口播时长 · Read time**　按实际语速念完台词需要的时间。　[术语表](#zh-terms)
 
 **变化**　如果台词晚一秒，哪两个字可以删？
 
@@ -642,6 +725,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [声音设计](06-声音设计.md) · [动作声定位](#zh-09)
 
+**现场声 · Production sound**　拍摄现场同步收录的声音。　[术语表](#zh-terms)
+
 **变化**　去掉音乐，只靠手部声音还能分出三段吗？
 
 **初阶**
@@ -689,6 +774,8 @@
 ### 17　十分钟拍摄
 
 [English](#en-17) · [本页目录](#zh) · [拍摄计划](07-拍摄计划.md) · [拍摄顺序](#zh-10)
+
+**保底主镜头 · Master shot**　用一个完整镜头覆盖主要动作。　[术语表](#zh-terms) · [机位示例 33](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c33)
 
 **变化**　假设只有十分钟，哪条完整镜头能作为保底？
 
@@ -742,6 +829,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [静音验收](#zh-19)
 
+**无缝循环 · Seamless loop**　让尾帧和首帧自然衔接。　[术语表](#zh-terms)
+
 **适合**　设计首尾循环。
 
 **初阶**
@@ -777,6 +866,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [横竖改版](#zh-20)
 
+**视觉叙事 · Visual storytelling**　靠画面顺序和动作让观众看懂事件。　[术语表](#zh-terms)
+
 **适合**　测试不开声音是否看懂。
 
 **初阶**
@@ -811,6 +902,8 @@
 ### 20　横竖改版
 
 [English](#en-20) · [本页目录](#zh) · [循环衔接](#zh-18)
+
+**重新取景 · Reframing**　改变画幅后重选画内保留的区域。　[术语表](#zh-terms)
 
 **适合**　改成横屏播放。
 
@@ -853,6 +946,12 @@
 
 # Short video scripts · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t06)
+
+> [**Camera placement and movement · 60 terms**](../../01-画图与设计/01-AI绘画/atlas/camera.md#english)
+>
+> [Camera height](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g1) · [Pitch and roll](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g2) · [Horizontal viewpoint](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g3) · [Point of view and framing](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g4) · [Coverage and continuity](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g5) · [Special vantage points](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g6) · [Camera movement and optical changes](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-g7)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Presenter](#en-01) · [Hands only](#en-02) · [Screen and voice](#en-03)
@@ -862,6 +961,53 @@
 **Change a constraint**　[One visible hand](#en-11) · [Twelve-second cut](#en-12) · [Locked overhead](#en-13) · [Reverse angle](#en-14) · [Late narration](#en-15) · [Without music](#en-16) · [Ten-minute shoot](#en-17)
 
 **Check before delivery**　[Loop cut](#en-18) · [Silent check](#en-19) · [Reframe](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Piece to camera](#en-01) | 出镜口播 | A presenter speaks directly to camera. | Presenter |
+| [Overhead demonstration](#en-02) | 俯拍演示 | Show hands and objects from above. | Hands only |
+| [Voice-over · VO](#en-03) | 画外解说 | Offscreen speech adds information to the visuals. | Screen and voice |
+| [Cold open](#en-04) | 冷开场 | Begin with the action before introductory material. | Reveal first |
+| [Beat sheet](#en-05) | 节拍表 | Outline each change in action or information. | Time budget |
+| [Insert shot](#en-06) | 插入镜头 | Cut closer to a relevant detail within a scene. | Detail insert |
+| [Screen direction](#en-07) | 银幕方向 | Direction of movement within the frame. | Screen direction |
+| [Title-safe area](#en-08) | 字幕安全区 | An area protected from cropping or interface overlays. | Caption placement |
+| [Sound synchronization](#en-09) | 声画同步 | Align a sound with its visible action. | Action sound |
+| [Shot list](#en-10) | 拍摄清单 | List camera setups, actions and coverage. | Shoot order |
+| [Blocking](#en-11) | 动作调度 | Plan where performers and props move. | One visible hand |
+| [Cutdown](#en-12) | 短版剪辑 | A shorter edit preserving essential action. | Twelve-second cut |
+| [Locked overhead shot](#en-13) | 固定顶拍 | The camera remains fixed directly above. | Locked overhead |
+| [180-degree rule](#en-14) | 轴线原则 | Keep successive viewpoints on one side of the action axis. | Reverse angle |
+| [Read time](#en-15) | 口播时长 | Time needed to deliver lines at performance pace. | Late narration |
+| [Production sound](#en-16) | 现场声 | Sound captured during filming. | Without music |
+| [Master shot](#en-17) | 保底主镜头 | Cover the principal action in one complete take. | Ten-minute shoot |
+| [Seamless loop](#en-18) | 无缝循环 | Match the last frame to the first. | Loop cut |
+| [Visual storytelling](#en-19) | 视觉叙事 | Tell an event through images and action. | Silent check |
+| [Reframing](#en-20) | 重新取景 | Choose a new visible region for another format. | Reframe |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Hook | 开场钩子 | Opening action or question that creates anticipation. | [Opening hook](01-前三秒.md#english) |
+| Action beat | 动作节拍 | A small unit marking a change in action. | [Timing](02-节拍分配.md#english) |
+| B-roll | 辅助画面 | Supplementary visuals supporting the main account. | [Shot sizes](03-景别组合.md#english) |
+| Match on action | 动作匹配剪辑 | Cut between views during a continuous action. | [Continuity](04-动作连续性.md#english) |
+| Caption duration | 字幕时长 | Time a caption stays visible. | [Narration and captions](05-口播与字幕.md#english) |
+| Foley | 拟音 | Performed sound effects synchronized in postproduction. | [Sound design](06-声音设计.md#english) |
+| Storyboard | 分镜图 | Ordered sketches showing framing and action. | [Shoot order](07-拍摄计划.md#english) |
+
+**Further reading**　[Learn About Film · Eyeline and axis](https://learnaboutfilm.com/film-language/sequence/180-degree-rule/)
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t06)
 
 ## One edit that matters
 
@@ -890,6 +1036,8 @@
 ### 01　Presenter
 
 [简体中文](#zh-01) · [Contents](#english) · [Hands only](#en-02)
+
+**Piece to camera · 出镜口播**　A presenter speaks directly to camera.　[Glossary](#en-terms) · [Camera example 31](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c31)
 
 **Use for**　Script one presenter.
 
@@ -931,6 +1079,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 
 [简体中文](#zh-02) · [Contents](#english) · [Screen and voice](#en-03)
 
+**Overhead demonstration · 俯拍演示**　Show hands and objects from above.　[Glossary](#en-terms) · [Camera example 16](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c16)
+
 **Use for**　Demonstrate with three paper cards.
 
 **Beginner**
@@ -970,6 +1120,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 ### 03　Screen and voice
 
 [简体中文](#zh-03) · [Contents](#english) · [Presenter](#en-01)
+
+**Voice-over · VO · 画外解说**　Offscreen speech adds information to the visuals.　[Glossary](#en-terms)
 
 **Use for**　Plan a screen recording.
 
@@ -1013,6 +1165,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 
 [简体中文](#zh-04) · [Contents](#english) · [Opening hook](01-前三秒.md#english) · [One visible hand](#en-11)
 
+**Cold open · 冷开场**　Begin with the action before introductory material.　[Glossary](#en-terms)
+
 **Use for**　Design a two-second opening.
 
 **Beginner**
@@ -1050,6 +1204,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 ### 05　Time budget
 
 [简体中文](#zh-05) · [Contents](#english) · [Timing](02-节拍分配.md#english) · [Twelve-second cut](#en-12)
+
+**Beat sheet · 节拍表**　Outline each change in action or information.　[Glossary](#en-terms)
 
 **Use for**　Divide 24 seconds between demo and replay.
 
@@ -1091,6 +1247,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 [简体中文](#zh-06) · [Contents](#english) · [Shot sizes](03-景别组合.md#english) · [Locked overhead](#en-13)
 
+**Insert shot · 插入镜头**　Cut closer to a relevant detail within a scene.　[Glossary](#en-terms)
+
 **Use for**　Add one corner close-up.
 
 **Beginner**
@@ -1128,6 +1286,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 ### 07　Screen direction
 
 [简体中文](#zh-07) · [Contents](#english) · [Continuity](04-动作连续性.md#english) · [Reverse angle](#en-14)
+
+**Screen direction · 银幕方向**　Direction of movement within the frame.　[Glossary](#en-terms) · [Camera example 37](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c37)
 
 **Use for**　Audit hand and paper orientation.
 
@@ -1167,6 +1327,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 [简体中文](#zh-08) · [Contents](#english) · [Narration and captions](05-口播与字幕.md#english) · [Late narration](#en-15)
 
+**Title-safe area · 字幕安全区**　An area protected from cropping or interface overlays.　[Glossary](#en-terms)
+
 **Use for**　Caption each action.
 
 **Beginner**
@@ -1205,6 +1367,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 [简体中文](#zh-09) · [Contents](#english) · [Sound design](06-声音设计.md#english) · [Without music](#en-16)
 
+**Sound synchronization · 声画同步**　Align a sound with its visible action.　[Glossary](#en-terms)
+
 **Use for**　Mark paper sounds to capture.
 
 **Beginner**
@@ -1242,6 +1406,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 ### 10　Shoot order
 
 [简体中文](#zh-10) · [Contents](#english) · [Shoot order](07-拍摄计划.md#english) · [Ten-minute shoot](#en-17)
+
+**Shot list · 拍摄清单**　List camera setups, actions and coverage.　[Glossary](#en-terms)
 
 **Use for**　List desk shots.
 
@@ -1284,6 +1450,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　One visible hand
 
 [简体中文](#zh-11) · [Contents](#english) · [Opening hook](01-前三秒.md#english) · [Reveal first](#en-04)
+
+**Blocking · 动作调度**　Plan where performers and props move.　[Glossary](#en-terms)
 
 **Change**　How could one visible hand avoid looking like it's tidying up?
 
@@ -1337,6 +1505,8 @@ Send red off one edge and receive blue from that edge. Add “Bring one, take on
 
 [简体中文](#zh-12) · [Contents](#english) · [Timing](02-节拍分配.md#english) · [Time budget](#en-05)
 
+**Cutdown · 短版剪辑**　A shorter edit preserving essential action.　[Glossary](#en-terms)
+
 **Change**　What survives a 12-second cut?
 
 **Beginner**
@@ -1388,6 +1558,8 @@ Keep one complete handoff. Try two seconds to open, seven to demonstrate and thr
 ### 13　Locked overhead
 
 [简体中文](#zh-13) · [Contents](#english) · [Shot sizes](03-景别组合.md#english) · [Detail insert](#en-06)
+
+**Locked overhead shot · 固定顶拍**　The camera remains fixed directly above.　[Glossary](#en-terms) · [Camera example 49](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c49)
 
 **Change**　How can a fixed overhead shot show emphasis?
 
@@ -1444,6 +1616,8 @@ Move the books toward the center, pause at contact and separate again.
 
 [简体中文](#zh-14) · [Contents](#english) · [Continuity](04-动作连续性.md#english) · [Screen direction](#en-07)
 
+**180-degree rule · 轴线原则**　Keep successive viewpoints on one side of the action axis.　[Glossary](#en-terms) · [Camera example 35](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c35)
+
 **Change**　What if the camera crosses the table?
 
 **Beginner**
@@ -1499,6 +1673,8 @@ Screen direction may reverse. Reshoot from the original side or use an overhead 
 
 [简体中文](#zh-15) · [Contents](#english) · [Narration and captions](05-口播与字幕.md#english) · [Caption placement](#en-08)
 
+**Read time · 口播时长**　Time needed to deliver lines at performance pace.　[Glossary](#en-terms)
+
 **Change**　How would you trim a line that finishes late?
 
 **Beginner**
@@ -1550,6 +1726,8 @@ Try “Bring one, take one.” Record it again and time the delivery.
 ### 16　Without music
 
 [简体中文](#zh-16) · [Contents](#english) · [Sound design](06-声音设计.md#english) · [Action sound](#en-09)
+
+**Production sound · 现场声**　Sound captured during filming.　[Glossary](#en-terms)
 
 **Change**　Can the effects carry three beats without music?
 
@@ -1605,6 +1783,8 @@ Listen for page turn, slide and landing with eyes closed, then check the picture
 ### 17　Ten-minute shoot
 
 [简体中文](#zh-17) · [Contents](#english) · [Shoot order](07-拍摄计划.md#english) · [Shoot order](#en-10)
+
+**Master shot · 保底主镜头**　Cover the principal action in one complete take.　[Glossary](#en-terms) · [Camera example 33](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c33)
 
 **Change**　What if you have ten minutes?
 
@@ -1665,6 +1845,8 @@ Get one stable full exchange with still frames before and after. Add details if 
 
 [简体中文](#zh-18) · [Contents](#english) · [Silent check](#en-19)
 
+**Seamless loop · 无缝循环**　Match the last frame to the first.　[Glossary](#en-terms)
+
 **Use for**　Design a loop.
 
 **Beginner**
@@ -1704,6 +1886,8 @@ already open.
 
 [简体中文](#zh-19) · [Contents](#english) · [Reframe](#en-20)
 
+**Visual storytelling · 视觉叙事**　Tell an event through images and action.　[Glossary](#en-terms)
+
 **Use for**　Test muted comprehension.
 
 **Beginner**
@@ -1742,6 +1926,8 @@ already open.
 ### 20　Reframe
 
 [简体中文](#zh-20) · [Contents](#english) · [Loop cut](#en-18)
+
+**Reframing · 重新取景**　Choose a new visible region for another format.　[Glossary](#en-terms)
 
 **Use for**　Adapt for landscape.
 
