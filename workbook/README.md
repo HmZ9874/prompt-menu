@@ -2,11 +2,19 @@
 
 # 841 个任务 · 841 practical tasks
 
+### [从论文到高阶提示词 · 60 道推演](EVIDENCE.md#cases)
+
+从 [AI 绘画的手指与遮挡](CLASSICS.md#task-01) 开始，或试试 [SQL 为什么多算一笔钱](06.md#zh-06-09)、[怎样查出分流异常](38.md#zh-38-09)。841 个任务增加了检查步骤，另有 [原有 21 个场景的加练](CLASSICS.md) 和 [39 篇文献的研究结论与适用边界](EVIDENCE.md#papers)。
+
 这里按原目录列出 **60 个大分区**。从任务的中文名或英文名直接跳进示例。每项先拆一个关键术语，看示意图、初阶、中阶、高阶和专业人士的理由。下方的同组术语和关联课程可以接着点开。
 
 新手可以从初阶开始。把中阶方括号内的文字换成自己的材料，高阶再看专业人士如何核对条件、处理例外。练习数字均为虚构示例。
 
 <a id="english"></a>
+
+### [From research to advanced prompts · 60 worked examples](EVIDENCE.md#cases)
+
+Start with [fingers and occlusion in AI art](CLASSICS.md#task-01), [double counting in SQL](06.md#en-06-09) or [sample ratio mismatches](38.md#en-38-09). Find checks for all 841 tasks, [extensions for the original 21](CLASSICS.md) and [findings and limits of 39 sources](EVIDENCE.md#papers).
 
 **Choose a task in either language.** The 60 chapters below follow the original outline. Each task opens with an illustrated decision, a plain explanation, three prompts and professional reasoning. Follow related terms and expandable lesson groups to go further.
 
