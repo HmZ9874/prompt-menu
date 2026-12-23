@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../19-旅行规划.md)
 
-# 旅行规划 · 20 项分级菜单
+# 旅行规划 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t19)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t19)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 软约束 | Soft constraint | 必要时可以让步的偏好。 | [硬条件与偏好](01-硬条件与偏好.md#zh) |
-| 折返路线 | Out-and-back route | 沿同一路径到达再返回。 | [选点与动线](02-选点与动线.md#zh) |
-| 时间缓冲 | Time buffer | 为不确定延误预留的时长。 | [时间预算](03-时间预算.md#zh) |
-| 累计距离 | Cumulative distance | 所有实际行走路段的长度之和。 | [步行总量](04-步行总量.md#zh) |
-| 休息间隔 | Rest interval | 连续活动之间安排的恢复时间。 | [体力与节奏](05-体力与节奏.md#zh) |
-| 替代点 | Fallback stop | 原地点不可用时的候选停留处。 | [雨天替代](06-雨天替代.md#zh) |
-| 最迟出发时间 | Latest departure | 仍有机会满足到达限制的最晚起点。 | [途中决策](07-途中决策.md#zh) |
+| [软约束](#zh-x01) | Soft constraint | 必要时可以让步的偏好。 | [硬条件与偏好](01-硬条件与偏好.md#zh) |
+| [折返路线](#zh-x02) | Out-and-back route | 沿同一路径到达再返回。 | [选点与动线](02-选点与动线.md#zh) |
+| [时间缓冲](#zh-x03) | Time buffer | 为不确定延误预留的时长。 | [时间预算](03-时间预算.md#zh) |
+| [累计距离](#zh-x04) | Cumulative distance | 所有实际行走路段的长度之和。 | [步行总量](04-步行总量.md#zh) |
+| [休息间隔](#zh-x05) | Rest interval | 连续活动之间安排的恢复时间。 | [体力与节奏](05-体力与节奏.md#zh) |
+| [替代点](#zh-x06) | Fallback stop | 原地点不可用时的候选停留处。 | [雨天替代](06-雨天替代.md#zh) |
+| [最迟出发时间](#zh-x07) | Latest departure | 仍有机会满足到达限制的最晚起点。 | [途中决策](07-途中决策.md#zh) |
+| [等时圈](#zh-x08) | Isochrone | 给定时间内可以到达的范围。 | [本页示例](#zh-x08) |
+| [停留预算](#zh-x09) | Dwell budget | 扣掉必要移动后可分配给停留的时间。 | [本页示例](#zh-x09) |
+| [异地返程](#zh-x10) | Return from a different location | 从不同于抵达点的地方开始返程。 | [本页示例](#zh-x10) |
+| [路径不对称](#zh-x11) | Route asymmetry | 正反方向的耗时或路线不同。 | [本页示例](#zh-x11) |
+| [时间检查点](#zh-x12) | Time checkpoint | 途中重新核对进度的指定时刻或位置。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t19)
 
@@ -955,6 +960,440 @@
 
 > **示例或检查点**　未确认不填具体车次。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　软约束 · Soft constraint
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　必要时可以让步的偏好。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+找可调整的偏好。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+找可调整的偏好。把花园拍照设为可缩短项，保留返站要求。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+找可调整的偏好。把花园拍照设为可缩短项，保留返站要求。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「软约束」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　先标可放弃的内容能减少临场争论。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　折返路线 · Out-and-back route
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　沿同一路径到达再返回。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+比较原路返回。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+比较原路返回。假设往返同速，从展馆返回与经过花园比较。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+比较原路返回。假设往返同速，从展馆返回与经过花园比较。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「折返路线」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　沿原路回站的成本可能低于走环线。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　时间缓冲 · Time buffer
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　为不确定延误预留的时长。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+留出五分钟机动。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+留出五分钟机动。从总空档扣掉机动再算花园时间。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+留出五分钟机动。从总空档扣掉机动再算花园时间。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「时间缓冲」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　同一空档不能既游览又应对延误。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　累计距离 · Cumulative distance
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　所有实际行走路段的长度之和。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+累计每段路程。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+累计每段路程。在每个到达点标总公里数。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+累计每段路程。在每个到达点标总公里数。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「累计距离」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　分段都短也可能累计超出预期。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　休息间隔 · Rest interval
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　连续活动之间安排的恢复时间。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+插入一次休息。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+插入一次休息。在展馆后休息五分钟，重算可用时间。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+插入一次休息。在展馆后休息五分钟，重算可用时间。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「休息间隔」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　休息也占用回程之前的时间。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　替代点 · Fallback stop
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　原地点不可用时的候选停留处。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+设计下雨时的替代停留。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+设计下雨时的替代停留。只考虑已知展馆，注明能否延长参观待确认。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+设计下雨时的替代停留。只考虑已知展馆，注明能否延长参观待确认。
+给出时间表和回程检查，若首段多耗10分钟，说明缩短哪里，未知路线不猜。
+以「替代点」为重点，解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　未知地点会引入不可估的路程。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　最迟出发时间 · Latest departure
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　仍有机会满足到达限制的最晚起点。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算最晚离开花园的时间。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算最晚离开花园的时间。分别计算准点回站和提前五分钟两版。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算最晚离开花园的时间。分别计算准点回站和提前五分钟两版。
+给出时间表和回程检查，若首段多耗10分钟，说明缩短哪里，未知路线不猜。
+以「最迟出发时间」为重点，解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　硬截止必须扣除整段返程时间。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　等时圈 · Isochrone
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　给定时间内可以到达的范围。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+判断二十分钟可达点。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+判断二十分钟可达点。按给定方向从车站算，说明缺路网不能画完整边界。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+判断二十分钟可达点。按给定方向从车站算，说明缺路网不能画完整边界。
+给出时间表和回程检查，若首段多耗10分钟，说明缩短哪里，未知路线不猜。
+以「等时圈」为重点，解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　直线半径不能反映绕路。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　停留预算 · Dwell budget
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　扣掉必要移动后可分配给停留的时间。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算可停留总时间。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算可停留总时间。先扣三段步行，再分配展馆与花园。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+算可停留总时间。先扣三段步行，再分配展馆与花园。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「停留预算」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　先算总额能防止两处都用掉同一余量。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　异地返程 · Return from a different location
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从不同于抵达点的地方开始返程。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+试算改在花园结束。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+试算改在花园结束。把改终点作为假设，列出需要另确认的接驳。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+试算改在花园结束。把改终点作为假设，列出需要另确认的接驳。
+给出时间表和回程检查，若首段多耗10分钟，说明缩短哪里，未知路线不猜。
+以「异地返程」为重点，解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　少走一段不代表接驳更方便。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　路径不对称 · Route asymmetry
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　正反方向的耗时或路线不同。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+标出只知道单向的路。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+标出只知道单向的路。列出反向耗时未知的段落，不自动倒推。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+标出只知道单向的路。列出反向耗时未知的段落，不自动倒推。
+给出时间表和回程检查，若首段多耗10分钟，说明缩短哪里，未知路线不猜。
+以「路径不对称」为重点，解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　单向通道会使反向计划失效。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　时间检查点 · Time checkpoint
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　途中重新核对进度的指定时刻或位置。
+
+**初阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+在展馆出口设检查。
+```
+
+**中阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+在展馆出口设检查。写出准时和晚十分钟时的两条决定。
+```
+
+**高阶**
+
+```text
+虚拟步行路线。10点从车站出发，到展馆20分钟走1公里，参观45分钟，
+再走15分钟到花园0.8公里，花园回站25分钟1.2公里，12点前回站。
+在展馆出口设检查。写出准时和晚十分钟时的两条决定。给出时间表和回程检查，
+若首段多耗10分钟，说明缩短哪里，未知路线不猜。以「时间检查点」为重点，
+解释一处判断及其依据。
+```
+
+**行程规划师为什么这样做**　早发现延误才能保留调整余地。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../19-旅行规划.md)
 
 ---
@@ -965,9 +1404,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../19-旅行规划.md#english)
 
-# Trip planning · 20 choices at three levels
+# Trip planning · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t19)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t19)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1010,17 +1449,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Soft constraint | 软约束 | A preference that may be relaxed. | [Constraints and preferences](01-硬条件与偏好.md#english) |
-| Out-and-back route | 折返路线 | Return along the same path used outbound. | [Route shape](02-选点与动线.md#english) |
-| Time buffer | 时间缓冲 | Time reserved for uncertain delays. | [Time budget](03-时间预算.md#english) |
-| Cumulative distance | 累计距离 | Sum of all walking segments. | [Total distance](04-步行总量.md#english) |
-| Rest interval | 休息间隔 | Recovery time between periods of activity. | [Pace and comfort](05-体力与节奏.md#english) |
-| Fallback stop | 替代点 | A candidate stop if the original is unavailable. | [Rain alternative](06-雨天替代.md#english) |
-| Latest departure | 最迟出发时间 | Last start consistent with the assumed arrival limit. | [Turnaround rule](07-途中决策.md#english) |
+| [Soft constraint](#en-x01) | 软约束 | A preference that may be relaxed. | [Constraints and preferences](01-硬条件与偏好.md#english) |
+| [Out-and-back route](#en-x02) | 折返路线 | Return along the same path used outbound. | [Route shape](02-选点与动线.md#english) |
+| [Time buffer](#en-x03) | 时间缓冲 | Time reserved for uncertain delays. | [Time budget](03-时间预算.md#english) |
+| [Cumulative distance](#en-x04) | 累计距离 | Sum of all walking segments. | [Total distance](04-步行总量.md#english) |
+| [Rest interval](#en-x05) | 休息间隔 | Recovery time between periods of activity. | [Pace and comfort](05-体力与节奏.md#english) |
+| [Fallback stop](#en-x06) | 替代点 | A candidate stop if the original is unavailable. | [Rain alternative](06-雨天替代.md#english) |
+| [Latest departure](#en-x07) | 最迟出发时间 | Last start consistent with the assumed arrival limit. | [Turnaround rule](07-途中决策.md#english) |
+| [Isochrone](#en-x08) | 等时圈 | Area reachable within a specified time. | [Worked example](#en-x08) |
+| [Dwell budget](#en-x09) | 停留预算 | Time available for stops after required travel. | [Worked example](#en-x09) |
+| [Return from a different location](#en-x10) | 异地返程 | Starting the return journey somewhere other than the arrival point. | [Worked example](#en-x10) |
+| [Route asymmetry](#en-x11) | 路径不对称 | Travel time or path differs by direction. | [Worked example](#en-x11) |
+| [Time checkpoint](#en-x12) | 时间检查点 | A planned moment or place to reassess progress. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t19)
 
@@ -1984,5 +2428,466 @@ allowance.
 **Professional reasoning · Itinerary planner**　Options depend on current schedules. Transfer time is not all leisure.
 
 > **Example or check**　Leave train unspecified until confirmed.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Soft constraint · 软约束
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A preference that may be relaxed.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Identify a flexible preference.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Identify a flexible preference. Allow a shorter garden photo
+stop while protecting the return.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Identify a flexible preference. Allow a shorter garden photo
+stop while protecting the return. Give a timeline and return check. Show what
+to shorten after a ten-minute initial delay and leave unknown routes open.
+Explain one decision about Soft constraint and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　Priorities reduce debate under delay.
+
+<a id="en-x02"></a>
+
+### Extension 02　Out-and-back route · 折返路线
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Return along the same path used outbound.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compare retracing the route.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compare retracing the route. Assume symmetric times and
+compare returning from gallery with continuing via garden.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compare retracing the route. Assume symmetric times and
+compare returning from gallery with continuing via garden. Give a timeline and
+return check. Show what to shorten after a ten-minute initial delay and leave
+unknown routes open. Explain one decision about Out-and-back route and the
+evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　Retracing can take less time than a loop.
+
+<a id="en-x03"></a>
+
+### Extension 03　Time buffer · 时间缓冲
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Time reserved for uncertain delays.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Reserve five spare minutes.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Reserve five spare minutes. Deduct the reserve before
+allocating garden time.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Reserve five spare minutes. Deduct the reserve before
+allocating garden time. Give a timeline and return check. Show what to shorten
+after a ten-minute initial delay and leave unknown routes open. Explain one
+decision about Time buffer and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　The same minutes cannot cover sightseeing and delay.
+
+<a id="en-x04"></a>
+
+### Extension 04　Cumulative distance · 累计距离
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Sum of all walking segments.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Accumulate walking distances.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Accumulate walking distances. Label total kilometers at each
+stop.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Accumulate walking distances. Label total kilometers at each
+stop. Give a timeline and return check. Show what to shorten after a
+ten-minute initial delay and leave unknown routes open. Explain one decision
+about Cumulative distance and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　Short legs can add up to a long walk.
+
+<a id="en-x05"></a>
+
+### Extension 05　Rest interval · 休息间隔
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Recovery time between periods of activity.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Add a rest.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Add a rest. Rest five minutes after the visit and recompute
+slack.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Add a rest. Rest five minutes after the visit and recompute
+slack. Give a timeline and return check. Show what to shorten after a
+ten-minute initial delay and leave unknown routes open. Explain one decision
+about Rest interval and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　Rest consumes part of the return budget.
+
+<a id="en-x06"></a>
+
+### Extension 06　Fallback stop · 替代点
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A candidate stop if the original is unavailable.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Suggest a rainy-day stop.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Suggest a rainy-day stop. Use the known gallery and flag
+extended access for confirmation.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Suggest a rainy-day stop. Use the known gallery and flag
+extended access for confirmation. Give a timeline and return check. Show what
+to shorten after a ten-minute initial delay and leave unknown routes open.
+Explain one decision about Fallback stop and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　An unknown stop adds unmeasured travel.
+
+<a id="en-x07"></a>
+
+### Extension 07　Latest departure · 最迟出发时间
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Last start consistent with the assumed arrival limit.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find the latest garden departure.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find the latest garden departure. Compute on-time and
+five-minute-early returns.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find the latest garden departure. Compute on-time and
+five-minute-early returns. Give a timeline and return check. Show what to
+shorten after a ten-minute initial delay and leave unknown routes open.
+Explain one decision about Latest departure and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　A deadline must accommodate the full return leg.
+
+<a id="en-x08"></a>
+
+### Extension 08　Isochrone · 等时圈
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Area reachable within a specified time.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find stops within twenty minutes.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find stops within twenty minutes. Start from the station on
+known directed paths and state missing network data.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Find stops within twenty minutes. Start from the station on
+known directed paths and state missing network data. Give a timeline and
+return check. Show what to shorten after a ten-minute initial delay and leave
+unknown routes open. Explain one decision about Isochrone and the evidence
+behind it.
+```
+
+**Professional reasoning · Trip planner**　A straight-line radius hides detours.
+
+<a id="en-x09"></a>
+
+### Extension 09　Dwell budget · 停留预算
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Time available for stops after required travel.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compute total stop time.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compute total stop time. Subtract three walks before
+allocating both stops.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Compute total stop time. Subtract three walks before
+allocating both stops. Give a timeline and return check. Show what to shorten
+after a ten-minute initial delay and leave unknown routes open. Explain one
+decision about Dwell budget and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　A shared budget avoids double use of slack.
+
+<a id="en-x10"></a>
+
+### Extension 10　Return from a different location · 异地返程
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Starting the return journey somewhere other than the arrival point.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Explore a garden finish.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Explore a garden finish. Treat the new endpoint as
+hypothetical and flag onward transport.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Explore a garden finish. Treat the new endpoint as
+hypothetical and flag onward transport. Give a timeline and return check. Show
+what to shorten after a ten-minute initial delay and leave unknown routes
+open. Explain one decision about Return from a different location and the
+evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　A shorter walk can leave an onward transfer unresolved.
+
+<a id="en-x11"></a>
+
+### Extension 11　Route asymmetry · 路径不对称
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Travel time or path differs by direction.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Flag one-way information.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Flag one-way information. List missing reverse times without
+mirroring them.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Flag one-way information. List missing reverse times without
+mirroring them. Give a timeline and return check. Show what to shorten after a
+ten-minute initial delay and leave unknown routes open. Explain one decision
+about Route asymmetry and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　One-way paths can invalidate a reverse plan.
+
+<a id="en-x12"></a>
+
+### Extension 12　Time checkpoint · 时间检查点
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A planned moment or place to reassess progress.
+
+**Beginner**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Check progress at gallery exit.
+```
+
+**Intermediate**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Check progress at gallery exit. Give decisions for on-time and
+ten-minute-late exits.
+```
+
+**Advanced**
+
+```text
+Fictional walk from station at 10 am. Walk 1 km in 20 min to gallery, visit
+for 45 min, walk 0.8 km in 15 min to garden, then 1.2 km in 25 min to station.
+Return by noon. Check progress at gallery exit. Give decisions for on-time and
+ten-minute-late exits. Give a timeline and return check. Show what to shorten
+after a ten-minute initial delay and leave unknown routes open. Explain one
+decision about Time checkpoint and the evidence behind it.
+```
+
+**Professional reasoning · Trip planner**　Early detection preserves options.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../19-旅行规划.md#english)
