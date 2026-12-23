@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../05-小红书笔记.md)
 
-# 小红书笔记 · 32 项分级菜单
+# 小红书笔记 · 60 项分级菜单
+
+> [**图解与专业术语 · 28 项**](field.md#zh)　[选题与定位](field.md#zh-g1) · [图文叙事](field.md#zh-g2) · [内容表现](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t05)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[已报名读者](#zh-11) · [规则更新](#zh-12) · [书脊抢字](#zh-13) · [结伴参加](#zh-14) · [素材仅一张](#zh-15) · [容量已知](#zh-16) · [评论与确认](#zh-17)
 
 **交付前检查**　[前后对照](#zh-18) · [经验边界](#zh-19) · [更新记录](#zh-20)
+
+![分母改变读法](guide.svg)
+
+120次读完占400次阅读的30%，占2000次曝光的6%。　[阅读完成率](field.md#zh-p20)
 
 <a id="zh-terms"></a>
 
@@ -1343,7 +1349,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../05-小红书笔记.md#english)
 
-# Xiaohongshu posts · 32 choices at three levels
+# Xiaohongshu posts · 60 choices at three levels
+
+> [**Illustrated terms · 28**](field.md#english)　[Editorial planning](field.md#en-g1) · [Carousel storytelling](field.md#en-g2) · [Post measurement](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t05)
 
@@ -1356,6 +1364,10 @@
 **Change a constraint**　[Registered readers](#en-11) · [Rule change](#en-12) · [Competing type](#en-13) · [Coming together](#en-14) · [One available photo](#en-15) · [Confirmed cap](#en-16) · [Comments versus confirmation](#en-17)
 
 **Check before delivery**　[Before and after](#en-18) · [Experience limits](#en-19) · [Update log](#en-20)
+
+![Choose a denominator](guide.svg)
+
+120 completions are 30% of 400 reads and 6% of 2,000 impressions.　[Read completion rate](field.md#en-p20)
 
 <a id="en-terms"></a>
 
