@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../05-小红书笔记.md)
 
-# 小红书笔记 · 20 项分级菜单
+# 小红书笔记 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t05)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t05)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 核心关键词 | Primary keyword | 最直接描述主题的检索词。 | [搜索意图](01-搜索意图.md#zh) |
-| 信息缺口 | Information gap | 已知内容与读者想知道的部分之差。 | [标题承诺](02-标题承诺.md#zh) |
-| 封面焦点 | Cover focal point | 缩略图里最先吸引注意的对象。 | [封面短句](03-封面短句.md#zh) |
-| 展开前预览 | Preview snippet | 打开全文前露出的短段文字。 | [开头两行](04-开头两行.md#zh) |
-| 图文互补 | Image–text complementarity | 图和文字提供不同而互补的信息。 | [图文分工](05-图文分工.md#zh) |
-| 体验证据 | Firsthand evidence | 能支持个人体验陈述的原始记录。 | [真实体验](06-真实体验.md#zh) |
-| 互动率 | Engagement rate | 指定互动数与明确曝光基数之比。 | [结尾互动](07-结尾互动.md#zh) |
+| [核心关键词](#zh-x01) | Primary keyword | 最直接描述主题的检索词。 | [搜索意图](01-搜索意图.md#zh) |
+| [信息缺口](#zh-x02) | Information gap | 已知内容与读者想知道的部分之差。 | [标题承诺](02-标题承诺.md#zh) |
+| [封面焦点](#zh-x03) | Cover focal point | 缩略图里最先吸引注意的对象。 | [封面短句](03-封面短句.md#zh) |
+| [展开前预览](#zh-x04) | Preview snippet | 打开全文前露出的短段文字。 | [开头两行](04-开头两行.md#zh) |
+| [图文互补](#zh-x05) | Image–text complementarity | 图和文字提供不同而互补的信息。 | [图文分工](05-图文分工.md#zh) |
+| [体验证据](#zh-x06) | Firsthand evidence | 能支持个人体验陈述的原始记录。 | [真实体验](06-真实体验.md#zh) |
+| [互动率](#zh-x07) | Engagement rate | 指定互动数与明确曝光基数之比。 | [结尾互动](07-结尾互动.md#zh) |
+| [收藏率](#zh-x08) | Save rate | 收藏次数相对约定分母的比例。 | [本页示例](#zh-x08) |
+| [封面点击率](#zh-x09) | Cover click-through rate | 封面曝光中引发点击的比例。 | [本页示例](#zh-x09) |
+| [替代文本](#zh-x10) | Alt text | 给无法看到图片的读者描述关键内容。 | [本页示例](#zh-x10) |
+| [话题标签](#zh-x11) | Hashtag | 把内容归入可检索主题的标记。 | [本页示例](#zh-x11) |
+| [系列选题](#zh-x12) | Content series | 围绕同一需求安排多篇关联内容。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t05)
 
@@ -928,6 +933,406 @@
 
 > **示例或检查点**　步骤为重新示范。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　核心关键词 · Primary keyword
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　最直接描述主题的检索词。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一个主搜索词。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一个主搜索词。自然写入标题和首段各一次，保留A5规格。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一个主搜索词。自然写入标题和首段各一次，保留A5规格。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「核心关键词」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　规格能筛出遇到同一问题的人。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　信息缺口 · Information gap
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　已知内容与读者想知道的部分之差。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。提出一个待解问题。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。提出一个待解问题。问装满后三本能否拉上，用第三张图回答。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。提出一个待解问题。问装满后三本能否拉上，用第三张图回答。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「信息缺口」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　有证据能兑现的悬念才值得读者翻页。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　封面焦点 · Cover focal point
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　缩略图里最先吸引注意的对象。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一张封面。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一张封面。让三本书的边缘可数，标题避开拉链。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选一张封面。让三本书的边缘可数，标题避开拉链。给出封面和三页文案，
+指出哪一句需要补拍才可发布。以「封面焦点」为重点，解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　数量比泛泛的大容量更易判断。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　展开前预览 · Preview snippet
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　打开全文前露出的短段文字。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。写折叠前两句。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。写折叠前两句。第一句给结论，第二句限定只测了笔记本。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。写折叠前两句。第一句给结论，第二句限定只测了笔记本。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「展开前预览」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　预览截断时关键限制也要尽早出现。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　图文互补 · Image–text complementarity
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　图和文字提供不同而互补的信息。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。为三张图配字。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。为三张图配字。文字补充规格与步骤，别重复画面颜色。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。为三张图配字。文字补充规格与步骤，别重复画面颜色。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「图文互补」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　文字适合说明单张照片看不出的条件。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　体验证据 · Firsthand evidence
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能支持个人体验陈述的原始记录。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。列出能由实拍支持的体验。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。列出能由实拍支持的体验。分别标出放得进、拉得上和尚未验证的负重感。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。列出能由实拍支持的体验。分别标出放得进、拉得上和尚未验证的负重感。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「体验证据」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　静态照片不能证明长时间背负感受。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　互动率 · Engagement rate
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　指定互动数与明确曝光基数之比。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算示例互动率。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算示例互动率。假设1000次曝光有30赞10藏，
+按互动次数除曝光计算。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算示例互动率。假设1000次曝光有30赞10藏，
+按互动次数除曝光计算。给出封面和三页文案，指出哪一句需要补拍才可发布。
+以「互动率」为重点，解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　同一人可做多种互动，不能当作人数占比。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　收藏率 · Save rate
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　收藏次数相对约定分母的比例。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算每百次曝光的收藏数。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算每百次曝光的收藏数。用10次收藏和1000次曝光，
+另列按阅读量计算所缺的数据。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算每百次曝光的收藏数。用10次收藏和1000次曝光，
+另列按阅读量计算所缺的数据。给出封面和三页文案，指出哪一句需要补拍才可发布。
+以「收藏率」为重点，解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　分母不同会改变表现判断。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　封面点击率 · Cover click-through rate
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　封面曝光中引发点击的比例。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算封面点击率。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算封面点击率。模拟50次点击和1000次曝光，
+说明不能据此断言读完。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。算封面点击率。模拟50次点击和1000次曝光，
+说明不能据此断言读完。给出封面和三页文案，指出哪一句需要补拍才可发布。
+以「封面点击率」为重点，解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　点进来只说明入口有吸引力。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　替代文本 · Alt text
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　给无法看到图片的读者描述关键内容。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。给每张图写替代文本。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。给每张图写替代文本。按阅读顺序交代物体数量和拉链状态。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。给每张图写替代文本。按阅读顺序交代物体数量和拉链状态。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「替代文本」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　关键验证步骤需要在纯文字下仍可理解。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　话题标签 · Hashtag
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把内容归入可检索主题的标记。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选三个话题标签。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选三个话题标签。分别覆盖品类、场景和规格，去掉无关热词。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。选三个话题标签。分别覆盖品类、场景和规格，去掉无关热词。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「话题标签」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　主题准确能减少带错期待的访问。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　系列选题 · Content series
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　围绕同一需求安排多篇关联内容。
+
+**初阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。规划两篇后续。
+```
+
+**中阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。规划两篇后续。分开电脑适配和装满背负两次测试，列出素材。
+```
+
+**高阶**
+
+```text
+做一篇通勤包收纳笔记。实拍有空包、装入三本A5笔记本和拉链合拢三张图，
+没试电脑。规划两篇后续。分开电脑适配和装满背负两次测试，列出素材。
+给出封面和三页文案，指出哪一句需要补拍才可发布。以「系列选题」为重点，
+解释一处判断及其依据。
+```
+
+**内容编辑为什么这样做**　分开变量更容易知道哪种条件影响体验。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../05-小红书笔记.md)
 
 ---
@@ -938,9 +1343,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../05-小红书笔记.md#english)
 
-# Xiaohongshu posts · 20 choices at three levels
+# Xiaohongshu posts · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t05)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t05)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1388,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Primary keyword | 核心关键词 | Search term most directly naming the subject. | [Search intent](01-搜索意图.md#english) |
-| Information gap | 信息缺口 | Gap between current knowledge and desired information. | [Headline promises](02-标题承诺.md#english) |
-| Cover focal point | 封面焦点 | First attention anchor in a thumbnail. | [Cover copy](03-封面短句.md#english) |
-| Preview snippet | 展开前预览 | Short text visible before opening the full post. | [First two lines](04-开头两行.md#english) |
-| Image–text complementarity | 图文互补 | Images and words contribute different information. | [Image sequence](05-图文分工.md#english) |
-| Firsthand evidence | 体验证据 | Original material supporting firsthand claims. | [Credibility](06-真实体验.md#english) |
-| Engagement rate | 互动率 | Specified interactions divided by a defined exposure base. | [Closing interaction](07-结尾互动.md#english) |
+| [Primary keyword](#en-x01) | 核心关键词 | Search term most directly naming the subject. | [Search intent](01-搜索意图.md#english) |
+| [Information gap](#en-x02) | 信息缺口 | Gap between current knowledge and desired information. | [Headline promises](02-标题承诺.md#english) |
+| [Cover focal point](#en-x03) | 封面焦点 | First attention anchor in a thumbnail. | [Cover copy](03-封面短句.md#english) |
+| [Preview snippet](#en-x04) | 展开前预览 | Short text visible before opening the full post. | [First two lines](04-开头两行.md#english) |
+| [Image–text complementarity](#en-x05) | 图文互补 | Images and words contribute different information. | [Image sequence](05-图文分工.md#english) |
+| [Firsthand evidence](#en-x06) | 体验证据 | Original material supporting firsthand claims. | [Credibility](06-真实体验.md#english) |
+| [Engagement rate](#en-x07) | 互动率 | Specified interactions divided by a defined exposure base. | [Closing interaction](07-结尾互动.md#english) |
+| [Save rate](#en-x08) | 收藏率 | Saves relative to a specified denominator. | [Worked example](#en-x08) |
+| [Cover click-through rate](#en-x09) | 封面点击率 | Share of cover impressions that produce clicks. | [Worked example](#en-x09) |
+| [Alt text](#en-x10) | 替代文本 | Text conveying essential visual information. | [Worked example](#en-x10) |
+| [Hashtag](#en-x11) | 话题标签 | A searchable label grouping posts. | [Worked example](#en-x11) |
+| [Content series](#en-x12) | 系列选题 | Related posts exploring a common need. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t05)
 
@@ -1958,5 +2368,429 @@ List visible changes separately from claims requiring new shots or timing record
 **Professional reasoning · Social editor**　Reenactment differs from original evidence. Unseen steps cannot be presented as documented.
 
 > **Example or check**　Steps demonstrated later.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Primary keyword · 核心关键词
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Search term most directly naming the subject.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose a primary search phrase.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose a primary search phrase. Use it
+once each in title and opening with the A5 size.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose a primary search phrase. Use it
+once each in title and opening with the A5 size. Draft a cover and three
+captions. Flag one claim that needs another photo before publication. Explain
+one decision about Primary keyword and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Size attracts readers with the same fit question.
+
+<a id="en-x02"></a>
+
+### Extension 02　Information gap · 信息缺口
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Gap between current knowledge and desired information.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Pose an unresolved question.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Pose an unresolved question. Ask if the
+zipper closes over three books and answer with photo three.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Pose an unresolved question. Ask if the
+zipper closes over three books and answer with photo three. Draft a cover and
+three captions. Flag one claim that needs another photo before publication.
+Explain one decision about Information gap and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　A question worth swiping for needs a visible payoff.
+
+<a id="en-x03"></a>
+
+### Extension 03　Cover focal point · 封面焦点
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　First attention anchor in a thumbnail.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Select a cover image.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Select a cover image. Keep all three
+spines countable and type away from the zipper.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Select a cover image. Keep all three
+spines countable and type away from the zipper. Draft a cover and three
+captions. Flag one claim that needs another photo before publication. Explain
+one decision about Cover focal point and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　A visible count communicates more than a vague capacity claim.
+
+<a id="en-x04"></a>
+
+### Extension 04　Preview snippet · 展开前预览
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Short text visible before opening the full post.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Draft two preview lines.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Draft two preview lines. Give the
+result first and limit it to notebooks second.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Draft two preview lines. Give the
+result first and limit it to notebooks second. Draft a cover and three
+captions. Flag one claim that needs another photo before publication. Explain
+one decision about Preview snippet and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Early limits survive truncation better.
+
+<a id="en-x05"></a>
+
+### Extension 05　Image–text complementarity · 图文互补
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Images and words contribute different information.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Caption three images.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Caption three images. Add size and
+sequence instead of repeating colors.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Caption three images. Add size and
+sequence instead of repeating colors. Draft a cover and three captions. Flag
+one claim that needs another photo before publication. Explain one decision
+about Image–text complementarity and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Captions supply conditions invisible in one frame.
+
+<a id="en-x06"></a>
+
+### Extension 06　Firsthand evidence · 体验证据
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Original material supporting firsthand claims.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. List photo-supported observations.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. List photo-supported observations.
+Separate fit and closure from untested carrying comfort.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. List photo-supported observations.
+Separate fit and closure from untested carrying comfort. Draft a cover and
+three captions. Flag one claim that needs another photo before publication.
+Explain one decision about Firsthand evidence and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Still photos cannot establish long-term comfort.
+
+<a id="en-x07"></a>
+
+### Extension 07　Engagement rate · 互动率
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Specified interactions divided by a defined exposure base.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Calculate a sample engagement rate.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Calculate a sample engagement rate. Use
+30 likes and 10 saves per 1000 impressions and compute the event rate.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Calculate a sample engagement rate. Use
+30 likes and 10 saves per 1000 impressions and compute the event rate. Draft a
+cover and three captions. Flag one claim that needs another photo before
+publication. Explain one decision about Engagement rate and the evidence
+behind it.
+```
+
+**Professional reasoning · Content editor**　Multiple actions by one person prevent a unique-user reading.
+
+<a id="en-x08"></a>
+
+### Extension 08　Save rate · 收藏率
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Saves relative to a specified denominator.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute saves per hundred impressions.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute saves per hundred impressions.
+Use 10 saves and 1000 impressions and list missing data for a per-read rate.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute saves per hundred impressions.
+Use 10 saves and 1000 impressions and list missing data for a per-read rate.
+Draft a cover and three captions. Flag one claim that needs another photo
+before publication. Explain one decision about Save rate and the evidence
+behind it.
+```
+
+**Professional reasoning · Content editor**　Different denominators change performance comparisons.
+
+<a id="en-x09"></a>
+
+### Extension 09　Cover click-through rate · 封面点击率
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Share of cover impressions that produce clicks.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute cover CTR.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute cover CTR. Use 50 clicks on
+1000 impressions and separate clicks from completions.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Compute cover CTR. Use 50 clicks on
+1000 impressions and separate clicks from completions. Draft a cover and three
+captions. Flag one claim that needs another photo before publication. Explain
+one decision about Cover click-through rate and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　A click measures entry appeal.
+
+<a id="en-x10"></a>
+
+### Extension 10　Alt text · 替代文本
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Text conveying essential visual information.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Write alt text per photo.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Write alt text per photo. Describe
+count and zipper state in reading order.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Write alt text per photo. Describe
+count and zipper state in reading order. Draft a cover and three captions.
+Flag one claim that needs another photo before publication. Explain one
+decision about Alt text and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Readers need the test sequence even without images.
+
+<a id="en-x11"></a>
+
+### Extension 11　Hashtag · 话题标签
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A searchable label grouping posts.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose three hashtags.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose three hashtags. Cover category,
+use and size and remove unrelated trends.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Choose three hashtags. Cover category,
+use and size and remove unrelated trends. Draft a cover and three captions.
+Flag one claim that needs another photo before publication. Explain one
+decision about Hashtag and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Precise labels set accurate expectations.
+
+<a id="en-x12"></a>
+
+### Extension 12　Content series · 系列选题
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Related posts exploring a common need.
+
+**Beginner**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Plan two follow-ups.
+```
+
+**Intermediate**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Plan two follow-ups. Plan separate
+laptop and carrying tests with shot lists.
+```
+
+**Advanced**
+
+```text
+Plan a commuter bag post. Photos show the empty bag, three A5 notebooks inside
+and the zipper closed. No laptop test. Plan two follow-ups. Plan separate
+laptop and carrying tests with shot lists. Draft a cover and three captions.
+Flag one claim that needs another photo before publication. Explain one
+decision about Content series and the evidence behind it.
+```
+
+**Professional reasoning · Content editor**　Separate tests isolate the condition behind each experience.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../05-小红书笔记.md#english)
