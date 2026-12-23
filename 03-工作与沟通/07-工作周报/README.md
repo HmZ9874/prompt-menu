@@ -104,6 +104,8 @@
 
 **交接记录 · Handoff note**　说明已完成、剩余和下一步责任。　[术语表](#zh-terms)
 
+![交接记录示意图，说明已完成、剩余和下一步责任](figures/07-01.png)
+
 **适合**　写交班摘要。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **环比 · Period-over-period change**　与紧邻的上一可比周期比较。　[术语表](#zh-terms)
 
+![环比示意图，与紧邻的上一可比周期比较](figures/07-02.png)
+
 **适合**　概括关单量变化。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [进度同步](#zh-01)
 
 **决策请求 · Decision request**　明确需要谁决定哪件事。　[术语表](#zh-terms)
+
+![决策请求示意图，明确需要谁决定哪件事](figures/07-03.png)
 
 **适合**　写一句资源请求。
 
@@ -219,6 +225,8 @@
 
 **结论先行 · Bottom line up front · BLUF**　开头先交代读者需要判断的重点。　[术语表](#zh-terms)
 
+![结论先行示意图，开头先交代读者需要判断的重点](figures/07-04.png)
+
 **适合**　给馆长写第一句。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [动作变成果](02-动作变成果.md) · [上期比较](#zh-12)
 
 **完成定义 · Definition of done**　判断工作达到完成状态的共同条件。　[术语表](#zh-terms)
+
+![完成定义示意图，判断工作达到完成状态的共同条件](figures/07-05.png)
 
 **适合**　改写已完成十块。
 
@@ -293,6 +303,8 @@
 
 **完成率 · Completion rate**　满足指定完成条件的数量占总量的比例。　[术语表](#zh-terms)
 
+![完成率示意图，满足指定完成条件的数量占总量的比例](figures/07-06.png)
+
 **适合**　说明十比十二代表什么？
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [风险预警](04-风险预警.md) · [员工占座](#zh-14)
 
 **预警阈值 · Warning threshold**　达到某条件就启动提醒或升级。　[术语表](#zh-terms)
+
+![预警阈值示意图，达到某条件就启动提醒或升级](figures/07-07.png)
 
 **适合**　写授权预警。
 
@@ -367,6 +381,8 @@
 
 **应急方案 · Contingency plan**　主方案受阻时可执行的替代安排。　[术语表](#zh-terms)
 
+![应急方案示意图，主方案受阻时可执行的替代安排](figures/07-08.png)
+
 **适合**　比较先印十块与整批等候。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **授权范围 · Scope of authority**　获准执行的行动边界。　[术语表](#zh-terms)
 
+![授权范围示意图，获准执行的行动边界](figures/07-09.png)
+
 **适合**　向负责人申请一项决定。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [下周跟进](07-下周跟进.md) · [报价延迟](#zh-17)
 
 **可追溯性 · Traceability**　从状态记录找回原交付和回执。　[术语表](#zh-terms)
+
+![可追溯性示意图，从状态记录找回原交付和回执](figures/07-10.png)
 
 **适合**　建下周追踪表。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [读者与首句](01-读者与首句.md) · [首句定位](#zh-04)
 
 **状态更新 · Status update**　让团队共享同一时点的进展。　[术语表](#zh-terms)
+
+![状态更新示意图，让团队共享同一时点的进展](figures/07-11.png)
 
 **变化**　如果只向团队同步消息，还要请谁拍板吗？
 
@@ -532,6 +554,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **基期 · Base period**　计算变化时用作参照的时间段。　[术语表](#zh-terms)
 
+![基期示意图，计算变化时用作参照的时间段](figures/07-12.png)
+
 **变化**　若补充上周报名 12 份，能说转化率提高了吗？
 
 **初阶**
@@ -581,6 +605,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-13) · [本页目录](#zh) · [数字口径](03-数字口径.md) · [比例口径](#zh-06)
 
 **去重 · Deduplication**　依据明确标识合并重复记录。　[术语表](#zh-terms)
+
+![去重示意图，依据明确标识合并重复记录](figures/07-13.png)
 
 **变化**　若其中两份是重复提交，容量判断怎么变？
 
@@ -632,6 +658,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **可用容量 · Available capacity**　总容量扣除已占或预留的部分。　[术语表](#zh-terms)
 
+![可用容量示意图，总容量扣除已占或预留的部分](figures/07-14.png)
+
 **变化**　若须预留两个工作人员座位，临界点移到哪？
 
 **初阶**
@@ -681,6 +709,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-15) · [本页目录](#zh) · [方案比较](05-方案比较.md) · [备选范围](#zh-08)
 
 **预算约束 · Budget constraint**　方案必须满足的可用金额上限。　[术语表](#zh-terms)
+
+![预算约束示意图，方案必须满足的可用金额上限](figures/07-15.png)
 
 **变化**　若 B 超出预算，哪条假设可调整？
 
@@ -732,6 +762,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **方案评估 · Options appraisal**　按统一条件衡量各个可执行方案。　[术语表](#zh-terms)
 
+![方案评估示意图，按统一条件衡量各个可执行方案](figures/07-16.png)
+
 **变化**　若报价已齐，怎样把问题改成最终决策？
 
 **初阶**
@@ -781,6 +813,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-17) · [本页目录](#zh) · [下周跟进](07-下周跟进.md) · [闭环记录](#zh-10)
 
 **外部依赖 · External dependency**　任务进展取决于团队外部的输入。　[术语表](#zh-terms)
+
+![外部依赖示意图，任务进展取决于团队外部的输入](figures/07-17.png)
 
 **变化**　若一处迟迟不报价，先汇报什么信息？
 
@@ -836,6 +870,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **互斥分类 · Mutually exclusive categories**　同一时点每项至多进入一类。　[术语表](#zh-terms)
 
+![互斥分类示意图，同一时点每项至多进入一类](figures/07-18.png)
+
 **适合**　检查状态是否加总。
 
 **初阶**
@@ -873,6 +909,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **阻塞项 · Blocker**　使任务当前无法继续的障碍。　[术语表](#zh-terms)
 
+![阻塞项示意图，使任务当前无法继续的障碍](figures/07-19.png)
+
 **适合**　区分待修与待审。
 
 **初阶**
@@ -909,6 +947,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-20) · [本页目录](#zh) · [库存核对](#zh-18)
 
 **变更记录 · Change log**　保留原状态、新状态和变更影响。　[术语表](#zh-terms)
+
+![变更记录示意图，保留原状态、新状态和变更影响](figures/07-20.png)
 
 **适合**　更正全站已上线的误报。
 
@@ -949,6 +989,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　受项目影响或影响项目的人。
 
+![利益相关方示意图，受项目影响或影响项目的人](figures/07-21.png)
+
 **初阶**
 
 ```text
@@ -981,6 +1023,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　可以提交和检查的具体成果。
+
+![交付物示意图，可以提交和检查的具体成果](figures/07-22.png)
 
 **初阶**
 
@@ -1015,6 +1059,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　比率中被计入的目标数量。
 
+![分子示意图，比率中被计入的目标数量](figures/07-23.png)
+
 **初阶**
 
 ```text
@@ -1047,6 +1093,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　尚未解决的风险可能造成的影响。
+
+![风险敞口示意图，尚未解决的风险可能造成的影响](figures/07-24.png)
 
 **初阶**
 
@@ -1082,6 +1130,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　做出选择时放弃的最佳替代价值。
 
+![机会成本示意图，做出选择时放弃的最佳替代价值](figures/07-25.png)
+
 **初阶**
 
 ```text
@@ -1114,6 +1164,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　有权批准具体行动的人。
+
+![决策人示意图，有权批准具体行动的人](figures/07-26.png)
 
 **初阶**
 
@@ -1148,6 +1200,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　有责任人和跟进点的下一步任务。
 
+![行动项示意图，有责任人和跟进点的下一步任务](figures/07-27.png)
+
 **初阶**
 
 ```text
@@ -1180,6 +1234,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　已经开始但尚未完成的工作。
+
+![在制品示意图，已经开始但尚未完成的工作](figures/07-28.png)
 
 **初阶**
 
@@ -1214,6 +1270,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　限制整体产出的环节。
 
+![瓶颈示意图，限制整体产出的环节](figures/07-29.png)
+
 **初阶**
 
 ```text
@@ -1246,6 +1304,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用来判断阶段结果是否达成的重要节点。
+
+![里程碑示意图，用来判断阶段结果是否达成的重要节点](figures/07-30.png)
 
 **初阶**
 
@@ -1280,6 +1340,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 
 **通俗解释**　达到完成标准之前还要做的工作。
 
+![剩余工作量示意图，达到完成标准之前还要做的工作](figures/07-31.png)
+
 **初阶**
 
 ```text
@@ -1312,6 +1374,8 @@ B 容纳 25 人，费用和实际到场人数未知。
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　问题超过当前权限时交给谁处理。
+
+![升级机制示意图，问题超过当前权限时交给谁处理](figures/07-32.png)
 
 **初阶**
 
@@ -1448,6 +1512,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Handoff note · 交接记录**　Record completed work, open items and ownership.　[Glossary](#en-terms)
 
+![Handoff note — Record completed work, open items and ownership](figures/07-01.png)
+
 **Use for**　Write a shift handoff.
 
 **Beginner**
@@ -1491,6 +1557,8 @@ use it.
 
 **Period-over-period change · 环比**　Compare with the immediately preceding comparable period.　[Glossary](#en-terms)
 
+![Period-over-period change — Compare with the immediately preceding comparable period](figures/07-02.png)
+
 **Use for**　Summarize closure change.
 
 **Beginner**
@@ -1533,6 +1601,8 @@ use it.
 [简体中文](#zh-03) · [Contents](#english) · [Progress](#en-01)
 
 **Decision request · 决策请求**　Name the decision and its owner.　[Glossary](#en-terms)
+
+![Decision request — Name the decision and its owner](figures/07-03.png)
 
 **Use for**　Draft one resource request.
 
@@ -1581,6 +1651,8 @@ use it.
 
 **Bottom line up front · BLUF · 结论先行**　Lead with the point requiring attention.　[Glossary](#en-terms)
 
+![Bottom line up front · BLUF — Lead with the point requiring attention](figures/07-04.png)
+
 **Use for**　Open for the director.
 
 **Beginner**
@@ -1621,6 +1693,8 @@ must wait.
 [简体中文](#zh-05) · [Contents](#english) · [Results and activities](02-动作变成果.md#english) · [Prior period](#en-12)
 
 **Definition of done · 完成定义**　Shared criteria for declaring work complete.　[Glossary](#en-terms)
+
+![Definition of done — Shared criteria for declaring work complete](figures/07-05.png)
 
 **Use for**　Rewrite “ten panels finished”.
 
@@ -1663,6 +1737,8 @@ must wait.
 
 **Completion rate · 完成率**　Fraction meeting the stated completion criteria.　[Glossary](#en-terms)
 
+![Completion rate — Fraction meeting the stated completion criteria](figures/07-06.png)
+
 **Use for**　Explain ten out of twelve.
 
 **Beginner**
@@ -1703,6 +1779,8 @@ must wait.
 [简体中文](#zh-07) · [Contents](#english) · [Risk thresholds](04-风险预警.md#english) · [Staff seating](#en-14)
 
 **Warning threshold · 预警阈值**　A condition triggering notification or escalation.　[Glossary](#en-terms)
+
+![Warning threshold — A condition triggering notification or escalation](figures/07-07.png)
 
 **Use for**　Draft a permissions alert.
 
@@ -1747,6 +1825,8 @@ must wait.
 
 **Contingency plan · 应急方案**　A fallback if the main plan is blocked.　[Glossary](#en-terms)
 
+![Contingency plan — A fallback if the main plan is blocked](figures/07-08.png)
+
 **Use for**　Compare partial printing with waiting.
 
 **Beginner**
@@ -1790,6 +1870,8 @@ must wait.
 
 **Scope of authority · 授权范围**　Limits of the actions approved.　[Glossary](#en-terms)
 
+![Scope of authority — Limits of the actions approved](figures/07-09.png)
+
 **Use for**　Request one decision.
 
 **Beginner**
@@ -1830,6 +1912,8 @@ must wait.
 [简体中文](#zh-10) · [Contents](#english) · [Next week's work](07-下周跟进.md#english) · [Delayed quote](#en-17)
 
 **Traceability · 可追溯性**　Follow a status back to delivery and receipt.　[Glossary](#en-terms)
+
+![Traceability — Follow a status back to delivery and receipt](figures/07-10.png)
 
 **Use for**　Make a follow-up log.
 
@@ -1875,6 +1959,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Audience and opening](01-读者与首句.md#english) · [Lead line](#en-04)
 
 **Status update · 状态更新**　Share a snapshot of current progress.　[Glossary](#en-terms)
+
+![Status update — Share a snapshot of current progress](figures/07-11.png)
 
 **Change**　Who needs to decide in a status-only update?
 
@@ -1931,6 +2017,8 @@ Say who will decide and what information is pending. Save the request for that p
 
 **Base period · 基期**　The period used as the comparison reference.　[Glossary](#en-terms)
 
+![Base period — The period used as the comparison reference](figures/07-12.png)
+
 **Change**　What if last week had 12 submissions?
 
 **Beginner**
@@ -1986,6 +2074,8 @@ With comparable counts, submissions rose 50%. Conversion still requires visitor 
 
 **Deduplication · 去重**　Resolve duplicate records using a defined key.　[Glossary](#en-terms)
 
+![Deduplication — Resolve duplicate records using a defined key](figures/07-13.png)
+
 **Change**　What if two are duplicates?
 
 **Beginner**
@@ -2038,6 +2128,8 @@ Removing two redundant entries leaves 16. If all attend, A lacks one seat and B 
 
 **Available capacity · 可用容量**　Total capacity less occupied or reserved units.　[Glossary](#en-terms)
 
+![Available capacity — Total capacity less occupied or reserved units](figures/07-14.png)
+
 **Change**　What if two seats are reserved for staff?
 
 **Beginner**
@@ -2089,6 +2181,8 @@ If staff count toward capacity, A has 13 participant seats. Act on the 14th.
 [简体中文](#zh-15) · [Contents](#english) · [Option comparison](05-方案比较.md#english) · [Scope alternative](#en-08)
 
 **Budget constraint · 预算约束**　A spending ceiling that a plan must meet.　[Glossary](#en-terms)
+
+![Budget constraint — A spending ceiling that a plan must meet](figures/07-15.png)
 
 **Change**　What if B costs too much?
 
@@ -2145,6 +2239,8 @@ Check if staggered attendance or a different venue is possible. Don't assume no-
 
 **Options appraisal · 方案评估**　Assess feasible alternatives against consistent criteria.　[Glossary](#en-terms)
 
+![Options appraisal — Assess feasible alternatives against consistent criteria](figures/07-16.png)
+
 **Change**　What if quotes are already in?
 
 **Beginner**
@@ -2196,6 +2292,8 @@ Present the prices, time slots and capacity. Specify which option needs approval
 [简体中文](#zh-17) · [Contents](#english) · [Next week's work](07-下周跟进.md#english) · [Follow-through](#en-10)
 
 **External dependency · 外部依赖**　Progress depends on input outside the team.　[Glossary](#en-terms)
+
+![External dependency — Progress depends on input outside the team](figures/07-17.png)
 
 **Change**　What if one venue doesn't reply?
 
@@ -2256,6 +2354,8 @@ Report the other quote, impact of the missing one and next follow-up. Silence do
 
 **Mutually exclusive categories · 互斥分类**　Each item belongs to at most one category at a time.　[Glossary](#en-terms)
 
+![Mutually exclusive categories — Each item belongs to at most one category at a time](figures/07-18.png)
+
 **Use for**　Check the page totals.
 
 **Beginner**
@@ -2296,6 +2396,8 @@ Show one move from revision to live and reconcile the three counts.
 
 **Blocker · 阻塞项**　An obstacle preventing further progress.　[Glossary](#en-terms)
 
+![Blocker — An obstacle preventing further progress](figures/07-19.png)
+
 **Use for**　Separate rework and review.
 
 **Beginner**
@@ -2335,6 +2437,8 @@ Show one move from revision to live and reconcile the three counts.
 [简体中文](#zh-20) · [Contents](#english) · [Inventory](#en-18)
 
 **Change log · 变更记录**　Track previous state, current state and impact.　[Glossary](#en-terms)
+
+![Change log — Track previous state, current state and impact](figures/07-20.png)
 
 **Use for**　Correct a full launch claim.
 
@@ -2380,6 +2484,8 @@ Show one move from revision to live and reconcile the three counts.
 
 **Plain meaning**　Someone affected by or influencing a project.
 
+![Stakeholder — Someone affected by or influencing a project](figures/07-21.png)
+
 **Beginner**
 
 ```text
@@ -2414,6 +2520,8 @@ Explain one decision about Stakeholder and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A tangible output ready for review.
+
+![Deliverable — A tangible output ready for review](figures/07-22.png)
 
 **Beginner**
 
@@ -2450,6 +2558,8 @@ Explain one decision about Deliverable and the evidence behind it.
 
 **Plain meaning**　Target count in a ratio.
 
+![Numerator — Target count in a ratio](figures/07-23.png)
+
 **Beginner**
 
 ```text
@@ -2484,6 +2594,8 @@ decision about Numerator and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Potential impact of an outstanding risk.
+
+![Risk exposure — Potential impact of an outstanding risk](figures/07-24.png)
 
 **Beginner**
 
@@ -2521,6 +2633,8 @@ evidence behind it.
 
 **Plain meaning**　Value of the best forgone alternative.
 
+![Opportunity cost — Value of the best forgone alternative](figures/07-25.png)
+
 **Beginner**
 
 ```text
@@ -2557,6 +2671,8 @@ evidence behind it.
 
 **Plain meaning**　Person authorized to approve an action.
 
+![Decision maker — Person authorized to approve an action](figures/07-26.png)
+
 **Beginner**
 
 ```text
@@ -2591,6 +2707,8 @@ Explain one decision about Decision maker and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Next task with an owner and follow-up point.
+
+![Action item — Next task with an owner and follow-up point](figures/07-27.png)
 
 **Beginner**
 
@@ -2627,6 +2745,8 @@ approval. Explain one decision about Action item and the evidence behind it.
 
 **Plain meaning**　Work started but unfinished.
 
+![Work in progress — Work started but unfinished](figures/07-28.png)
+
 **Beginner**
 
 ```text
@@ -2661,6 +2781,8 @@ Explain one decision about Work in progress and the evidence behind it.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　The stage limiting overall throughput.
+
+![Bottleneck — The stage limiting overall throughput](figures/07-29.png)
 
 **Beginner**
 
@@ -2697,6 +2819,8 @@ approval. Explain one decision about Bottleneck and the evidence behind it.
 
 **Plain meaning**　A checkpoint tied to a project outcome.
 
+![Milestone — A checkpoint tied to a project outcome](figures/07-30.png)
+
 **Beginner**
 
 ```text
@@ -2732,6 +2856,8 @@ Explain one decision about Milestone and the evidence behind it.
 
 **Plain meaning**　Work still needed to meet the finish criteria.
 
+![Remaining work — Work still needed to meet the finish criteria](figures/07-31.png)
+
 **Beginner**
 
 ```text
@@ -2766,6 +2892,8 @@ Explain one decision about Remaining work and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　How unresolved issues reach someone with authority.
+
+![Escalation path — How unresolved issues reach someone with authority](figures/07-32.png)
 
 **Beginner**
 

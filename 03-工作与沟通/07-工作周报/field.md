@@ -92,6 +92,8 @@
 
 **通俗解释**　尚未完成的需求数。
 
+![积压量示意图，尚未完成的需求数](figures/07-33.png)
+
 **初阶**
 
 ```text
@@ -125,6 +127,8 @@ B周二9时开工，周五9时仍未交。算期末未结量。写周报一句�
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　单位时间完成件数。
+
+![吞吐量示意图，单位时间完成件数](figures/07-34.png)
 
 **初阶**
 
@@ -160,6 +164,8 @@ B周二9时开工，周五9时仍未交。只计本周关闭。写周报一句�
 
 **通俗解释**　开工到完成的用时。
 
+![周期时间示意图，开工到完成的用时](figures/07-35.png)
+
 **初阶**
 
 ```text
@@ -193,6 +199,8 @@ B周二9时开工，周五9时仍未交。算A耗时。写周报一句和核对�
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　提出到交付的时间。
+
+![前置时间示意图，提出到交付的时间](figures/07-36.png)
 
 **初阶**
 
@@ -228,6 +236,8 @@ B周二9时开工，周五9时仍未交。索取A提出日。写周报一句和�
 
 **通俗解释**　未完事项已持续的时间。
 
+![工作项年龄示意图，未完事项已持续的时间](figures/07-37.png)
+
 **初阶**
 
 ```text
@@ -261,6 +271,8 @@ B周二9时开工，周五9时仍未交。算B截至周五的年龄。写周报�
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　同时进行件数的限制。
+
+![在制品上限示意图，同时进行件数的限制](figures/07-38.png)
 
 **初阶**
 
@@ -296,6 +308,8 @@ B周二9时开工，周五9时仍未交。询问实际在做件数。写周报�
 
 **通俗解释**　完成数减新增数。
 
+![净消化量示意图，完成数减新增数](figures/07-39.png)
+
 **初阶**
 
 ```text
@@ -329,6 +343,8 @@ B周二9时开工，周五9时仍未交。标本周净减少。写周报一句�
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　需重做事项占比。
+
+![返工率示意图，需重做事项占比](figures/07-40.png)
 
 **初阶**
 
@@ -364,6 +380,8 @@ B周二9时开工，周五9时仍未交。索取返工件数和基数。写周�
 
 **通俗解释**　按约交付的比例。
 
+![准时交付率示意图，按约交付的比例](figures/07-41.png)
+
 **初阶**
 
 ```text
@@ -397,6 +415,8 @@ B周二9时开工，周五9时仍未交。索取承诺日期。写周报一句�
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　剩余量随时间变化。
+
+![燃尽图示意图，剩余量随时间变化](figures/07-42.png)
 
 **初阶**
 
@@ -432,6 +452,8 @@ B周二9时开工，周五9时仍未交。标出首尾和缺失日期。写周�
 
 **通俗解释**　累计完成与总范围走势。
 
+![燃起图示意图，累计完成与总范围走势](figures/07-43.png)
+
 **初阶**
 
 ```text
@@ -465,6 +487,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　全部批准工作的预算。
+
+![完工预算示意图，全部批准工作的预算](figures/07-44.png)
 
 **初阶**
 
@@ -500,6 +524,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　截至目前计划工作的预算。
 
+![计划价值示意图，截至目前计划工作的预算](figures/07-45.png)
+
 **初阶**
 
 ```text
@@ -533,6 +559,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　完成工作的预算价值。
+
+![挣值示意图，完成工作的预算价值](figures/07-46.png)
 
 **初阶**
 
@@ -568,6 +596,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　完成相关工作已用资源。
 
+![实际成本示意图，完成相关工作已用资源](figures/07-47.png)
+
 **初阶**
 
 ```text
@@ -601,6 +631,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　挣值减计划价值。
+
+![进度偏差示意图，挣值减计划价值](figures/07-48.png)
 
 **初阶**
 
@@ -636,6 +668,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　挣值减实际成本。
 
+![成本偏差示意图，挣值减实际成本](figures/07-49.png)
+
 **初阶**
 
 ```text
@@ -669,6 +703,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　挣值除以计划价值。
+
+![进度绩效指数示意图，挣值除以计划价值](figures/07-50.png)
 
 **初阶**
 
@@ -705,6 +741,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　挣值除以实际成本。
 
+![成本绩效指数示意图，挣值除以实际成本](figures/07-51.png)
+
 **初阶**
 
 ```text
@@ -740,6 +778,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　预计最终总投入。
 
+![完工估算示意图，预计最终总投入](figures/07-52.png)
+
 **初阶**
 
 ```text
@@ -773,6 +813,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　完成余项预计再花的量。
+
+![尚需估算示意图，完成余项预计再花的量](figures/07-53.png)
 
 **初阶**
 
@@ -808,6 +850,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　跟踪已发生事项。
 
+![问题日志示意图，跟踪已发生事项](figures/07-54.png)
+
 **初阶**
 
 ```text
@@ -839,6 +883,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　记录潜在事件和应对。
+
+![风险登记册示意图，记录潜在事件和应对](figures/07-55.png)
 
 **初阶**
 
@@ -872,6 +918,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　持续跟踪风险的人。
 
+![风险责任人示意图，持续跟踪风险的人](figures/07-56.png)
+
 **初阶**
 
 ```text
@@ -903,6 +951,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　启动应对的信号。
+
+![触发条件示意图，启动应对的信号](figures/07-57.png)
 
 **初阶**
 
@@ -936,6 +986,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　提前降低概率或影响。
 
+![缓解措施示意图，提前降低概率或影响](figures/07-58.png)
+
 **初阶**
 
 ```text
@@ -968,6 +1020,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　记录决定及依据。
 
+![决策日志示意图，记录决定及依据](figures/07-59.png)
+
 **初阶**
 
 ```text
@@ -999,6 +1053,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　执行、负责、咨询、知会的分工表。
+
+![责任分配矩阵示意图，执行、负责、咨询、知会的分工表](figures/07-60.png)
 
 **初阶**
 
@@ -1033,6 +1089,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 
 **通俗解释**　会制约交付的条件。
 
+![关键依赖示意图，会制约交付的条件](figures/07-61.png)
+
 **初阶**
 
 ```text
@@ -1064,6 +1122,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　针对问题原因的改进。
+
+![纠正措施示意图，针对问题原因的改进](figures/07-62.png)
 
 **初阶**
 
@@ -1097,6 +1157,8 @@ B周二9时开工，周五9时仍未交。分画范围与累计完成。写周�
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　可复用的项目经验。
+
+![经验教训示意图，可复用的项目经验](figures/07-63.png)
 
 **初阶**
 
@@ -1220,6 +1282,8 @@ Further reading　[Kanban Guide](https://kanbanguides.org/the-kanban-guide) · [
 
 **Plain meaning**　Outstanding requests.
 
+![Backlog size — Outstanding requests](figures/07-33.png)
+
 **Beginner**
 
 ```text
@@ -1254,6 +1318,8 @@ Explain the choice of “Backlog size” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Completions per period.
+
+![Throughput — Completions per period](figures/07-34.png)
 
 **Beginner**
 
@@ -1290,6 +1356,8 @@ Explain the choice of “Throughput” and show where this rule could fail.
 
 **Plain meaning**　Start-to-finish duration.
 
+![Cycle time — Start-to-finish duration](figures/07-35.png)
+
 **Beginner**
 
 ```text
@@ -1324,6 +1392,8 @@ of “Cycle time” and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Request-to-delivery time.
+
+![Lead time — Request-to-delivery time](figures/07-36.png)
 
 **Beginner**
 
@@ -1361,6 +1431,8 @@ fail.
 
 **Plain meaning**　Elapsed time of active work.
 
+![Work item age — Elapsed time of active work](figures/07-37.png)
+
 **Beginner**
 
 ```text
@@ -1396,6 +1468,8 @@ Explain the choice of “Work item age” and show where this rule could fail.
 
 **Plain meaning**　Cap on active work.
 
+![WIP limit — Cap on active work](figures/07-38.png)
+
 **Beginner**
 
 ```text
@@ -1430,6 +1504,8 @@ Explain the choice of “WIP limit” and show where this rule could fail.
 [中文](#zh-p07) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Closures less arrivals.
+
+![Net backlog reduction — Closures less arrivals](figures/07-39.png)
 
 **Beginner**
 
@@ -1467,6 +1543,8 @@ fail.
 
 **Plain meaning**　Share needing repeat work.
 
+![Rework rate — Share needing repeat work](figures/07-40.png)
+
 **Beginner**
 
 ```text
@@ -1501,6 +1579,8 @@ Explain the choice of “Rework rate” and show where this rule could fail.
 [中文](#zh-p09) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Share delivered on time.
+
+![On-time delivery rate — Share delivered on time](figures/07-41.png)
 
 **Beginner**
 
@@ -1538,6 +1618,8 @@ fail.
 
 **Plain meaning**　Remaining work over time.
 
+![Burndown — Remaining work over time](figures/07-42.png)
+
 **Beginner**
 
 ```text
@@ -1573,6 +1655,8 @@ fail.
 [中文](#zh-p11) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Cumulative delivery against scope.
+
+![Burnup — Cumulative delivery against scope](figures/07-43.png)
 
 **Beginner**
 
@@ -1610,6 +1694,8 @@ fail.
 
 **Plain meaning**　Total authorized work budget.
 
+![Budget at completion (BAC) — Total authorized work budget](figures/07-44.png)
+
 **Beginner**
 
 ```text
@@ -1645,6 +1731,8 @@ choice of “Budget at completion (BAC)” and show where this rule could fail.
 
 **Plain meaning**　Budgeted work scheduled.
 
+![Planned value (PV) — Budgeted work scheduled](figures/07-45.png)
+
 **Beginner**
 
 ```text
@@ -1678,6 +1766,8 @@ choice of “Planned value (PV)” and show where this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Budgeted value completed.
+
+![Earned value (EV) — Budgeted value completed](figures/07-46.png)
 
 **Beginner**
 
@@ -1713,6 +1803,8 @@ choice of “Earned value (EV)” and show where this rule could fail.
 
 **Plain meaning**　Actual resources spent.
 
+![Actual cost (AC) — Actual resources spent](figures/07-47.png)
+
 **Beginner**
 
 ```text
@@ -1746,6 +1838,8 @@ choice of “Actual cost (AC)” and show where this rule could fail.
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　EV minus PV.
+
+![Schedule variance (SV) — EV minus PV](figures/07-48.png)
 
 **Beginner**
 
@@ -1781,6 +1875,8 @@ choice of “Schedule variance (SV)” and show where this rule could fail.
 
 **Plain meaning**　EV minus AC.
 
+![Cost variance (CV) — EV minus AC](figures/07-49.png)
+
 **Beginner**
 
 ```text
@@ -1814,6 +1910,8 @@ choice of “Cost variance (CV)” and show where this rule could fail.
 [中文](#zh-p18) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　EV divided by PV.
+
+![Schedule performance index (SPI) — EV divided by PV](figures/07-50.png)
 
 **Beginner**
 
@@ -1849,6 +1947,8 @@ interpretation. Separate budget units from days. Explain the choice of
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　EV divided by AC.
+
+![Cost performance index (CPI) — EV divided by AC](figures/07-51.png)
 
 **Beginner**
 
@@ -1886,6 +1986,8 @@ this rule could fail.
 
 **Plain meaning**　Projected total spend.
 
+![Estimate at completion (EAC) — Projected total spend](figures/07-52.png)
+
 **Beginner**
 
 ```text
@@ -1921,6 +2023,8 @@ where this rule could fail.
 [中文](#zh-p21) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Expected remaining spend.
+
+![Estimate to complete (ETC) — Expected remaining spend](figures/07-53.png)
 
 **Beginner**
 
@@ -1958,6 +2062,8 @@ rule could fail.
 
 **Plain meaning**　Record of actual issues.
 
+![Issue log — Record of actual issues](figures/07-54.png)
+
 **Beginner**
 
 ```text
@@ -1992,6 +2098,8 @@ Explain the choice of “Issue log” and show where this rule could fail.
 [中文](#zh-p23) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Potential events and responses.
+
+![Risk register — Potential events and responses](figures/07-55.png)
 
 **Beginner**
 
@@ -2028,6 +2136,8 @@ Explain the choice of “Risk register” and show where this rule could fail.
 
 **Plain meaning**　Person monitoring a risk.
 
+![Risk owner — Person monitoring a risk](figures/07-56.png)
+
 **Beginner**
 
 ```text
@@ -2062,6 +2172,8 @@ Explain the choice of “Risk owner” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Signal to act.
+
+![Trigger — Signal to act](figures/07-57.png)
 
 **Beginner**
 
@@ -2098,6 +2210,8 @@ Explain the choice of “Trigger” and show where this rule could fail.
 
 **Plain meaning**　Action reducing likelihood or impact.
 
+![Mitigation — Action reducing likelihood or impact](figures/07-58.png)
+
 **Beginner**
 
 ```text
@@ -2132,6 +2246,8 @@ the choice of “Mitigation” and show where this rule could fail.
 [中文](#zh-p27) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Decision and rationale record.
+
+![Decision log — Decision and rationale record](figures/07-59.png)
 
 **Beginner**
 
@@ -2169,6 +2285,8 @@ could fail.
 
 **Plain meaning**　Responsible, accountable, consulted and informed roles.
 
+![RACI matrix — Responsible, accountable, consulted and informed roles](figures/07-60.png)
+
 **Beginner**
 
 ```text
@@ -2204,6 +2322,8 @@ fail.
 [中文](#zh-p29) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Prerequisite constraining delivery.
+
+![Critical dependency — Prerequisite constraining delivery](figures/07-61.png)
 
 **Beginner**
 
@@ -2241,6 +2361,8 @@ fail.
 
 **Plain meaning**　Change addressing a cause.
 
+![Corrective action — Change addressing a cause](figures/07-62.png)
+
 **Beginner**
 
 ```text
@@ -2276,6 +2398,8 @@ rule could fail.
 [中文](#zh-p31) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Reusable project learning.
+
+![Lessons learned — Reusable project learning](figures/07-63.png)
 
 **Beginner**
 
