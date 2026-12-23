@@ -6,6 +6,8 @@
 
 # 技能学习 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t11)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[独立作品](#zh-01) · [解决卡点](#zh-02) · [模拟考核](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[只做签到](#zh-11) · [整行错位](#zh-12) · [时间并列](#zh-13) · [练习减半](#zh-14) · [状态为空](#zh-15) · [复测失败](#zh-16) · [同事复做](#zh-17)
 
 **交付前检查**　[示范撤除](#zh-18) · [找错练习](#zh-19) · [跨题复做](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [独立表现](#zh-01) | Independent performance | 撤掉提示后独自完成任务的能力。 | 独立作品 |
+| [分解练习](#zh-02) | Part practice | 单练整项技能中卡住的一段。 | 解决卡点 |
+| [模拟考核](#zh-03) | Mock assessment | 按正式任务的时间和标准预演。 | 模拟考核 |
+| [学习成果](#zh-04) | Learning outcome | 学习后能实际展示的能力。 | 成果定义 |
+| [诊断性评价](#zh-05) | Diagnostic assessment | 开始前找出已有能力和薄弱环节。 | 起点诊断 |
+| [先备技能](#zh-06) | Prerequisite skill | 学下一步之前必须具备的能力。 | 依赖顺序 |
+| [刻意练习](#zh-07) | Deliberate practice | 针对具体弱点反复练习并获取反馈。 | 刻意练习 |
+| [形成性反馈](#zh-08) | Formative feedback | 在学习过程中给出下一次改正的线索。 | 反馈纠偏 |
+| [间隔练习](#zh-09) | Spaced practice | 把多次练习分散到不同时间。 | 间隔练习 |
+| [盲听测试](#zh-10) | Blind listening test | 隐藏文字等提示，仅凭声音判断。 | 盲听验收 |
+| [任务分析](#zh-11) | Task analysis | 把目标拆成必要动作和先后条件。 | 只做签到 |
+| [行完整性](#zh-12) | Row integrity | 排序后同一条记录的字段仍在一起。 | 整行错位 |
+| [冲突消解](#zh-13) | Conflict resolution | 处理同一对象出现的互斥记录。 | 时间并列 |
+| [单项练习](#zh-14) | Practice item | 能完整练到目标动作的一道小题。 | 练习减半 |
+| [缺失值](#zh-15) | Missing value | 本应记录却未提供的值。 | 状态为空 |
+| [补救教学](#zh-16) | Remedial instruction | 针对未掌握的先备步骤重新教学。 | 复测失败 |
+| [可复现性](#zh-17) | Reproducibility | 别人按相同输入和步骤得到一致结果。 | 同事复做 |
+| [支架渐撤](#zh-18) | Scaffold fading | 逐步减少示范、清单等外部帮助。 | 示范撤除 |
+| [错误分析](#zh-19) | Error analysis | 定位错误类型并追查形成过程。 | 找错练习 |
+| [迁移测验](#zh-20) | Transfer test | 换一份陌生材料检验能否独立应用。 | 跨题复做 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 达标标准 | Mastery criterion | 判断已掌握技能的可观察要求。 | [成果定义](01-成果定义.md#zh) |
+| 起点水平 | Baseline performance | 训练开始前的表现。 | [起点诊断](02-起点诊断.md#zh) |
+| 技能层级 | Skill hierarchy | 基础动作对复杂任务的支撑关系。 | [技能依赖](03-技能依赖.md#zh) |
+| 提取练习 | Retrieval practice | 不看答案主动回忆和执行。 | [练习设计](04-练习设计.md#zh) |
+| 纠正性反馈 | Corrective feedback | 指出错误并给出正确操作线索。 | [反馈纠错](05-反馈纠错.md#zh) |
+| 保持测验 | Retention test | 隔一段时间再检查是否仍会。 | [间隔复习](06-间隔复习.md#zh) |
+| 评分量规 | Rubric | 给各个表现等级规定判断条件。 | [独立验收](07-独立验收.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t11)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　独立作品
 
 [English](#en-01) · [本页目录](#zh) · [解决卡点](#zh-02)
+
+**独立表现 · Independent performance**　撤掉提示后独自完成任务的能力。　[术语表](#zh-terms)
 
 **适合**　安排交付一段录音。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [模拟考核](#zh-03)
 
+**分解练习 · Part practice**　单练整项技能中卡住的一段。　[术语表](#zh-terms)
+
 **适合**　解决说到一半卡住。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　模拟考核
 
 [English](#en-03) · [本页目录](#zh) · [独立作品](#zh-01)
+
+**模拟考核 · Mock assessment**　按正式任务的时间和标准预演。　[术语表](#zh-terms)
 
 **适合**　设计限时演练。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [成果定义](01-成果定义.md) · [只做签到](#zh-11)
 
+**学习成果 · Learning outcome**　学习后能实际展示的能力。　[术语表](#zh-terms)
+
 **适合**　写成片验收条目。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　起点诊断
 
 [English](#en-05) · [本页目录](#zh) · [起点诊断](02-起点诊断.md) · [整行错位](#zh-12)
+
+**诊断性评价 · Diagnostic assessment**　开始前找出已有能力和薄弱环节。　[术语表](#zh-terms)
 
 **适合**　给五分钟摸底任务。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [技能依赖](03-技能依赖.md) · [时间并列](#zh-13)
 
+**先备技能 · Prerequisite skill**　学下一步之前必须具备的能力。　[术语表](#zh-terms)
+
 **适合**　排剪辑入门顺序。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　刻意练习
 
 [English](#en-07) · [本页目录](#zh) · [练习设计](04-练习设计.md) · [练习减半](#zh-14)
+
+**刻意练习 · Deliberate practice**　针对具体弱点反复练习并获取反馈。　[术语表](#zh-terms)
 
 **适合**　练一句话内的停顿。
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [反馈纠错](05-反馈纠错.md) · [状态为空](#zh-15)
 
+**形成性反馈 · Formative feedback**　在学习过程中给出下一次改正的线索。　[术语表](#zh-terms)
+
 **适合**　检查切口突兀。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [间隔复习](06-间隔复习.md) · [复测失败](#zh-16)
 
+**间隔练习 · Spaced practice**　把多次练习分散到不同时间。　[术语表](#zh-terms)
+
 **适合**　排三次复练。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　盲听验收
 
 [English](#en-10) · [本页目录](#zh) · [独立验收](07-独立验收.md) · [同事复做](#zh-17)
+
+**盲听测试 · Blind listening test**　隐藏文字等提示，仅凭声音判断。　[术语表](#zh-terms)
 
 **适合**　让同伴验收。
 
@@ -401,6 +468,8 @@
 ### 11　只做签到
 
 [English](#en-11) · [本页目录](#zh) · [成果定义](01-成果定义.md) · [成果定义](#zh-04)
+
+**任务分析 · Task analysis**　把目标拆成必要动作和先后条件。　[术语表](#zh-terms)
 
 **变化**　把目标换成只打印签到名单，哪些技能可推迟？
 
@@ -450,6 +519,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [起点诊断](02-起点诊断.md) · [起点诊断](#zh-05)
 
+**行完整性 · Row integrity**　排序后同一条记录的字段仍在一起。　[术语表](#zh-terms)
+
 **变化**　若筛选正确但行错位，先回到哪一步？
 
 **初阶**
@@ -497,6 +568,8 @@
 ### 13　时间并列
 
 [English](#en-13) · [本页目录](#zh) · [技能依赖](03-技能依赖.md) · [依赖顺序](#zh-06)
+
+**冲突消解 · Conflict resolution**　处理同一对象出现的互斥记录。　[术语表](#zh-terms)
 
 **变化**　同一编号两次更新时间相同，为什么要先核实？
 
@@ -546,6 +619,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [练习设计](04-练习设计.md) · [刻意练习](#zh-07)
 
+**单项练习 · Practice item**　能完整练到目标动作的一道小题。　[术语表](#zh-terms)
+
 **变化**　若只有十分钟，能缩小数据量而保留独立练习吗？
 
 **初阶**
@@ -593,6 +668,8 @@
 ### 15　状态为空
 
 [English](#en-15) · [本页目录](#zh) · [反馈纠错](05-反馈纠错.md) · [反馈纠偏](#zh-08)
+
+**缺失值 · Missing value**　本应记录却未提供的值。　[术语表](#zh-terms)
 
 **变化**　如果分歧都出现在空白状态，先澄清哪条规则？
 
@@ -642,6 +719,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [间隔复习](06-间隔复习.md) · [间隔练习](#zh-09)
 
+**补救教学 · Remedial instruction**　针对未掌握的先备步骤重新教学。　[术语表](#zh-terms)
+
 **变化**　若连续两次复测都错，减少哪个新任务？
 
 **初阶**
@@ -689,6 +768,8 @@
 ### 17　同事复做
 
 [English](#en-17) · [本页目录](#zh) · [独立验收](07-独立验收.md) · [盲听验收](#zh-10)
+
+**可复现性 · Reproducibility**　别人按相同输入和步骤得到一致结果。　[术语表](#zh-terms)
 
 **变化**　让同事只看操作记录复做，他会在哪一步卡住？
 
@@ -742,6 +823,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [找错练习](#zh-19)
 
+**支架渐撤 · Scaffold fading**　逐步减少示范、清单等外部帮助。　[术语表](#zh-terms)
+
 **适合**　从跟做到独立制作。
 
 **初阶**
@@ -777,6 +860,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [跨题复做](#zh-20)
 
+**错误分析 · Error analysis**　定位错误类型并追查形成过程。　[术语表](#zh-terms)
+
 **适合**　给一张故意出错的图表描述。
 
 **初阶**
@@ -811,6 +896,8 @@
 ### 20　跨题复做
 
 [English](#en-20) · [本页目录](#zh) · [示范撤除](#zh-18)
+
+**迁移测验 · Transfer test**　换一份陌生材料检验能否独立应用。　[术语表](#zh-terms)
 
 **适合**　换成到馆人次再做。
 
@@ -853,6 +940,8 @@
 
 # Learning a skill · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t11)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Independent work](#en-01) · [Fix a bottleneck](#en-02) · [Mock assessment](#en-03)
@@ -862,6 +951,51 @@
 **Change a constraint**　[Print only](#en-11) · [Row misalignment](#en-12) · [Tied timestamps](#en-13) · [Half session](#en-14) · [Missing status](#en-15) · [Repeated failure](#en-16) · [Peer reproduction](#en-17)
 
 **Check before delivery**　[Fade support](#en-18) · [Error spotting](#en-19) · [Rebuild](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Independent performance](#en-01) | 独立表现 | Ability to finish a task without prompts. | Independent work |
+| [Part practice](#en-02) | 分解练习 | Rehearse a difficult component separately. | Fix a bottleneck |
+| [Mock assessment](#en-03) | 模拟考核 | Rehearse under target timing and scoring criteria. | Mock assessment |
+| [Learning outcome](#en-04) | 学习成果 | A capability learners can demonstrate after training. | Completion target |
+| [Diagnostic assessment](#en-05) | 诊断性评价 | Identify existing skills and gaps before training. | Baseline |
+| [Prerequisite skill](#en-06) | 先备技能 | A skill required before the next task. | Dependencies |
+| [Deliberate practice](#en-07) | 刻意练习 | Repeated targeted work on a weakness with feedback. | Targeted drill |
+| [Formative feedback](#en-08) | 形成性反馈 | Guidance during learning that informs the next attempt. | Corrective feedback |
+| [Spaced practice](#en-09) | 间隔练习 | Distribute practice across separate sessions. | Spaced practice |
+| [Blind listening test](#en-10) | 盲听测试 | Assess sound without transcript or other cues. | Listening test |
+| [Task analysis](#en-11) | 任务分析 | Break a goal into required actions and dependencies. | Print only |
+| [Row integrity](#en-12) | 行完整性 | Keep fields of the same record together when sorting. | Row misalignment |
+| [Conflict resolution](#en-13) | 冲突消解 | Resolve incompatible records for one item. | Tied timestamps |
+| [Practice item](#en-14) | 单项练习 | A small task exercising a complete target action. | Half session |
+| [Missing value](#en-15) | 缺失值 | An expected observation that was not recorded. | Missing status |
+| [Remedial instruction](#en-16) | 补救教学 | Reteach a prerequisite that remains weak. | Repeated failure |
+| [Reproducibility](#en-17) | 可复现性 | Someone else obtains consistent results from the same inputs and steps. | Peer reproduction |
+| [Scaffold fading](#en-18) | 支架渐撤 | Gradually remove demonstrations and other support. | Fade support |
+| [Error analysis](#en-19) | 错误分析 | Classify an error and trace how it arose. | Error spotting |
+| [Transfer test](#en-20) | 迁移测验 | Test independent application on unfamiliar material. | Rebuild |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Mastery criterion | 达标标准 | Observable requirement for declaring mastery. | [Defining success](01-成果定义.md#english) |
+| Baseline performance | 起点水平 | Performance measured before training. | [Starting level](02-起点诊断.md#english) |
+| Skill hierarchy | 技能层级 | How prerequisite skills support complex tasks. | [Skill dependencies](03-技能依赖.md#english) |
+| Retrieval practice | 提取练习 | Recall or perform without looking up the answer. | [Lesson design](04-练习设计.md#english) |
+| Corrective feedback | 纠正性反馈 | Identify an error and cue the correction. | [Corrective feedback](05-反馈纠错.md#english) |
+| Retention test | 保持测验 | Check learning again after a delay. | [Spaced practice](06-间隔复习.md#english) |
+| Rubric | 评分量规 | Criteria describing levels of performance. | [Independent assessment](07-独立验收.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t11)
 
 ## One edit that matters
 
@@ -890,6 +1024,8 @@
 ### 01　Independent work
 
 [简体中文](#zh-01) · [Contents](#english) · [Fix a bottleneck](#en-02)
+
+**Independent performance · 独立表现**　Ability to finish a task without prompts.　[Glossary](#en-terms)
 
 **Use for**　Plan a finished recording.
 
@@ -930,6 +1066,8 @@ to cut.
 
 [简体中文](#zh-02) · [Contents](#english) · [Mock assessment](#en-03)
 
+**Part practice · 分解练习**　Rehearse a difficult component separately.　[Glossary](#en-terms)
+
 **Use for**　Address mid-speech stalls.
 
 **Beginner**
@@ -968,6 +1106,8 @@ to cut.
 ### 03　Mock assessment
 
 [简体中文](#zh-03) · [Contents](#english) · [Independent work](#en-01)
+
+**Mock assessment · 模拟考核**　Rehearse under target timing and scoring criteria.　[Glossary](#en-terms)
 
 **Use for**　Design a timed rehearsal.
 
@@ -1014,6 +1154,8 @@ to cut.
 
 [简体中文](#zh-04) · [Contents](#english) · [Defining success](01-成果定义.md#english) · [Print only](#en-11)
 
+**Learning outcome · 学习成果**　A capability learners can demonstrate after training.　[Glossary](#en-terms)
+
 **Use for**　Define completion checks.
 
 **Beginner**
@@ -1052,6 +1194,8 @@ source and recut.
 ### 05　Baseline
 
 [简体中文](#zh-05) · [Contents](#english) · [Starting level](02-起点诊断.md#english) · [Row misalignment](#en-12)
+
+**Diagnostic assessment · 诊断性评价**　Identify existing skills and gaps before training.　[Glossary](#en-terms)
 
 **Use for**　Design a five-minute baseline.
 
@@ -1092,6 +1236,8 @@ source and recut.
 
 [简体中文](#zh-06) · [Contents](#english) · [Skill dependencies](03-技能依赖.md#english) · [Tied timestamps](#en-13)
 
+**Prerequisite skill · 先备技能**　A skill required before the next task.　[Glossary](#en-terms)
+
 **Use for**　Sequence editing basics.
 
 **Beginner**
@@ -1130,6 +1276,8 @@ source and recut.
 ### 07　Targeted drill
 
 [简体中文](#zh-07) · [Contents](#english) · [Lesson design](04-练习设计.md#english) · [Half session](#en-14)
+
+**Deliberate practice · 刻意练习**　Repeated targeted work on a weakness with feedback.　[Glossary](#en-terms)
 
 **Use for**　Practice a pause inside one sentence.
 
@@ -1172,6 +1320,8 @@ source and recut.
 
 [简体中文](#zh-08) · [Contents](#english) · [Corrective feedback](05-反馈纠错.md#english) · [Missing status](#en-15)
 
+**Formative feedback · 形成性反馈**　Guidance during learning that informs the next attempt.　[Glossary](#en-terms)
+
 **Use for**　Diagnose abrupt edits.
 
 **Beginner**
@@ -1211,6 +1361,8 @@ source and recut.
 
 [简体中文](#zh-09) · [Contents](#english) · [Spaced practice](06-间隔复习.md#english) · [Repeated failure](#en-16)
 
+**Spaced practice · 间隔练习**　Distribute practice across separate sessions.　[Glossary](#en-terms)
+
 **Use for**　Schedule three revisits.
 
 **Beginner**
@@ -1249,6 +1401,8 @@ source and recut.
 ### 10　Listening test
 
 [简体中文](#zh-10) · [Contents](#english) · [Independent assessment](07-独立验收.md#english) · [Peer reproduction](#en-17)
+
+**Blind listening test · 盲听测试**　Assess sound without transcript or other cues.　[Glossary](#en-terms)
 
 **Use for**　Ask a peer to evaluate.
 
@@ -1292,6 +1446,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Print only
 
 [简体中文](#zh-11) · [Contents](#english) · [Defining success](01-成果定义.md#english) · [Completion target](#en-04)
+
+**Task analysis · 任务分析**　Break a goal into required actions and dependencies.　[Glossary](#en-terms)
 
 **Change**　What can wait if I only need printed sign-in sheets?
 
@@ -1345,6 +1501,8 @@ Postpone charts, pivots and refresh automation. Keep eligibility, row order and 
 
 [简体中文](#zh-12) · [Contents](#english) · [Starting level](02-起点诊断.md#english) · [Baseline](#en-05)
 
+**Row integrity · 行完整性**　Keep fields of the same record together when sorting.　[Glossary](#en-terms)
+
 **Change**　What if rows get mismatched?
 
 **Beginner**
@@ -1393,6 +1551,8 @@ Practice sorting the entire table on a copy. Confirm each name stays with its ID
 ### 13　Tied timestamps
 
 [简体中文](#zh-13) · [Contents](#english) · [Skill dependencies](03-技能依赖.md#english) · [Dependencies](#en-06)
+
+**Conflict resolution · 冲突消解**　Resolve incompatible records for one item.　[Glossary](#en-terms)
 
 **Change**　What if conflicting records have identical times?
 
@@ -1446,6 +1606,8 @@ Sorting would make an arbitrary choice. Retain both and check the source.
 
 [简体中文](#zh-14) · [Contents](#english) · [Lesson design](04-练习设计.md#english) · [Targeted drill](#en-07)
 
+**Practice item · 单项练习**　A small task exercising a complete target action.　[Glossary](#en-terms)
+
 **Change**　Can ten minutes still include independent practice?
 
 **Beginner**
@@ -1495,6 +1657,8 @@ Keep three rows and one tricky case. Use two minutes to demonstrate, five for pr
 
 [简体中文](#zh-15) · [Contents](#english) · [Corrective feedback](05-反馈纠错.md#english) · [Corrective feedback](#en-08)
 
+**Missing value · 缺失值**　An expected observation that was not recorded.　[Glossary](#en-terms)
+
 **Change**　What if every disagreement involves blanks?
 
 **Beginner**
@@ -1543,6 +1707,8 @@ Clarify whether blanks mean pending or missing. Keep them separate until confirm
 ### 16　Repeated failure
 
 [简体中文](#zh-16) · [Contents](#english) · [Spaced practice](06-间隔复习.md#english) · [Spaced practice](#en-09)
+
+**Remedial instruction · 补救教学**　Reteach a prerequisite that remains weak.　[Glossary](#en-terms)
 
 **Change**　What if I fail twice?
 
@@ -1595,6 +1761,8 @@ Pause dependent tasks such as charts. Practice with fewer records until the rule
 ### 17　Peer reproduction
 
 [简体中文](#zh-17) · [Contents](#english) · [Independent assessment](07-独立验收.md#english) · [Listening test](#en-10)
+
+**Reproducibility · 可复现性**　Someone else obtains consistent results from the same inputs and steps.　[Glossary](#en-terms)
 
 **Change**　Could a colleague repeat the work from the notes?
 
@@ -1649,6 +1817,8 @@ Check that the notes specify sorting, duplicate resolution, blank status and con
 
 [简体中文](#zh-18) · [Contents](#english) · [Error spotting](#en-19)
 
+**Scaffold fading · 支架渐撤**　Gradually remove demonstrations and other support.　[Glossary](#en-terms)
+
 **Use for**　Move from copying to production.
 
 **Beginner**
@@ -1687,6 +1857,8 @@ reviewer should read.
 
 [简体中文](#zh-19) · [Contents](#english) · [Rebuild](#en-20)
 
+**Error analysis · 错误分析**　Classify an error and trace how it arose.　[Glossary](#en-terms)
+
 **Use for**　Describe a flawed chart.
 
 **Beginner**
@@ -1722,6 +1894,8 @@ reviewer should read.
 ### 20　Rebuild
 
 [简体中文](#zh-20) · [Contents](#english) · [Fade support](#en-18)
+
+**Transfer test · 迁移测验**　Test independent application on unfamiliar material.　[Glossary](#en-terms)
 
 **Use for**　Repeat with visitor counts.
 
