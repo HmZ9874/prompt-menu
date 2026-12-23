@@ -104,6 +104,8 @@
 
 **说明文 · Expository writing**　把规则、步骤和关系解释清楚。　[术语表](#zh-terms)
 
+![说明文示意图，把规则、步骤和关系解释清楚](figures/04-01.png)
+
 **适合**　写一段给新住户的介绍。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **说服性写作 · Persuasive writing**　用理由回应顾虑，引导读者重新判断。　[术语表](#zh-terms)
 
+![说服性写作示意图，用理由回应顾虑，引导读者重新判断](figures/04-02.png)
+
 **适合**　回应借工具很麻烦的顾虑。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [解释规则](#zh-01)
 
 **行动号召 · Call to action · CTA**　明确读完能立刻执行的一步。　[术语表](#zh-terms)
+
+![行动号召示意图，明确读完能立刻执行的一步](figures/04-03.png)
 
 **适合**　写一段行动型结尾。
 
@@ -219,6 +225,8 @@
 
 **读者分析 · Audience analysis**　判断读者已有知识、动机和顾虑。　[术语表](#zh-terms)
 
+![读者分析示意图，判断读者已有知识、动机和顾虑](figures/04-04.png)
+
 **适合**　分别写给居民与建筑爱好者。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [中心句](02-中心句.md) · [改成只捐赠](#zh-12)
 
 **中心论点 · Thesis statement**　文章要用材料支持的核心判断。　[术语表](#zh-terms)
+
+![中心论点示意图，文章要用材料支持的核心判断](figures/04-05.png)
 
 **适合**　改写车站重获新生。
 
@@ -293,6 +303,8 @@
 
 **导语 · Lead · lede**　用开头几句交代新闻重点或引入现场。　[术语表](#zh-terms)
 
+![导语示意图，用开头几句交代新闻重点或引入现场](figures/04-06.png)
+
 **适合**　用旧站写两句开场。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [结构与段落](04-结构与段落.md) · [当天提醒](#zh-14)
 
 **过渡句 · Transition**　说明相邻段之间的时间或逻辑联系。　[术语表](#zh-terms)
+
+![过渡句示意图，说明相邻段之间的时间或逻辑联系](figures/04-07.png)
 
 **适合**　连接历史与未来用途。
 
@@ -367,6 +381,8 @@
 
 **引语核实 · Quote verification**　核对原话、说话者和前后语境。　[术语表](#zh-terms)
 
+![引语核实示意图，核对原话、说话者和前后语境](figures/04-08.png)
+
 **适合**　处理一条无来源的居民好评。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **句子节奏 · Sentence rhythm**　句长和停顿形成阅读速度的变化。　[术语表](#zh-terms)
 
+![句子节奏示意图，句长和停顿形成阅读速度的变化](figures/04-09.png)
+
 **适合**　把项目介绍拆成短段。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [收尾与删改](07-收尾与删改.md) · [结尾单发](#zh-17)
 
 **反向提纲 · Reverse outline**　给成稿各段标功能，找重复和缺口。　[术语表](#zh-terms)
+
+![反向提纲示意图，给成稿各段标功能，找重复和缺口](figures/04-10.png)
 
 **适合**　用每段一句话检查结构。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [读者与顾虑](01-读者与顾虑.md) · [读者分层](#zh-04)
 
 **受众转换 · Audience adaptation**　读者改变时重排他们最关心的信息。　[术语表](#zh-terms)
+
+![受众转换示意图，读者改变时重排他们最关心的信息](figures/04-11.png)
 
 **变化**　把读者换成志愿者，第一段应先回答什么？
 
@@ -532,6 +554,8 @@
 
 **价值主张 · Value proposition**　说明读者付出什么、能得到什么。　[术语表](#zh-terms)
 
+![价值主张示意图，说明读者付出什么、能得到什么](figures/04-12.png)
+
 **变化**　改成不交换只捐赠，原句哪里需要重写？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [开头钩子](03-开头钩子.md) · [场景开头](#zh-06)
 
 **删冗 · Trimming redundancy**　删去不增加有效信息的词句。　[术语表](#zh-terms)
+
+![删冗示意图，删去不增加有效信息的词句](figures/04-13.png)
 
 **变化**　删掉第一句，检查文章是否更利落。
 
@@ -632,6 +658,8 @@
 
 **倒金字塔 · Inverted pyramid**　先给最重要事实，再补背景细节。　[术语表](#zh-terms)
 
+![倒金字塔示意图，先给最重要事实，再补背景细节](figures/04-14.png)
+
 **变化**　改写成活动当天提醒，把哪段移到最前？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [事实与场景](05-事实与场景.md) · [引语核验](#zh-08)
 
 **直接引语 · Direct quotation**　按原话引用并清楚标明来源。　[术语表](#zh-terms)
+
+![直接引语示意图，按原话引用并清楚标明来源](figures/04-15.png)
 
 **变化**　若拿到一条经许可的真实反馈，放在哪一段最有用？
 
@@ -732,6 +762,8 @@
 
 **语域 · Register**　为对象和场合选择合适的正式程度。　[术语表](#zh-terms)
 
+![语域示意图，为对象和场合选择合适的正式程度](figures/04-16.png)
+
 **变化**　改成社区公告栏，保留亲切感但去掉过熟的称呼。
 
 **初阶**
@@ -781,6 +813,8 @@
 [English](#en-17) · [本页目录](#zh) · [收尾与删改](07-收尾与删改.md) · [反向提纲](#zh-10)
 
 **指代消解 · Reference resolution**　明确代词和相对地点指向谁或哪里。　[术语表](#zh-terms)
+
+![指代消解示意图，明确代词和相对地点指向谁或哪里](figures/04-17.png)
 
 **变化**　假设结尾会单独转发，再补上哪两项信息？
 
@@ -836,6 +870,8 @@
 
 **标题准确性 · Headline accuracy**　核对标题的每个断言是否有正文支持。　[术语表](#zh-terms)
 
+![标题准确性示意图，核对标题的每个断言是否有正文支持](figures/04-18.png)
+
 **适合**　给观察日记拟题。
 
 **初阶**
@@ -873,6 +909,8 @@
 
 **图片说明 · Caption**　为画面补上经核实的人物、地点和时间。　[术语表](#zh-terms)
 
+![图片说明示意图，为画面补上经核实的人物、地点和时间](figures/04-19.png)
+
 **适合**　写一条配图说明。
 
 **初阶**
@@ -909,6 +947,8 @@
 [English](#en-20) · [本页目录](#zh) · [标题审校](#zh-18)
 
 **更正启事 · Correction notice**　指出原错、正确事实和受影响的结论。　[术语表](#zh-terms)
+
+![更正启事示意图，指出原错、正确事实和受影响的结论](figures/04-20.png)
 
 **适合**　更正其余五天均无鸟的说法。
 
@@ -949,6 +989,8 @@
 
 **通俗解释**　文章优先服务的阅读人群。
 
+![目标读者示意图，文章优先服务的阅读人群](figures/04-21.png)
+
 **初阶**
 
 ```text
@@ -981,6 +1023,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　支持中心判断的材料。
+
+![论据示意图，支持中心判断的材料](figures/04-22.png)
 
 **初阶**
 
@@ -1015,6 +1059,8 @@
 
 **通俗解释**　先提出待解的问题再展开。
 
+![悬念式开头示意图，先提出待解的问题再展开](figures/04-23.png)
+
 **初阶**
 
 ```text
@@ -1047,6 +1093,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　说明本段要讲什么的句子。
+
+![主题句示意图，说明本段要讲什么的句子](figures/04-24.png)
 
 **初阶**
 
@@ -1081,6 +1129,8 @@
 
 **通俗解释**　用自己的话准确复述来源意思。
 
+![转述示意图，用自己的话准确复述来源意思](figures/04-25.png)
+
 **初阶**
 
 ```text
@@ -1114,6 +1164,8 @@
 
 **通俗解释**　句子主语执行所述动作。
 
+![主动语态示意图，句子主语执行所述动作](figures/04-26.png)
+
 **初阶**
 
 ```text
@@ -1146,6 +1198,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　结尾回应开头的形象或问题。
+
+![首尾呼应示意图，结尾回应开头的形象或问题](figures/04-27.png)
 
 **初阶**
 
@@ -1181,6 +1235,8 @@
 
 **通俗解释**　承认对方说得有道理的部分再限定结论。
 
+![让步句示意图，承认对方说得有道理的部分再限定结论](figures/04-28.png)
+
 **初阶**
 
 ```text
@@ -1213,6 +1269,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　说明证据为什么能支持某个结论。
+
+![论证桥梁示意图，说明证据为什么能支持某个结论](figures/04-29.png)
 
 **初阶**
 
@@ -1247,6 +1305,8 @@
 
 **通俗解释**　限制一句话成立范围的词。
 
+![限定语示意图，限制一句话成立范围的词](figures/04-30.png)
+
 **初阶**
 
 ```text
@@ -1280,6 +1340,8 @@
 
 **通俗解释**　让同级信息用相似句式表达。
 
+![平行结构示意图，让同级信息用相似句式表达](figures/04-31.png)
+
 **初阶**
 
 ```text
@@ -1312,6 +1374,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　概括下文的段间标题。
+
+![小标题示意图，概括下文的段间标题](figures/04-32.png)
 
 **初阶**
 
@@ -1448,6 +1512,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Expository writing · 说明文**　Explain rules, steps and relationships.　[Glossary](#en-terms)
 
+![Expository writing — Explain rules, steps and relationships](figures/04-01.png)
+
 **Use for**　Introduce the cabinet to new residents.
 
 **Beginner**
@@ -1491,6 +1557,8 @@ reply.
 
 **Persuasive writing · 说服性写作**　Use reasons to address doubts and invite reconsideration.　[Glossary](#en-terms)
 
+![Persuasive writing — Use reasons to address doubts and invite reconsideration](figures/04-02.png)
+
 **Use for**　Address concerns about hassle.
 
 **Beginner**
@@ -1533,6 +1601,8 @@ reply.
 [简体中文](#zh-03) · [Contents](#english) · [Explain](#en-01)
 
 **Call to action · CTA · 行动号召**　Name an action readers can take immediately.　[Glossary](#en-terms)
+
+![Call to action · CTA — Name an action readers can take immediately](figures/04-03.png)
 
 **Use for**　Write an actionable close.
 
@@ -1579,6 +1649,8 @@ reply.
 
 **Audience analysis · 读者分析**　Identify prior knowledge, motives and concerns.　[Glossary](#en-terms)
 
+![Audience analysis — Identify prior knowledge, motives and concerns](figures/04-04.png)
+
 **Use for**　Address locals and architecture readers.
 
 **Beginner**
@@ -1621,6 +1693,8 @@ outcomes.
 [简体中文](#zh-05) · [Contents](#english) · [Central claim](02-中心句.md#english) · [Donation only](#en-12)
 
 **Thesis statement · 中心论点**　The main claim the text must support.　[Glossary](#en-terms)
+
+![Thesis statement — The main claim the text must support](figures/04-05.png)
 
 **Use for**　Revise the claim that the station is reborn.
 
@@ -1665,6 +1739,8 @@ outcomes.
 
 **Lead · lede · 导语**　Opening lines introduce the news or scene.　[Glossary](#en-terms)
 
+![Lead · lede — Opening lines introduce the news or scene](figures/04-06.png)
+
 **Use for**　Open on the station in two lines.
 
 **Beginner**
@@ -1707,6 +1783,8 @@ outcomes.
 [简体中文](#zh-07) · [Contents](#english) · [Paragraph order](04-结构与段落.md#english) · [Day-of reminder](#en-14)
 
 **Transition · 过渡句**　Connect adjacent passages in time or logic.　[Glossary](#en-terms)
+
+![Transition — Connect adjacent passages in time or logic](figures/04-07.png)
 
 **Use for**　Connect past and proposed use.
 
@@ -1751,6 +1829,8 @@ outcomes.
 
 **Quote verification · 引语核实**　Check exact words, speaker and context.　[Glossary](#en-terms)
 
+![Quote verification — Check exact words, speaker and context](figures/04-08.png)
+
 **Use for**　Handle an unattributed endorsement.
 
 **Beginner**
@@ -1794,6 +1874,8 @@ outcomes.
 
 **Sentence rhythm · 句子节奏**　Length and pauses shape reading pace.　[Glossary](#en-terms)
 
+![Sentence rhythm — Length and pauses shape reading pace](figures/04-09.png)
+
 **Use for**　Break the brief into short paragraphs.
 
 **Beginner**
@@ -1836,6 +1918,8 @@ outcomes.
 [简体中文](#zh-10) · [Contents](#english) · [Closing edit](07-收尾与删改.md#english) · [Standalone ending](#en-17)
 
 **Reverse outline · 反向提纲**　Summarize drafted paragraphs to locate gaps and overlaps.　[Glossary](#en-terms)
+
+![Reverse outline — Summarize drafted paragraphs to locate gaps and overlaps](figures/04-10.png)
 
 **Use for**　Audit one sentence per paragraph.
 
@@ -1883,6 +1967,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Reader concerns](01-读者与顾虑.md#english) · [Audience split](#en-04)
 
 **Audience adaptation · 受众转换**　Reorder priorities for a different readership.　[Glossary](#en-terms)
+
+![Audience adaptation — Reorder priorities for a different readership](figures/04-11.png)
 
 **Change**　What if the readers are volunteers?
 
@@ -1938,6 +2024,8 @@ Lead with arrival time, duties and whom to meet. Explain the benefits later.
 
 **Value proposition · 价值主张**　Explain what readers give and receive.　[Glossary](#en-terms)
 
+![Value proposition — Explain what readers give and receive](figures/04-12.png)
+
 **Change**　What if this becomes a donation drive?
 
 **Beginner**
@@ -1988,6 +2076,8 @@ Remove the promise of a replacement. Try “Give a finished book a chance to fin
 [简体中文](#zh-13) · [Contents](#english) · [Opening lines](03-开头钩子.md#english) · [Scene lead](#en-06)
 
 **Trimming redundancy · 删冗**　Cut wording that adds no useful information.　[Glossary](#en-terms)
+
+![Trimming redundancy — Cut wording that adds no useful information](figures/04-13.png)
 
 **Change**　Does deleting the first sentence help?
 
@@ -2043,6 +2133,8 @@ If the benefit still lands, open directly. If it feels impersonal, keep one conc
 
 **Inverted pyramid · 倒金字塔**　Put essential facts before supporting detail.　[Glossary](#en-terms)
 
+![Inverted pyramid — Put essential facts before supporting detail](figures/04-14.png)
+
 **Change**　What goes first in a same-day reminder?
 
 **Beginner**
@@ -2096,6 +2188,8 @@ Lead with time, location and what to bring. The reader has already decided to co
 [简体中文](#zh-15) · [Contents](#english) · [Scenes and facts](05-事实与场景.md#english) · [Quotation check](#en-08)
 
 **Direct quotation · 直接引语**　Reproduce exact words with clear attribution.　[Glossary](#en-terms)
+
+![Direct quotation — Reproduce exact words with clear attribution](figures/04-15.png)
 
 **Change**　Where would you use an approved real quote?
 
@@ -2151,6 +2245,8 @@ Place it beside the concern it addresses and identify its source. One experience
 
 **Register · 语域**　Match formality to audience and setting.　[Glossary](#en-terms)
 
+![Register — Match formality to audience and setting](figures/04-16.png)
+
 **Change**　Adapt it for a neighborhood noticeboard.
 
 **Beginner**
@@ -2204,6 +2300,8 @@ Quote the likeliest misreading, explain it and revise the line.
 [简体中文](#zh-17) · [Contents](#english) · [Closing edit](07-收尾与删改.md#english) · [Reverse outline](#en-10)
 
 **Reference resolution · 指代消解**　Identify what pronouns and place references mean.　[Glossary](#en-terms)
+
+![Reference resolution — Identify what pronouns and place references mean](figures/04-17.png)
 
 **Change**　What if someone forwards only the closing line?
 
@@ -2260,6 +2358,8 @@ Restore time and location. Keep enough context to identify the book swap.
 
 **Headline accuracy · 标题准确性**　Check each headline claim against the body.　[Glossary](#en-terms)
 
+![Headline accuracy — Check each headline claim against the body](figures/04-18.png)
+
 **Use for**　Title the observation diary.
 
 **Beginner**
@@ -2300,6 +2400,8 @@ remains uncertain.
 [简体中文](#zh-19) · [Contents](#english) · [Correction](#en-20)
 
 **Caption · 图片说明**　Supply verified subject, location and date for an image.　[Glossary](#en-terms)
+
+![Caption — Supply verified subject, location and date for an image](figures/04-19.png)
 
 **Use for**　Write a photo caption.
 
@@ -2344,6 +2446,8 @@ remains uncertain.
 
 **Correction notice · 更正启事**　Identify the error, corrected fact and consequences.　[Glossary](#en-terms)
 
+![Correction notice — Identify the error, corrected fact and consequences](figures/04-20.png)
+
 **Use for**　Correct a claim of five birdless days.
 
 **Beginner**
@@ -2387,6 +2491,8 @@ remains uncertain.
 
 **Plain meaning**　The group a text primarily serves.
 
+![Target audience — The group a text primarily serves](figures/04-21.png)
+
 **Beginner**
 
 ```text
@@ -2421,6 +2527,8 @@ audience and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Material supporting a claim.
+
+![Evidence — Material supporting a claim](figures/04-22.png)
 
 **Beginner**
 
@@ -2457,6 +2565,8 @@ and the evidence behind it.
 
 **Plain meaning**　Open with a question to be resolved.
 
+![Curiosity lead — Open with a question to be resolved](figures/04-23.png)
+
 **Beginner**
 
 ```text
@@ -2491,6 +2601,8 @@ Curiosity lead and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Sentence expressing the paragraph's main point.
+
+![Topic sentence — Sentence expressing the paragraph's main point](figures/04-24.png)
 
 **Beginner**
 
@@ -2527,6 +2639,8 @@ sentence and the evidence behind it.
 
 **Plain meaning**　Restate a source faithfully in new wording.
 
+![Paraphrase — Restate a source faithfully in new wording](figures/04-25.png)
+
 **Beginner**
 
 ```text
@@ -2561,6 +2675,8 @@ Paraphrase and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　The grammatical subject performs the action.
+
+![Active voice — The grammatical subject performs the action](figures/04-26.png)
 
 **Beginner**
 
@@ -2597,6 +2713,8 @@ Active voice and the evidence behind it.
 
 **Plain meaning**　The ending revisits an opening image or question.
 
+![Circular structure — The ending revisits an opening image or question](figures/04-27.png)
+
 **Beginner**
 
 ```text
@@ -2631,6 +2749,8 @@ about Circular structure and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Acknowledging a valid point before qualifying a claim.
+
+![Concession — Acknowledging a valid point before qualifying a claim](figures/04-28.png)
 
 **Beginner**
 
@@ -2667,6 +2787,8 @@ and the evidence behind it.
 
 **Plain meaning**　Reasoning that links evidence to a claim.
 
+![Warrant — Reasoning that links evidence to a claim](figures/04-29.png)
+
 **Beginner**
 
 ```text
@@ -2701,6 +2823,8 @@ Warrant and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Words that narrow the scope of a statement.
+
+![Qualifier — Words that narrow the scope of a statement](figures/04-30.png)
 
 **Beginner**
 
@@ -2737,6 +2861,8 @@ evidence behind it.
 
 **Plain meaning**　Matching grammatical patterns for related ideas.
 
+![Parallelism — Matching grammatical patterns for related ideas](figures/04-31.png)
+
 **Beginner**
 
 ```text
@@ -2771,6 +2897,8 @@ Parallelism and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A heading that previews a section.
+
+![Subheading — A heading that previews a section](figures/04-32.png)
 
 **Beginner**
 

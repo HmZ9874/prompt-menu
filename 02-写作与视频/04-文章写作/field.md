@@ -94,6 +94,8 @@
 
 **通俗解释**　提供信息的人或材料。
 
+![消息源示意图，提供信息的人或材料](figures/04-33.png)
+
 **初阶**
 
 ```text
@@ -125,6 +127,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　说明谁提出说法。
+
+![归因标记示意图，说明谁提出说法](figures/04-34.png)
 
 **初阶**
 
@@ -158,6 +162,8 @@
 
 **通俗解释**　信息不来自同一出处。
 
+![独立信源示意图，信息不来自同一出处](figures/04-35.png)
+
 **初阶**
 
 ```text
@@ -189,6 +195,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　直接产生的记录。
+
+![一手资料示意图，直接产生的记录](figures/04-36.png)
 
 **初阶**
 
@@ -222,6 +230,8 @@
 
 **通俗解释**　解释报道为何重要。
 
+![背景段示意图，解释报道为何重要](figures/04-37.png)
+
 **初阶**
 
 ```text
@@ -253,6 +263,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　可核实真假的陈述。
+
+![事实性主张示意图，可核实真假的陈述](figures/04-38.png)
 
 **初阶**
 
@@ -286,6 +298,8 @@
 
 **通俗解释**　依标准作出的评价。
 
+![价值判断示意图，依标准作出的评价](figures/04-39.png)
+
 **初阶**
 
 ```text
@@ -317,6 +331,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　对主张的不同解释。
+
+![反方论证示意图，对主张的不同解释](figures/04-40.png)
 
 **初阶**
 
@@ -350,6 +366,8 @@
 
 **通俗解释**　针对理由提出回应。
 
+![反驳示意图，针对理由提出回应](figures/04-41.png)
+
 **初阶**
 
 ```text
@@ -381,6 +399,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　借相似情况推理。
+
+![类比论证示意图，借相似情况推理](figures/04-42.png)
 
 **初阶**
 
@@ -414,6 +434,8 @@
 
 **通俗解释**　用少量观察概括整体。
 
+![以偏概全示意图，用少量观察概括整体](figures/04-43.png)
+
 **初阶**
 
 ```text
@@ -445,6 +467,8 @@
 [English](#en-p12) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　只给两个选项。
+
+![虚假两难示意图，只给两个选项](figures/04-44.png)
 
 **初阶**
 
@@ -478,6 +502,8 @@
 
 **通俗解释**　前提预设了结论。
 
+![循环论证示意图，前提预设了结论](figures/04-45.png)
+
 **初阶**
 
 ```text
@@ -510,6 +536,8 @@
 
 **通俗解释**　以我讲述。
 
+![第一人称示意图，以我讲述](figures/04-46.png)
+
 **初阶**
 
 ```text
@@ -540,6 +568,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　第三人称跟随一人感知。
+
+![第三人称限知示意图，第三人称跟随一人感知](figures/04-47.png)
 
 **初阶**
 
@@ -573,6 +603,8 @@
 
 **通俗解释**　叙述者知道多方情况。
 
+![全知视角示意图，叙述者知道多方情况](figures/04-48.png)
+
 **初阶**
 
 ```text
@@ -603,6 +635,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　讲述可能失真。
+
+![不可靠叙述者示意图，讲述可能失真](figures/04-49.png)
 
 **初阶**
 
@@ -636,6 +670,8 @@
 
 **通俗解释**　回到较早事件。
 
+![倒叙示意图，回到较早事件](figures/04-50.png)
+
 **初阶**
 
 ```text
@@ -666,6 +702,8 @@
 [English](#en-p19) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　提前讲将来事件。
+
+![预叙示意图，提前讲将来事件](figures/04-51.png)
 
 **初阶**
 
@@ -698,6 +736,8 @@
 
 **通俗解释**　提前放置后文线索。
 
+![伏笔示意图，提前放置后文线索](figures/04-52.png)
+
 **初阶**
 
 ```text
@@ -728,6 +768,8 @@
 [English](#en-p21) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　读者比人物知道更多。
+
+![戏剧反讽示意图，读者比人物知道更多](figures/04-53.png)
 
 **初阶**
 
@@ -760,6 +802,8 @@
 
 **通俗解释**　在具体时空展开动作。
 
+![场景示意图，在具体时空展开动作](figures/04-54.png)
+
 **初阶**
 
 ```text
@@ -790,6 +834,8 @@
 [English](#en-p23) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　压缩一段经历。
+
+![叙事概述示意图，压缩一段经历](figures/04-55.png)
 
 **初阶**
 
@@ -822,6 +868,8 @@
 
 **通俗解释**　对白下的真实意图。
 
+![潜台词示意图，对白下的真实意图](figures/04-56.png)
+
 **初阶**
 
 ```text
@@ -852,6 +900,8 @@
 [English](#en-p25) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　反复出现的意象或动作。
+
+![母题示意图，反复出现的意象或动作](figures/04-57.png)
 
 **初阶**
 
@@ -884,6 +934,8 @@
 
 **通俗解释**　用像或如作比较。
 
+![明喻示意图，用像或如作比较](figures/04-58.png)
+
 **初阶**
 
 ```text
@@ -914,6 +966,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　把一物直接写作另一物。
+
+![暗喻示意图，把一物直接写作另一物](figures/04-59.png)
 
 **初阶**
 
@@ -946,6 +1000,8 @@
 
 **通俗解释**　用相关事物指代对象。
 
+![借代示意图，用相关事物指代对象](figures/04-60.png)
+
 **初阶**
 
 ```text
@@ -976,6 +1032,8 @@
 [English](#en-p29) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　赋予物件人的行为。
+
+![拟人示意图，赋予物件人的行为](figures/04-61.png)
 
 **初阶**
 
@@ -1008,6 +1066,8 @@
 
 **通俗解释**　跨感官描写体验。
 
+![通感示意图，跨感官描写体验](figures/04-62.png)
+
 **初阶**
 
 ```text
@@ -1038,6 +1098,8 @@
 [English](#en-p31) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　相邻句首反复用词。
+
+![首语重复示意图，相邻句首反复用词](figures/04-63.png)
 
 **初阶**
 
@@ -1071,6 +1133,8 @@
 
 **通俗解释**　略去可推知部分。
 
+![省略示意图，略去可推知部分](figures/04-64.png)
+
 **初阶**
 
 ```text
@@ -1101,6 +1165,8 @@
 [English](#en-p33) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　动作改成名词表达。
+
+![名词化示意图，动作改成名词表达](figures/04-65.png)
 
 **初阶**
 
@@ -1134,6 +1200,8 @@
 
 **通俗解释**　可听可触的细节。
 
+![感官细节示意图，可听可触的细节](figures/04-66.png)
+
 **初阶**
 
 ```text
@@ -1165,6 +1233,8 @@
 [English](#en-p35) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　定稿前核对字面错误。
+
+![校样示意图，定稿前核对字面错误](figures/04-67.png)
 
 **初阶**
 
@@ -1289,6 +1359,8 @@ Choose a group and a term. Start with an example, specify the operation, then as
 
 **Plain meaning**　Origin of information.
 
+![Source — Origin of information](figures/04-33.png)
+
 **Beginner**
 
 ```text
@@ -1322,6 +1394,8 @@ the choice of “Source” and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Identifying the speaker.
+
+![Attribution — Identifying the speaker](figures/04-34.png)
 
 **Beginner**
 
@@ -1358,6 +1432,8 @@ could fail.
 
 **Plain meaning**　Evidence of separate origin.
 
+![Independent source — Evidence of separate origin](figures/04-35.png)
+
 **Beginner**
 
 ```text
@@ -1391,6 +1467,8 @@ the choice of “Independent source” and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Original record.
+
+![Primary source — Original record](figures/04-36.png)
 
 **Beginner**
 
@@ -1427,6 +1505,8 @@ could fail.
 
 **Plain meaning**　Why a story matters.
 
+![Nut graf — Why a story matters](figures/04-37.png)
+
 **Beginner**
 
 ```text
@@ -1462,6 +1542,8 @@ rule could fail.
 
 **Plain meaning**　Verifiable proposition.
 
+![Factual claim — Verifiable proposition](figures/04-38.png)
+
 **Beginner**
 
 ```text
@@ -1495,6 +1577,8 @@ Explain the choice of “Factual claim” and show where this rule could fail.
 [中文](#zh-p07) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Evaluation against a criterion.
+
+![Value judgment — Evaluation against a criterion](figures/04-39.png)
 
 **Beginner**
 
@@ -1530,6 +1614,8 @@ the choice of “Value judgment” and show where this rule could fail.
 
 **Plain meaning**　Opposing reasoning.
 
+![Counterargument — Opposing reasoning](figures/04-40.png)
+
 **Beginner**
 
 ```text
@@ -1564,6 +1650,8 @@ Explain the choice of “Counterargument” and show where this rule could fail.
 
 **Plain meaning**　Response to an objection.
 
+![Rebuttal — Response to an objection](figures/04-41.png)
+
 **Beginner**
 
 ```text
@@ -1597,6 +1685,8 @@ Explain the choice of “Rebuttal” and show where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Inference from similarities.
+
+![Analogical argument — Inference from similarities](figures/04-42.png)
 
 **Beginner**
 
@@ -1633,6 +1723,8 @@ fail.
 
 **Plain meaning**　Overgeneralizing scant evidence.
 
+![Hasty generalization — Overgeneralizing scant evidence](figures/04-43.png)
+
 **Beginner**
 
 ```text
@@ -1668,6 +1760,8 @@ rule could fail.
 
 **Plain meaning**　Treating two options as exhaustive.
 
+![False dilemma — Treating two options as exhaustive](figures/04-44.png)
+
 **Beginner**
 
 ```text
@@ -1701,6 +1795,8 @@ the choice of “False dilemma” and show where this rule could fail.
 [中文](#zh-p13) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Premise assumes conclusion.
+
+![Circular reasoning — Premise assumes conclusion](figures/04-45.png)
 
 **Beginner**
 
@@ -1737,6 +1833,8 @@ rule could fail.
 
 **Plain meaning**　Narrating as I.
 
+![First person — Narrating as I](figures/04-46.png)
+
 **Beginner**
 
 ```text
@@ -1769,6 +1867,8 @@ rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Third person bound to one mind.
+
+![Third-person limited — Third person bound to one mind](figures/04-47.png)
 
 **Beginner**
 
@@ -1804,6 +1904,8 @@ this rule could fail.
 
 **Plain meaning**　Access to multiple minds.
 
+![Omniscient narration — Access to multiple minds](figures/04-48.png)
+
 **Beginner**
 
 ```text
@@ -1837,6 +1939,8 @@ this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Narrator whose account may mislead.
+
+![Unreliable narrator — Narrator whose account may mislead](figures/04-49.png)
 
 **Beginner**
 
@@ -1872,6 +1976,8 @@ this rule could fail.
 
 **Plain meaning**　Returning to earlier events.
 
+![Flashback — Returning to earlier events](figures/04-50.png)
+
 **Beginner**
 
 ```text
@@ -1904,6 +2010,8 @@ could fail.
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Jump ahead in story time.
+
+![Flashforward — Jump ahead in story time](figures/04-51.png)
 
 **Beginner**
 
@@ -1939,6 +2047,8 @@ rule could fail.
 
 **Plain meaning**　Early clues to later events.
 
+![Foreshadowing — Early clues to later events](figures/04-52.png)
+
 **Beginner**
 
 ```text
@@ -1972,6 +2082,8 @@ rule could fail.
 [中文](#zh-p21) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Audience knows more than characters.
+
+![Dramatic irony — Audience knows more than characters](figures/04-53.png)
 
 **Beginner**
 
@@ -2007,6 +2119,8 @@ where this rule could fail.
 
 **Plain meaning**　Action in a specific setting.
 
+![Scene — Action in a specific setting](figures/04-54.png)
+
 **Beginner**
 
 ```text
@@ -2038,6 +2152,8 @@ origin. Explain the choice of “Scene” and show where this rule could fail.
 [中文](#zh-p23) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Compressing a stretch of time.
+
+![Narrative summary — Compressing a stretch of time](figures/04-55.png)
 
 **Beginner**
 
@@ -2071,6 +2187,8 @@ could fail.
 [中文](#zh-p24) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Meaning beneath dialogue.
+
+![Subtext — Meaning beneath dialogue](figures/04-56.png)
 
 **Beginner**
 
@@ -2106,6 +2224,8 @@ this rule could fail.
 
 **Plain meaning**　Recurring image or action.
 
+![Motif — Recurring image or action](figures/04-57.png)
+
 **Beginner**
 
 ```text
@@ -2137,6 +2257,8 @@ origin. Explain the choice of “Motif” and show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Explicit likeness.
+
+![Simile — Explicit likeness](figures/04-58.png)
 
 **Beginner**
 
@@ -2172,6 +2294,8 @@ could fail.
 
 **Plain meaning**　Describing one thing as another.
 
+![Metaphor — Describing one thing as another](figures/04-59.png)
+
 **Beginner**
 
 ```text
@@ -2205,6 +2329,8 @@ rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Substitution by association.
+
+![Metonymy — Substitution by association](figures/04-60.png)
 
 **Beginner**
 
@@ -2240,6 +2366,8 @@ rule could fail.
 
 **Plain meaning**　Human action given to objects.
 
+![Personification — Human action given to objects](figures/04-61.png)
+
 **Beginner**
 
 ```text
@@ -2273,6 +2401,8 @@ this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Cross-sensory description.
+
+![Synesthesia — Cross-sensory description](figures/04-62.png)
 
 **Beginner**
 
@@ -2308,6 +2438,8 @@ this rule could fail.
 
 **Plain meaning**　Repeated openings.
 
+![Anaphora — Repeated openings](figures/04-63.png)
+
 **Beginner**
 
 ```text
@@ -2341,6 +2473,8 @@ could fail.
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Omission of inferable elements.
+
+![Ellipsis — Omission of inferable elements](figures/04-64.png)
 
 **Beginner**
 
@@ -2376,6 +2510,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Action expressed as a noun.
 
+![Nominalization — Action expressed as a noun](figures/04-65.png)
+
 **Beginner**
 
 ```text
@@ -2410,6 +2546,8 @@ show where this rule could fail.
 
 **Plain meaning**　Concrete sensory information.
 
+![Sensory detail — Concrete sensory information](figures/04-66.png)
+
 **Beginner**
 
 ```text
@@ -2443,6 +2581,8 @@ detail” and show where this rule could fail.
 [中文](#zh-p35) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Final surface check.
+
+![Proofreading — Final surface check](figures/04-67.png)
 
 **Beginner**
 
