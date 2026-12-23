@@ -58,6 +58,8 @@
 
 **商品展示照 · Packshot**　以清楚展示产品外观和包装为主要任务。　[术语表](#zh-terms)
 
+![商品展示照示意图，以清楚展示产品外观和包装为主要任务](figures/18-01.png)
+
 **怎么选**　白底完整展示产品。想换成「沙丘日出衬托机身」，看[广告大片](18-briefs.md#zh-18-02)。
 
 **初阶**
@@ -90,6 +92,8 @@
 [English](#en-18-02) · [本章目录](#zh)
 
 **主视觉 · Key visual · KV**　在多个传播版面中延续的核心视觉形象。　[术语表](#zh-terms)
+
+![主视觉示意图，在多个传播版面中延续的核心视觉形象](figures/18-02.png)
 
 **怎么选**　沙丘日出衬托机身。想换成「白底完整展示产品」，看[电商主图](18-briefs.md#zh-18-01)。
 
@@ -124,6 +128,8 @@
 
 **细节图 · Detail shot**　放大局部说明结构、材质或使用方式。　[术语表](#zh-terms)
 
+![细节图示意图，放大局部说明结构、材质或使用方式](figures/18-03.png)
+
 **怎么选**　特写手指转动旋钮。想换成「白底完整展示产品」，看[电商主图](18-briefs.md#zh-18-01)。
 
 **初阶**
@@ -156,6 +162,8 @@
 [English](#en-18-04) · [本章目录](#zh)
 
 **游戏概念设计 · Game concept art**　为角色、道具或场景的后续制作确定视觉方向。　[术语表](#zh-terms)
+
+![游戏概念设计示意图，为角色、道具或场景的后续制作确定视觉方向](figures/18-04.png)
 
 **怎么选**　旧收音机道具设定。想换成「停电后的电台值班室」，看[影视概念图](18-briefs.md#zh-18-05)。
 
@@ -190,6 +198,8 @@
 
 **概念关键帧 · Concept keyframe**　用一幅代表性画面确定重要场景的气氛与调度。　[术语表](#zh-terms)
 
+![概念关键帧示意图，用一幅代表性画面确定重要场景的气氛与调度](figures/18-05.png)
+
 **怎么选**　停电后的电台值班室。想换成「旧收音机道具设定」，看[游戏原画](18-briefs.md#zh-18-04)。
 
 **初阶**
@@ -222,6 +232,8 @@
 [English](#en-18-06) · [本章目录](#zh)
 
 **排字空间 · Copy space**　为标题、说明或品牌信息保留可读区域。　[术语表](#zh-terms)
+
+![排字空间示意图，为标题、说明或品牌信息保留可读区域](figures/18-06.png)
 
 **怎么选**　竖幅复古广播节海报底图。想换成「沙丘日出衬托机身」，看[广告大片](18-briefs.md#zh-18-02)。
 
@@ -258,6 +270,8 @@
 
 **通俗解释**　约定目标、用户、场景和交付物。
 
+![创意简报示意图，约定目标、用户、场景和交付物](figures/18-07.png)
+
 **初阶**
 
 ```text
@@ -288,6 +302,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让同一品牌在不同版面仍可被识别。
+
+![品牌一致性示意图，让同一品牌在不同版面仍可被识别](figures/18-08.png)
 
 **初阶**
 
@@ -321,6 +337,8 @@
 
 **通俗解释**　把印刷背景延伸到裁切线之外。
 
+![出血示意图，把印刷背景延伸到裁切线之外](figures/18-09.png)
+
 **初阶**
 
 ```text
@@ -353,6 +371,8 @@
 
 **通俗解释**　最先吸引目光的局部。
 
+![视觉焦点示意图，最先吸引目光的局部](figures/18-10.png)
+
 **初阶**
 
 ```text
@@ -383,6 +403,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　品牌反复使用的指定颜色。
+
+![品牌色示意图，品牌反复使用的指定颜色](figures/18-11.png)
 
 **初阶**
 
@@ -415,6 +437,8 @@
 
 **通俗解释**　分别展示外形与实际用途。
 
+![主图与场景图示意图，分别展示外形与实际用途](figures/18-12.png)
+
 **初阶**
 
 ```text
@@ -446,6 +470,8 @@
 
 **通俗解释**　文件格式、尺寸和版本要求。
 
+![交付规格示意图，文件格式、尺寸和版本要求](figures/18-13.png)
+
 **初阶**
 
 ```text
@@ -476,6 +502,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在正式发布或印刷前检查样稿。
+
+![样张校对示意图，在正式发布或印刷前检查样稿](figures/18-14.png)
 
 **初阶**
 
@@ -564,6 +592,8 @@ Check the sample for catalog work, reserve title space for ads and define produc
 
 **Packshot · 商品展示照**　Show a product and its packaging clearly.　[Glossary](#en-terms)
 
+![Packshot — Show a product and its packaging clearly.](figures/18-01.png)
+
 **Choose by effect**　Show the whole product on white. For “Set the radio against sunrise dunes” try [Campaign key visual](18-briefs.md#en-18-02).
 
 **Beginner**
@@ -600,6 +630,8 @@ contact shadow and no extra accessories.
 [中文](#zh-18-02) · [Chapter menu](#english)
 
 **Key visual · KV · 主视觉**　The central visual idea carried across campaign formats.　[Glossary](#en-terms)
+
+![Key visual · KV — The central visual idea carried across campaign formats.](figures/18-02.png)
 
 **Choose by effect**　Set the radio against sunrise dunes. For “Show the whole product on white” try [Catalog hero](18-briefs.md#en-18-01).
 
@@ -638,6 +670,8 @@ the knobs and reserve upper left for copy.
 
 **Detail shot · 细节图**　Enlarge a feature to explain construction, texture or use.　[Glossary](#en-terms)
 
+![Detail shot — Enlarge a feature to explain construction, texture or use.](figures/18-03.png)
+
 **Choose by effect**　Show fingers turning a knob. For “Show the whole product on white” try [Catalog hero](18-briefs.md#en-18-01).
 
 **Beginner**
@@ -675,6 +709,8 @@ pointer and verify scale labels in post.
 
 **Game concept art · 游戏概念设计**　Set the visual direction for later character, prop or environment production.　[Glossary](#en-terms)
 
+![Game concept art — Set the visual direction for later character, prop or environment production.](figures/18-04.png)
+
 **Choose by effect**　Design a worn game prop. For “Show a radio booth after a blackout” try [Film concept frame](18-briefs.md#en-18-05).
 
 **Beginner**
@@ -710,6 +746,8 @@ hatch and screws and isolate wear areas.
 [中文](#zh-18-05) · [Chapter menu](#english)
 
 **Concept keyframe · 概念关键帧**　Visualize the mood and staging of a pivotal scene in one frame.　[Glossary](#en-terms)
+
+![Concept keyframe — Visualize the mood and staging of a pivotal scene in one frame.](figures/18-05.png)
 
 **Choose by effect**　Show a radio booth after a blackout. For “Design a worn game prop” try [Game prop concept](18-briefs.md#en-18-04).
 
@@ -747,6 +785,8 @@ turn a doorway silhouette toward it and lead a cable to the knob.
 [中文](#zh-18-06) · [Chapter menu](#english)
 
 **Copy space · 排字空间**　Reserve a legible area for titles, text or brand information.　[Glossary](#en-terms)
+
+![Copy space — Reserve a legible area for titles, text or brand information.](figures/18-06.png)
 
 **Choose by effect**　Vertical retro radio festival background. For “Set the radio against sunrise dunes” try [Campaign key visual](18-briefs.md#en-18-02).
 
@@ -787,6 +827,8 @@ clear. Curve sound rings around handle and typeset separately.
 
 **Plain meaning**　Define objectives, audience, use and deliverables.
 
+![Creative brief — Define objectives, audience, use and deliverables.](figures/18-07.png)
+
 **Beginner**
 
 ```text
@@ -818,6 +860,8 @@ unverified claims and required dimensions.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Keep a brand recognizable across formats.
+
+![Brand consistency — Keep a brand recognizable across formats.](figures/18-08.png)
 
 **Beginner**
 
@@ -851,6 +895,8 @@ profile, blue and mark position while extending backgrounds.
 
 **Plain meaning**　Extend printed backgrounds beyond trim.
 
+![Bleed — Extend printed backgrounds beyond trim.](figures/18-09.png)
+
 **Beginner**
 
 ```text
@@ -882,6 +928,8 @@ printer specs and inset the cap.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　First area that draws attention.
+
+![Focal point — First area that draws attention.](figures/18-10.png)
 
 **Beginner**
 
@@ -915,6 +963,8 @@ tabletop droplets.
 
 **Plain meaning**　A specified color used consistently by a brand.
 
+![Brand color — A specified color used consistently by a brand.](figures/18-11.png)
+
 **Beginner**
 
 ```text
@@ -946,6 +996,8 @@ avoid declaring an official color.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Separate appearance from in-use context.
+
+![Hero and lifestyle images — Separate appearance from in-use context.](figures/18-12.png)
 
 **Beginner**
 
@@ -979,6 +1031,8 @@ Mark fit illustrative pending dimensions.
 
 **Plain meaning**　File formats, sizes and versions.
 
+![Delivery specifications — File formats, sizes and versions.](figures/18-13.png)
+
 **Beginner**
 
 ```text
@@ -1010,6 +1064,8 @@ pending sizes, editable master and exports.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Check a proof before release.
+
+![Proof review — Check a proof before release.](figures/18-14.png)
 
 **Beginner**
 

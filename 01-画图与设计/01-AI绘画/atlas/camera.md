@@ -162,6 +162,8 @@
 
 **含义**　镜头中心与所选人物双眼等高。
 
+![视平机位示意图，镜头中心与所选人物双眼等高](figures/21-01.png)
+
 **初阶**
 
 ```text
@@ -192,6 +194,8 @@
 [English](#en-c02) · [本组术语](#zh-g1) · [本页目录](#zh)
 
 **含义**　镜头与肩齐高，前景可以没有肩膀。
+
+![肩高机位示意图，镜头与肩齐高，前景可以没有肩膀](figures/21-02.png)
 
 **初阶**
 
@@ -224,6 +228,8 @@
 
 **含义**　镜头放在人物胸口高度。
 
+![胸高机位示意图，镜头放在人物胸口高度](figures/21-03.png)
+
 **初阶**
 
 ```text
@@ -254,6 +260,8 @@
 [English](#en-c04) · [本组术语](#zh-g1) · [本页目录](#zh)
 
 **含义**　镜头靠近腰线，可独立选择俯仰方向。
+
+![腰高机位示意图，镜头靠近腰线，可独立选择俯仰方向](figures/21-04.png)
 
 **初阶**
 
@@ -286,6 +294,8 @@
 
 **含义**　镜头与髋部等高，常用于身侧动作。
 
+![胯高机位示意图，镜头与髋部等高，常用于身侧动作](figures/21-05.png)
+
 **初阶**
 
 ```text
@@ -316,6 +326,8 @@
 [English](#en-c06) · [本组术语](#zh-g1) · [本页目录](#zh)
 
 **含义**　以膝盖为镜头高度基准。
+
+![膝高机位示意图，以膝盖为镜头高度基准](figures/21-06.png)
 
 **初阶**
 
@@ -348,6 +360,8 @@
 
 **含义**　镜头贴近脚踝但离地仍有间隙。
 
+![踝高机位示意图，镜头贴近脚踝但离地仍有间隙](figures/21-07.png)
+
 **初阶**
 
 ```text
@@ -378,6 +392,8 @@
 [English](#en-c08) · [本组术语](#zh-g1) · [本页目录](#zh)
 
 **含义**　镜头尽量靠近地面，可平拍也可仰拍。
+
+![贴地机位示意图，镜头尽量靠近地面，可平拍也可仰拍](figures/21-08.png)
 
 **初阶**
 
@@ -410,6 +426,8 @@
 
 **含义**　相机放在所选参照高度上方，俯仰另选。
 
+![高机位示意图，相机放在所选参照高度上方，俯仰另选](figures/21-09.png)
+
 **初阶**
 
 ```text
@@ -440,6 +458,8 @@
 [English](#en-c10) · [本组术语](#zh-g1) · [本页目录](#zh)
 
 **含义**　相机低于通常观察高度，可以保持水平。
+
+![低机位示意图，相机低于通常观察高度，可以保持水平](figures/21-10.png)
 
 **初阶**
 
@@ -474,6 +494,8 @@
 
 **含义**　光轴近似水平，与相机离地高度无关。
 
+![平拍示意图，光轴近似水平，与相机离地高度无关](figures/21-11.png)
+
 **初阶**
 
 ```text
@@ -504,6 +526,8 @@
 [English](#en-c12) · [本组术语](#zh-g2) · [本页目录](#zh)
 
 **含义**　由下向上看主体。
+
+![仰拍示意图，由下向上看主体](figures/21-12.png)
 
 **初阶**
 
@@ -536,6 +560,8 @@
 
 **含义**　从高处斜向下看，能同时见到物体顶部和侧面。
 
+![俯拍示意图，从高处斜向下看，能同时见到物体顶部和侧面](figures/21-13.png)
+
 **初阶**
 
 ```text
@@ -566,6 +592,8 @@
 [English](#en-c14) · [本组术语](#zh-g2) · [本页目录](#zh)
 
 **含义**　从极低处大幅仰看，近物显得格外突出。
+
+![虫视／极低仰角示意图，从极低处大幅仰看，近物显得格外突出](figures/21-14.png)
 
 **初阶**
 
@@ -598,6 +626,8 @@
 
 **含义**　从很高处概览地面，是否垂直需另说。
 
+![鸟瞰示意图，从很高处概览地面，是否垂直需另说](figures/21-15.png)
+
 **初阶**
 
 ```text
@@ -628,6 +658,8 @@
 [English](#en-c16) · [本组术语](#zh-g2) · [本页目录](#zh)
 
 **含义**　相机正对地面向下看，本例指定垂直90°。
+
+![垂直顶拍／正俯拍示意图，相机正对地面向下看，本例指定垂直90°](figures/21-16.png)
 
 **初阶**
 
@@ -660,6 +692,8 @@
 
 **含义**　从下方垂直向天，光轴朝正上方。
 
+![垂直仰拍示意图，从下方垂直向天，光轴朝正上方](figures/21-17.png)
+
 **初阶**
 
 ```text
@@ -690,6 +724,8 @@
 [English](#en-c18) · [本组术语](#zh-g2) · [本页目录](#zh)
 
 **含义**　相机绕光轴滚转，使原本水平的线倾斜。
+
+![荷兰角／斜角镜头示意图，相机绕光轴滚转，使原本水平的线倾斜](figures/21-18.png)
 
 **初阶**
 
@@ -724,6 +760,8 @@
 
 **含义**　从主体正前方看，方位以主体朝向为准。
 
+![正面机位示意图，从主体正前方看，方位以主体朝向为准](figures/21-19.png)
+
 **初阶**
 
 ```text
@@ -754,6 +792,8 @@
 [English](#en-c20) · [本组术语](#zh-g3) · [本页目录](#zh)
 
 **含义**　介于正面与侧面，常从约45°起试。
+
+![前侧机位／四分之三正面示意图，介于正面与侧面，常从约45°起试](figures/21-20.png)
 
 **初阶**
 
@@ -786,6 +826,8 @@
 
 **含义**　从约90°侧面拍，突出一侧外轮廓。
 
+![正侧机位／侧面像示意图，从约90°侧面拍，突出一侧外轮廓](figures/21-21.png)
+
 **初阶**
 
 ```text
@@ -816,6 +858,8 @@
 [English](#en-c22) · [本组术语](#zh-g3) · [本页目录](#zh)
 
 **含义**　从背后斜侧看，背部占主导并露出侧脸边缘。
+
+![后侧机位／四分之三背面示意图，从背后斜侧看，背部占主导并露出侧脸边缘](figures/21-22.png)
 
 **初阶**
 
@@ -848,6 +892,8 @@
 
 **含义**　正对背部，视线大致顺着人物朝向。
 
+![正背机位示意图，正对背部，视线大致顺着人物朝向](figures/21-23.png)
+
 **初阶**
 
 ```text
@@ -878,6 +924,8 @@
 [English](#en-c24) · [本组术语](#zh-g3) · [本页目录](#zh)
 
 **含义**　相机位于指定动作线的延长线上。
+
+![沿轴机位示意图，相机位于指定动作线的延长线上](figures/21-24.png)
 
 **初阶**
 
@@ -912,6 +960,8 @@
 
 **含义**　从场外观察者的位置看动作。
 
+![客观镜头示意图，从场外观察者的位置看动作](figures/21-25.png)
+
 **初阶**
 
 ```text
@@ -942,6 +992,8 @@
 [English](#en-c26) · [本组术语](#zh-g4) · [本页目录](#zh)
 
 **含义**　镜头代替某个角色的眼睛。
+
+![主观镜头／第一人称示意图，镜头代替某个角色的眼睛](figures/21-26.png)
 
 **初阶**
 
@@ -974,6 +1026,8 @@
 
 **含义**　越过近处人的肩膀看另一人或目标。
 
+![过肩镜头示意图，越过近处人的肩膀看另一人或目标](figures/21-27.png)
+
 **初阶**
 
 ```text
@@ -1004,6 +1058,8 @@
 [English](#en-c28) · [本组术语](#zh-g4) · [本页目录](#zh)
 
 **含义**　只框入目标人物，避开对手戏演员的身体。
+
+![净单人镜头示意图，只框入目标人物，避开对手戏演员的身体](figures/21-28.png)
 
 **初阶**
 
@@ -1036,6 +1092,8 @@
 
 **含义**　主拍一个人，边缘留着另一人的一部分。
 
+![带前景的单人镜头示意图，主拍一个人，边缘留着另一人的一部分](figures/21-29.png)
+
 **初阶**
 
 ```text
@@ -1066,6 +1124,8 @@
 [English](#en-c30) · [本组术语](#zh-g4) · [本页目录](#zh)
 
 **含义**　两位角色在同一画面中承担叙事。
+
+![双人镜头示意图，两位角色在同一画面中承担叙事](figures/21-30.png)
 
 **初阶**
 
@@ -1098,6 +1158,8 @@
 
 **含义**　人物眼神对准镜头，摄影机可以处于不同高度。
 
+![直视镜头示意图，人物眼神对准镜头，摄影机可以处于不同高度](figures/21-31.png)
+
 **初阶**
 
 ```text
@@ -1128,6 +1190,8 @@
 [English](#en-c32) · [本组术语](#zh-g4) · [本页目录](#zh)
 
 **含义**　让前景遮挡模拟从缝隙观察。
+
+![窥视视点示意图，让前景遮挡模拟从缝隙观察](figures/21-32.png)
 
 **初阶**
 
@@ -1162,6 +1226,8 @@
 
 **含义**　完整覆盖场景主要动作，能作为其他角度的参照。
 
+![主镜头示意图，完整覆盖场景主要动作，能作为其他角度的参照](figures/21-33.png)
+
 **初阶**
 
 ```text
@@ -1192,6 +1258,8 @@
 [English](#en-c34) · [本组术语](#zh-g5) · [本页目录](#zh)
 
 **含义**　先交代地点和人物关系的镜头。
+
+![建立镜头示意图，先交代地点和人物关系的镜头](figures/21-34.png)
 
 **初阶**
 
@@ -1224,6 +1292,8 @@
 
 **含义**　从相对方向回看原先的观察者。
 
+![反打镜头示意图，从相对方向回看原先的观察者](figures/21-35.png)
+
 **初阶**
 
 ```text
@@ -1254,6 +1324,8 @@
 [English](#en-c36) · [本组术语](#zh-g5) · [本页目录](#zh)
 
 **含义**　交替使用相对方向的镜头表现对话。
+
+![正反打示意图，交替使用相对方向的镜头表现对话](figures/21-36.png)
 
 **初阶**
 
@@ -1286,6 +1358,8 @@
 
 **含义**　以两人连线为轴，连续镜头通常留在同一侧。
 
+![轴线原则／180度规则示意图，以两人连线为轴，连续镜头通常留在同一侧](figures/21-37.png)
+
 **初阶**
 
 ```text
@@ -1316,6 +1390,8 @@
 [English](#en-c38) · [本组术语](#zh-g5) · [本页目录](#zh)
 
 **含义**　相机越到动作线另一侧，左右关系可能反转。
+
+![越轴示意图，相机越到动作线另一侧，左右关系可能反转](figures/21-38.png)
 
 **初阶**
 
@@ -1348,6 +1424,8 @@
 
 **含义**　后一镜的位置与前一镜人物所看方向对应。
 
+![视线匹配示意图，后一镜的位置与前一镜人物所看方向对应](figures/21-39.png)
+
 **初阶**
 
 ```text
@@ -1378,6 +1456,8 @@
 [English](#en-c40) · [本组术语](#zh-g5) · [本页目录](#zh)
 
 **含义**　切到接收信息一方的神情或动作。
+
+![反应镜头示意图，切到接收信息一方的神情或动作](figures/21-40.png)
 
 **初阶**
 
@@ -1412,6 +1492,8 @@
 
 **含义**　从空中拍摄，方向可以斜向也可以垂直。
 
+![航拍示意图，从空中拍摄，方向可以斜向也可以垂直](figures/21-41.png)
+
 **初阶**
 
 ```text
@@ -1442,6 +1524,8 @@
 [English](#en-c42) · [本组术语](#zh-g6) · [本页目录](#zh)
 
 **含义**　镜头在水线稍上方贴水看。
+
+![水面机位示意图，镜头在水线稍上方贴水看](figures/21-42.png)
 
 **初阶**
 
@@ -1474,6 +1558,8 @@
 
 **含义**　镜头位于液面下方。
 
+![水下机位示意图，镜头位于液面下方](figures/21-43.png)
+
 **初阶**
 
 ```text
@@ -1504,6 +1590,8 @@
 [English](#en-c44) · [本组术语](#zh-g6) · [本页目录](#zh)
 
 **含义**　让水线同时分隔水上与水下景物。
+
+![半水面摄影示意图，让水线同时分隔水上与水下景物](figures/21-44.png)
 
 **初阶**
 
@@ -1536,6 +1624,8 @@
 
 **含义**　相机固定于载具，随其共同移动。
 
+![载具固定机位示意图，相机固定于载具，随其共同移动](figures/21-45.png)
+
 **初阶**
 
 ```text
@@ -1566,6 +1656,8 @@
 [English](#en-c46) · [本组术语](#zh-g6) · [本页目录](#zh)
 
 **含义**　摄影机跟随身体，朝向需另行指定。
+
+![身体固定机位示意图，摄影机跟随身体，朝向需另行指定](figures/21-46.png)
 
 **初阶**
 
@@ -1598,6 +1690,8 @@
 
 **含义**　机身支在操作者肩上，可朝任意主体拍摄。
 
+![肩扛摄影示意图，机身支在操作者肩上，可朝任意主体拍摄](figures/21-47.png)
+
 **初阶**
 
 ```text
@@ -1628,6 +1722,8 @@
 [English](#en-c48) · [本组术语](#zh-g6) · [本页目录](#zh)
 
 **含义**　操作者手持相机，自由调整位置。
+
+![手持摄影示意图，操作者手持相机，自由调整位置](figures/21-48.png)
 
 **初阶**
 
@@ -1662,6 +1758,8 @@
 
 **含义**　位置、方向和焦段不变。
 
+![固定镜头示意图，位置、方向和焦段不变](figures/21-49.png)
+
 **初阶**
 
 ```text
@@ -1692,6 +1790,8 @@
 [English](#en-c50) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　机位原地左右转向。
+
+![水平摇镜示意图，机位原地左右转向](figures/21-50.png)
 
 **初阶**
 
@@ -1724,6 +1824,8 @@
 
 **含义**　机位不动，镜头向上或向下转。
 
+![垂直摇镜示意图，机位不动，镜头向上或向下转](figures/21-51.png)
+
 **初阶**
 
 ```text
@@ -1754,6 +1856,8 @@
 [English](#en-c52) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　机身朝主体靠近，焦距可保持不变。
+
+![推轨／推镜头示意图，机身朝主体靠近，焦距可保持不变](figures/21-52.png)
 
 **初阶**
 
@@ -1786,6 +1890,8 @@
 
 **含义**　机身向后离开主体。
 
+![拉轨／拉镜头示意图，机身向后离开主体](figures/21-53.png)
+
 **初阶**
 
 ```text
@@ -1816,6 +1922,8 @@
 [English](#en-c54) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　机身相对场景向侧面平移。
+
+![横移镜头示意图，机身相对场景向侧面平移](figures/21-54.png)
 
 **初阶**
 
@@ -1848,6 +1956,8 @@
 
 **含义**　相机随运动主体移动，可跟在后方或侧方。
 
+![跟拍示意图，相机随运动主体移动，可跟在后方或侧方](figures/21-55.png)
+
 **初阶**
 
 ```text
@@ -1878,6 +1988,8 @@
 [English](#en-c56) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　机位沿弧线绕主体改变观察方位。
+
+![环绕镜头示意图，机位沿弧线绕主体改变观察方位](figures/21-56.png)
 
 **初阶**
 
@@ -1910,6 +2022,8 @@
 
 **含义**　将整机上下移动，镜头可保持水平。
 
+![升降镜头示意图，将整机上下移动，镜头可保持水平](figures/21-57.png)
+
 **初阶**
 
 ```text
@@ -1940,6 +2054,8 @@
 [English](#en-c58) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　支臂带动相机沿空间弧线升降或横越。
+
+![摇臂镜头示意图，支臂带动相机沿空间弧线升降或横越](figures/21-58.png)
 
 **初阶**
 
@@ -1972,6 +2088,8 @@
 
 **含义**　机位不动，增大焦距收窄视角。
 
+![变焦推近示意图，机位不动，增大焦距收窄视角](figures/21-59.png)
+
 **初阶**
 
 ```text
@@ -2002,6 +2120,8 @@
 [English](#en-c60) · [本组术语](#zh-g7) · [本页目录](#zh)
 
 **含义**　移动机位并反向变焦以保持主体大小。
+
+![滑动变焦示意图，移动机位并反向变焦以保持主体大小](figures/21-60.png)
 
 **初阶**
 
@@ -2195,6 +2315,8 @@ Terms overlap across crews and teaching traditions. Heights and directions combi
 
 **Meaning**　The lens sits at the chosen person's eye height.
 
+![Eye level — The lens sits at the chosen person's eye height.](figures/21-01.png)
+
 **Beginner**
 
 ```text
@@ -2225,6 +2347,8 @@ Keep the door upright, handle at the bottom and gazes connected.
 [简体中文](#zh-c02) · [Group terms](#en-g1) · [Contents](#english)
 
 **Meaning**　The lens is at shoulder height, with no shoulder required in frame.
+
+![Shoulder level — The lens is at shoulder height, with no shoulder required in frame.](figures/21-02.png)
 
 **Beginner**
 
@@ -2257,6 +2381,8 @@ Aim slightly up to include both eyes and exclude the near collar.
 
 **Meaning**　Place the lens at chest height.
 
+![Chest level — Place the lens at chest height.](figures/21-03.png)
+
 **Beginner**
 
 ```text
@@ -2287,6 +2413,8 @@ Let hands meet at chest height and keep beams clear of the chin.
 [简体中文](#zh-c04) · [Group terms](#en-g1) · [Contents](#english)
 
 **Meaning**　The lens sits at the waist with pitch chosen separately.
+
+![Waist level — The lens sits at the waist with pitch chosen separately.](figures/21-04.png)
 
 **Beginner**
 
@@ -2319,6 +2447,8 @@ Let the strap hang straight and hands enter from opposite sides.
 
 **Meaning**　The lens lines up with the hip to show actions beside the body.
 
+![Hip level — The lens lines up with the hip to show actions beside the body.](figures/21-05.png)
+
 **Beginner**
 
 ```text
@@ -2349,6 +2479,8 @@ Show the thumb releasing and leave a small gap from the coat.
 [简体中文](#zh-c06) · [Group terms](#en-g1) · [Contents](#english)
 
 **Meaning**　The subject's knee sets lens height.
+
+![Knee level — The subject's knee sets lens height.](figures/21-06.png)
 
 **Beginner**
 
@@ -2381,6 +2513,8 @@ Hold the tip between two pairs of shoes, soles clear of the sill.
 
 **Meaning**　The lens sits by the ankle just above the floor.
 
+![Ankle level — The lens sits by the ankle just above the floor.](figures/21-07.png)
+
 **Beginner**
 
 ```text
@@ -2411,6 +2545,8 @@ Show the grout under the raised heel and retain the reflection.
 [简体中文](#zh-c08) · [Group terms](#en-g1) · [Contents](#english)
 
 **Meaning**　The lens skims the ground and can aim level or up.
+
+![Ground level — The lens skims the ground and can aim level or up.](figures/21-08.png)
 
 **Beginner**
 
@@ -2443,6 +2579,8 @@ Fill the lower half with reflection and break only the hem with ripples.
 
 **Meaning**　Place the lens above a stated reference and set pitch separately.
 
+![High camera position — Place the lens above a stated reference and set pitch separately.](figures/21-09.png)
+
 **Beginner**
 
 ```text
@@ -2473,6 +2611,8 @@ Show the gap between people with handle clear of the wrist.
 [简体中文](#zh-c10) · [Group terms](#en-g1) · [Contents](#english)
 
 **Meaning**　Place the lens below normal viewing height, possibly level.
+
+![Low camera position — Place the lens below normal viewing height, possibly level.](figures/21-10.png)
 
 **Beginner**
 
@@ -2507,6 +2647,8 @@ Hold the lens level and include shoes and droplets.
 
 **Meaning**　The optical axis is horizontal at any camera height.
 
+![Level angle — The optical axis is horizontal at any camera height.](figures/21-11.png)
+
 **Beginner**
 
 ```text
@@ -2537,6 +2679,8 @@ Keep posts vertical and hubs near the distant horizon.
 [简体中文](#zh-c12) · [Group terms](#en-g2) · [Contents](#english)
 
 **Meaning**　Look up at the subject from below.
+
+![Low angle — Look up at the subject from below.](figures/21-12.png)
 
 **Beginner**
 
@@ -2569,6 +2713,8 @@ Keep tire at the bottom and separate the helmet from the arch against sky.
 
 **Meaning**　Look down obliquely to show top and side surfaces.
 
+![High angle — Look down obliquely to show top and side surfaces.](figures/21-13.png)
+
 **Beginner**
 
 ```text
@@ -2599,6 +2745,8 @@ Use both rails to lead toward the rider with water in one corner.
 [简体中文](#zh-c14) · [Group terms](#en-g2) · [Contents](#english)
 
 **Meaning**　Look steeply up from very low down so nearby forms loom.
+
+![Worm’s-eye view — Look steeply up from very low down so nearby forms loom.](figures/21-14.png)
 
 **Beginner**
 
@@ -2631,6 +2779,8 @@ Frame with spokes and leave space between chin and handlebar.
 
 **Meaning**　A high overview of the ground. Specify whether it is vertical.
 
+![Bird’s-eye view — A high overview of the ground. Specify whether it is vertical.](figures/21-15.png)
+
 **Beginner**
 
 ```text
@@ -2661,6 +2811,8 @@ Connect both banks with the bridge and pick out the rider in orange.
 [简体中文](#zh-c16) · [Group terms](#en-g2) · [Contents](#english)
 
 **Meaning**　Aim straight down, explicitly 90° here.
+
+![Top shot · overhead — Aim straight down, explicitly 90° here.](figures/21-16.png)
 
 **Beginner**
 
@@ -2693,6 +2845,8 @@ Keep deck edges parallel, bars across the frame and shadow to the right.
 
 **Meaning**　Aim vertically upward toward the sky.
 
+![Straight-up shot — Aim vertically upward toward the sky.](figures/21-17.png)
+
 **Beginner**
 
 ```text
@@ -2723,6 +2877,8 @@ Show tires on bars, sky through gaps and beams framing the view.
 [简体中文](#zh-c18) · [Group terms](#en-g2) · [Contents](#english)
 
 **Meaning**　Roll the camera around the lens axis to cant level lines.
+
+![Dutch angle · canted frame — Roll the camera around the lens axis to cant level lines.](figures/21-18.png)
 
 **Beginner**
 
@@ -2757,6 +2913,8 @@ Cant posts and shore together while the bike stays upright on the deck.
 
 **Meaning**　Look straight at the front relative to the subject's facing direction.
 
+![Frontal view — Look straight at the front relative to the subject's facing direction.](figures/21-19.png)
+
 **Beginner**
 
 ```text
@@ -2787,6 +2945,8 @@ Offset the instrument, show both eyes and let the maker look down.
 [简体中文](#zh-c20) · [Group terms](#en-g3) · [Contents](#english)
 
 **Meaning**　Look between front and profile, often starting near 45°.
+
+![Front three-quarter view — Look between front and profile, often starting near 45°.](figures/21-20.png)
 
 **Beginner**
 
@@ -2819,6 +2979,8 @@ Keep the near shoulder larger and extend the neck past the far shoulder.
 
 **Meaning**　View from roughly 90° to emphasize a single contour.
 
+![Profile view — View from roughly 90° to emphasize a single contour.](figures/21-21.png)
+
 **Beginner**
 
 ```text
@@ -2849,6 +3011,8 @@ Show one eye, separate scroll from nose and leave looking room left.
 [简体中文](#zh-c22) · [Group terms](#en-g3) · [Contents](#english)
 
 **Meaning**　Look diagonally from behind with back dominant and a sliver of cheek.
+
+![Rear three-quarter view — Look diagonally from behind with back dominant and a sliver of cheek.](figures/21-22.png)
 
 **Beginner**
 
@@ -2881,6 +3045,8 @@ Keep the back low left, ear and scroll visible and frame clear of wrist.
 
 **Meaning**　Face the back along the subject's heading.
 
+![Rear view · back view — Face the back along the subject's heading.](figures/21-23.png)
+
 **Beginner**
 
 ```text
@@ -2911,6 +3077,8 @@ Center the head on the window, bow out right and face turned away.
 [简体中文](#zh-c24) · [Group terms](#en-g3) · [Contents](#english)
 
 **Meaning**　Place the camera on the extension of a defined action line.
+
+![On-axis view — Place the camera on the extension of a defined action line.](figures/21-24.png)
 
 **Beginner**
 
@@ -2945,6 +3113,8 @@ Place tip near camera, grip farther back and shaft clear of the eyes.
 
 **Meaning**　Observe the action from outside either character's perspective.
 
+![Objective shot — Observe the action from outside either character's perspective.](figures/21-25.png)
+
 **Beginner**
 
 ```text
@@ -2975,6 +3145,8 @@ Let both look at the flower as their hands meet centrally.
 [简体中文](#zh-c26) · [Group terms](#en-g4) · [Contents](#english)
 
 **Meaning**　The camera takes the place of a character's eyes.
+
+![Point-of-view shot · POV — The camera takes the place of a character's eyes.](figures/21-26.png)
 
 **Beginner**
 
@@ -3010,6 +3182,8 @@ Bring the viewer's hand in from below and offer the stem toward the lens.
 
 **Meaning**　Look past a near shoulder toward a person or object.
 
+![Over-the-shoulder shot · OTS — Look past a near shoulder toward a person or object.](figures/21-27.png)
+
 **Beginner**
 
 ```text
@@ -3044,6 +3218,8 @@ Keep a soft shoulder low left, clear of flower and eyes.
 
 **Meaning**　Frame one actor with no part of the scene partner in shot.
 
+![Clean single — Frame one actor with no part of the scene partner in shot.](figures/21-28.png)
+
 **Beginner**
 
 ```text
@@ -3074,6 +3250,8 @@ Look just beside the lens and extend the lily out of frame.
 [简体中文](#zh-c29) · [Group terms](#en-g4) · [Contents](#english)
 
 **Meaning**　Frame one main actor with part of the other at the edge.
+
+![Dirty single — Frame one main actor with part of the other at the edge.](figures/21-29.png)
 
 **Beginner**
 
@@ -3106,6 +3284,8 @@ Limit the near figure to cuff and wrist and keep the face intact.
 
 **Meaning**　Frame two characters together as story participants.
 
+![Two-shot — Frame two characters together as story participants.](figures/21-30.png)
+
 **Beginner**
 
 ```text
@@ -3136,6 +3316,8 @@ Keep both faces readable with the lily below both chins.
 [简体中文](#zh-c31) · [Group terms](#en-g4) · [Contents](#english)
 
 **Meaning**　The subject looks into the lens at any camera height.
+
+![Direct gaze into camera — The subject looks into the lens at any camera height.](figures/21-31.png)
 
 **Beginner**
 
@@ -3171,6 +3353,8 @@ Aim both eyes at the lens center and keep the flower low.
 
 **Meaning**　Use obstructions to suggest looking through a gap.
 
+![Voyeuristic framing — Use obstructions to suggest looking through a gap.](figures/21-32.png)
+
 **Beginner**
 
 ```text
@@ -3203,6 +3387,8 @@ Soft leaves flank a clear gap around the hands.
 [简体中文](#zh-c33) · [Group terms](#en-g5) · [Contents](#english)
 
 **Meaning**　Cover the principal action of a scene as a reference for other angles.
+
+![Master shot — Cover the principal action of a scene as a reference for other angles.](figures/21-33.png)
 
 **Beginner**
 
@@ -3238,6 +3424,8 @@ Hold the viewpoint from conversation through the handoff.
 
 **Meaning**　Orient viewers to the setting and relationships.
 
+![Establishing shot — Orient viewers to the setting and relationships.](figures/21-34.png)
+
 **Beginner**
 
 ```text
@@ -3271,6 +3459,8 @@ Keep a red vase beside the florist in both frames.
 [简体中文](#zh-c35) · [Group terms](#en-g5) · [Contents](#english)
 
 **Meaning**　Look back toward the original observer from the opposite direction.
+
+![Reverse angle — Look back toward the original observer from the opposite direction.](figures/21-35.png)
 
 **Beginner**
 
@@ -3306,6 +3496,8 @@ Keep both cameras at the south end with opposing gazes.
 
 **Meaning**　Alternate opposing views to cover a conversation.
 
+![Shot/reverse shot — Alternate opposing views to cover a conversation.](figures/21-36.png)
+
 **Beginner**
 
 ```text
@@ -3339,6 +3531,8 @@ Place shoulders on opposing edges and match head sizes.
 [简体中文](#zh-c37) · [Group terms](#en-g5) · [Contents](#english)
 
 **Meaning**　Keep successive viewpoints on one side of the line joining the actors.
+
+![180-degree rule — Keep successive viewpoints on one side of the line joining the actors.](figures/21-37.png)
 
 **Beginner**
 
@@ -3375,6 +3569,8 @@ their line.
 
 **Meaning**　Move across the action axis, potentially reversing screen positions.
 
+![Crossing the line — Move across the action axis, potentially reversing screen positions.](figures/21-38.png)
+
 **Beginner**
 
 ```text
@@ -3409,6 +3605,8 @@ Swap screen positions and leave the red vase beside the florist.
 
 **Meaning**　Align the next view with the preceding gaze.
 
+![Eyeline match — Align the next view with the preceding gaze.](figures/21-39.png)
+
 **Beginner**
 
 ```text
@@ -3442,6 +3640,8 @@ Look down from visitor eye height and retain the same counter edge.
 [简体中文](#zh-c40) · [Group terms](#en-g5) · [Contents](#english)
 
 **Meaning**　Show the response of the person receiving information.
+
+![Reaction shot — Show the response of the person receiving information.](figures/21-40.png)
 
 **Beginner**
 
@@ -3479,6 +3679,8 @@ Keep the same flower edge visible as the mouth softens.
 
 **Meaning**　Shoot from the air at either an oblique or vertical angle.
 
+![Aerial shot — Shoot from the air at either an oblique or vertical angle.](figures/21-41.png)
+
 **Beginner**
 
 ```text
@@ -3509,6 +3711,8 @@ Retain a distant shoreline and a wake behind the stern.
 [简体中文](#zh-c42) · [Group terms](#en-g6) · [Contents](#english)
 
 **Meaning**　Place the lens just above the waterline.
+
+![Water-level shot — Place the lens just above the waterline.](figures/21-42.png)
 
 **Beginner**
 
@@ -3541,6 +3745,8 @@ Let a wave mask the lower hull and keep the jetty level.
 
 **Meaning**　Place the lens below the surface.
 
+![Underwater shot — Place the lens below the surface.](figures/21-43.png)
+
 **Beginner**
 
 ```text
@@ -3571,6 +3777,8 @@ Keep the surface above and a few bubbles around the blade.
 [简体中文](#zh-c44) · [Group terms](#en-g6) · [Contents](#english)
 
 **Meaning**　Frame above and below water together across a visible waterline.
+
+![Split-level shot · over-under — Frame above and below water together across a visible waterline.](figures/21-44.png)
 
 **Beginner**
 
@@ -3603,6 +3811,8 @@ Show hull above and blade below, allowing a shift at the interface.
 
 **Meaning**　Attach the camera to a moving vehicle.
 
+![Vehicle-mounted camera — Attach the camera to a moving vehicle.](figures/21-45.png)
+
 **Beginner**
 
 ```text
@@ -3633,6 +3843,8 @@ Keep gunwales symmetric with the jetty shifting behind.
 [简体中文](#zh-c46) · [Group terms](#en-g6) · [Contents](#english)
 
 **Meaning**　The camera moves with the body. Specify which way it faces.
+
+![Body-mounted camera — The camera moves with the body. Specify which way it faces.](figures/21-46.png)
 
 **Beginner**
 
@@ -3665,6 +3877,8 @@ Include gripping hands below and the bow off the jetty center.
 
 **Meaning**　Rest the rig on the operator's shoulder facing any subject.
 
+![Shoulder-mounted camera — Rest the rig on the operator's shoulder facing any subject.](figures/21-47.png)
+
 **Beginner**
 
 ```text
@@ -3695,6 +3909,8 @@ Keep railing below and follow the boat with no shoulder in frame.
 [简体中文](#zh-c48) · [Group terms](#en-g6) · [Contents](#english)
 
 **Meaning**　Support the camera by hand and adjust position freely.
+
+![Handheld camera — Support the camera by hand and adjust position freely.](figures/21-48.png)
 
 **Beginner**
 
@@ -3728,6 +3944,8 @@ Keep the bow sharp and compose spontaneously on a diagonal without global blur.
 [简体中文](#zh-c49) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　Keep camera position, direction and focal length fixed.
+
+![Locked-off shot — Keep camera position, direction and focal length fixed.](figures/21-49.png)
 
 **Beginner**
 
@@ -3763,6 +3981,8 @@ Align the pillars in every panel while the runner moves.
 
 **Meaning**　Rotate the camera horizontally from one spot.
 
+![Pan — Rotate the camera horizontally from one spot.](figures/21-50.png)
+
 **Beginner**
 
 ```text
@@ -3793,6 +4013,8 @@ Let columns leave frame left at constant lens height.
 [简体中文](#zh-c51) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　Pivot the lens up or down from a fixed position.
+
+![Tilt — Pivot the lens up or down from a fixed position.](figures/21-51.png)
 
 **Beginner**
 
@@ -3825,6 +4047,8 @@ Pass the bib in the middle frame without rolling the pillars.
 
 **Meaning**　Move physically closer, optionally at fixed focal length.
 
+![Dolly in — Move physically closer, optionally at fixed focal length.](figures/21-52.png)
+
 **Beginner**
 
 ```text
@@ -3856,6 +4080,8 @@ Keep focal length fixed as near columns clear faster than distant arches.
 
 **Meaning**　Move the camera physically away.
 
+![Dolly out — Move the camera physically away.](figures/21-53.png)
+
 **Beginner**
 
 ```text
@@ -3886,6 +4112,8 @@ Use a fixed lens and gradually reveal teammates at both sides.
 [简体中文](#zh-c54) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　Move the camera sideways through space.
+
+![Truck · lateral tracking — Move the camera sideways through space.](figures/21-54.png)
 
 **Beginner**
 
@@ -3921,6 +4149,8 @@ Keep heading fixed while a pillar hides then reveals the runner.
 
 **Meaning**　Travel with a moving subject from behind or alongside.
 
+![Tracking shot · follow shot — Travel with a moving subject from behind or alongside.](figures/21-55.png)
+
 **Beginner**
 
 ```text
@@ -3954,6 +4184,8 @@ Keep the runner’s back the same size as floor joints flow backward.
 [简体中文](#zh-c56) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　Travel around a subject on an arc.
+
+![Arc shot · orbit — Travel around a subject on an arc.](figures/21-56.png)
 
 **Beginner**
 
@@ -3990,6 +4222,8 @@ background.
 
 **Meaning**　Move the camera vertically while keeping it level if desired.
 
+![Pedestal up/down — Move the camera vertically while keeping it level if desired.](figures/21-57.png)
+
 **Beginner**
 
 ```text
@@ -4023,6 +4257,8 @@ Keep the lens level and reveal the track behind a low rail.
 [简体中文](#zh-c58) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　An arm carries the camera through a rising or sweeping arc.
+
+![Crane · jib shot — An arm carries the camera through a rising or sweeping arc.](figures/21-58.png)
 
 **Beginner**
 
@@ -4058,6 +4294,8 @@ End looking down on the full route with the red runner identifiable.
 
 **Meaning**　Increase focal length from a fixed position to narrow the field.
 
+![Zoom in — Increase focal length from a fixed position to narrow the field.](figures/21-59.png)
+
 **Beginner**
 
 ```text
@@ -4088,6 +4326,8 @@ Hold the runner still with unchanged alignment of columns and arches.
 [简体中文](#zh-c60) · [Group terms](#en-g7) · [Contents](#english)
 
 **Meaning**　Move the camera and zoom in opposition to hold subject size.
+
+![Dolly zoom — Move the camera and zoom in opposition to hold subject size.](figures/21-60.png)
 
 **Beginner**
 

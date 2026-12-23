@@ -73,6 +73,8 @@
 
 **眼部对焦 · Eye focus**　把关键眼睛放在最清晰的位置。　[术语表](#zh-terms)
 
+![眼部对焦示意图，把关键眼睛放在最清晰的位置](figures/17-01.png)
+
 **怎么选**　对准离镜头较近的眼睛。想换成「焦点落在一颗水珠上」，看[玻璃上的雨滴](17-controls.md#zh-17-03)。
 
 **初阶**
@@ -105,6 +107,8 @@
 [English](#en-17-02) · [本章目录](#zh)
 
 **焦平面 · Plane of focus**　相机前方成像最清晰的平面。　[术语表](#zh-terms)
+
+![焦平面示意图，相机前方成像最清晰的平面](figures/17-02.png)
 
 **怎么选**　对焦黄袖口和指尖。想换成「对准离镜头较近的眼睛」，看[眼睛对焦](17-controls.md#zh-17-01)。
 
@@ -139,6 +143,8 @@
 
 **前景对焦 · Foreground focus**　把离镜头较近的一层设为清晰主体。　[术语表](#zh-terms)
 
+![前景对焦示意图，把离镜头较近的一层设为清晰主体](figures/17-03.png)
+
 **怎么选**　焦点落在一颗水珠上。想换成「椅背最清楚」，看[店内座位](17-controls.md#zh-17-04)。
 
 **初阶**
@@ -171,6 +177,8 @@
 [English](#en-17-04) · [本章目录](#zh)
 
 **背景对焦 · Background focus**　越过前景把清晰位置放到后层。　[术语表](#zh-terms)
+
+![背景对焦示意图，越过前景把清晰位置放到后层](figures/17-04.png)
 
 **怎么选**　椅背最清楚。想换成「对焦水里倒置的窗格」，看[水面倒影](17-controls.md#zh-17-05)。
 
@@ -205,6 +213,8 @@
 
 **倒影对焦 · Focusing on a reflection**　对准反射中所见的影像，水面本身可能失焦。　[术语表](#zh-terms)
 
+![倒影对焦示意图，对准反射中所见的影像，水面本身可能失焦](figures/17-05.png)
+
 **怎么选**　对焦水里倒置的窗格。想换成「焦点落在一颗水珠上」，看[玻璃上的雨滴](17-controls.md#zh-17-03)。
 
 **初阶**
@@ -237,6 +247,8 @@
 [English](#en-17-06) · [本章目录](#zh)
 
 **极浅景深 · Very shallow depth of field**　只有焦点前后很窄的距离看起来清晰。　[术语表](#zh-terms)
+
+![极浅景深示意图，只有焦点前后很窄的距离看起来清晰](figures/17-06.png)
 
 **怎么选**　仅一小片水珠清晰。想换成「地砖到屋檐都有细节」，看[深景深](17-controls.md#zh-17-09)。
 
@@ -271,6 +283,8 @@
 
 **浅景深 · Shallow depth of field**　让主体清晰并明显虚化其他距离的景物。　[术语表](#zh-terms)
 
+![浅景深示意图，让主体清晰并明显虚化其他距离的景物](figures/17-07.png)
+
 **怎么选**　人物清楚，远灯散开。想换成「人和门框清楚，座椅略虚」，看[中等景深](17-controls.md#zh-17-08)。
 
 **初阶**
@@ -304,6 +318,8 @@
 
 **中等景深 · Moderate depth of field**　让主体和邻近细节都在可接受的清晰范围。　[术语表](#zh-terms)
 
+![中等景深示意图，让主体和邻近细节都在可接受的清晰范围](figures/17-08.png)
+
 **怎么选**　人和门框清楚，座椅略虚。想换成「人物清楚，远灯散开」，看[浅景深](17-controls.md#zh-17-07)。
 
 **初阶**
@@ -336,6 +352,8 @@
 [English](#en-17-09) · [本章目录](#zh)
 
 **深焦 · Deep focus**　从较近到较远的多个层面同时清晰。　[术语表](#zh-terms)
+
+![深焦示意图，从较近到较远的多个层面同时清晰](figures/17-09.png)
 
 **怎么选**　地砖到屋檐都有细节。想换成「仅一小片水珠清晰」，看[极浅景深](17-controls.md#zh-17-06)。
 
@@ -376,6 +394,8 @@
 
 **凝固动作 · Freeze action**　用较短有效曝光减少运动拖影。　[术语表](#zh-terms)
 
+![凝固动作示意图，用较短有效曝光减少运动拖影](figures/17-10.png)
+
 **怎么选**　冻结轮下水花。想换成「护栏清晰，人车拖影」，看[慢快门](17-controls.md#zh-17-12)。
 
 **初阶**
@@ -408,6 +428,8 @@
 [English](#en-17-11) · [本章目录](#zh)
 
 **抓拍 · Candid photography**　捕捉未经刻意摆布的自然瞬间。　[术语表](#zh-terms)
+
+![抓拍示意图，捕捉未经刻意摆布的自然瞬间](figures/17-11.png)
 
 **怎么选**　脸清楚，雨丝略拖。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
 
@@ -442,6 +464,8 @@
 
 **慢快门 · Slow shutter**　曝光期间的相对运动可能留下可见轨迹。　[术语表](#zh-terms)
 
+![慢快门示意图，曝光期间的相对运动可能留下可见轨迹](figures/17-12.png)
+
 **怎么选**　护栏清晰，人车拖影。想换成「车手清楚，背景横拉」，看[跟随拍摄](17-controls.md#zh-17-13)。
 
 **初阶**
@@ -474,6 +498,8 @@
 [English](#en-17-13) · [本章目录](#zh)
 
 **追随摇拍 · Panning photography**　曝光时镜头随主体转动，背景形成方向性拖影。　[术语表](#zh-terms) · [水平摇镜](camera.md#zh-c50)
+
+![追随摇拍示意图，曝光时镜头随主体转动，背景形成方向性拖影](figures/17-13.png)
 
 **怎么选**　车手清楚，背景横拉。想换成「护栏清晰，人车拖影」，看[慢快门](17-controls.md#zh-17-12)。
 
@@ -508,6 +534,8 @@
 
 **长曝光 · Long exposure**　积累一段时间的光，把运动整合成轨迹或平滑表面。　[术语表](#zh-terms)
 
+![长曝光示意图，积累一段时间的光，把运动整合成轨迹或平滑表面](figures/17-14.png)
+
 **怎么选**　固定栏杆间有连续车灯轨迹。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
 
 **初阶**
@@ -540,6 +568,8 @@
 [English](#en-17-15) · [本章目录](#zh)
 
 **高光溢出 · Highlight clipping**　过亮区域超过可记录范围而失去纹理。　[术语表](#zh-terms)
+
+![高光溢出示意图，过亮区域超过可记录范围而失去纹理](figures/17-15.png)
 
 **怎么选**　白头盔保留纹理。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
 
@@ -576,6 +606,8 @@
 
 **通俗解释**　相机记录一次曝光的时长。
 
+![快门速度示意图，相机记录一次曝光的时长](figures/17-16.png)
+
 **初阶**
 
 ```text
@@ -606,6 +638,8 @@
 
 **通俗解释**　焦距与入瞳直径之比，较小的值表示较大相对孔径。
 
+![光圈值示意图，焦距与入瞳直径之比，较小的值表示较大相对孔径](figures/17-17.png)
+
 **初阶**
 
 ```text
@@ -634,6 +668,8 @@
 [English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　影响影像亮度与噪声表现的曝光相关设置。
+
+![感光度设置示意图，影响影像亮度与噪声表现的曝光相关设置](figures/17-18.png)
 
 **初阶**
 
@@ -665,6 +701,8 @@
 
 **通俗解释**　同一镜头内把清晰位置从一层移到另一层。
 
+![焦点转移示意图，同一镜头内把清晰位置从一层移到另一层](figures/17-19.png)
+
 **初阶**
 
 ```text
@@ -693,6 +731,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　合成不同对焦距离的多张图来扩大清晰范围。
+
+![焦点堆栈示意图，合成不同对焦距离的多张图来扩大清晰范围](figures/17-20.png)
 
 **初阶**
 
@@ -724,6 +764,8 @@
 
 **通俗解释**　相机与主体在曝光中的相对移动形成拖影。
 
+![运动模糊示意图，相机与主体在曝光中的相对移动形成拖影](figures/17-21.png)
+
 **初阶**
 
 ```text
@@ -752,6 +794,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　请求测光系统把目标亮度调高或调低。
+
+![曝光补偿示意图，请求测光系统把目标亮度调高或调低](figures/17-22.png)
 
 **初阶**
 
@@ -782,6 +826,8 @@
 
 **通俗解释**　能同时分辨细节的明暗跨度。
 
+![动态范围示意图，能同时分辨细节的明暗跨度](figures/17-23.png)
+
 **初阶**
 
 ```text
@@ -811,6 +857,8 @@
 
 **通俗解释**　主体移动时连续调节焦点。
 
+![对焦跟踪示意图，主体移动时连续调节焦点](figures/17-24.png)
+
 **初阶**
 
 ```text
@@ -839,6 +887,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　对同一构图记录多档曝光。
+
+![曝光包围示意图，对同一构图记录多档曝光](figures/17-25.png)
 
 **初阶**
 
@@ -941,6 +991,8 @@ Name essential detail, recognizable background and disposable blur in order. For
 
 **Eye focus · 眼部对焦**　Place the important eye at peak sharpness.　[Glossary](#en-terms)
 
+![Eye focus — Place the important eye at peak sharpness.](figures/17-01.png)
+
 **Choose by effect**　Focus on the nearer eye. For “Focus on one drop on the pane” try [Glass droplets](17-controls.md#en-17-03).
 
 **Beginner**
@@ -977,6 +1029,8 @@ soften the ear.
 [中文](#zh-17-02) · [Chapter menu](#english)
 
 **Plane of focus · 焦平面**　The plane in the scene rendered in sharpest focus.　[Glossary](#en-terms)
+
+![Plane of focus — The plane in the scene rendered in sharpest focus.](figures/17-02.png)
 
 **Choose by effect**　Focus on yellow cuff and fingertips. For “Focus on the nearer eye” try [Focus on eyes](17-controls.md#en-17-01).
 
@@ -1015,6 +1069,8 @@ from the side. Resolve pressure marks and soften the face behind.
 
 **Foreground focus · 前景对焦**　Make a near layer the sharpest subject.　[Glossary](#en-terms)
 
+![Foreground focus — Make a near layer the sharpest subject.](figures/17-03.png)
+
 **Choose by effect**　Focus on one drop on the pane. For “Focus on the chair back” try [Interior seat](17-controls.md#en-17-04).
 
 **Beginner**
@@ -1050,6 +1106,8 @@ shape and circular lights.
 [中文](#zh-17-04) · [Chapter menu](#english)
 
 **Background focus · 背景对焦**　Focus past near objects onto a farther layer.　[Glossary](#en-terms)
+
+![Background focus — Focus past near objects onto a farther layer.](figures/17-04.png)
 
 **Choose by effect**　Focus on the chair back. For “Focus on reflected window bars” try [Reflected image](17-controls.md#en-17-05).
 
@@ -1088,6 +1146,8 @@ yellow foreground edge.
 
 **Focusing on a reflection · 倒影对焦**　Focus on the reflected image while the surface may blur.　[Glossary](#en-terms)
 
+![Focusing on a reflection — Focus on the reflected image while the surface may blur.](figures/17-05.png)
+
 **Choose by effect**　Focus on reflected window bars. For “Focus on one drop on the pane” try [Glass droplets](17-controls.md#en-17-03).
 
 **Beginner**
@@ -1124,6 +1184,8 @@ above soft near grit.
 
 **Very shallow depth of field · 极浅景深**　Only a narrow band around focus looks sharp.　[Glossary](#en-terms)
 
+![Very shallow depth of field — Only a narrow band around focus looks sharp.](figures/17-06.png)
+
 **Choose by effect**　Resolve one patch of droplets only. For “Hold detail from paving to eaves” try [Deep focus](17-controls.md#en-17-09).
 
 **Beginner**
@@ -1159,6 +1221,8 @@ either side of a narrow sharp strip.
 [中文](#zh-17-07) · [Chapter menu](#english)
 
 **Shallow depth of field · 浅景深**　Isolate a sharp subject from other distances.　[Glossary](#en-terms)
+
+![Shallow depth of field — Isolate a sharp subject from other distances.](figures/17-07.png)
 
 **Choose by effect**　Resolve visitor against diffuse lights. For “Keep visitor and frame sharp, chair softer” try [Moderate depth](17-controls.md#en-17-08).
 
@@ -1197,6 +1261,8 @@ eye, distant lights clear of the face.
 
 **Moderate depth of field · 中等景深**　Keep the subject and nearby details acceptably sharp.　[Glossary](#en-terms)
 
+![Moderate depth of field — Keep the subject and nearby details acceptably sharp.](figures/17-08.png)
+
 **Choose by effect**　Keep visitor and frame sharp, chair softer. For “Resolve visitor against diffuse lights” try [Shallow depth](17-controls.md#en-17-07).
 
 **Beginner**
@@ -1233,6 +1299,8 @@ cuff through jamb, preserve chair shape without grain.
 [中文](#zh-17-09) · [Chapter menu](#english)
 
 **Deep focus · 深焦**　Multiple depth planes remain sharp together.　[Glossary](#en-terms)
+
+![Deep focus — Multiple depth planes remain sharp together.](figures/17-09.png)
 
 **Choose by effect**　Hold detail from paving to eaves. For “Resolve one patch of droplets only” try [Very shallow depth](17-controls.md#en-17-06).
 
@@ -1276,6 +1344,8 @@ Static cameras hold rails, tracking smears them. Freeze for race numbers and all
 
 **Freeze action · 凝固动作**　A short effective exposure limits motion blur.　[Glossary](#en-terms)
 
+![Freeze action — A short effective exposure limits motion blur.](figures/17-10.png)
+
 **Choose by effect**　Freeze spray under the tire. For “Hold rails crisp behind a streaked cyclist” try [Slow shutter](17-controls.md#en-17-12).
 
 **Beginner**
@@ -1310,6 +1380,8 @@ folds downwind.
 [中文](#zh-17-11) · [Chapter menu](#english)
 
 **Candid photography · 抓拍**　Capture an unposed moment as it occurs.　[Glossary](#en-terms)
+
+![Candid photography — Capture an unposed moment as it occurs.](figures/17-11.png)
 
 **Choose by effect**　Keep face clear with short rain trails. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
 
@@ -1346,6 +1418,8 @@ and short tails on drops.
 
 **Slow shutter · 慢快门**　Relative movement during exposure can leave visible traces.　[Glossary](#en-terms)
 
+![Slow shutter — Relative movement during exposure can leave visible traces.](figures/17-12.png)
+
 **Choose by effect**　Hold rails crisp behind a streaked cyclist. For “Track rider against horizontal streaks” try [Panning](17-controls.md#en-17-13).
 
 **Beginner**
@@ -1380,6 +1454,8 @@ horizontally and arc spinning wheels.
 [中文](#zh-17-13) · [Chapter menu](#english)
 
 **Panning photography · 追随摇拍**　Pan with the subject during exposure to streak the background.　[Glossary](#en-terms) · [Pan](camera.md#en-c50)
+
+![Panning photography — Pan with the subject during exposure to streak the background.](figures/17-13.png)
 
 **Choose by effect**　Track rider against horizontal streaks. For “Hold rails crisp behind a streaked cyclist” try [Slow shutter](17-controls.md#en-17-12).
 
@@ -1416,6 +1492,8 @@ horizontally and retain spoke rotation blur.
 
 **Long exposure · 长曝光**　Integrate light over time to turn movement into trails or smooth areas.　[Glossary](#en-terms)
 
+![Long exposure — Integrate light over time to turn movement into trails or smooth areas.](figures/17-14.png)
+
 **Choose by effect**　Draw continuous light trails across fixed rails. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
 
 **Beginner**
@@ -1451,6 +1529,8 @@ lights behind faint riders above sharp road markings.
 [中文](#zh-17-15) · [Chapter menu](#english)
 
 **Highlight clipping · 高光溢出**　Bright areas exceed recordable levels and lose texture.　[Glossary](#en-terms)
+
+![Highlight clipping — Bright areas exceed recordable levels and lose texture.](figures/17-15.png)
 
 **Choose by effect**　Keep texture in a white helmet. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
 
@@ -1489,6 +1569,8 @@ gray planes and hold tread in black tires.
 
 **Plain meaning**　Duration of an exposure.
 
+![Shutter speed — Duration of an exposure.](figures/17-16.png)
+
 **Beginner**
 
 ```text
@@ -1520,6 +1602,8 @@ brightness to compare spoke trails.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Focal length divided by entrance pupil diameter. Smaller values mean wider relative openings.
+
+![F-number — Focal length divided by entrance pupil diameter. Smaller values mean wider relative openings.](figures/17-17.png)
 
 **Beginner**
 
@@ -1553,6 +1637,8 @@ focus on the eyes and compare stall clarity.
 
 **Plain meaning**　A camera setting affecting rendered brightness and noise.
 
+![ISO setting — A camera setting affecting rendered brightness and noise.](figures/17-18.png)
+
 **Beginner**
 
 ```text
@@ -1584,6 +1670,8 @@ retain fabric under dim shadow noise.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Shift focus between depth planes during a shot.
+
+![Rack focus — Shift focus between depth planes during a shot.](figures/17-19.png)
 
 **Beginner**
 
@@ -1617,6 +1705,8 @@ rider.
 
 **Plain meaning**　Merge differently focused images to extend apparent depth.
 
+![Focus stacking — Merge differently focused images to extend apparent depth.](figures/17-20.png)
+
 **Beginner**
 
 ```text
@@ -1648,6 +1738,8 @@ focus and check merged spokes for ghosts.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Relative motion during exposure produces streaking.
+
+![Motion blur — Relative motion during exposure produces streaking.](figures/17-21.png)
 
 **Beginner**
 
@@ -1681,6 +1773,8 @@ trails.
 
 **Plain meaning**　Shift the metered brightness target.
 
+![Exposure compensation — Shift the metered brightness target.](figures/17-22.png)
+
 **Beginner**
 
 ```text
@@ -1712,6 +1806,8 @@ detail to pick a priority.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Range of brightness with recoverable detail.
+
+![Dynamic range — Range of brightness with recoverable detail.](figures/17-23.png)
 
 **Beginner**
 
@@ -1745,6 +1841,8 @@ paint for texture.
 
 **Plain meaning**　Keep adjusting focus as a subject moves.
 
+![Focus tracking — Keep adjusting focus as a subject moves.](figures/17-24.png)
+
 **Beginner**
 
 ```text
@@ -1776,6 +1874,8 @@ shifting to the stall.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Record several exposures of one composition.
+
+![Exposure bracketing — Record several exposures of one composition.](figures/17-25.png)
 
 **Beginner**
 

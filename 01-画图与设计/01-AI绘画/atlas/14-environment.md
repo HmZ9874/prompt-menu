@@ -60,6 +60,8 @@
 
 **建筑形态 · Architectural form**　用体块、屋顶和开口表达建筑特征。　[术语表](#zh-terms)
 
+![建筑形态示意图，用体块、屋顶和开口表达建筑特征](figures/14-01.png)
+
 **怎么选**　石屋沿坡分层。想换成「河流沿谷底弯曲」，看[地形](14-environment.md#zh-14-02)。
 
 **初阶**
@@ -92,6 +94,8 @@
 [English](#en-14-02) · [本章目录](#zh)
 
 **地形起伏 · Relief**　空间中地面高度的变化。　[术语表](#zh-terms)
+
+![地形起伏示意图，空间中地面高度的变化](figures/14-02.png)
 
 **怎么选**　河流沿谷底弯曲。想换成「石屋沿坡分层」，看[建筑](14-environment.md#zh-14-01)。
 
@@ -126,6 +130,8 @@
 
 **植被层次 · Vegetation layers**　用地被、灌木和乔木区分高度。　[术语表](#zh-terms)
 
+![植被层次示意图，用地被、灌木和乔木区分高度](figures/14-03.png)
+
 **怎么选**　柳树沿水岸成群。想换成「河流沿谷底弯曲」，看[地形](14-environment.md#zh-14-02)。
 
 **初阶**
@@ -158,6 +164,8 @@
 [English](#en-14-04) · [本章目录](#zh)
 
 **毛毛雨 · Drizzle**　细小密集的水滴形成轻薄雨幕。　[术语表](#zh-terms)
+
+![毛毛雨示意图，细小密集的水滴形成轻薄雨幕](figures/14-04.png)
 
 **怎么选**　暗树前有细短雨线。想换成「屋檐连成水帘」，看[暴雨](14-environment.md#zh-14-05)。
 
@@ -192,6 +200,8 @@
 
 **雨幕 · Rain curtain**　密集雨丝共同降低远景可见度。　[术语表](#zh-terms)
 
+![雨幕示意图，密集雨丝共同降低远景可见度](figures/14-05.png)
+
 **怎么选**　屋檐连成水帘。想换成「暗树前有细短雨线」，看[毛毛雨](14-environment.md#zh-14-04)。
 
 **初阶**
@@ -224,6 +234,8 @@
 [English](#en-14-06) · [本章目录](#zh)
 
 **薄雾 · Mist**　悬浮水滴让远景变浅、边缘变软。　[术语表](#zh-terms)
+
+![薄雾示意图，悬浮水滴让远景变浅、边缘变软](figures/14-06.png)
 
 **怎么选**　雾贴着河面飘。想换成「雨停后瓦尖仍滴水」，看[雨刚停、屋檐滴水](14-environment.md#zh-14-07)。
 
@@ -258,6 +270,8 @@
 
 **残留水迹 · Residual moisture**　通过滴水和湿斑暗示刚刚结束的降雨。　[术语表](#zh-terms)
 
+![残留水迹示意图，通过滴水和湿斑暗示刚刚结束的降雨](figures/14-07.png)
+
 **怎么选**　雨停后瓦尖仍滴水。想换成「雾贴着河面飘」，看[雨后薄雾](14-environment.md#zh-14-06)。
 
 **初阶**
@@ -290,6 +304,8 @@
 [English](#en-14-08) · [本章目录](#zh)
 
 **风向线索 · Wind cues**　用雨丝、衣摆和树枝的共同倾向表达风向。　[术语表](#zh-terms)
+
+![风向线索示意图，用雨丝、衣摆和树枝的共同倾向表达风向](figures/14-08.png)
 
 **怎么选**　雨向右下飞。想换成「暗树前有细短雨线」，看[毛毛雨](14-environment.md#zh-14-04)。
 
@@ -326,6 +342,8 @@
 
 **通俗解释**　建筑或地形与天空交界的连续外形。
 
+![地平轮廓示意图，建筑或地形与天空交界的连续外形](figures/14-09.png)
+
 **初阶**
 
 ```text
@@ -354,6 +372,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用已知大小的物体交代环境尺度。
+
+![尺度参照示意图，用已知大小的物体交代环境尺度](figures/14-10.png)
 
 **初阶**
 
@@ -384,6 +404,8 @@
 
 **通俗解释**　当前条件下可以辨识物体的距离。
 
+![能见度示意图，当前条件下可以辨识物体的距离](figures/14-11.png)
+
 **初阶**
 
 ```text
@@ -412,6 +434,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　底部相对平坦、顶部呈团块的云。
+
+![积云示意图，底部相对平坦、顶部呈团块的云](figures/14-12.png)
 
 **初阶**
 
@@ -442,6 +466,8 @@
 
 **通俗解释**　低而连续的云层。
 
+![层云示意图，低而连续的云层](figures/14-13.png)
+
 **初阶**
 
 ```text
@@ -470,6 +496,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从云底垂落的可见降水带。
+
+![降水带示意图，从云底垂落的可见降水带](figures/14-14.png)
 
 **初阶**
 
@@ -500,6 +528,8 @@
 
 **通俗解释**　谷底积聚而较高处仍清晰的雾。
 
+![谷雾示意图，谷底积聚而较高处仍清晰的雾](figures/14-15.png)
+
 **初阶**
 
 ```text
@@ -528,6 +558,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　重复地面纹理随距离缩小变密。
+
+![纹理梯度示意图，重复地面纹理随距离缩小变密](figures/14-16.png)
 
 **初阶**
 
@@ -616,6 +648,8 @@ Map terrain from above and inspect rain at the bridge. Match visibility, moistur
 
 **Architectural form · 建筑形态**　Masses, roofs and openings identify a building.　[Glossary](#en-terms)
 
+![Architectural form — Masses, roofs and openings identify a building.](figures/14-01.png)
+
 **Choose by effect**　Step stone houses uphill. For “Wind the river along the valley floor” try [Terrain](14-environment.md#en-14-02).
 
 **Beginner**
@@ -651,6 +685,8 @@ walls at flood level.
 [中文](#zh-14-02) · [Chapter menu](#english)
 
 **Relief · 地形起伏**　Changes in ground elevation across space.　[Glossary](#en-terms)
+
+![Relief — Changes in ground elevation across space.](figures/14-02.png)
 
 **Choose by effect**　Wind the river along the valley floor. For “Step stone houses uphill” try [Architecture](14-environment.md#en-14-01).
 
@@ -688,6 +724,8 @@ inside bends and overlap spurs.
 
 **Vegetation layers · 植被层次**　Ground cover, shrubs and trees create height bands.　[Glossary](#en-terms)
 
+![Vegetation layers — Ground cover, shrubs and trees create height bands.](figures/14-03.png)
+
 **Choose by effect**　Cluster willows by the water. For “Wind the river along the valley floor” try [Terrain](14-environment.md#en-14-02).
 
 **Beginner**
@@ -723,6 +761,8 @@ near leaves and distant masses.
 [中文](#zh-14-04) · [Chapter menu](#english)
 
 **Drizzle · 毛毛雨**　Fine closely spaced droplets form a light veil.　[Glossary](#en-terms)
+
+![Drizzle — Fine closely spaced droplets form a light veil.](figures/14-04.png)
 
 **Choose by effect**　Show short fine streaks against dark trees. For “Sheet water from eaves” try [Downpour](14-environment.md#en-14-05).
 
@@ -760,6 +800,8 @@ hills. Lose streaks against sky.
 
 **Rain curtain · 雨幕**　Dense rain streaks obscure distant forms.　[Glossary](#en-terms)
 
+![Rain curtain — Dense rain streaks obscure distant forms.](figures/14-05.png)
+
 **Choose by effect**　Sheet water from eaves. For “Show short fine streaks against dark trees” try [Drizzle](14-environment.md#en-14-04).
 
 **Beginner**
@@ -795,6 +837,8 @@ retain a sharp near canopy.
 [中文](#zh-14-06) · [Chapter menu](#english)
 
 **Mist · 薄雾**　Suspended droplets soften edges and lighten distant forms.　[Glossary](#en-terms)
+
+![Mist — Suspended droplets soften edges and lighten distant forms.](figures/14-06.png)
 
 **Choose by effect**　Float low mist above the river. For “Let tiles drip after rain stops” try [Dripping eaves](14-environment.md#en-14-07).
 
@@ -832,6 +876,8 @@ leaves in rain-free air.
 
 **Residual moisture · 残留水迹**　Drips and damp patches suggest rain that has ended.　[Glossary](#en-terms)
 
+![Residual moisture — Drips and damp patches suggest rain that has ended.](figures/14-07.png)
+
 **Choose by effect**　Let tiles drip after rain stops. For “Float low mist above the river” try [Mist after rain](14-environment.md#en-14-06).
 
 **Beginner**
@@ -867,6 +913,8 @@ otherwise still reflections.
 [中文](#zh-14-08) · [Chapter menu](#english)
 
 **Wind cues · 风向线索**　Rain, fabric and branches lean consistently to show wind.　[Glossary](#en-terms)
+
+![Wind cues — Rain, fabric and branches lean consistently to show wind.](figures/14-08.png)
 
 **Choose by effect**　Slant rain down right. For “Show short fine streaks against dark trees” try [Drizzle](14-environment.md#en-14-04).
 
@@ -906,6 +954,8 @@ lengthen near streaks.
 
 **Plain meaning**　Boundary between the sky and buildings or terrain.
 
+![Skyline — Boundary between the sky and buildings or terrain.](figures/14-09.png)
+
 **Beginner**
 
 ```text
@@ -935,6 +985,8 @@ rooftops. Clear the trees and separate tower and summit.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Show environmental scale through a familiar object.
+
+![Scale reference — Show environmental scale through a familiar object.](figures/14-10.png)
 
 **Beginner**
 
@@ -967,6 +1019,8 @@ taller than the walker.
 
 **Plain meaning**　Distance at which objects remain discernible.
 
+![Visibility — Distance at which objects remain discernible.](figures/14-11.png)
+
 **Beginner**
 
 ```text
@@ -996,6 +1050,8 @@ only near roofs in mist. Keep a faint tower and crisp nearby mullions.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Clouds with rounded tops and relatively flat bases.
+
+![Cumulus — Clouds with rounded tops and relatively flat bases.](figures/14-12.png)
 
 **Beginner**
 
@@ -1028,6 +1084,8 @@ matching land shadows.
 
 **Plain meaning**　A continuous low cloud sheet.
 
+![Stratus — A continuous low cloud sheet.](figures/14-13.png)
+
 **Beginner**
 
 ```text
@@ -1057,6 +1115,8 @@ slopes in low gray cloud. Soften sun shadows and break the ridge line.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A visible band of precipitation below clouds.
+
+![Rain shaft — A visible band of precipitation below clouds.](figures/14-14.png)
 
 **Beginner**
 
@@ -1088,6 +1148,8 @@ narrow rain shaft beyond. Fade distant roofs and keep the near village sunny.
 
 **Plain meaning**　Fog pooling below clearer slopes.
 
+![Valley fog — Fog pooling below clearer slopes.](figures/14-15.png)
+
 **Beginner**
 
 ```text
@@ -1117,6 +1179,8 @@ below the tower cap. Hide low roofs by elevation rather than distance alone.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Ground texture appears finer with distance.
+
+![Texture gradient — Ground texture appears finer with distance.](figures/14-16.png)
 
 **Beginner**
 

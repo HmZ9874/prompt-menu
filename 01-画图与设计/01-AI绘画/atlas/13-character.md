@@ -65,6 +65,8 @@
 
 **面部比例 · Facial proportions**　用眼距、鼻长等相对尺度维持人物特征。　[术语表](#zh-terms)
 
+![面部比例示意图，用眼距、鼻长等相对尺度维持人物特征](figures/13-01.png)
+
 **怎么选**　长脸、平眉、窄下巴。想换成「刚松一口气」，看[表情](13-character.md#zh-13-02)。
 
 **初阶**
@@ -97,6 +99,8 @@
 [English](#en-13-02) · [本章目录](#zh)
 
 **面部表情 · Facial expression**　用眉眼和嘴部变化表达情绪。　[术语表](#zh-terms)
+
+![面部表情示意图，用眉眼和嘴部变化表达情绪](figures/13-02.png)
 
 **怎么选**　刚松一口气。想换成「长脸、平眉、窄下巴」，看[五官比例](13-character.md#zh-13-01)。
 
@@ -131,6 +135,8 @@
 
 **剪影设计 · Silhouette design**　让外轮廓在细节消失时仍可辨认。　[术语表](#zh-terms)
 
+![剪影设计示意图，让外轮廓在细节消失时仍可辨认](figures/13-03.png)
+
 **怎么选**　短卷发扎起半束。想换成「卷袖衬衫和旧围裙」，看[服装](13-character.md#zh-13-04)。
 
 **初阶**
@@ -164,6 +170,8 @@
 
 **服装设计 · Costume design**　通过材质、剪裁和磨损交代身份与经历。　[术语表](#zh-terms)
 
+![服装设计示意图，通过材质、剪裁和磨损交代身份与经历](figures/13-04.png)
+
 **怎么选**　卷袖衬衫和旧围裙。想换成「短卷发扎起半束」，看[发型](13-character.md#zh-13-03)。
 
 **初阶**
@@ -196,6 +204,8 @@
 [English](#en-13-05) · [本章目录](#zh)
 
 **动态线 · Line of action**　串起头、躯干与重心走势的主曲线。　[术语表](#zh-terms)
+
+![动态线示意图，串起头、躯干与重心走势的主曲线](figures/13-05.png)
 
 **怎么选**　俯身稳住双手。想换成「刚松一口气」，看[表情](13-character.md#zh-13-02)。
 
@@ -236,6 +246,8 @@
 
 **透视缩短 · Foreshortening**　向镜头伸出的肢体在平面上显得较短。　[术语表](#zh-terms)
 
+![透视缩短示意图，向镜头伸出的肢体在平面上显得较短](figures/13-06.png)
+
 **怎么选**　手指离门铃一点距离。想换成「掌根压门，门内漏光」，看[门刚推开一条缝](13-character.md#zh-13-07)。
 
 **初阶**
@@ -268,6 +280,8 @@
 [English](#en-13-07) · [本章目录](#zh)
 
 **动作相位 · Action phase**　指定动作过程中一个可以停住的瞬间。　[术语表](#zh-terms)
+
+![动作相位示意图，指定动作过程中一个可以停住的瞬间](figures/13-07.png)
 
 **怎么选**　掌根压门，门内漏光。想换成「手指离门铃一点距离」，看[正伸手](13-character.md#zh-13-06)。
 
@@ -302,6 +316,8 @@
 
 **躯干扭转 · Torso twist**　肩线和胯线转向不同方向。　[术语表](#zh-terms)
 
+![躯干扭转示意图，肩线和胯线转向不同方向](figures/13-08.png)
+
 **怎么选**　身体朝门，眼睛回望街口。想换成「掌根压门，门内漏光」，看[门刚推开一条缝](13-character.md#zh-13-07)。
 
 **初阶**
@@ -335,6 +351,8 @@
 
 **动作分解 · Action breakdown**　把连续操作拆为可分别描述的姿态。　[术语表](#zh-terms)
 
+![动作分解示意图，把连续操作拆为可分别描述的姿态](figures/13-09.png)
+
 **怎么选**　一手持柄，另一手拉下滑套。想换成「甩动湿袖」，看[抖落雨水](13-character.md#zh-13-10)。
 
 **初阶**
@@ -367,6 +385,8 @@
 [English](#en-13-10) · [本章目录](#zh)
 
 **跟随动作 · Follow-through**　主体停下后，衣摆或水滴因惯性继续运动。　[术语表](#zh-terms)
+
+![跟随动作示意图，主体停下后，衣摆或水滴因惯性继续运动](figures/13-10.png)
 
 **怎么选**　甩动湿袖。想换成「一手持柄，另一手拉下滑套」，看[收伞](13-character.md#zh-13-09)。
 
@@ -403,6 +423,8 @@
 
 **通俗解释**　用多个固定方向记录同一角色造型。
 
+![角色转面图示意图，用多个固定方向记录同一角色造型](figures/13-11.png)
+
 **初阶**
 
 ```text
@@ -431,6 +453,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　汇总比例、配色和不可变的识别特征。
+
+![设定表示意图，汇总比例、配色和不可变的识别特征](figures/13-12.png)
 
 **初阶**
 
@@ -461,6 +485,8 @@
 
 **通俗解释**　重心落在一腿，肩胯产生相反倾斜。
 
+![对立式平衡示意图，重心落在一腿，肩胯产生相反倾斜](figures/13-13.png)
+
 **初阶**
 
 ```text
@@ -489,6 +515,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　主要动作前显示发力准备的姿态。
+
+![预备动作示意图，主要动作前显示发力准备的姿态](figures/13-14.png)
 
 **初阶**
 
@@ -519,6 +547,8 @@
 
 **通俗解释**　判断人物姿态能否由支撑点稳定承托的参考。
 
+![重心示意图，判断人物姿态能否由支撑点稳定承托的参考](figures/13-15.png)
+
 **初阶**
 
 ```text
@@ -547,6 +577,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　只看外轮廓能否辨认动作。
+
+![剪影测试示意图，只看外轮廓能否辨认动作](figures/13-16.png)
 
 **初阶**
 
@@ -577,6 +609,8 @@
 
 **通俗解释**　同一角色的多种情绪参考。
 
+![表情表示意图，同一角色的多种情绪参考](figures/13-17.png)
+
 **初阶**
 
 ```text
@@ -606,6 +640,8 @@
 
 **通俗解释**　运动部位经过的曲线路径。
 
+![动作弧线示意图，运动部位经过的曲线路径](figures/13-18.png)
+
 **初阶**
 
 ```text
@@ -634,6 +670,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　面料沿拉力方向形成的褶线。
+
+![负重褶皱示意图，面料沿拉力方向形成的褶线](figures/13-19.png)
 
 **初阶**
 
@@ -727,6 +765,8 @@ Check front, three-quarter and profile. Hair carries silhouette, brows and tools
 
 **Facial proportions · 面部比例**　Relative feature spacing and size preserve identity.　[Glossary](#en-terms)
 
+![Facial proportions — Relative feature spacing and size preserve identity.](figures/13-01.png)
+
 **Choose by effect**　Long face, straight brows and narrow chin. For “Show sudden relief” try [Expression](13-character.md#en-13-02).
 
 **Beginner**
@@ -762,6 +802,8 @@ eye, overlap far cheek with nose and keep a right brow notch.
 [中文](#zh-13-02) · [Chapter menu](#english)
 
 **Facial expression · 面部表情**　Changes around eyes, brows and mouth convey emotion.　[Glossary](#en-terms)
+
+![Facial expression — Changes around eyes, brows and mouth convey emotion.](figures/13-02.png)
 
 **Choose by effect**　Show sudden relief. For “Long face, straight brows and narrow chin” try [Facial proportions](13-character.md#en-13-01).
 
@@ -799,6 +841,8 @@ corners and draw tips away from the movement.
 
 **Silhouette design · 剪影设计**　Make the outer contour recognizable without internal detail.　[Glossary](#en-terms)
 
+![Silhouette design — Make the outer contour recognizable without internal detail.](figures/13-03.png)
+
 **Choose by effect**　Tie short curls half up. For “Rolled shirt sleeves and worn apron” try [Costume](13-character.md#en-13-04).
 
 **Beginner**
@@ -835,6 +879,8 @@ clear of the lens.
 
 **Costume design · 服装设计**　Fabric, cut and wear suggest role and history.　[Glossary](#en-terms)
 
+![Costume design — Fabric, cut and wear suggest role and history.](figures/13-04.png)
+
 **Choose by effect**　Rolled shirt sleeves and worn apron. For “Tie short curls half up” try [Hair silhouette](13-character.md#en-13-03).
 
 **Beginner**
@@ -870,6 +916,8 @@ in the pocket and darken apron edges with oil.
 [中文](#zh-13-05) · [Chapter menu](#english)
 
 **Line of action · 动态线**　A dominant curve tracks posture through head and torso.　[Glossary](#en-terms)
+
+![Line of action — A dominant curve tracks posture through head and torso.](figures/13-05.png)
 
 **Choose by effect**　Lean forward to steady both hands. For “Show sudden relief” try [Expression](13-character.md#en-13-02).
 
@@ -913,6 +961,8 @@ A 35 mm side view separates hand and door. Keep a gap before touch, show pressur
 
 **Foreshortening · 透视缩短**　A limb reaching toward camera appears shorter in projection.　[Glossary](#en-terms)
 
+![Foreshortening — A limb reaching toward camera appears shorter in projection.](figures/13-06.png)
+
 **Choose by effect**　Stop fingers just short of the bell. For “Press the door and reveal a slit of light” try [Opening a crack](13-character.md#en-13-07).
 
 **Beginner**
@@ -948,6 +998,8 @@ bright sliver between fingertip and button.
 [中文](#zh-13-07) · [Chapter menu](#english)
 
 **Action phase · 动作相位**　Choose one visible instant within an action.　[Glossary](#en-terms)
+
+![Action phase — Choose one visible instant within an action.](figures/13-07.png)
 
 **Choose by effect**　Press the door and reveal a slit of light. For “Stop fingers just short of the bell” try [Reaching](13-character.md#en-13-06).
 
@@ -985,6 +1037,8 @@ side one palm and cast a stripe across the arm.
 
 **Torso twist · 躯干扭转**　Shoulders and hips turn in different directions.　[Glossary](#en-terms)
 
+![Torso twist — Shoulders and hips turn in different directions.](figures/13-08.png)
+
 **Choose by effect**　Face door with eyes toward street. For “Press the door and reveal a slit of light” try [Opening a crack](13-character.md#en-13-07).
 
 **Beginner**
@@ -1020,6 +1074,8 @@ shoulder and strap pulled diagonally.
 [中文](#zh-13-09) · [Chapter menu](#english)
 
 **Action breakdown · 动作分解**　Divide continuous movement into identifiable poses.　[Glossary](#en-terms)
+
+![Action breakdown — Divide continuous movement into identifiable poses.](figures/13-09.png)
 
 **Choose by effect**　Hold shaft and draw runner down with other hand. For “Flick a wet sleeve” try [Shaking off rain](13-character.md#en-13-10).
 
@@ -1057,6 +1113,8 @@ wet fabric pleat and drip at tips.
 [中文](#zh-13-10) · [Chapter menu](#english)
 
 **Follow-through · 跟随动作**　Loose fabric or droplets continue after the main motion stops.　[Glossary](#en-terms)
+
+![Follow-through — Loose fabric or droplets continue after the main motion stops.](figures/13-10.png)
 
 **Choose by effect**　Flick a wet sleeve. For “Hold shaft and draw runner down with other hand” try [Folding an umbrella](13-character.md#en-13-09).
 
@@ -1096,6 +1154,8 @@ tangentially under a steady shoulder.
 
 **Plain meaning**　Document a character from several consistent directions.
 
+![Character turnaround — Document a character from several consistent directions.](figures/13-11.png)
+
 **Beginner**
 
 ```text
@@ -1126,6 +1186,8 @@ shoulder to right hip.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Record proportions, palette and defining features.
+
+![Model sheet — Record proportions, palette and defining features.](figures/13-12.png)
 
 **Beginner**
 
@@ -1158,6 +1220,8 @@ constant.
 
 **Plain meaning**　Weight on one leg creates opposing shoulder and hip tilts.
 
+![Contrapposto — Weight on one leg creates opposing shoulder and hip tilts.](figures/13-13.png)
+
 **Beginner**
 
 ```text
@@ -1188,6 +1252,8 @@ the left knee.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A preparatory pose leading into an action.
+
+![Anticipation — A preparatory pose leading into an action.](figures/13-14.png)
 
 **Beginner**
 
@@ -1220,6 +1286,8 @@ push-off.
 
 **Plain meaning**　A reference for judging balance over the support area.
 
+![Center of gravity — A reference for judging balance over the support area.](figures/13-15.png)
+
 **Beginner**
 
 ```text
@@ -1251,6 +1319,8 @@ the rear foot.
 
 **Plain meaning**　Assess pose from outline alone.
 
+![Silhouette test — Assess pose from outline alone.](figures/13-16.png)
+
 **Beginner**
 
 ```text
@@ -1280,6 +1350,8 @@ the figure in black. Open a triangular gap between arm and bag.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Multiple emotional states for one character.
+
+![Expression sheet — Multiple emotional states for one character.](figures/13-17.png)
 
 **Beginner**
 
@@ -1312,6 +1384,8 @@ vary features only.
 
 **Plain meaning**　Curved path traced by moving parts.
 
+![Motion arc — Curved path traced by moving parts.](figures/13-18.png)
+
 **Beginner**
 
 ```text
@@ -1341,6 +1415,8 @@ wave in three panels. Pivot at the elbow and arc the wrist.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Cloth ridges formed by tension.
+
+![Tension folds — Cloth ridges formed by tension.](figures/13-19.png)
 
 **Beginner**
 

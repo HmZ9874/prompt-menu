@@ -65,6 +65,8 @@
 
 **表面湿润度 · Surface wetness**　用局部深色与反光变化表现水膜分布。　[术语表](#zh-terms)
 
+![表面湿润度示意图，用局部深色与反光变化表现水膜分布](figures/15-01.png)
+
 **怎么选**　板面映窗，石缝发暗。想换成「侧光照出砂粒和灰缝」，看[粗糙红砖](15-materials.md#zh-15-02)。
 
 **初阶**
@@ -97,6 +99,8 @@
 [English](#en-15-02) · [本章目录](#zh)
 
 **粗糙度 · Roughness**　微小表面起伏影响反光的宽窄和清晰度。　[术语表](#zh-terms)
+
+![粗糙度示意图，微小表面起伏影响反光的宽窄和清晰度](figures/15-02.png)
 
 **怎么选**　侧光照出砂粒和灰缝。想换成「板面映窗，石缝发暗」，看[湿润石板](15-materials.md#zh-15-01)。
 
@@ -131,6 +135,8 @@
 
 **透射散射 · Diffuse transmission**　光穿过材料后扩散，让背后轮廓模糊。　[术语表](#zh-terms)
 
+![透射散射示意图，光穿过材料后扩散，让背后轮廓模糊](figures/15-03.png)
+
 **怎么选**　透光但只见背后人影。想换成「同时见窗内工具和淡倒影」，看[透明玻璃](15-materials.md#zh-15-04)。
 
 **初阶**
@@ -163,6 +169,8 @@
 [English](#en-15-04) · [本章目录](#zh)
 
 **折射 · Refraction**　光穿过不同介质时可能偏折，改变后方物体外观。　[术语表](#zh-terms)
+
+![折射示意图，光穿过不同介质时可能偏折，改变后方物体外观](figures/15-04.png)
 
 **怎么选**　同时见窗内工具和淡倒影。想换成「透光但只见背后人影」，看[磨砂玻璃](15-materials.md#zh-15-03)。
 
@@ -197,6 +205,8 @@
 
 **木纹 · Wood grain**　木材纤维和生长结构形成的方向纹理。　[术语表](#zh-terms)
 
+![木纹示意图，木材纤维和生长结构形成的方向纹理](figures/15-05.png)
+
 **怎么选**　门板顺纹开裂。想换成「门把反射长条窗光」，看[光滑金属](15-materials.md#zh-15-06)。
 
 **初阶**
@@ -229,6 +239,8 @@
 [English](#en-15-06) · [本章目录](#zh)
 
 **金属反射 · Metallic reflection**　金属外观很大程度取决于周围环境的反射。　[术语表](#zh-terms)
+
+![金属反射示意图，金属外观很大程度取决于周围环境的反射](figures/15-06.png)
 
 **怎么选**　门把反射长条窗光。想换成「门板顺纹开裂」，看[旧木门](15-materials.md#zh-15-05)。
 
@@ -269,6 +281,8 @@
 
 **织纹 · Weave**　纱线交错形成可见的重复细节。　[术语表](#zh-terms)
 
+![织纹示意图，纱线交错形成可见的重复细节](figures/15-07.png)
+
 **怎么选**　布从掌缘自然垂落。想换成「光带绕过褶峰」，看[丝绸](15-materials.md#zh-15-08)。
 
 **初阶**
@@ -301,6 +315,8 @@
 [English](#en-15-08) · [本章目录](#zh)
 
 **各向异性高光 · Anisotropic highlights**　高光沿不同表面方向呈现不同宽度。　[术语表](#zh-terms)
+
+![各向异性高光示意图，高光沿不同表面方向呈现不同宽度](figures/15-08.png)
 
 **怎么选**　光带绕过褶峰。想换成「布从掌缘自然垂落」，看[柔软织物](15-materials.md#zh-15-07)。
 
@@ -335,6 +351,8 @@
 
 **次表面散射 · Subsurface scattering**　光进入表面，在内部散射后从邻近位置透出。　[术语表](#zh-terms)
 
+![次表面散射示意图，光进入表面，在内部散射后从邻近位置透出](figures/15-09.png)
+
 **怎么选**　指腹受压发浅。想换成「杯中水线微弯」，看[水面](15-materials.md#zh-15-10)。
 
 **初阶**
@@ -367,6 +385,8 @@
 [English](#en-15-10) · [本章目录](#zh)
 
 **菲涅耳效应 · Fresnel effect**　水面反射强度随观察角度变化，掠视时往往更强。　[术语表](#zh-terms)
+
+![菲涅耳效应示意图，水面反射强度随观察角度变化，掠视时往往更强](figures/15-10.png)
 
 **怎么选**　杯中水线微弯。想换成「指腹受压发浅」，看[皮肤](15-materials.md#zh-15-09)。
 
@@ -403,6 +423,8 @@
 
 **通俗解释**　入射光中被表面反射的比例。
 
+![反照率示意图，入射光中被表面反射的比例](figures/15-11.png)
+
 **初阶**
 
 ```text
@@ -431,6 +453,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　改变局部表面朝向的着色计算来模拟细节。
+
+![法线贴图示意图，改变局部表面朝向的着色计算来模拟细节](figures/15-12.png)
 
 **初阶**
 
@@ -461,6 +485,8 @@
 
 **通俗解释**　用贴图数据改变实际表面几何高度。
 
+![置换贴图示意图，用贴图数据改变实际表面几何高度](figures/15-13.png)
+
 **初阶**
 
 ```text
@@ -489,6 +515,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　能透过材料看到后方景物的程度。
+
+![透明度示意图，能透过材料看到后方景物的程度](figures/15-14.png)
 
 **初阶**
 
@@ -519,6 +547,8 @@
 
 **通俗解释**　能透光但不能清楚看见后方细节。
 
+![半透明示意图，能透光但不能清楚看见后方细节](figures/15-15.png)
+
 **初阶**
 
 ```text
@@ -547,6 +577,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　光向多个方向反射。
+
+![漫反射示意图，光向多个方向反射](figures/15-16.png)
 
 **初阶**
 
@@ -577,6 +609,8 @@
 
 **通俗解释**　底材上额外覆盖的透明反光层。
 
+![釉层示意图，底材上额外覆盖的透明反光层](figures/15-17.png)
+
 **初阶**
 
 ```text
@@ -606,6 +640,8 @@
 
 **通俗解释**　依据高度变化模拟表面细小起伏。
 
+![凹凸贴图示意图，依据高度变化模拟表面细小起伏](figures/15-18.png)
+
 **初阶**
 
 ```text
@@ -634,6 +670,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　狭缝接收环境光较少而显暗。
+
+![环境遮蔽示意图，狭缝接收环境光较少而显暗](figures/15-19.png)
 
 **初阶**
 
@@ -727,6 +765,8 @@ Use one reflected window. Metal retains its shape, brick shows tiny shadows and 
 
 **Surface wetness · 表面湿润度**　Patches of darker tone and reflection suggest surface water.　[Glossary](#en-terms)
 
+![Surface wetness — Patches of darker tone and reflection suggest surface water.](figures/15-01.png)
+
 **Choose by effect**　Reflect a window above dark joints. For “Rake grit and mortar seams with light” try [Rough red brick](15-materials.md#en-15-02).
 
 **Beginner**
@@ -762,6 +802,8 @@ on high grain and dry the step lip.
 [中文](#zh-15-02) · [Chapter menu](#english)
 
 **Roughness · 粗糙度**　Microscopic irregularity affects reflection spread and clarity.　[Glossary](#en-terms)
+
+![Roughness — Microscopic irregularity affects reflection spread and clarity.](figures/15-02.png)
 
 **Choose by effect**　Rake grit and mortar seams with light. For “Reflect a window above dark joints” try [Wet slate](15-materials.md#en-15-01).
 
@@ -799,6 +841,8 @@ and darken damp courses near ground.
 
 **Diffuse transmission · 透射散射**　Passing light scatters and blurs forms behind a material.　[Glossary](#en-terms)
 
+![Diffuse transmission — Passing light scatters and blurs forms behind a material.](figures/15-03.png)
+
 **Choose by effect**　Transmit light and blur the figure behind. For “Show tools through a faint reflection” try [Clear glass](15-materials.md#en-15-04).
 
 **Beginner**
@@ -834,6 +878,8 @@ diffuse face and crisp surface beads.
 [中文](#zh-15-04) · [Chapter menu](#english)
 
 **Refraction · 折射**　Light bending between media can shift apparent shapes.　[Glossary](#en-terms)
+
+![Refraction — Light bending between media can shift apparent shapes.](figures/15-04.png)
 
 **Choose by effect**　Show tools through a faint reflection. For “Transmit light and blur the figure behind” try [Frosted glass](15-materials.md#en-15-03).
 
@@ -871,6 +917,8 @@ glancing reflections and stop them at the frame.
 
 **Wood grain · 木纹**　Directional patterns follow wood fibers and growth.　[Glossary](#en-terms)
 
+![Wood grain — Directional patterns follow wood fibers and growth.](figures/15-05.png)
+
 **Choose by effect**　Split planks along the grain. For “Stretch window light along the handle” try [Polished metal](15-materials.md#en-15-06).
 
 **Beginner**
@@ -906,6 +954,8 @@ foot and change grain at joints.
 [中文](#zh-15-06) · [Chapter menu](#english)
 
 **Metallic reflection · 金属反射**　Reflected surroundings strongly shape a metal's appearance.　[Glossary](#en-terms)
+
+![Metallic reflection — Reflected surroundings strongly shape a metal's appearance.](figures/15-06.png)
 
 **Choose by effect**　Stretch window light along the handle. For “Split planks along the grain” try [Weathered wood](15-materials.md#en-15-05).
 
@@ -949,6 +999,8 @@ Use fingertips for scale. Folds show force, highlight width reveals sheen and of
 
 **Weave · 织纹**　Interlaced threads form repeating surface detail.　[Glossary](#en-terms)
 
+![Weave — Interlaced threads form repeating surface detail.](figures/15-07.png)
+
 **Choose by effect**　Drape cloth from the palm. For “Wrap ribbons of sheen over folds” try [Silk](15-materials.md#en-15-08).
 
 **Beginner**
@@ -984,6 +1036,8 @@ rim loose fibers.
 [中文](#zh-15-08) · [Chapter menu](#english)
 
 **Anisotropic highlights · 各向异性高光**　Highlights spread differently along different surface directions.　[Glossary](#en-terms)
+
+![Anisotropic highlights — Highlights spread differently along different surface directions.](figures/15-08.png)
 
 **Choose by effect**　Wrap ribbons of sheen over folds. For “Drape cloth from the palm” try [Soft textile](15-materials.md#en-15-07).
 
@@ -1021,6 +1075,8 @@ valleys and transmit light at hems.
 
 **Subsurface scattering · 次表面散射**　Light scatters within a material and emerges nearby.　[Glossary](#en-terms)
 
+![Subsurface scattering — Light scatters within a material and emerges nearby.](figures/15-09.png)
+
 **Choose by effect**　Pale fingertips under pressure. For “Curve the waterline slightly” try [Water](15-materials.md#en-15-10).
 
 **Beginner**
@@ -1056,6 +1112,8 @@ and slight sheen on raised skin.
 [中文](#zh-15-10) · [Chapter menu](#english)
 
 **Fresnel effect · 菲涅耳效应**　Water reflections generally strengthen at grazing viewing angles.　[Glossary](#en-terms)
+
+![Fresnel effect — Water reflections generally strengthen at grazing viewing angles.](figures/15-10.png)
 
 **Choose by effect**　Curve the waterline slightly. For “Pale fingertips under pressure” try [Skin](15-materials.md#en-15-09).
 
@@ -1095,6 +1153,8 @@ threads below it and bend light onto the table.
 
 **Plain meaning**　Fraction of incident light reflected by a surface.
 
+![Albedo — Fraction of incident light reflected by a surface.](figures/15-11.png)
+
 **Beginner**
 
 ```text
@@ -1125,6 +1185,8 @@ color.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Alter shading normals to simulate small surface detail.
+
+![Normal map — Alter shading normals to simulate small surface detail.](figures/15-12.png)
 
 **Beginner**
 
@@ -1157,6 +1219,8 @@ silhouette.
 
 **Plain meaning**　Modify surface geometry using mapped height data.
 
+![Displacement map — Modify surface geometry using mapped height data.](figures/15-13.png)
+
 **Beginner**
 
 ```text
@@ -1186,6 +1250,8 @@ Raise a relief pattern. Show profile changes and small cast shadows.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　How clearly objects can be seen through material.
+
+![Transparency — How clearly objects can be seen through material.](figures/15-14.png)
 
 **Beginner**
 
@@ -1218,6 +1284,8 @@ refraction.
 
 **Plain meaning**　Light passes through without a clear view beyond.
 
+![Translucency — Light passes through without a clear view beyond.](figures/15-15.png)
+
 **Beginner**
 
 ```text
@@ -1247,6 +1315,8 @@ milky translucent tile. Transmit lamp glow while obscuring grid lines.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Light scatters in many directions.
+
+![Diffuse reflection — Light scatters in many directions.](figures/15-16.png)
 
 **Beginner**
 
@@ -1280,6 +1350,8 @@ image.
 
 **Plain meaning**　A reflective transparent layer over a base.
 
+![Clear coat — A reflective transparent layer over a base.](figures/15-17.png)
+
 **Beginner**
 
 ```text
@@ -1311,6 +1383,8 @@ on glaze.
 
 **Plain meaning**　Use height variation to perturb surface shading.
 
+![Bump mapping — Use height variation to perturb surface shading.](figures/15-18.png)
+
 **Beginner**
 
 ```text
@@ -1340,6 +1414,8 @@ Simulate fine grit. Vary local shading without breaking edges.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Recesses receive less ambient illumination.
+
+![Ambient occlusion · AO — Recesses receive less ambient illumination.](figures/15-19.png)
 
 **Beginner**
 

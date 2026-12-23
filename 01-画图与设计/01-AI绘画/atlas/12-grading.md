@@ -61,6 +61,8 @@
 
 **胶片模拟 · Film emulation**　模拟特定感光材料的色彩与明暗响应。　[术语表](#zh-terms)
 
+![胶片模拟示意图，模拟特定感光材料的色彩与明暗响应](figures/12-01.png)
+
 **怎么选**　黑位略抬，灯边微晕。想换成「暗色变浅，纸底微黄」，看[旧相纸褪色](12-grading.md#zh-12-08)。
 
 **初阶**
@@ -93,6 +95,8 @@
 [English](#en-12-02) · [本章目录](#zh)
 
 **去饱和 · Desaturation**　减弱颜色强度，保留明暗结构。　[术语表](#zh-terms)
+
+![去饱和示意图，减弱颜色强度，保留明暗结构](figures/12-02.png)
 
 **怎么选**　压低车厢杂色。想换成「暗部偏青，面部暖橙」，看[青橙调色](12-grading.md#zh-12-04)。
 
@@ -127,6 +131,8 @@
 
 **反差曲线 · Contrast curve**　重新分配输入与输出明度，拉开或压缩特定区间。　[术语表](#zh-terms)
 
+![反差曲线示意图，重新分配输入与输出明度，拉开或压缩特定区间](figures/12-03.png)
+
 **怎么选**　压深座位，提亮侧脸。想换成「压低车厢杂色」，看[低饱和调色](12-grading.md#zh-12-02)。
 
 **初阶**
@@ -159,6 +165,8 @@
 [English](#en-12-04) · [本章目录](#zh)
 
 **青橙调色 · Teal and orange grading**　让冷青区域与暖橙区域形成色彩分离。　[术语表](#zh-terms)
+
+![青橙调色示意图，让冷青区域与暖橙区域形成色彩分离](figures/12-04.png)
 
 **怎么选**　暗部偏青，面部暖橙。想换成「压低车厢杂色」，看[低饱和调色](12-grading.md#zh-12-02)。
 
@@ -193,6 +201,8 @@
 
 **边缘锐度 · Acutance**　物体边界的局部反差带来的清晰感。　[术语表](#zh-terms)
 
+![边缘锐度示意图，物体边界的局部反差带来的清晰感](figures/12-05.png)
+
 **怎么选**　看清票角与睫毛。想换成「亮处轻柔扩散，眼线仍清楚」，看[柔焦](12-grading.md#zh-12-07)。
 
 **初阶**
@@ -225,6 +235,8 @@
 [English](#en-12-06) · [本章目录](#zh)
 
 **胶片颗粒 · Film grain**　胶片影像中可见的随机细粒纹理。　[术语表](#zh-terms)
+
+![胶片颗粒示意图，胶片影像中可见的随机细粒纹理](figures/12-06.png)
 
 **怎么选**　中灰里有细颗粒。想换成「暗色变浅，纸底微黄」，看[旧相纸褪色](12-grading.md#zh-12-08)。
 
@@ -259,6 +271,8 @@
 
 **柔焦 · Soft focus**　清晰轮廓上叠有柔化和高光扩散感。　[术语表](#zh-terms)
 
+![柔焦示意图，清晰轮廓上叠有柔化和高光扩散感](figures/12-07.png)
+
 **怎么选**　亮处轻柔扩散，眼线仍清楚。想换成「看清票角与睫毛」，看[干净锐利](12-grading.md#zh-12-05)。
 
 **初阶**
@@ -291,6 +305,8 @@
 [English](#en-12-08) · [本章目录](#zh)
 
 **褪色 · Color fading**　色料减弱导致颜色变淡或产生偏色。　[术语表](#zh-terms)
+
+![褪色示意图，色料减弱导致颜色变淡或产生偏色](figures/12-08.png)
 
 **怎么选**　暗色变浅，纸底微黄。想换成「黑位略抬，灯边微晕」，看[复古胶片](12-grading.md#zh-12-01)。
 
@@ -327,6 +343,8 @@
 
 **通俗解释**　调整颜色让指定参照白呈中性。
 
+![白平衡示意图，调整颜色让指定参照白呈中性](figures/12-09.png)
+
 **初阶**
 
 ```text
@@ -355,6 +373,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　整幅影像出现共同的颜色倾向。
+
+![色偏示意图，整幅影像出现共同的颜色倾向](figures/12-10.png)
 
 **初阶**
 
@@ -385,6 +405,8 @@
 
 **通俗解释**　影像中被映射为黑色的亮度基准。
 
+![黑位示意图，影像中被映射为黑色的亮度基准](figures/12-11.png)
+
 **初阶**
 
 ```text
@@ -413,6 +435,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　分别为高光和阴影添加色彩。
+
+![分离色调示意图，分别为高光和阴影添加色彩](figures/12-12.png)
 
 **初阶**
 
@@ -443,6 +467,8 @@
 
 **通俗解释**　按预设关系转换输入和输出色值。
 
+![查找表示意图，按预设关系转换输入和输出色值](figures/12-13.png)
+
 **初阶**
 
 ```text
@@ -471,6 +497,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把宽亮度范围压入可显示范围。
+
+![色调映射示意图，把宽亮度范围压入可显示范围](figures/12-14.png)
 
 **初阶**
 
@@ -501,6 +529,8 @@
 
 **通俗解释**　亮边附近出现带色的扩散光晕。
 
+![胶片晕光示意图，亮边附近出现带色的扩散光晕](figures/12-15.png)
+
 **初阶**
 
 ```text
@@ -530,6 +560,8 @@
 
 **通俗解释**　较暗的不同层次被压成同一黑色。
 
+![暗部压死示意图，较暗的不同层次被压成同一黑色](figures/12-16.png)
+
 **初阶**
 
 ```text
@@ -558,6 +590,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　使不同画面的共同物体颜色亮度连续。
+
+![镜头匹配示意图，使不同画面的共同物体颜色亮度连续](figures/12-17.png)
 
 **初阶**
 
@@ -647,6 +681,8 @@ Keep a neutral master and test one change. Teal and orange allocate hue, grain c
 
 **Film emulation · 胶片模拟**　Approximate a film stock's tonal and color response.　[Glossary](#en-terms)
 
+![Film emulation — Approximate a film stock's tonal and color response.](figures/12-01.png)
+
 **Choose by effect**　Lift blacks slightly and soften lamp edges. For “Lift darks over yellowing paper” try [Faded print](12-grading.md#en-12-08).
 
 **Beginner**
@@ -683,6 +719,8 @@ a warm ticket and bleed red lamp edges slightly.
 
 **Desaturation · 去饱和**　Reduce color intensity while retaining tonal structure.　[Glossary](#en-terms)
 
+![Desaturation — Reduce color intensity while retaining tonal structure.](figures/12-02.png)
+
 **Choose by effect**　Mute cabin colors. For “Teal shade and warm skin” try [Teal and orange](12-grading.md#en-12-04).
 
 **Beginner**
@@ -717,6 +755,8 @@ ticket neutral.
 [中文](#zh-12-03) · [Chapter menu](#english)
 
 **Contrast curve · 反差曲线**　Remap tones to expand or compress selected ranges.　[Glossary](#en-terms)
+
+![Contrast curve — Remap tones to expand or compress selected ranges.](figures/12-03.png)
 
 **Choose by effect**　Deepen seats and lift the cheek. For “Mute cabin colors” try [Muted grade](12-grading.md#en-12-02).
 
@@ -754,6 +794,8 @@ separation and retain ticket creases.
 
 **Teal and orange grading · 青橙调色**　Separate cool teal regions from warm orange ones.　[Glossary](#en-terms)
 
+![Teal and orange grading — Separate cool teal regions from warm orange ones.](figures/12-04.png)
+
 **Choose by effect**　Teal shade and warm skin. For “Mute cabin colors” try [Muted grade](12-grading.md#en-12-02).
 
 **Beginner**
@@ -788,6 +830,8 @@ only and keep eye whites neutral.
 [中文](#zh-12-05) · [Chapter menu](#english)
 
 **Acutance · 边缘锐度**　Perceived crispness from contrast along edges.　[Glossary](#en-terms)
+
+![Acutance — Perceived crispness from contrast along edges.](figures/12-05.png)
 
 **Choose by effect**　Resolve ticket edges and lashes. For “Diffuse light while retaining lash lines” try [Soft focus](12-grading.md#en-12-07).
 
@@ -824,6 +868,8 @@ hair free of halos and distance soft.
 
 **Film grain · 胶片颗粒**　Fine irregular texture visible in film images.　[Glossary](#en-terms)
 
+![Film grain — Fine irregular texture visible in film images.](figures/12-06.png)
+
 **Choose by effect**　Add fine grain in midtones. For “Lift darks over yellowing paper” try [Faded print](12-grading.md#en-12-08).
 
 **Beginner**
@@ -858,6 +904,8 @@ ease grain on the ticket.
 [中文](#zh-12-07) · [Chapter menu](#english)
 
 **Soft focus · 柔焦**　Softened detail and diffused highlights overlay recognizable forms.　[Glossary](#en-terms)
+
+![Soft focus — Softened detail and diffused highlights overlay recognizable forms.](figures/12-07.png)
 
 **Choose by effect**　Diffuse light while retaining lash lines. For “Resolve ticket edges and lashes” try [Clean detail](12-grading.md#en-12-05).
 
@@ -894,6 +942,8 @@ keeping a dark defined pupil.
 [中文](#zh-12-08) · [Chapter menu](#english)
 
 **Color fading · 褪色**　Weakened dyes reduce color strength or shift the balance.　[Glossary](#en-terms)
+
+![Color fading — Weakened dyes reduce color strength or shift the balance.](figures/12-08.png)
 
 **Choose by effect**　Lift darks over yellowing paper. For “Lift blacks slightly and soften lamp edges” try [Vintage film](12-grading.md#en-12-01).
 
@@ -932,6 +982,8 @@ brick and crease only print edges.
 
 **Plain meaning**　Adjust color to render a chosen white neutral.
 
+![White balance — Adjust color to render a chosen white neutral.](figures/12-09.png)
+
 **Beginner**
 
 ```text
@@ -962,6 +1014,8 @@ recognizable white porcelain.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A general tint across an image.
+
+![Color cast — A general tint across an image.](figures/12-10.png)
 
 **Beginner**
 
@@ -994,6 +1048,8 @@ green decoration.
 
 **Plain meaning**　The reference level rendered as black.
 
+![Black level — The reference level rendered as black.](figures/12-11.png)
+
 **Beginner**
 
 ```text
@@ -1023,6 +1079,8 @@ Compare lifted and deep blacks. Preserve two levels of cloth folds.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Tint highlights and shadows separately.
+
+![Split toning — Tint highlights and shadows separately.](figures/12-12.png)
 
 **Beginner**
 
@@ -1054,6 +1112,8 @@ across bowls.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Remap color values using a stored transformation.
+
+![Look-up table · LUT — Remap color values using a stored transformation.](figures/12-13.png)
 
 **Beginner**
 
@@ -1087,6 +1147,8 @@ avoid claiming a real file was applied.
 
 **Plain meaning**　Fit a wide brightness range into display limits.
 
+![Tone mapping — Fit a wide brightness range into display limits.](figures/12-14.png)
+
 **Beginner**
 
 ```text
@@ -1116,6 +1178,8 @@ Keep lantern and bowl detail. Compress hot lanterns without halos at rims.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Tinted light spread near bright edges.
+
+![Halation — Tinted light spread near bright edges.](figures/12-15.png)
 
 **Beginner**
 
@@ -1148,6 +1212,8 @@ cloth.
 
 **Plain meaning**　Distinct shadows collapse into black.
 
+![Crushed blacks — Distinct shadows collapse into black.](figures/12-16.png)
+
 **Beginner**
 
 ```text
@@ -1177,6 +1243,8 @@ Show shadow loss. Pair with textured cloth at matching highlights.
 [简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Align color and brightness of shared objects across shots.
+
+![Shot matching — Align color and brightness of shared objects across shots.](figures/12-17.png)
 
 **Beginner**
 

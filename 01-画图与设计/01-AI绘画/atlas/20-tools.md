@@ -64,6 +64,8 @@
 
 **文本生成图像 · Text-to-image**　从文字描述生成一幅新图。　[术语表](#zh-terms)
 
+![文本生成图像示意图，从文字描述生成一幅新图](figures/20-01.png)
+
 **怎么选**　画一张横向静物，光从左侧来。想换成「只把背景改为薄雾山谷」，看[GPT Image 参考图编辑](20-tools.md#zh-20-02)。
 
 **初阶**
@@ -98,6 +100,8 @@
 [English](#en-20-02) · [本章目录](#zh)
 
 **参考图编辑 · Reference-guided editing**　以已有图像为依据，指定保留和改变的部分。　[术语表](#zh-terms)
+
+![参考图编辑示意图，以已有图像为依据，指定保留和改变的部分](figures/20-02.png)
 
 **怎么选**　只把背景改为薄雾山谷。想换成「画一张横向静物，光从左侧来」，看[GPT Image 文生图](20-tools.md#zh-20-01)。
 
@@ -134,6 +138,8 @@
 
 **宽高比 · Aspect ratio**　画面宽度与高度之比，与实际像素数分开指定。　[术语表](#zh-terms)
 
+![宽高比示意图，画面宽度与高度之比，与实际像素数分开指定](figures/20-03.png)
+
 **怎么选**　横向取景，壶放左边。想换成「窗台上只有一只壶」，看[Midjourney 排除项](20-tools.md#zh-20-04)。
 
 **初阶**
@@ -168,6 +174,8 @@
 [English](#en-20-04) · [本章目录](#zh)
 
 **排除参数 · Exclusion parameter**　在支持的工具中指定想减少的元素。　[术语表](#zh-terms)
+
+![排除参数示意图，在支持的工具中指定想减少的元素](figures/20-04.png)
 
 **怎么选**　窗台上只有一只壶。想换成「横向取景，壶放左边」，看[Midjourney 画幅](20-tools.md#zh-20-03)。
 
@@ -204,6 +212,8 @@
 
 **正向提示词 · Positive prompt**　描述希望生成的内容和外观。　[术语表](#zh-terms)
 
+![正向提示词示意图，描述希望生成的内容和外观](figures/20-05.png)
+
 **怎么选**　蓝釉瓷壶，静物，侧光。想换成「干净的窗台，单只壶」，看[Stable Diffusion 负向提示](20-tools.md#zh-20-06)。
 
 **初阶**
@@ -238,6 +248,8 @@
 [English](#en-20-06) · [本章目录](#zh)
 
 **负向提示词 · Negative prompt**　在支持的流程里描述希望弱化的特征。　[术语表](#zh-terms)
+
+![负向提示词示意图，在支持的流程里描述希望弱化的特征](figures/20-06.png)
 
 **怎么选**　干净的窗台，单只壶。想换成「蓝釉瓷壶，静物，侧光」，看[Stable Diffusion 正向提示](20-tools.md#zh-20-05)。
 
@@ -274,6 +286,8 @@
 
 **引导强度 · Guidance scale**　控制提示条件对生成过程影响的参数，过强可能损伤细节。　[术语表](#zh-terms)
 
+![引导强度示意图，控制提示条件对生成过程影响的参数，过强可能损伤细节](figures/20-07.png)
+
 **怎么选**　只让壶呈蓝色。想换成「画一张左侧光静物」，看[随机种子对照](20-tools.md#zh-20-08)。
 
 **初阶**
@@ -308,6 +322,8 @@
 [English](#en-20-08) · [本章目录](#zh)
 
 **随机种子 · Random seed**　初始化伪随机过程的数值，复现还依赖其他设置。　[术语表](#zh-terms)
+
+![随机种子示意图，初始化伪随机过程的数值，复现还依赖其他设置](figures/20-08.png)
 
 **怎么选**　画一张左侧光静物。想换成「只让壶呈蓝色」，看[引导强度对照](20-tools.md#zh-20-07)。
 
@@ -346,6 +362,8 @@
 
 **通俗解释**　根据输入图像生成相关的新版本。
 
+![图生图示意图，根据输入图像生成相关的新版本](figures/20-09.png)
+
 **初阶**
 
 ```text
@@ -376,6 +394,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用文字或参考信息引导生成。
+
+![条件控制示意图，用文字或参考信息引导生成](figures/20-10.png)
 
 **初阶**
 
@@ -409,6 +429,8 @@
 
 **通俗解释**　在支持的生成流程中执行的迭代次数。
 
+![采样步数示意图，在支持的生成流程中执行的迭代次数](figures/20-11.png)
+
 **初阶**
 
 ```text
@@ -441,6 +463,8 @@
 
 **通俗解释**　只移除一个条件观察它的影响。
 
+![消融对照示意图，只移除一个条件观察它的影响](figures/20-12.png)
+
 **初阶**
 
 ```text
@@ -471,6 +495,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　生成流程逐步更新样本所用的方法。
+
+![采样器示意图，生成流程逐步更新样本所用的方法](figures/20-13.png)
 
 **初阶**
 
@@ -504,6 +530,8 @@
 
 **通俗解释**　部分图生图流程中影响改动幅度的设置。
 
+![降噪强度示意图，部分图生图流程中影响改动幅度的设置](figures/20-14.png)
+
 **初阶**
 
 ```text
@@ -536,6 +564,8 @@
 
 **通俗解释**　保持其他设置不变只换多个随机种子。
 
+![种子组示意图，保持其他设置不变只换多个随机种子](figures/20-15.png)
+
 **初阶**
 
 ```text
@@ -566,6 +596,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　隐藏方案身份后再评价结果。
+
+![盲评示意图，隐藏方案身份后再评价结果](figures/20-16.png)
 
 **初阶**
 
@@ -661,6 +693,8 @@ Hold placement, orientation, ground and ratio constant. Check the silhouette bef
 
 **Text-to-image · 文本生成图像**　Generate a new image from written instructions.　[Glossary](#en-terms)
 
+![Text-to-image — Generate a new image from written instructions.](figures/20-01.png)
+
 **Choose by effect**　Make a horizontal still life lit from the left. For “Replace only the background with a misty valley” try [GPT Image reference edit](20-tools.md#en-20-02).
 
 **Beginner**
@@ -701,6 +735,8 @@ Paste as prose. Select an available landscape size and check the spout.
 [中文](#zh-20-02) · [Chapter menu](#english)
 
 **Reference-guided editing · 参考图编辑**　Use a supplied image to define what stays and what changes.　[Glossary](#en-terms)
+
+![Reference-guided editing — Use a supplied image to define what stays and what changes.](figures/20-02.png)
 
 **Choose by effect**　Replace only the background with a misty valley. For “Make a horizontal still life lit from the left” try [GPT Image generation](20-tools.md#en-20-01).
 
@@ -743,6 +779,8 @@ Attach the source first. Check the lid, handle gap and contact shadow. Restart f
 
 **Aspect ratio · 宽高比**　The ratio of width to height, separate from pixel count.　[Glossary](#en-terms)
 
+![Aspect ratio — The ratio of width to height, separate from pixel count.](figures/20-03.png)
+
 **Choose by effect**　Wide framing with pot on the left. For “One pot alone on the sill” try [Midjourney exclusions](20-tools.md#en-20-04).
 
 **Beginner**
@@ -782,6 +820,8 @@ The trailing `--ar 3:2` sets aspect. Test `--ar 4:5` alone and inspect remaining
 [中文](#zh-20-04) · [Chapter menu](#english)
 
 **Exclusion parameter · 排除参数**　Name elements to discourage in a tool supporting exclusions.　[Glossary](#en-terms)
+
+![Exclusion parameter — Name elements to discourage in a tool supporting exclusions.](figures/20-04.png)
 
 **Choose by effect**　One pot alone on the sill. For “Wide framing with pot on the left” try [Midjourney aspect ratio](20-tools.md#en-20-03).
 
@@ -823,6 +863,8 @@ Words after `--no` are interpreted independently. List unwanted nouns. Compare w
 
 **Positive prompt · 正向提示词**　Describe desired content and appearance.　[Glossary](#en-terms)
 
+![Positive prompt — Describe desired content and appearance.](figures/20-05.png)
+
 **Choose by effect**　Blue glazed pot, still life, side light. For “One pot on a clear ledge” try [Stable Diffusion negative prompt](20-tools.md#en-20-06).
 
 **Beginner**
@@ -862,6 +904,8 @@ Use the `prompt` field. Hold model, resolution and seed constant. Change only th
 
 **Negative prompt · 负向提示词**　Describe unwanted features in workflows that support negative conditioning.　[Glossary](#en-terms)
 
+![Negative prompt — Describe unwanted features in workflows that support negative conditioning.](figures/20-06.png)
+
 **Choose by effect**　One pot on a clear ledge. For “Blue glazed pot, still life, side light” try [Stable Diffusion positive prompt](20-tools.md#en-20-05).
 
 **Beginner**
@@ -900,6 +944,8 @@ The examples go in the positive field. Try `duplicate pot, letters, cropped spou
 
 **Guidance scale · 引导强度**　A parameter controlling prompt influence. Excess can harm detail.　[Glossary](#en-terms)
 
+![Guidance scale — A parameter controlling prompt influence. Excess can harm detail.](figures/20-07.png)
+
 **Choose by effect**　Keep only the pot blue. For “Light the still life from the left” try [Seed comparison](20-tools.md#en-20-08).
 
 **Beginner**
@@ -937,6 +983,8 @@ With Diffusers StableDiffusionPipeline compare `guidance_scale=4` and `guidance_
 [中文](#zh-20-08) · [Chapter menu](#english)
 
 **Random seed · 随机种子**　Initializes pseudorandomness. Reproduction also depends on other settings.　[Glossary](#en-terms)
+
+![Random seed — Initializes pseudorandomness. Reproduction also depends on other settings.](figures/20-08.png)
 
 **Choose by effect**　Light the still life from the left. For “Keep only the pot blue” try [Guidance scale test](20-tools.md#en-20-07).
 
@@ -979,6 +1027,8 @@ In Diffusers reset the generator for each run, e.g. `torch.Generator(device="cpu
 
 **Plain meaning**　Generate a variant conditioned on a source image.
 
+![Image-to-image — Generate a variant conditioned on a source image.](figures/20-09.png)
+
 **Beginner**
 
 ```text
@@ -1011,6 +1061,8 @@ supplied image. Compare subtle and strong edits and inspect spout angle.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Guide generation with text or other references.
+
+![Conditioning — Guide generation with text or other references.](figures/20-10.png)
 
 **Beginner**
 
@@ -1046,6 +1098,8 @@ conflicts.
 
 **Plain meaning**　Iteration count in a compatible generation process.
 
+![Sampling steps — Iteration count in a compatible generation process.](figures/20-11.png)
+
 **Beginner**
 
 ```text
@@ -1080,6 +1134,8 @@ and runtime.
 
 **Plain meaning**　Remove one condition to examine its effect.
 
+![Ablation — Remove one condition to examine its effect.](figures/20-12.png)
+
 **Beginner**
 
 ```text
@@ -1113,6 +1169,8 @@ instruction. Compare outlines with and without spout preservation.
 
 **Plain meaning**　Method for updating a sample across generation steps.
 
+![Sampler — Method for updating a sample across generation steps.](figures/20-13.png)
+
 **Beginner**
 
 ```text
@@ -1145,6 +1203,8 @@ samplers. Match steps and size and log time and deformation.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Setting affecting edit amount in some image workflows.
+
+![Denoising strength — Setting affecting edit amount in some image workflows.](figures/20-14.png)
 
 **Beginner**
 
@@ -1180,6 +1240,8 @@ backdrop separately.
 
 **Plain meaning**　Compare multiple seeds under fixed settings.
 
+![Seed sweep — Compare multiple seeds under fixed settings.](figures/20-15.png)
+
 **Beginner**
 
 ```text
@@ -1212,6 +1274,8 @@ seeds. Pair prompts on the same seeds and retain failures.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Hide variant identity before judging.
+
+![Blind evaluation — Hide variant identity before judging.](figures/20-16.png)
 
 **Beginner**
 

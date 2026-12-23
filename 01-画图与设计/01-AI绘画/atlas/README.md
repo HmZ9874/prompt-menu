@@ -6,6 +6,8 @@
 
 # AI 绘画 · 437 项分级菜单
 
+**[497 张逐词图解](figures/README.md#zh)**　绘画 437 项，另有机位与运镜 60 项。点开术语就能看图。试着比较[前景对焦](17-controls.md#zh-17-03)和[背景对焦](17-controls.md#zh-17-04)，看清晰区域如何变化。
+
 > [**中英专业术语索引**](../../../TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](camera.md#zh)
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
@@ -109,6 +111,8 @@
 [Illustration basics](../README.md#english) · [Quick reference](../../../AI绘画菜单.md#english) · [Comparisons](gallery.md#english)
 
 # AI illustration · 437 choices at three levels
+
+**[497 illustrated terms](figures/README.md#english)**　Each of the 437 entries and 60 camera terms has a dedicated image. Compare [foreground focus](17-controls.md#en-17-03) with [background focus](17-controls.md#en-17-04) to see where detail moves.
 
 > [**Bilingual terminology index**](../../../TERMS.md#english) · [**60 camera terms and examples**](camera.md#english)
 >

@@ -60,6 +60,8 @@
 
 **主体数量约束 · Subject count constraint**　明确画面中需要保留的主体个数。　[术语表](#zh-terms)
 
+![主体数量约束示意图，明确画面中需要保留的主体个数](figures/19-01.png)
+
 **怎么选**　舞台只留独奏者。想换成「只留人物、琴与弓」，看[避免过多杂物](19-repairs.md#zh-19-04)。
 
 **初阶**
@@ -94,6 +96,8 @@
 [English](#en-19-02) · [本章目录](#zh)
 
 **文字占位 · Text placeholder**　先留排字区域，待文字确认后再加入。　[术语表](#zh-terms)
+
+![文字占位示意图，先留排字区域，待文字确认后再加入](figures/19-02.png)
 
 **怎么选**　背景是没有印字的布幕。想换成「只把深色琴盒移出舞台」，看[局部修正](19-repairs.md#zh-19-08)。
 
@@ -130,6 +134,8 @@
 
 **光晕控制 · Bloom control**　限定亮区外溢范围，让轮廓仍可辨认。　[术语表](#zh-terms)
 
+![光晕控制示意图，限定亮区外溢范围，让轮廓仍可辨认](figures/19-03.png)
+
 **怎么选**　聚光灯不入镜。想换成「背景是没有印字的布幕」，看[避免乱码招牌](19-repairs.md#zh-19-02)。
 
 **初阶**
@@ -164,6 +170,8 @@
 [English](#en-19-04) · [本章目录](#zh)
 
 **背景简化 · Background simplification**　移走与主体争夺注意力的细节。　[术语表](#zh-terms)
+
+![背景简化示意图，移走与主体争夺注意力的细节](figures/19-04.png)
 
 **怎么选**　只留人物、琴与弓。想换成「舞台只留独奏者」，看[避免额外路人](19-repairs.md#zh-19-01)。
 
@@ -200,6 +208,8 @@
 
 **安全区 · Safe area**　将关键信息放在预计裁切范围以内。　[术语表](#zh-terms)
 
+![安全区示意图，将关键信息放在预计裁切范围以内](figures/19-05.png)
+
 **怎么选**　弓尖和双脚都在画里。想换成「琴手清楚，观众席在画外」，看[冲突描述](19-repairs.md#zh-19-07)。
 
 **初阶**
@@ -234,6 +244,8 @@
 [English](#en-19-06) · [本章目录](#zh)
 
 **接触点 · Contact points**　手指与物体真实接触和遮挡的位置。　[术语表](#zh-terms)
+
+![接触点示意图，手指与物体真实接触和遮挡的位置](figures/19-06.png)
 
 **怎么选**　左手托琴颈，右手执弓。想换成「弓尖和双脚都在画里」，看[避免关键部位被裁掉](19-repairs.md#zh-19-05)。
 
@@ -270,6 +282,8 @@
 
 **约束冲突 · Conflicting constraints**　同一位置或属性被要求同时满足不相容条件。　[术语表](#zh-terms)
 
+![约束冲突示意图，同一位置或属性被要求同时满足不相容条件](figures/19-07.png)
+
 **怎么选**　琴手清楚，观众席在画外。想换成「左手托琴颈，右手执弓」，看[手指与持物错误](19-repairs.md#zh-19-06)。
 
 **初阶**
@@ -302,6 +316,8 @@
 [English](#en-19-08) · [本章目录](#zh)
 
 **局部重绘 · Inpainting**　在限定区域重建内容，并检查边缘是否接得上。　[术语表](#zh-terms)
+
+![局部重绘示意图，在限定区域重建内容，并检查边缘是否接得上](figures/19-08.png)
 
 **怎么选**　只把深色琴盒移出舞台。想换成「只留人物、琴与弓」，看[避免过多杂物](19-repairs.md#zh-19-04)。
 
@@ -338,6 +354,8 @@
 
 **通俗解释**　指定哪些区域应修改或保留。
 
+![遮罩示意图，指定哪些区域应修改或保留](figures/19-09.png)
+
 **初阶**
 
 ```text
@@ -369,6 +387,8 @@
 
 **通俗解释**　在原有边框外补充场景。
 
+![扩图示意图，在原有边框外补充场景](figures/19-10.png)
+
 **初阶**
 
 ```text
@@ -399,6 +419,8 @@
 [English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　同一空间的物体共享合理的视点与消失线。
+
+![透视一致性示意图，同一空间的物体共享合理的视点与消失线](figures/19-11.png)
 
 **初阶**
 
@@ -432,6 +454,8 @@
 
 **通俗解释**　检查关节位置、连接与活动方向。
 
+![解剖结构示意图，检查关节位置、连接与活动方向](figures/19-12.png)
+
 **初阶**
 
 ```text
@@ -462,6 +486,8 @@
 [English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　让补绘边界的色调与纹理连贯。
+
+![接缝融合示意图，让补绘边界的色调与纹理连贯](figures/19-13.png)
 
 **初阶**
 
@@ -494,6 +520,8 @@
 
 **通俗解释**　相邻细节间的明暗差。
 
+![局部对比示意图，相邻细节间的明暗差](figures/19-14.png)
+
 **初阶**
 
 ```text
@@ -525,6 +553,8 @@
 
 **通俗解释**　编辑时保留已正确的形状和位置。
 
+![结构锁定示意图，编辑时保留已正确的形状和位置](figures/19-15.png)
+
 **初阶**
 
 ```text
@@ -555,6 +585,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　把多个问题拆成可独立检查的修改。
+
+![分步修复示意图，把多个问题拆成可独立检查的修改](figures/19-16.png)
 
 **初阶**
 
@@ -646,6 +678,8 @@ Separate omissions, duplication, occlusion and conflict. Specify missing details
 
 **Subject count constraint · 主体数量约束**　Specify how many subjects should remain visible.　[Glossary](#en-terms)
 
+![Subject count constraint — Specify how many subjects should remain visible.](figures/19-01.png)
+
 **Choose by effect**　Only the soloist occupies the stage. For “Keep performer, violin and bow” try [Reduce clutter](19-repairs.md#en-19-04).
 
 **Beginner**
@@ -684,6 +718,8 @@ Optional negative field　`extra people, crowd`
 [中文](#zh-19-02) · [Chapter menu](#english)
 
 **Text placeholder · 文字占位**　Reserve space for verified lettering to be added later.　[Glossary](#en-terms)
+
+![Text placeholder — Reserve space for verified lettering to be added later.](figures/19-02.png)
 
 **Choose by effect**　Use an unprinted cloth backdrop. For “Remove only the dark case from the stage” try [Targeted revision](19-repairs.md#en-19-08).
 
@@ -724,6 +760,8 @@ Optional negative field　`text, signage`
 
 **Bloom control · 光晕控制**　Limit luminous spill so edges remain readable.　[Glossary](#en-terms)
 
+![Bloom control — Limit luminous spill so edges remain readable.](figures/19-03.png)
+
 **Choose by effect**　Keep the spotlight outside frame. For “Use an unprinted cloth backdrop” try [Avoid garbled lettering](19-repairs.md#en-19-02).
 
 **Beginner**
@@ -762,6 +800,8 @@ Optional negative field　`bloom, flare`
 [中文](#zh-19-04) · [Chapter menu](#english)
 
 **Background simplification · 背景简化**　Remove details competing with the main subject.　[Glossary](#en-terms)
+
+![Background simplification — Remove details competing with the main subject.](figures/19-04.png)
 
 **Choose by effect**　Keep performer, violin and bow. For “Only the soloist occupies the stage” try [Exclude bystanders](19-repairs.md#en-19-01).
 
@@ -802,6 +842,8 @@ Optional negative field　`music stands, chairs`
 
 **Safe area · 安全区**　Keep critical elements inside likely crop boundaries.　[Glossary](#en-terms)
 
+![Safe area — Keep critical elements inside likely crop boundaries.](figures/19-05.png)
+
 **Choose by effect**　Show bow tip and both feet. For “Keep musician sharp and audience off frame” try [Resolve conflicting cues](19-repairs.md#en-19-07).
 
 **Beginner**
@@ -841,6 +883,8 @@ Optional negative field　`cropped feet, cropped bow`
 
 **Contact points · 接触点**　Where fingers physically meet or obscure an object.　[Glossary](#en-terms)
 
+![Contact points — Where fingers physically meet or obscure an object.](figures/19-06.png)
+
 **Choose by effect**　Left hand on neck, right holding bow. For “Show bow tip and both feet” try [Prevent clipping](19-repairs.md#en-19-05).
 
 **Beginner**
@@ -879,6 +923,8 @@ Optional negative field　`extra fingers, duplicate bow`
 
 **Conflicting constraints · 约束冲突**　Incompatible requirements target the same property or area.　[Glossary](#en-terms)
 
+![Conflicting constraints — Incompatible requirements target the same property or area.](figures/19-07.png)
+
 **Choose by effect**　Keep musician sharp and audience off frame. For “Left hand on neck, right holding bow” try [Correct grip](19-repairs.md#en-19-06).
 
 **Beginner**
@@ -915,6 +961,8 @@ string direction only and reserve fibers for another macro image.
 [中文](#zh-19-08) · [Chapter menu](#english)
 
 **Inpainting · 局部重绘**　Rebuild a selected region and check continuity at its boundary.　[Glossary](#en-terms)
+
+![Inpainting — Rebuild a selected region and check continuity at its boundary.](figures/19-08.png)
 
 **Choose by effect**　Remove only the dark case from the stage. For “Keep performer, violin and bow” try [Reduce clutter](19-repairs.md#en-19-04).
 
@@ -956,6 +1004,8 @@ shadow.
 
 **Plain meaning**　Select areas to change or preserve.
 
+![Mask — Select areas to change or preserve.](figures/19-09.png)
+
 **Beginner**
 
 ```text
@@ -988,6 +1038,8 @@ junction while protecting the badge.
 
 **Plain meaning**　Extend the scene beyond its original edges.
 
+![Outpainting — Extend the scene beyond its original edges.](figures/19-10.png)
+
 **Beginner**
 
 ```text
@@ -1019,6 +1071,8 @@ Continue the frame geometry without resizing rider or wheel.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Objects share a coherent viewpoint and perspective.
+
+![Perspective consistency — Objects share a coherent viewpoint and perspective.](figures/19-11.png)
 
 **Beginner**
 
@@ -1053,6 +1107,8 @@ justified. Check wheel orientation, hub and axle before correcting.
 
 **Plain meaning**　Check joint locations, connections and motion.
 
+![Anatomy — Check joint locations, connections and motion.](figures/19-12.png)
+
 **Beginner**
 
 ```text
@@ -1084,6 +1140,8 @@ fingers and allow hidden fingers.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Match tone and texture across an edit boundary.
+
+![Seam blending — Match tone and texture across an edit boundary.](figures/19-13.png)
 
 **Beginner**
 
@@ -1117,6 +1175,8 @@ direction and grain at the cuff.
 
 **Plain meaning**　Brightness differences between nearby features.
 
+![Local contrast — Brightness differences between nearby features.](figures/19-14.png)
+
 **Beginner**
 
 ```text
@@ -1149,6 +1209,8 @@ the contact gap without white outlines.
 
 **Plain meaning**　Keep correct geometry and placement during editing.
 
+![Structure preservation — Keep correct geometry and placement during editing.](figures/19-15.png)
+
 **Beginner**
 
 ```text
@@ -1180,6 +1242,8 @@ three frame junctions before and after.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Split problems into independently checked edits.
+
+![Sequential editing — Split problems into independently checked edits.](figures/19-16.png)
 
 **Beginner**
 
