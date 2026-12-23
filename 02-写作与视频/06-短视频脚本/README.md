@@ -110,6 +110,8 @@
 
 **出镜口播 · Piece to camera**　出镜者直接向镜头讲述。　[术语表](#zh-terms) · [机位示例 31](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c31)
 
+![出镜口播示意图，出镜者直接向镜头讲述](figures/06-01.png)
+
 **适合**　写一人口播脚本。
 
 **初阶**
@@ -147,6 +149,8 @@
 
 **俯拍演示 · Overhead demonstration**　从上方向下拍手部操作和物件。　[术语表](#zh-terms) · [机位示例 16](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c16)
 
+![俯拍演示示意图，从上方向下拍手部操作和物件](figures/06-02.png)
+
 **适合**　用三张纸卡演示。
 
 **初阶**
@@ -183,6 +187,8 @@
 [English](#en-03) · [本页目录](#zh) · [本人出镜](#zh-01)
 
 **画外解说 · Voice-over · VO**　画面外的声音补充可见信息。　[术语表](#zh-terms)
+
+![画外解说示意图，画面外的声音补充可见信息](figures/06-03.png)
 
 **适合**　列录屏顺序。
 
@@ -225,6 +231,8 @@
 
 **冷开场 · Cold open**　在片头说明前直接进入关键画面。　[术语表](#zh-terms)
 
+![冷开场示意图，在片头说明前直接进入关键画面](figures/06-04.png)
+
 **适合**　设计两秒开场。
 
 **初阶**
@@ -261,6 +269,8 @@
 [English](#en-05) · [本页目录](#zh) · [节拍分配](02-节拍分配.md) · [压到十二秒](#zh-12)
 
 **节拍表 · Beat sheet**　按顺序列出每次动作或信息转变。　[术语表](#zh-terms)
+
+![节拍表示意图，按顺序列出每次动作或信息转变](figures/06-05.png)
 
 **适合**　把24秒拆给演示和复看。
 
@@ -299,6 +309,8 @@
 
 **插入镜头 · Insert shot**　切入主场景内的重要局部。　[术语表](#zh-terms)
 
+![插入镜头示意图，切入主场景内的重要局部](figures/06-06.png)
+
 **适合**　安排一次折角特写。
 
 **初阶**
@@ -335,6 +347,8 @@
 [English](#en-07) · [本页目录](#zh) · [动作连续性](04-动作连续性.md) · [反打方向](#zh-14)
 
 **银幕方向 · Screen direction**　角色或物件在画面中移动的方向。　[术语表](#zh-terms) · [机位示例 37](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c37)
+
+![银幕方向示意图，角色或物件在画面中移动的方向](figures/06-07.png)
 
 **适合**　检查手与纸的朝向。
 
@@ -373,6 +387,8 @@
 
 **字幕安全区 · Title-safe area**　避开裁切和界面遮挡的文字区域。　[术语表](#zh-terms)
 
+![字幕安全区示意图，避开裁切和界面遮挡的文字区域](figures/06-08.png)
+
 **适合**　写每步动作字幕。
 
 **初阶**
@@ -410,6 +426,8 @@
 
 **声画同步 · Sound synchronization**　把声音起点对齐可见的动作时刻。　[术语表](#zh-terms)
 
+![声画同步示意图，把声音起点对齐可见的动作时刻](figures/06-09.png)
+
 **适合**　标出需要收录的纸声。
 
 **初阶**
@@ -446,6 +464,8 @@
 [English](#en-10) · [本页目录](#zh) · [拍摄计划](07-拍摄计划.md) · [十分钟拍摄](#zh-17)
 
 **拍摄清单 · Shot list**　逐镜记录机位、动作和所需素材。　[术语表](#zh-terms)
+
+![拍摄清单示意图，逐镜记录机位、动作和所需素材](figures/06-10.png)
 
 **适合**　列桌面拍摄清单。
 
@@ -487,6 +507,8 @@
 [English](#en-11) · [本页目录](#zh) · [前三秒](01-前三秒.md) · [结果前置](#zh-04)
 
 **动作调度 · Blocking**　安排人物和道具在空间中的位置与运动。　[术语表](#zh-terms)
+
+![动作调度示意图，安排人物和道具在空间中的位置与运动](figures/06-11.png)
 
 **变化**　只保留一只手，怎么避免看起来像在整理书？
 
@@ -538,6 +560,8 @@
 
 **短版剪辑 · Cutdown**　缩短成片同时保留核心动作。　[术语表](#zh-terms)
 
+![短版剪辑示意图，缩短成片同时保留核心动作](figures/06-12.png)
+
 **变化**　总长缩到 12 秒，保留哪一个动作？
 
 **初阶**
@@ -587,6 +611,8 @@
 [English](#en-13) · [本页目录](#zh) · [景别组合](03-景别组合.md) · [细节插镜](#zh-06)
 
 **固定顶拍 · Locked overhead shot**　相机在正上方保持位置和朝向。　[术语表](#zh-terms) · [机位示例 49](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c49)
+
+![固定顶拍示意图，相机在正上方保持位置和朝向](figures/06-13.png)
 
 **变化**　只用固定顶拍，怎样用物品距离表现重点？
 
@@ -638,6 +664,8 @@
 
 **轴线原则 · 180-degree rule**　连续镜头通常留在动作线同一侧。　[术语表](#zh-terms) · [机位示例 35](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c35)
 
+![轴线原则示意图，连续镜头通常留在动作线同一侧](figures/06-14.png)
+
 **变化**　把第二镜移到桌子对面，检查左右有没有颠倒。
 
 **初阶**
@@ -687,6 +715,8 @@
 [English](#en-15) · [本页目录](#zh) · [口播与字幕](05-口播与字幕.md) · [字幕避让](#zh-08)
 
 **口播时长 · Read time**　按实际语速念完台词需要的时间。　[术语表](#zh-terms)
+
+![口播时长示意图，按实际语速念完台词需要的时间](figures/06-15.png)
 
 **变化**　如果台词晚一秒，哪两个字可以删？
 
@@ -738,6 +768,8 @@
 
 **现场声 · Production sound**　拍摄现场同步收录的声音。　[术语表](#zh-terms)
 
+![现场声示意图，拍摄现场同步收录的声音](figures/06-16.png)
+
 **变化**　去掉音乐，只靠手部声音还能分出三段吗？
 
 **初阶**
@@ -787,6 +819,8 @@
 [English](#en-17) · [本页目录](#zh) · [拍摄计划](07-拍摄计划.md) · [拍摄顺序](#zh-10)
 
 **保底主镜头 · Master shot**　用一个完整镜头覆盖主要动作。　[术语表](#zh-terms) · [机位示例 33](../../01-画图与设计/01-AI绘画/atlas/camera.md#zh-c33)
+
+![保底主镜头示意图，用一个完整镜头覆盖主要动作](figures/06-17.png)
 
 **变化**　假设只有十分钟，哪条完整镜头能作为保底？
 
@@ -842,6 +876,8 @@
 
 **无缝循环 · Seamless loop**　让尾帧和首帧自然衔接。　[术语表](#zh-terms)
 
+![无缝循环示意图，让尾帧和首帧自然衔接](figures/06-18.png)
+
 **适合**　设计首尾循环。
 
 **初阶**
@@ -879,6 +915,8 @@
 
 **视觉叙事 · Visual storytelling**　靠画面顺序和动作让观众看懂事件。　[术语表](#zh-terms)
 
+![视觉叙事示意图，靠画面顺序和动作让观众看懂事件](figures/06-19.png)
+
 **适合**　测试不开声音是否看懂。
 
 **初阶**
@@ -915,6 +953,8 @@
 [English](#en-20) · [本页目录](#zh) · [循环衔接](#zh-18)
 
 **重新取景 · Reframing**　改变画幅后重选画内保留的区域。　[术语表](#zh-terms)
+
+![重新取景示意图，改变画幅后重选画内保留的区域](figures/06-20.png)
 
 **适合**　改成横屏播放。
 
@@ -955,6 +995,8 @@
 
 **通俗解释**　开头迅速建立期待的动作或问题。
 
+![开场钩子示意图，开头迅速建立期待的动作或问题](figures/06-21.png)
+
 **初阶**
 
 ```text
@@ -987,6 +1029,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　改变动作或信息状态的最小叙事段落。
+
+![动作节拍示意图，改变动作或信息状态的最小叙事段落](figures/06-22.png)
 
 **初阶**
 
@@ -1021,6 +1065,8 @@
 
 **通俗解释**　补充主叙述的环境或细节镜头。
 
+![辅助画面示意图，补充主叙述的环境或细节镜头](figures/06-23.png)
+
 **初阶**
 
 ```text
@@ -1052,6 +1098,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　在同一动作中换角度而保持运动连贯。
+
+![动作匹配剪辑示意图，在同一动作中换角度而保持运动连贯](figures/06-24.png)
 
 **初阶**
 
@@ -1086,6 +1134,8 @@
 
 **通俗解释**　一条字幕从出现到消失的时间。
 
+![字幕时长示意图，一条字幕从出现到消失的时间](figures/06-25.png)
+
 **初阶**
 
 ```text
@@ -1118,6 +1168,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　后期配合画面重现的动作声音。
+
+![拟音示意图，后期配合画面重现的动作声音](figures/06-26.png)
 
 **初阶**
 
@@ -1152,6 +1204,8 @@
 
 **通俗解释**　按镜头顺序画出的构图和动作草图。
 
+![分镜图示意图，按镜头顺序画出的构图和动作草图](figures/06-27.png)
+
 **初阶**
 
 ```text
@@ -1184,6 +1238,8 @@
 [English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　相近机位下让动作或时间突然跳跃的剪接。
+
+![跳切示意图，相近机位下让动作或时间突然跳跃的剪接](figures/06-28.png)
 
 **初阶**
 
@@ -1218,6 +1274,8 @@
 
 **通俗解释**　剪点两侧保留的备用素材。
 
+![剪辑余量示意图，剪点两侧保留的备用素材](figures/06-29.png)
+
 **初阶**
 
 ```text
@@ -1250,6 +1308,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　控制切镜前后观众注视的位置。
+
+![视线引导示意图，控制切镜前后观众注视的位置](figures/06-30.png)
 
 **初阶**
 
@@ -1284,6 +1344,8 @@
 
 **通俗解释**　让某一帧停留一段时间。
 
+![定格示意图，让某一帧停留一段时间](figures/06-31.png)
+
 **初阶**
 
 ```text
@@ -1314,6 +1376,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　对应场次、镜号和条次的识别信息。
+
+![场记板信息示意图，对应场次、镜号和条次的识别信息](figures/06-32.png)
 
 **初阶**
 
@@ -1456,6 +1520,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Piece to camera · 出镜口播**　A presenter speaks directly to camera.　[Glossary](#en-terms) · [Camera example 31](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c31)
 
+![Piece to camera — A presenter speaks directly to camera](figures/06-01.png)
+
 **Use for**　Script one presenter.
 
 **Beginner**
@@ -1498,6 +1564,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 
 **Overhead demonstration · 俯拍演示**　Show hands and objects from above.　[Glossary](#en-terms) · [Camera example 16](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c16)
 
+![Overhead demonstration — Show hands and objects from above](figures/06-02.png)
+
 **Use for**　Demonstrate with three paper cards.
 
 **Beginner**
@@ -1539,6 +1607,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 [简体中文](#zh-03) · [Contents](#english) · [Presenter](#en-01)
 
 **Voice-over · VO · 画外解说**　Offscreen speech adds information to the visuals.　[Glossary](#en-terms)
+
+![Voice-over · VO — Offscreen speech adds information to the visuals](figures/06-03.png)
 
 **Use for**　Plan a screen recording.
 
@@ -1584,6 +1654,8 @@ Find the first different frame. Show an outcome within 15 seconds in each cut.
 
 **Cold open · 冷开场**　Begin with the action before introductory material.　[Glossary](#en-terms)
 
+![Cold open — Begin with the action before introductory material](figures/06-04.png)
+
 **Use for**　Design a two-second opening.
 
 **Beginner**
@@ -1623,6 +1695,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 [简体中文](#zh-05) · [Contents](#english) · [Timing](02-节拍分配.md#english) · [Twelve-second cut](#en-12)
 
 **Beat sheet · 节拍表**　Outline each change in action or information.　[Glossary](#en-terms)
+
+![Beat sheet — Outline each change in action or information](figures/06-05.png)
 
 **Use for**　Divide 24 seconds between demo and replay.
 
@@ -1666,6 +1740,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 **Insert shot · 插入镜头**　Cut closer to a relevant detail within a scene.　[Glossary](#en-terms)
 
+![Insert shot — Cut closer to a relevant detail within a scene](figures/06-06.png)
+
 **Use for**　Add one corner close-up.
 
 **Beginner**
@@ -1705,6 +1781,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 [简体中文](#zh-07) · [Contents](#english) · [Continuity](04-动作连续性.md#english) · [Reverse angle](#en-14)
 
 **Screen direction · 银幕方向**　Direction of movement within the frame.　[Glossary](#en-terms) · [Camera example 37](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c37)
+
+![Screen direction — Direction of movement within the frame](figures/06-07.png)
 
 **Use for**　Audit hand and paper orientation.
 
@@ -1746,6 +1824,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 **Title-safe area · 字幕安全区**　An area protected from cropping or interface overlays.　[Glossary](#en-terms)
 
+![Title-safe area — An area protected from cropping or interface overlays](figures/06-08.png)
+
 **Use for**　Caption each action.
 
 **Beginner**
@@ -1786,6 +1866,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 
 **Sound synchronization · 声画同步**　Align a sound with its visible action.　[Glossary](#en-terms)
 
+![Sound synchronization — Align a sound with its visible action](figures/06-09.png)
+
 **Use for**　Mark paper sounds to capture.
 
 **Beginner**
@@ -1825,6 +1907,8 @@ Give viewers a visible landmark for catching a fold in the wrong direction.
 [简体中文](#zh-10) · [Contents](#english) · [Shoot order](07-拍摄计划.md#english) · [Ten-minute shoot](#en-17)
 
 **Shot list · 拍摄清单**　List camera setups, actions and coverage.　[Glossary](#en-terms)
+
+![Shot list — List camera setups, actions and coverage](figures/06-10.png)
 
 **Use for**　List desk shots.
 
@@ -1869,6 +1953,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Opening hook](01-前三秒.md#english) · [Reveal first](#en-04)
 
 **Blocking · 动作调度**　Plan where performers and props move.　[Glossary](#en-terms)
+
+![Blocking — Plan where performers and props move](figures/06-11.png)
 
 **Change**　How could one visible hand avoid looking like it's tidying up?
 
@@ -1924,6 +2010,8 @@ Send red off one edge and receive blue from that edge. Add “Bring one, take on
 
 **Cutdown · 短版剪辑**　A shorter edit preserving essential action.　[Glossary](#en-terms)
 
+![Cutdown — A shorter edit preserving essential action](figures/06-12.png)
+
 **Change**　What survives a 12-second cut?
 
 **Beginner**
@@ -1977,6 +2065,8 @@ Keep one complete handoff. Try two seconds to open, seven to demonstrate and thr
 [简体中文](#zh-13) · [Contents](#english) · [Shot sizes](03-景别组合.md#english) · [Detail insert](#en-06)
 
 **Locked overhead shot · 固定顶拍**　The camera remains fixed directly above.　[Glossary](#en-terms) · [Camera example 49](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c49)
+
+![Locked overhead shot — The camera remains fixed directly above](figures/06-13.png)
 
 **Change**　How can a fixed overhead shot show emphasis?
 
@@ -2035,6 +2125,8 @@ Move the books toward the center, pause at contact and separate again.
 
 **180-degree rule · 轴线原则**　Keep successive viewpoints on one side of the action axis.　[Glossary](#en-terms) · [Camera example 35](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c35)
 
+![180-degree rule — Keep successive viewpoints on one side of the action axis](figures/06-14.png)
+
 **Change**　What if the camera crosses the table?
 
 **Beginner**
@@ -2092,6 +2184,8 @@ Screen direction may reverse. Reshoot from the original side or use an overhead 
 
 **Read time · 口播时长**　Time needed to deliver lines at performance pace.　[Glossary](#en-terms)
 
+![Read time — Time needed to deliver lines at performance pace](figures/06-15.png)
+
 **Change**　How would you trim a line that finishes late?
 
 **Beginner**
@@ -2145,6 +2239,8 @@ Try “Bring one, take one.” Record it again and time the delivery.
 [简体中文](#zh-16) · [Contents](#english) · [Sound design](06-声音设计.md#english) · [Action sound](#en-09)
 
 **Production sound · 现场声**　Sound captured during filming.　[Glossary](#en-terms)
+
+![Production sound — Sound captured during filming](figures/06-16.png)
 
 **Change**　Can the effects carry three beats without music?
 
@@ -2202,6 +2298,8 @@ Listen for page turn, slide and landing with eyes closed, then check the picture
 [简体中文](#zh-17) · [Contents](#english) · [Shoot order](07-拍摄计划.md#english) · [Shoot order](#en-10)
 
 **Master shot · 保底主镜头**　Cover the principal action in one complete take.　[Glossary](#en-terms) · [Camera example 33](../../01-画图与设计/01-AI绘画/atlas/camera.md#en-c33)
+
+![Master shot — Cover the principal action in one complete take](figures/06-17.png)
 
 **Change**　What if you have ten minutes?
 
@@ -2264,6 +2362,8 @@ Get one stable full exchange with still frames before and after. Add details if 
 
 **Seamless loop · 无缝循环**　Match the last frame to the first.　[Glossary](#en-terms)
 
+![Seamless loop — Match the last frame to the first](figures/06-18.png)
+
 **Use for**　Design a loop.
 
 **Beginner**
@@ -2305,6 +2405,8 @@ already open.
 
 **Visual storytelling · 视觉叙事**　Tell an event through images and action.　[Glossary](#en-terms)
 
+![Visual storytelling — Tell an event through images and action](figures/06-19.png)
+
 **Use for**　Test muted comprehension.
 
 **Beginner**
@@ -2345,6 +2447,8 @@ already open.
 [简体中文](#zh-20) · [Contents](#english) · [Loop cut](#en-18)
 
 **Reframing · 重新取景**　Choose a new visible region for another format.　[Glossary](#en-terms)
+
+![Reframing — Choose a new visible region for another format](figures/06-20.png)
 
 **Use for**　Adapt for landscape.
 
@@ -2389,6 +2493,8 @@ already open.
 
 **Plain meaning**　Opening action or question that creates anticipation.
 
+![Hook — Opening action or question that creates anticipation](figures/06-21.png)
+
 **Beginner**
 
 ```text
@@ -2423,6 +2529,8 @@ decision about Hook and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A small unit marking a change in action.
+
+![Action beat — A small unit marking a change in action](figures/06-22.png)
 
 **Beginner**
 
@@ -2459,6 +2567,8 @@ and the evidence behind it.
 
 **Plain meaning**　Supplementary visuals supporting the main account.
 
+![B-roll — Supplementary visuals supporting the main account](figures/06-23.png)
+
 **Beginner**
 
 ```text
@@ -2493,6 +2603,8 @@ decision about B-roll and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Cut between views during a continuous action.
+
+![Match on action — Cut between views during a continuous action](figures/06-24.png)
 
 **Beginner**
 
@@ -2529,6 +2641,8 @@ Explain one decision about Match on action and the evidence behind it.
 
 **Plain meaning**　Time a caption stays visible.
 
+![Caption duration — Time a caption stays visible](figures/06-25.png)
+
 **Beginner**
 
 ```text
@@ -2563,6 +2677,8 @@ about Caption duration and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Performed sound effects synchronized in postproduction.
+
+![Foley — Performed sound effects synchronized in postproduction](figures/06-26.png)
 
 **Beginner**
 
@@ -2599,6 +2715,8 @@ Explain one decision about Foley and the evidence behind it.
 
 **Plain meaning**　Ordered sketches showing framing and action.
 
+![Storyboard — Ordered sketches showing framing and action](figures/06-27.png)
+
 **Beginner**
 
 ```text
@@ -2633,6 +2751,8 @@ Explain one decision about Storyboard and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A cut that jumps in time within similar framing.
+
+![Jump cut — A cut that jumps in time within similar framing](figures/06-28.png)
 
 **Beginner**
 
@@ -2669,6 +2789,8 @@ decision about Jump cut and the evidence behind it.
 
 **Plain meaning**　Spare frames before and after an edit point.
 
+![Handles — Spare frames before and after an edit point](figures/06-29.png)
+
 **Beginner**
 
 ```text
@@ -2703,6 +2825,8 @@ only. Explain one decision about Handles and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Managing attention across a cut.
+
+![Eye trace — Managing attention across a cut](figures/06-30.png)
 
 **Beginner**
 
@@ -2739,6 +2863,8 @@ decision about Eye trace and the evidence behind it.
 
 **Plain meaning**　Holding one frame on screen.
 
+![Freeze frame — Holding one frame on screen](figures/06-31.png)
+
 **Beginner**
 
 ```text
@@ -2773,6 +2899,8 @@ decision about Freeze frame and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Scene, shot and take identifiers for recorded material.
+
+![Slate metadata — Scene, shot and take identifiers for recorded material](figures/06-32.png)
 
 **Beginner**
 

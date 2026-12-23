@@ -105,6 +105,8 @@
 
 **通俗解释**　故事的基本设定。
 
+![前提示意图，故事的基本设定](figures/06-33.png)
+
 **初阶**
 
 ```text
@@ -136,6 +138,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　打破平衡的事件。
+
+![诱发事件示意图，打破平衡的事件](figures/06-34.png)
 
 **初阶**
 
@@ -169,6 +173,8 @@
 
 **通俗解释**　等待结果的不确定感。
 
+![悬念示意图，等待结果的不确定感](figures/06-35.png)
+
 **初阶**
 
 ```text
@@ -200,6 +206,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　改变行动方向的时刻。
+
+![转折点示意图，改变行动方向的时刻](figures/06-36.png)
 
 **初阶**
 
@@ -233,6 +241,8 @@
 
 **通俗解释**　前置线索稍后产生意义。
 
+![铺垫与兑现示意图，前置线索稍后产生意义](figures/06-37.png)
+
 **初阶**
 
 ```text
@@ -264,6 +274,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　呈现动作引发的反应。
+
+![反应镜头示意图，呈现动作引发的反应](figures/06-38.png)
 
 **初阶**
 
@@ -297,6 +309,8 @@
 
 **通俗解释**　画面内布景人物与光的安排。
 
+![场面调度示意图，画面内布景人物与光的安排](figures/06-39.png)
+
 **初阶**
 
 ```text
@@ -328,6 +342,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　跳过观众能补全的动作。
+
+![视觉省略示意图，跳过观众能补全的动作](figures/06-40.png)
 
 **初阶**
 
@@ -361,6 +377,8 @@
 
 **通俗解释**　交代空间关系的画面。
 
+![建立镜头示意图，交代空间关系的画面](figures/06-41.png)
+
 **初阶**
 
 ```text
@@ -392,6 +410,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　局部后重申全局。
+
+![再建立镜头示意图，局部后重申全局](figures/06-42.png)
 
 **初阶**
 
@@ -425,6 +445,8 @@
 
 **通俗解释**　从角色眼睛看场面。
 
+![主观镜头示意图，从角色眼睛看场面](figures/06-43.png)
+
 **初阶**
 
 ```text
@@ -456,6 +478,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　越过近处肩膀看目标。
+
+![越肩镜头示意图，越过近处肩膀看目标](figures/06-44.png)
 
 **初阶**
 
@@ -489,6 +513,8 @@
 
 **通俗解释**　记录跨镜不变条件。
 
+![场记连续性示意图，记录跨镜不变条件](figures/06-45.png)
+
 **初阶**
 
 ```text
@@ -520,6 +546,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　视线与下一镜目标对应。
+
+![视线匹配示意图，视线与下一镜目标对应](figures/06-46.png)
 
 **初阶**
 
@@ -553,6 +581,8 @@
 
 **通俗解释**　同主体切镜宜有明显角差。
 
+![三十度原则示意图，同主体切镜宜有明显角差](figures/06-47.png)
+
 **初阶**
 
 ```text
@@ -584,6 +614,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按形状相似接镜。
+
+![图形匹配示意图，按形状相似接镜](figures/06-48.png)
 
 **初阶**
 
@@ -617,6 +649,8 @@
 
 **通俗解释**　来回切换两条行动线。
 
+![交叉剪辑示意图，来回切换两条行动线](figures/06-49.png)
+
 **初阶**
 
 ```text
@@ -648,6 +682,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　用多个片段压缩过程。
+
+![蒙太奇段落示意图，用多个片段压缩过程](figures/06-50.png)
 
 **初阶**
 
@@ -681,6 +717,8 @@
 
 **通俗解释**　无过渡直接换镜。
 
+![硬切示意图，无过渡直接换镜](figures/06-51.png)
+
 **初阶**
 
 ```text
@@ -712,6 +750,8 @@
 [English](#en-p20) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　前后画面短暂重叠。
+
+![叠化示意图，前后画面短暂重叠](figures/06-52.png)
 
 **初阶**
 
@@ -745,6 +785,8 @@
 
 **通俗解释**　画面渐退到纯色。
 
+![淡出示意图，画面渐退到纯色](figures/06-53.png)
+
 **初阶**
 
 ```text
@@ -776,6 +818,8 @@
 [English](#en-p22) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　借快速摇动的模糊衔接。
+
+![甩镜转场示意图，借快速摇动的模糊衔接](figures/06-54.png)
 
 **初阶**
 
@@ -809,6 +853,8 @@
 
 **通俗解释**　物体遮满画面时切镜。
 
+![遮挡转场示意图，物体遮满画面时切镜](figures/06-55.png)
+
 **初阶**
 
 ```text
@@ -840,6 +886,8 @@
 [English](#en-p24) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　较长时间不剪断的画面。
+
+![长镜头示意图，较长时间不剪断的画面](figures/06-56.png)
 
 **初阶**
 
@@ -873,6 +921,8 @@
 
 **通俗解释**　后镜声音提前出现。
 
+![声音先入示意图，后镜声音提前出现](figures/06-57.png)
+
 **初阶**
 
 ```text
@@ -904,6 +954,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　前镜声音延续到后镜。
+
+![声音延续示意图，前镜声音延续到后镜](figures/06-58.png)
 
 **初阶**
 
@@ -938,6 +990,8 @@
 
 **通俗解释**　声音连接不同场景。
 
+![声音桥示意图，声音连接不同场景](figures/06-59.png)
+
 **初阶**
 
 ```text
@@ -969,6 +1023,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　现场相对安静时的背景声。
+
+![环境底声示意图，现场相对安静时的背景声](figures/06-60.png)
 
 **初阶**
 
@@ -1002,6 +1058,8 @@
 
 **通俗解释**　声源在画面内。
 
+![画内声示意图，声源在画面内](figures/06-61.png)
+
 **初阶**
 
 ```text
@@ -1033,6 +1091,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　声源在画框外。
+
+![画外声示意图，声源在画框外](figures/06-62.png)
 
 **初阶**
 
@@ -1067,6 +1127,8 @@
 
 **通俗解释**　以时分秒帧定位素材。
 
+![时间码示意图，以时分秒帧定位素材](figures/06-63.png)
+
 **初阶**
 
 ```text
@@ -1098,6 +1160,8 @@
 [English](#en-p32) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　每秒画面帧数。
+
+![帧率示意图，每秒画面帧数](figures/06-64.png)
 
 **初阶**
 
@@ -1132,6 +1196,8 @@
 
 **通俗解释**　速度逐渐变化。
 
+![变速坡度示意图，速度逐渐变化](figures/06-65.png)
+
 **初阶**
 
 ```text
@@ -1163,6 +1229,8 @@
 [English](#en-p34) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用轻量副本剪辑。
+
+![离线剪辑示意图，用轻量副本剪辑](figures/06-66.png)
 
 **初阶**
 
@@ -1196,6 +1264,8 @@
 
 **通俗解释**　先排内容和时长。
 
+![粗剪示意图，先排内容和时长](figures/06-67.png)
+
 **初阶**
 
 ```text
@@ -1227,6 +1297,8 @@
 [English](#en-p36) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　确认画面剪点不再改动。
+
+![锁画示意图，确认画面剪点不再改动](figures/06-68.png)
 
 **初阶**
 
@@ -1363,6 +1435,8 @@ Further reading　[Adobe · J-cut and L-cut](https://www.adobe.com/creativecloud
 
 **Plain meaning**　Story’s starting idea.
 
+![Premise — Story’s starting idea](figures/06-33.png)
+
 **Beginner**
 
 ```text
@@ -1396,6 +1470,8 @@ where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Event disturbing routine.
+
+![Inciting incident — Event disturbing routine](figures/06-34.png)
 
 **Beginner**
 
@@ -1431,6 +1507,8 @@ incident” and show where this rule could fail.
 
 **Plain meaning**　Uncertainty about an outcome.
 
+![Suspense — Uncertainty about an outcome](figures/06-35.png)
+
 **Beginner**
 
 ```text
@@ -1464,6 +1542,8 @@ where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Moment changing the action.
+
+![Turning point — Moment changing the action](figures/06-36.png)
 
 **Beginner**
 
@@ -1499,6 +1579,8 @@ where this rule could fail.
 
 **Plain meaning**　A planted detail later matters.
 
+![Setup and payoff — A planted detail later matters](figures/06-37.png)
+
 **Beginner**
 
 ```text
@@ -1532,6 +1614,8 @@ show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Shot showing a response.
+
+![Reaction shot — Shot showing a response](figures/06-38.png)
 
 **Beginner**
 
@@ -1567,6 +1651,8 @@ show where this rule could fail.
 
 **Plain meaning**　Staging, setting and light.
 
+![Mise-en-scène — Staging, setting and light](figures/06-39.png)
+
 **Beginner**
 
 ```text
@@ -1601,6 +1687,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Omission viewers can infer.
 
+![Visual ellipsis — Omission viewers can infer](figures/06-40.png)
+
 **Beginner**
 
 ```text
@@ -1634,6 +1722,8 @@ this rule could fail.
 [中文](#zh-p09) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Shot establishing geography.
+
+![Establishing shot — Shot establishing geography](figures/06-41.png)
 
 **Beginner**
 
@@ -1671,6 +1761,8 @@ fail.
 
 **Plain meaning**　Return to overall geography.
 
+![Re-establishing shot — Return to overall geography](figures/06-42.png)
+
 **Beginner**
 
 ```text
@@ -1706,6 +1798,8 @@ fail.
 [中文](#zh-p11) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Shot through a character’s eyes.
+
+![Point-of-view shot — Shot through a character’s eyes](figures/06-43.png)
 
 **Beginner**
 
@@ -1743,6 +1837,8 @@ fail.
 
 **Plain meaning**　View past a shoulder.
 
+![Over-the-shoulder shot — View past a shoulder](figures/06-44.png)
+
 **Beginner**
 
 ```text
@@ -1778,6 +1874,8 @@ could fail.
 [中文](#zh-p13) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Tracking details across takes.
+
+![Continuity logging — Tracking details across takes](figures/06-45.png)
 
 **Beginner**
 
@@ -1815,6 +1913,8 @@ fail.
 
 **Plain meaning**　Gaze matched to target.
 
+![Eyeline match — Gaze matched to target](figures/06-46.png)
+
 **Beginner**
 
 ```text
@@ -1849,6 +1949,8 @@ Explain the choice of “Eyeline match” and show where this rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Guideline for distinct angles on one subject.
+
+![30-degree rule — Guideline for distinct angles on one subject](figures/06-47.png)
 
 **Beginner**
 
@@ -1886,6 +1988,8 @@ rule could fail.
 
 **Plain meaning**　Cut linked by shape.
 
+![Graphic match — Cut linked by shape](figures/06-48.png)
+
 **Beginner**
 
 ```text
@@ -1920,6 +2024,8 @@ Explain the choice of “Graphic match” and show where this rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Alternating action lines.
+
+![Cross-cutting — Alternating action lines](figures/06-49.png)
 
 **Beginner**
 
@@ -1957,6 +2063,8 @@ could fail.
 
 **Plain meaning**　Sequence condensing events.
 
+![Montage sequence — Sequence condensing events](figures/06-50.png)
+
 **Beginner**
 
 ```text
@@ -1993,6 +2101,8 @@ fail.
 
 **Plain meaning**　Instant shot change.
 
+![Straight cut — Instant shot change](figures/06-51.png)
+
 **Beginner**
 
 ```text
@@ -2027,6 +2137,8 @@ choice of “Straight cut” and show where this rule could fail.
 [中文](#zh-p20) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Overlapping transition.
+
+![Dissolve — Overlapping transition](figures/06-52.png)
 
 **Beginner**
 
@@ -2063,6 +2175,8 @@ Explain the choice of “Dissolve” and show where this rule could fail.
 
 **Plain meaning**　Gradual transition to solid color.
 
+![Fade-out — Gradual transition to solid color](figures/06-53.png)
+
 **Beginner**
 
 ```text
@@ -2098,6 +2212,8 @@ Explain the choice of “Fade-out” and show where this rule could fail.
 
 **Plain meaning**　Cut hidden in a fast pan.
 
+![Whip-pan transition — Cut hidden in a fast pan](figures/06-54.png)
+
 **Beginner**
 
 ```text
@@ -2132,6 +2248,8 @@ choice of “Whip-pan transition” and show where this rule could fail.
 [中文](#zh-p23) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Cut under full occlusion.
+
+![Wipe by occlusion — Cut under full occlusion](figures/06-55.png)
 
 **Beginner**
 
@@ -2169,6 +2287,8 @@ fail.
 
 **Plain meaning**　Extended uninterrupted shot.
 
+![Long take — Extended uninterrupted shot](figures/06-56.png)
+
 **Beginner**
 
 ```text
@@ -2204,6 +2324,8 @@ choice of “Long take” and show where this rule could fail.
 
 **Plain meaning**　Next audio arrives early.
 
+![J-cut — Next audio arrives early](figures/06-57.png)
+
 **Beginner**
 
 ```text
@@ -2237,6 +2359,8 @@ show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Outgoing audio continues.
+
+![L-cut — Outgoing audio continues](figures/06-58.png)
 
 **Beginner**
 
@@ -2272,6 +2396,8 @@ show where this rule could fail.
 
 **Plain meaning**　Sound linking scenes.
 
+![Sound bridge — Sound linking scenes](figures/06-59.png)
+
 **Beginner**
 
 ```text
@@ -2305,6 +2431,8 @@ bridge” and show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Ambient bed of a quiet location.
+
+![Room tone — Ambient bed of a quiet location](figures/06-60.png)
 
 **Beginner**
 
@@ -2340,6 +2468,8 @@ where this rule could fail.
 
 **Plain meaning**　Source visible onscreen.
 
+![Onscreen sound — Source visible onscreen](figures/06-61.png)
+
 **Beginner**
 
 ```text
@@ -2373,6 +2503,8 @@ show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Source beyond the frame.
+
+![Offscreen sound — Source beyond the frame](figures/06-62.png)
 
 **Beginner**
 
@@ -2408,6 +2540,8 @@ where this rule could fail.
 
 **Plain meaning**　Frame-based time address.
 
+![Timecode — Frame-based time address](figures/06-63.png)
+
 **Beginner**
 
 ```text
@@ -2441,6 +2575,8 @@ and show where this rule could fail.
 [中文](#zh-p32) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Frames per second.
+
+![Frame rate — Frames per second](figures/06-64.png)
 
 **Beginner**
 
@@ -2476,6 +2612,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Gradual speed change.
 
+![Speed ramp — Gradual speed change](figures/06-65.png)
+
 **Beginner**
 
 ```text
@@ -2509,6 +2647,8 @@ where this rule could fail.
 [中文](#zh-p34) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Editing with lightweight copies.
+
+![Offline editing — Editing with lightweight copies](figures/06-66.png)
 
 **Beginner**
 
@@ -2544,6 +2684,8 @@ show where this rule could fail.
 
 **Plain meaning**　First pass on order and timing.
 
+![Rough cut — First pass on order and timing](figures/06-67.png)
+
 **Beginner**
 
 ```text
@@ -2577,6 +2719,8 @@ show where this rule could fail.
 [中文](#zh-p36) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Approval of final picture timing.
+
+![Picture lock — Approval of final picture timing](figures/06-68.png)
 
 **Beginner**
 
