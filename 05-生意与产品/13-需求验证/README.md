@@ -104,6 +104,8 @@
 
 **问题访谈 · Problem interview**　追问真实经历来判断困扰是否发生。　[术语表](#zh-terms)
 
+![问题访谈示意图，追问真实经历来判断困扰是否发生](figures/13-01.png)
+
 **适合**　找出谁常缺拍摄空间。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **转换成本 · Switching cost**　更换当前做法需要付出的额外代价。　[术语表](#zh-terms)
 
+![转换成本示意图，更换当前做法需要付出的额外代价](figures/13-02.png)
+
 **适合**　比较家里与借棚。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [问题存在](#zh-01)
 
 **支付意愿 · Willingness to pay · WTP**　用户愿为特定方案付出的金额。　[术语表](#zh-terms)
+
+![支付意愿示意图，用户愿为特定方案付出的金额](figures/13-03.png)
 
 **适合**　设计标价意向测试。
 
@@ -219,6 +225,8 @@
 
 **招募标准 · Recruitment criteria**　规定什么经历符合本轮试验。　[术语表](#zh-terms)
 
+![招募标准示意图，规定什么经历符合本轮试验](figures/13-04.png)
+
 **适合**　找三类可能使用者。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [现有替代](02-现有替代.md) · [只送不取](#zh-12)
 
 **替代方案 · Alternative solution**　用户当前用来解决同一需求的其他办法。　[术语表](#zh-terms)
+
+![替代方案示意图，用户当前用来解决同一需求的其他办法](figures/13-05.png)
 
 **适合**　画出停车原流程。
 
@@ -293,6 +303,8 @@
 
 **关键假设 · Critical assumption**　若不成立就会改变产品决定的前提。　[术语表](#zh-terms)
 
+![关键假设示意图，若不成立就会改变产品决定的前提](figures/13-06.png)
+
 **适合**　列最先要验证的问题。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [最小实验](04-最小实验.md) · [志愿者一小时](#zh-14)
 
 **原型测试 · Prototype testing**　用简化模型验证具体流程或行为。　[术语表](#zh-terms)
+
+![原型测试示意图，用简化模型验证具体流程或行为](figures/13-07.png)
 
 **适合**　设计纸面预约。
 
@@ -367,6 +381,8 @@
 
 **转化漏斗 · Conversion funnel**　跟踪对象从接触到完成逐步留下多少。　[术语表](#zh-terms)
 
+![转化漏斗示意图，跟踪对象从接触到完成逐步留下多少](figures/13-08.png)
+
 **适合**　定义试验分母。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **决策阈值 · Decision threshold**　预先约定达到何种结果才继续投入。　[术语表](#zh-terms)
 
+![决策阈值示意图，预先约定达到何种结果才继续投入](figures/13-09.png)
+
 **适合**　拟定下次再测条件。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [已读未回](#zh-17)
 
 **流失分析 · Drop-off analysis**　定位用户在哪一步没有继续。　[术语表](#zh-terms)
+
+![流失分析示意图，定位用户在哪一步没有继续](figures/13-10.png)
 
 **适合**　分析零完成。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [目标人群](01-目标人群.md) · [人群筛选](#zh-04)
 
 **抽样偏差 · Sampling bias**　招募办法使某些人更容易被纳入。　[术语表](#zh-terms)
+
+![抽样偏差示意图，招募办法使某些人更容易被纳入](figures/13-11.png)
 
 **变化**　只从读书群招人，会低估哪种阻力？
 
@@ -532,6 +554,8 @@
 
 **需求假设 · Demand hypothesis**　关于谁愿为哪种价值采取行动的可检验判断。　[术语表](#zh-terms)
 
+![需求假设示意图，关于谁愿为哪种价值采取行动的可检验判断](figures/13-12.png)
+
 **变化**　把“换一本”改成“只送不取”，验证的需求还一样吗？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [关键假设](03-关键假设.md) · [风险排序](#zh-06)
 
 **履约率 · Fulfillment rate**　已承诺事项中实际完成的比例。　[术语表](#zh-terms)
+
+![履约率示意图，已承诺事项中实际完成的比例](figures/13-13.png)
 
 **变化**　若匹配已充足，下一次应该测什么？
 
@@ -632,6 +658,8 @@
 
 **处理能力 · Processing capacity**　给定资源和时长能完成的最大工作量。　[术语表](#zh-terms)
 
+![处理能力示意图，给定资源和时长能完成的最大工作量](figures/13-14.png)
+
 **变化**　志愿者只能工作一小时，先缩减哪个环节？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [行为指标](05-行为指标.md) · [漏斗拆分](#zh-08)
 
 **分析单位 · Unit of analysis**　每个计数代表个人、配对或事件中的哪一种。　[术语表](#zh-terms)
+
+![分析单位示意图，每个计数代表个人、配对或事件中的哪一种](figures/13-15.png)
 
 **变化**　若改按交换对数统计，双方只有一人到场怎么记？
 
@@ -735,6 +765,8 @@
 
 **留存率 · Retention rate**　原有用户在后续指定时段仍活跃的比例。　[术语表](#zh-terms)
 
+![留存率示意图，原有用户在后续指定时段仍活跃的比例](figures/13-16.png)
+
 **变化**　若第二次全是新面孔，原先的判断要改哪一条？
 
 **初阶**
@@ -784,6 +816,8 @@
 [English](#en-17) · [本页目录](#zh) · [失败复盘](07-失败复盘.md) · [失败学习](#zh-10)
 
 **未应答 · Nonresponse**　被联系者没有回复，原因仍未知。　[术语表](#zh-terms)
+
+![未应答示意图，被联系者没有回复，原因仍未知](figures/13-17.png)
 
 **变化**　若确认已送达但无人回复，下一步能问哪句中性问题？
 
@@ -839,6 +873,8 @@
 
 **分母 · Denominator**　计算比例时作为比较基础的总量。　[术语表](#zh-terms)
 
+![分母示意图，计算比例时作为比较基础的总量](figures/13-18.png)
+
 **适合**　计算选时率。
 
 **初阶**
@@ -876,6 +912,8 @@
 
 **覆盖偏差 · Coverage bias**　抽样范围遗漏部分目标对象或场景。　[术语表](#zh-terms)
 
+![覆盖偏差示意图，抽样范围遗漏部分目标对象或场景](figures/13-19.png)
+
 **适合**　列缺失人群。
 
 **初阶**
@@ -912,6 +950,8 @@
 [English](#en-20) · [本页目录](#zh) · [分母选择](#zh-18)
 
 **阶段性投入 · Staged investment**　按验证进度分步承诺资源。　[术语表](#zh-terms)
+
+![阶段性投入示意图，按验证进度分步承诺资源](figures/13-20.png)
 
 **适合**　给下一步建议。
 
@@ -952,6 +992,8 @@
 
 **通俗解释**　较早尝试新方案的人。
 
+![早期采用者示意图，较早尝试新方案的人](figures/13-21.png)
+
 **初阶**
 
 ```text
@@ -984,6 +1026,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用户尚未采用新方案时的当前做法。
+
+![现有替代方案示意图，用户尚未采用新方案时的当前做法](figures/13-22.png)
 
 **初阶**
 
@@ -1018,6 +1062,8 @@
 
 **通俗解释**　存在可推翻某个判断的观察。
 
+![可证伪性示意图，存在可推翻某个判断的观察](figures/13-23.png)
+
 **初阶**
 
 ```text
@@ -1050,6 +1096,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　先由人手动提供核心服务来学习需求。
+
+![人工服务原型示意图，先由人手动提供核心服务来学习需求](figures/13-24.png)
 
 **初阶**
 
@@ -1084,6 +1132,8 @@
 
 **通俗解释**　记录实际行动的数量、比例或时长。
 
+![行为指标示意图，记录实际行动的数量、比例或时长](figures/13-25.png)
+
 **初阶**
 
 ```text
@@ -1117,6 +1167,8 @@
 
 **通俗解释**　预先规定什么时候结束试验。
 
+![停止规则示意图，预先规定什么时候结束试验](figures/13-26.png)
+
 **初阶**
 
 ```text
@@ -1149,6 +1201,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用证据逐层追查导致问题的因素。
+
+![根因分析示意图，用证据逐层追查导致问题的因素](figures/13-27.png)
 
 **初阶**
 
@@ -1184,6 +1238,8 @@
 
 **通俗解释**　用明确标为试办的入口观察真实兴趣。
 
+![烟雾测试示意图，用明确标为试办的入口观察真实兴趣](figures/13-28.png)
+
 **初阶**
 
 ```text
@@ -1216,6 +1272,8 @@
 [English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　首次实际获得核心价值的可观察动作。
+
+![激活事件示意图，首次实际获得核心价值的可观察动作](figures/13-29.png)
 
 **初阶**
 
@@ -1250,6 +1308,8 @@
 
 **通俗解释**　按相同起点归在一起的一组对象。
 
+![同期群示意图，按相同起点归在一起的一组对象](figures/13-30.png)
+
 **初阶**
 
 ```text
@@ -1283,6 +1343,8 @@
 
 **通俗解释**　主指标提高时仍需守住的其他表现。
 
+![护栏指标示意图，主指标提高时仍需守住的其他表现](figures/13-31.png)
+
 **初阶**
 
 ```text
@@ -1315,6 +1377,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　约定成本总额除以服务次数。
+
+![单位服务成本示意图，约定成本总额除以服务次数](figures/13-32.png)
 
 **初阶**
 
@@ -1451,6 +1515,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Problem interview · 问题访谈**　Reconstruct real incidents to check whether a problem occurs.　[Glossary](#en-terms)
 
+![Problem interview — Reconstruct real incidents to check whether a problem occurs](figures/13-01.png)
+
 **Use for**　Identify frequent space problems.
 
 **Beginner**
@@ -1491,6 +1557,8 @@ unsupported.
 
 **Switching cost · 转换成本**　Extra effort or expense of changing solutions.　[Glossary](#en-terms)
 
+![Switching cost — Extra effort or expense of changing solutions](figures/13-02.png)
+
 **Use for**　Compare home and studio.
 
 **Beginner**
@@ -1528,6 +1596,8 @@ unsupported.
 [简体中文](#zh-03) · [Contents](#english) · [Problem prevalence](#en-01)
 
 **Willingness to pay · WTP · 支付意愿**　Amount someone would pay for a particular offer.　[Glossary](#en-terms)
+
+![Willingness to pay · WTP — Amount someone would pay for a particular offer](figures/13-03.png)
 
 **Use for**　Plan a priced interest test.
 
@@ -1573,6 +1643,8 @@ unsupported.
 
 **Recruitment criteria · 招募标准**　Specify which experiences qualify for a test.　[Glossary](#en-terms)
 
+![Recruitment criteria — Specify which experiences qualify for a test](figures/13-04.png)
+
 **Use for**　Recruit three potential groups.
 
 **Beginner**
@@ -1616,6 +1688,8 @@ voluntary dropouts.
 
 **Alternative solution · 替代方案**　Another way users currently meet the same need.　[Glossary](#en-terms)
 
+![Alternative solution — Another way users currently meet the same need](figures/13-05.png)
+
 **Use for**　Map existing parking.
 
 **Beginner**
@@ -1657,6 +1731,8 @@ voluntary dropouts.
 
 **Critical assumption · 关键假设**　A premise whose failure would change the decision.　[Glossary](#en-terms)
 
+![Critical assumption — A premise whose failure would change the decision](figures/13-06.png)
+
 **Use for**　Rank early assumptions.
 
 **Beginner**
@@ -1697,6 +1773,8 @@ voluntary dropouts.
 [简体中文](#zh-07) · [Contents](#english) · [Smallest useful test](04-最小实验.md#english) · [One-hour capacity](#en-14)
 
 **Prototype testing · 原型测试**　Test a workflow or behavior using a simplified model.　[Glossary](#en-terms)
+
+![Prototype testing — Test a workflow or behavior using a simplified model](figures/13-07.png)
 
 **Use for**　Prototype a paper reservation.
 
@@ -1741,6 +1819,8 @@ voluntary dropouts.
 
 **Conversion funnel · 转化漏斗**　Track how many progress from exposure to completion.　[Glossary](#en-terms)
 
+![Conversion funnel — Track how many progress from exposure to completion](figures/13-08.png)
+
 **Use for**　Define trial denominators.
 
 **Beginner**
@@ -1784,6 +1864,8 @@ voluntary dropouts.
 
 **Decision threshold · 决策阈值**　A result defined in advance for proceeding.　[Glossary](#en-terms)
 
+![Decision threshold — A result defined in advance for proceeding](figures/13-09.png)
+
 **Use for**　Draft retest criteria.
 
 **Beginner**
@@ -1826,6 +1908,8 @@ voluntary dropouts.
 [简体中文](#zh-10) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Delivered, no reply](#en-17)
 
 **Drop-off analysis · 流失分析**　Identify where users stop progressing.　[Glossary](#en-terms)
+
+![Drop-off analysis — Identify where users stop progressing](figures/13-10.png)
 
 **Use for**　Investigate zero completions.
 
@@ -1871,6 +1955,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Target audience](01-目标人群.md#english) · [Recruitment](#en-04)
 
 **Sampling bias · 抽样偏差**　Recruitment overrepresents certain people.　[Glossary](#en-terms)
+
+![Sampling bias — Recruitment overrepresents certain people](figures/13-11.png)
 
 **Change**　What might recruiting only book-club members hide?
 
@@ -1926,6 +2012,8 @@ Others may find listing, photographing or contacting strangers harder.
 
 **Demand hypothesis · 需求假设**　A testable claim about who will act for which benefit.　[Glossary](#en-terms)
 
+![Demand hypothesis — A testable claim about who will act for which benefit](figures/13-12.png)
+
 **Change**　Would donation test the same need?
 
 **Beginner**
@@ -1979,6 +2067,8 @@ It tests disposal or gifting. Record motives and outcomes separately.
 [简体中文](#zh-13) · [Contents](#english) · [Critical assumptions](03-关键假设.md#english) · [Assumption ranking](#en-06)
 
 **Fulfillment rate · 履约率**　Share of commitments actually completed.　[Glossary](#en-terms)
+
+![Fulfillment rate — Share of commitments actually completed](figures/13-13.png)
 
 **Change**　What if good matches are plentiful?
 
@@ -2034,6 +2124,8 @@ Track acceptance, attendance and completed handoffs separately.
 
 **Processing capacity · 处理能力**　Maximum throughput under stated resources and time.　[Glossary](#en-terms)
 
+![Processing capacity — Maximum throughput under stated resources and time](figures/13-14.png)
+
 **Change**　What if the volunteer has one hour?
 
 **Beginner**
@@ -2087,6 +2179,8 @@ Shrink the list or number of sessions. Preserve the complete path to exchange. F
 [简体中文](#zh-15) · [Contents](#english) · [Behavioral measures](05-行为指标.md#english) · [Funnel](#en-08)
 
 **Unit of analysis · 分析单位**　What each observation represents, such as a person or pair.　[Glossary](#en-terms)
+
+![Unit of analysis — What each observation represents, such as a person or pair](figures/13-15.png)
 
 **Change**　What if only one partner shows up?
 
@@ -2142,6 +2236,8 @@ Record one attendee and zero completed pairs. Keep both measures.
 
 **Retention rate · 留存率**　Share of an original cohort active in a later window.　[Glossary](#en-terms)
 
+![Retention rate — Share of an original cohort active in a later window](figures/13-16.png)
+
 **Change**　What if everyone at event two is new?
 
 **Beginner**
@@ -2195,6 +2291,8 @@ Check whether past attendees were invited and had more books before drawing rete
 [简体中文](#zh-17) · [Contents](#english) · [Diagnosing failure](07-失败复盘.md#english) · [Learn from failure](#en-10)
 
 **Nonresponse · 未应答**　A contact gives no answer and the reason remains unknown.　[Glossary](#en-terms)
+
+![Nonresponse — A contact gives no answer and the reason remains unknown](figures/13-17.png)
 
 **Change**　The invitation arrived but went unanswered. What can you ask?
 
@@ -2251,6 +2349,8 @@ Name a falsifying observation and bound the smallest commitment after testing.
 
 **Denominator · 分母**　The reference total used in a proportion.　[Glossary](#en-terms)
 
+![Denominator — The reference total used in a proportion](figures/13-18.png)
+
 **Use for**　Calculate time-pick share.
 
 **Beginner**
@@ -2292,6 +2392,8 @@ explanations.
 
 **Coverage bias · 覆盖偏差**　A sampling frame omits target groups or settings.　[Glossary](#en-terms)
 
+![Coverage bias — A sampling frame omits target groups or settings](figures/13-19.png)
+
 **Use for**　List missing groups.
 
 **Beginner**
@@ -2332,6 +2434,8 @@ explanations.
 [简体中文](#zh-20) · [Contents](#english) · [Denominator](#en-18)
 
 **Staged investment · 阶段性投入**　Commit resources in steps as evidence accumulates.　[Glossary](#en-terms)
+
+![Staged investment — Commit resources in steps as evidence accumulates](figures/13-20.png)
 
 **Use for**　Recommend a next step.
 
@@ -2376,6 +2480,8 @@ explanations.
 
 **Plain meaning**　Someone who tries a new solution early.
 
+![Early adopter — Someone who tries a new solution early](figures/13-21.png)
+
 **Beginner**
 
 ```text
@@ -2410,6 +2516,8 @@ payment. Explain one decision about Early adopter and the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　What people currently do without the new solution.
+
+![Status quo — What people currently do without the new solution](figures/13-22.png)
 
 **Beginner**
 
@@ -2446,6 +2554,8 @@ Explain one decision about Status quo and the evidence behind it.
 
 **Plain meaning**　Some possible observation could refute a claim.
 
+![Falsifiability — Some possible observation could refute a claim](figures/13-23.png)
+
 **Beginner**
 
 ```text
@@ -2481,6 +2591,8 @@ payment. Explain one decision about Falsifiability and the evidence behind it.
 
 **Plain meaning**　Deliver the core service manually to study demand.
 
+![Concierge prototype — Deliver the core service manually to study demand](figures/13-24.png)
+
 **Beginner**
 
 ```text
@@ -2515,6 +2627,8 @@ decision about Concierge prototype and the evidence behind it.
 [简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Count, share or duration of observable behavior.
+
+![Behavioral metric — Count, share or duration of observable behavior](figures/13-25.png)
 
 **Beginner**
 
@@ -2552,6 +2666,8 @@ Explain one decision about Behavioral metric and the evidence behind it.
 
 **Plain meaning**　Predefined condition for ending a test.
 
+![Stopping rule — Predefined condition for ending a test](figures/13-26.png)
+
 **Beginner**
 
 ```text
@@ -2586,6 +2702,8 @@ payment. Explain one decision about Stopping rule and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Trace contributing factors through evidence.
+
+![Root cause analysis — Trace contributing factors through evidence](figures/13-27.png)
 
 **Beginner**
 
@@ -2623,6 +2741,8 @@ behind it.
 
 **Plain meaning**　An early sign-up test for a clearly labeled proposed offer.
 
+![Smoke test — An early sign-up test for a clearly labeled proposed offer](figures/13-28.png)
+
 **Beginner**
 
 ```text
@@ -2658,6 +2778,8 @@ payment. Explain one decision about Smoke test and the evidence behind it.
 
 **Plain meaning**　An observable first experience of core value.
 
+![Activation event — An observable first experience of core value](figures/13-29.png)
+
 **Beginner**
 
 ```text
@@ -2692,6 +2814,8 @@ Explain one decision about Activation event and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A group sharing a starting event or period.
+
+![Cohort — A group sharing a starting event or period](figures/13-30.png)
 
 **Beginner**
 
@@ -2730,6 +2854,8 @@ behind it.
 
 **Plain meaning**　A measure monitored for harm while optimizing a target.
 
+![Guardrail metric — A measure monitored for harm while optimizing a target](figures/13-31.png)
+
 **Beginner**
 
 ```text
@@ -2765,6 +2891,8 @@ Explain one decision about Guardrail metric and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Defined costs divided by completed services.
+
+![Cost per service — Defined costs divided by completed services](figures/13-32.png)
 
 **Beginner**
 

@@ -89,6 +89,8 @@
 
 **通俗解释**　用户想取得的进展。
 
+![待办任务示意图，用户想取得的进展](figures/13-33.png)
+
 **初阶**
 
 ```text
@@ -120,6 +122,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　促成行动的具体时刻。
+
+![触发事件示意图，促成行动的具体时刻](figures/13-34.png)
 
 **初阶**
 
@@ -153,6 +157,8 @@
 
 **通俗解释**　困难发生的次数。
 
+![问题频率示意图，困难发生的次数](figures/13-35.png)
+
 **初阶**
 
 ```text
@@ -184,6 +190,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　问题造成的负担。
+
+![痛点强度示意图，问题造成的负担](figures/13-36.png)
 
 **初阶**
 
@@ -217,6 +225,8 @@
 
 **通俗解释**　临时解决方法。
 
+![绕行方案示意图，临时解决方法](figures/13-37.png)
+
 **初阶**
 
 ```text
@@ -248,6 +258,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　最先集中服务的细分人群。
+
+![滩头市场示意图，最先集中服务的细分人群](figures/13-38.png)
 
 **初阶**
 
@@ -281,6 +293,8 @@
 
 **通俗解释**　使用和出钱的角色。
 
+![使用者与付费者示意图，使用和出钱的角色](figures/13-39.png)
+
 **初阶**
 
 ```text
@@ -312,6 +326,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　排除不符合条件的人。
+
+![反向筛选示意图，排除不符合条件的人](figures/13-40.png)
 
 **初阶**
 
@@ -345,6 +361,8 @@
 
 **通俗解释**　放弃的最佳替代价值。
 
+![机会成本示意图，放弃的最佳替代价值](figures/13-41.png)
+
 **初阶**
 
 ```text
@@ -376,6 +394,8 @@
 [English](#en-p10) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　展示设想观察理解。
+
+![概念测试示意图，展示设想观察理解](figures/13-42.png)
 
 **初阶**
 
@@ -409,6 +429,8 @@
 
 **通俗解释**　用纸模拟操作界面。
 
+![纸面原型示意图，用纸模拟操作界面](figures/13-43.png)
+
 **初阶**
 
 ```text
@@ -440,6 +462,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　可跳转的界面样例。
+
+![可点击原型示意图，可跳转的界面样例](figures/13-44.png)
 
 **初阶**
 
@@ -473,6 +497,8 @@
 
 **通俗解释**　后台人工模拟自动功能。
 
+![幕后人工原型示意图，后台人工模拟自动功能](figures/13-45.png)
+
 **初阶**
 
 ```text
@@ -504,6 +530,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　以入口测试未上线功能兴趣。
+
+![假门测试示意图，以入口测试未上线功能兴趣](figures/13-46.png)
 
 **初阶**
 
@@ -537,6 +565,8 @@
 
 **通俗解释**　等待名额的登记队列。
 
+![候补名单示意图，等待名额的登记队列](figures/13-47.png)
+
 **初阶**
 
 ```text
@@ -568,6 +598,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　验证关键假设的最小可用版本。
+
+![最小可行产品示意图，验证关键假设的最小可用版本](figures/13-48.png)
 
 **初阶**
 
@@ -601,6 +633,8 @@
 
 **通俗解释**　观察能否完成任务。
 
+![可用性测试示意图，观察能否完成任务](figures/13-49.png)
+
 **初阶**
 
 ```text
@@ -632,6 +666,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　先证实技术可行性。
+
+![概念验证示意图，先证实技术可行性](figures/13-50.png)
 
 **初阶**
 
@@ -665,6 +701,8 @@
 
 **通俗解释**　看到后行动的比例。
 
+![曝光转化率示意图，看到后行动的比例](figures/13-51.png)
+
 **初阶**
 
 ```text
@@ -697,6 +735,8 @@
 
 **通俗解释**　预约后到场的比例。
 
+![到场率示意图，预约后到场的比例](figures/13-52.png)
+
 **初阶**
 
 ```text
@@ -728,6 +768,8 @@
 [English](#en-p21) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　未到预约占比。
+
+![爽约率示意图，未到预约占比](figures/13-53.png)
 
 **初阶**
 
@@ -762,6 +804,8 @@
 
 **通俗解释**　尝试后完成的比例。
 
+![任务成功率示意图，尝试后完成的比例](figures/13-54.png)
+
 **初阶**
 
 ```text
@@ -794,6 +838,8 @@
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　首步到终步的比例。
+
+![端到端转化率示意图，首步到终步的比例](figures/13-55.png)
 
 **初阶**
 
@@ -828,6 +874,8 @@
 
 **通俗解释**　已使用者再次使用比例。
 
+![复用率示意图，已使用者再次使用比例](figures/13-56.png)
+
 **初阶**
 
 ```text
@@ -859,6 +907,8 @@
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　相邻步骤流失数量。
+
+![流失人数示意图，相邻步骤流失数量](figures/13-57.png)
 
 **初阶**
 
@@ -892,6 +942,8 @@
 
 **通俗解释**　限制转化的步骤。
 
+![转化瓶颈示意图，限制转化的步骤](figures/13-58.png)
+
 **初阶**
 
 ```text
@@ -924,6 +976,8 @@
 
 **通俗解释**　新鲜感带来的短期变化。
 
+![新奇效应示意图，新鲜感带来的短期变化](figures/13-59.png)
+
 **初阶**
 
 ```text
@@ -955,6 +1009,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　给定功效下计划识别的变化。
+
+![最小可检测效应示意图，给定功效下计划识别的变化](figures/13-60.png)
 
 **初阶**
 
@@ -1077,6 +1133,8 @@ Further reading　[GOV.UK · Discovery](https://www.gov.uk/service-manual/user-r
 
 **Plain meaning**　Progress a user seeks.
 
+![Jobs to be done — Progress a user seeks](figures/13-33.png)
+
 **Beginner**
 
 ```text
@@ -1110,6 +1168,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Event prompting action.
+
+![Trigger event — Event prompting action](figures/13-34.png)
 
 **Beginner**
 
@@ -1145,6 +1205,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 
 **Plain meaning**　How often friction occurs.
 
+![Problem frequency — How often friction occurs](figures/13-35.png)
+
 **Beginner**
 
 ```text
@@ -1178,6 +1240,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Burden of the problem.
+
+![Pain severity — Burden of the problem](figures/13-36.png)
 
 **Beginner**
 
@@ -1213,6 +1277,8 @@ of “Pain severity” and show where this rule could fail.
 
 **Plain meaning**　Improvised solution.
 
+![Workaround — Improvised solution](figures/13-37.png)
+
 **Beginner**
 
 ```text
@@ -1246,6 +1312,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　First focused customer segment.
+
+![Beachhead market — First focused customer segment](figures/13-38.png)
 
 **Beginner**
 
@@ -1281,6 +1349,8 @@ of “Beachhead market” and show where this rule could fail.
 
 **Plain meaning**　Use and purchase roles.
 
+![User and payer — Use and purchase roles](figures/13-39.png)
+
 **Beginner**
 
 ```text
@@ -1314,6 +1384,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Filtering ineligible participants.
+
+![Exclusion screening — Filtering ineligible participants](figures/13-40.png)
 
 **Beginner**
 
@@ -1349,6 +1421,8 @@ specify whose behavior would change the conclusion. Explain the choice of
 
 **Plain meaning**　Value of best foregone use.
 
+![Opportunity cost — Value of best foregone use](figures/13-41.png)
+
 **Beginner**
 
 ```text
@@ -1382,6 +1456,8 @@ of “Opportunity cost” and show where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Checking understanding of an idea.
+
+![Concept test — Checking understanding of an idea](figures/13-42.png)
 
 **Beginner**
 
@@ -1417,6 +1493,8 @@ signals, pause rules and untested assumptions. Explain the choice of
 
 **Plain meaning**　Paper simulation of interaction.
 
+![Paper prototype — Paper simulation of interaction](figures/13-43.png)
+
 **Beginner**
 
 ```text
@@ -1450,6 +1528,8 @@ prototype” and show where this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Linked interface mockup.
+
+![Clickable prototype — Linked interface mockup](figures/13-44.png)
 
 **Beginner**
 
@@ -1485,6 +1565,8 @@ signals, pause rules and untested assumptions. Explain the choice of
 
 **Plain meaning**　Manual operation behind a simulated system.
 
+![Wizard of Oz prototype — Manual operation behind a simulated system](figures/13-45.png)
+
 **Beginner**
 
 ```text
@@ -1518,6 +1600,8 @@ choice of “Wizard of Oz prototype” and show where this rule could fail.
 [中文](#zh-p14) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Interest test via an unavailable feature entry.
+
+![Fake-door test — Interest test via an unavailable feature entry](figures/13-46.png)
 
 **Beginner**
 
@@ -1553,6 +1637,8 @@ choice of “Fake-door test” and show where this rule could fail.
 
 **Plain meaning**　Queue for unavailable slots.
 
+![Waitlist — Queue for unavailable slots](figures/13-47.png)
+
 **Beginner**
 
 ```text
@@ -1586,6 +1672,8 @@ specify signals, pause rules and untested assumptions. Explain the choice of
 [中文](#zh-p16) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Smallest usable test of an assumption.
+
+![Minimum viable product — Smallest usable test of an assumption](figures/13-48.png)
 
 **Beginner**
 
@@ -1621,6 +1709,8 @@ specify signals, pause rules and untested assumptions. Explain the choice of
 
 **Plain meaning**　Observing task completion.
 
+![Usability test — Observing task completion](figures/13-49.png)
+
 **Beginner**
 
 ```text
@@ -1655,6 +1745,8 @@ signals, pause rules and untested assumptions. Explain the choice of
 
 **Plain meaning**　Test of technical feasibility.
 
+![Proof of concept — Test of technical feasibility](figures/13-50.png)
+
 **Beginner**
 
 ```text
@@ -1688,6 +1780,8 @@ of concept” and show where this rule could fail.
 [中文](#zh-p19) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Action after exposure.
+
+![Exposure conversion — Action after exposure](figures/13-51.png)
 
 **Beginner**
 
@@ -1724,6 +1818,8 @@ choice of “Exposure conversion” and show where this rule could fail.
 
 **Plain meaning**　Attendance among bookings.
 
+![Show rate — Attendance among bookings](figures/13-52.png)
+
 **Beginner**
 
 ```text
@@ -1758,6 +1854,8 @@ separate counts and rates and flag small samples. Explain the choice of
 
 **Plain meaning**　Missed share of bookings.
 
+![No-show rate — Missed share of bookings](figures/13-53.png)
+
 **Beginner**
 
 ```text
@@ -1791,6 +1889,8 @@ choice of “No-show rate” and show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Completions among attempts.
+
+![Task success rate — Completions among attempts](figures/13-54.png)
 
 **Beginner**
 
@@ -1827,6 +1927,8 @@ choice of “Task success rate” and show where this rule could fail.
 
 **Plain meaning**　Final outcomes per initial exposure.
 
+![End-to-end conversion — Final outcomes per initial exposure](figures/13-55.png)
+
 **Beginner**
 
 ```text
@@ -1861,6 +1963,8 @@ separate counts and rates and flag small samples. Explain the choice of
 [中文](#zh-p24) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Share of returning users.
+
+![Repeat usage rate — Share of returning users](figures/13-56.png)
 
 **Beginner**
 
@@ -1897,6 +2001,8 @@ separate counts and rates and flag small samples. Explain the choice of
 
 **Plain meaning**　Count lost between stages.
 
+![Drop-off count — Count lost between stages](figures/13-57.png)
+
 **Beginner**
 
 ```text
@@ -1930,6 +2036,8 @@ choice of “Drop-off count” and show where this rule could fail.
 [中文](#zh-p26) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Stage constraining conversion.
+
+![Conversion bottleneck — Stage constraining conversion](figures/13-58.png)
 
 **Beginner**
 
@@ -1966,6 +2074,8 @@ choice of “Conversion bottleneck” and show where this rule could fail.
 
 **Plain meaning**　Short-lived response to novelty.
 
+![Novelty effect — Short-lived response to novelty](figures/13-59.png)
+
 **Beginner**
 
 ```text
@@ -1999,6 +2109,8 @@ choice of “Novelty effect” and show where this rule could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Change detectable at planned power.
+
+![Minimum detectable effect — Change detectable at planned power](figures/13-60.png)
 
 **Beginner**
 
