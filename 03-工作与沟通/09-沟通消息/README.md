@@ -6,6 +6,8 @@
 
 # 沟通消息 · 20 项分级菜单
 
+> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t09)
+
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
 **从用途开始**　[拒绝请求](#zh-01) · [催答复](#zh-02) · [修复误会](#zh-03)
@@ -15,6 +17,51 @@
 **换条件再试**　[尚未确定](#zh-11) · [经理收件](#zh-12) · [仅确认时段](#zh-13) · [额外询问一人](#zh-14) · [不公开求助](#zh-15) · [改问周日](#zh-16) · [省掉问句](#zh-17)
 
 **交付前检查**　[公开通知](#zh-18) · [私下核对](#zh-19) · [结案更新](#zh-20)
+
+<a id="zh-terms"></a>
+
+## 专业术语速查
+
+点术语看对应练习。右栏是使用情境，同一概念也能用于其他情境。
+
+| 术语 | English | 白话解释 | 对应练习 |
+| --- | --- | --- | --- |
+| [明确拒绝](#zh-01) | Direct refusal | 直说无法接受的任务和时间范围。 | 拒绝请求 |
+| [回复期限](#zh-02) | Response deadline | 对方最迟需要答复的时刻。 | 催答复 |
+| [会话修复](#zh-03) | Conversational repair | 指出并纠正双方理解上的偏差。 | 修复误会 |
+| [澄清性问题](#zh-04) | Clarifying question | 请对方具体说明含糊的要求。 | 确认需求 |
+| [礼貌策略](#zh-05) | Politeness strategy | 根据关系调整措辞以减少冒犯。 | 关系语气 |
+| [选择性披露](#zh-06) | Selective disclosure | 有意识地限定要分享的信息。 | 理由边界 |
+| [工作范围](#zh-07) | Scope of work | 明确交付物、数量和不包含的服务。 | 版本定义 |
+| [权衡](#zh-08) | Trade-off | 得到一项好处所要放弃的另一项好处。 | 协商选项 |
+| [异议处理](#zh-09) | Objection handling | 预想对方疑问并回应实际顾虑。 | 追问预演 |
+| [消歧](#zh-10) | Disambiguation | 给可能有多种理解的话加上明确边界。 | 歧义审校 |
+| [条件承诺](#zh-11) | Conditional commitment | 说明承诺成立所需的条件。 | 尚未确定 |
+| [收件人分析](#zh-12) | Recipient analysis | 按对方职责筛选所需信息。 | 经理收件 |
+| [最少必要信息](#zh-13) | Minimum necessary information | 只保留完成当前任务需要的内容。 | 仅确认时段 |
+| [责任边界](#zh-14) | Responsibility boundaries | 区分自己控制的动作和依赖他人的结果。 | 额外询问一人 |
+| [渠道选择](#zh-15) | Channel selection | 按信息敏感程度和受众选择公开或私下沟通。 | 不公开求助 |
+| [范围变更](#zh-16) | Scope change | 新日期或新要求改变原先约定。 | 改问周日 |
+| [明确同意](#zh-17) | Explicit consent | 对具体行动给出清楚肯定的回应。 | 省掉问句 |
+| [失物招领启事](#zh-18) | Found-item notice | 公布足够让失主联系的物品线索。 | 公开通知 |
+| [开放式提问](#zh-19) | Open-ended question | 让对方自行描述，避免泄露答案。 | 私下核对 |
+| [结案通知](#zh-20) | Closure notice | 告知事项已处理，停止后续重复行动。 | 结案更新 |
+
+<a id="zh-more"></a>
+
+**相关术语**　用于补充条件或分辨近义概念。
+
+| 补充概念 | English | 白话解释 | 专题课 |
+| --- | --- | --- | --- |
+| 言语行为 | Speech act | 通过一句话完成请求、拒绝或承诺。 | [对话目标](01-对话目标.md#zh) |
+| 称谓 | Form of address | 用于称呼对方并表明关系的用语。 | [关系与称呼](02-关系与称呼.md#zh) |
+| 信息边界 | Privacy boundary | 哪些内容允许向哪些对象透露。 | [隐私与理由](03-隐私与理由.md#zh) |
+| 承诺强度 | Degree of commitment | 区分愿望、意向和确定执行的措辞。 | [承诺范围](04-承诺范围.md#zh) |
+| 备选方案 | Alternative proposal | 无法接受原请求时提供的另一做法。 | [替代方案](05-替代方案.md#zh) |
+| 复述确认 | Check-back | 复述要点并请对方核对理解。 | [追问回应](06-追问回应.md#zh) |
+| 歧义 | Ambiguity | 措辞允许多种合理理解。 | [发送前检查](07-发送前检查.md#zh) |
+
+[回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t09)
 
 ## 先看一处修改
 
@@ -43,6 +90,8 @@
 ### 01　拒绝请求
 
 [English](#en-01) · [本页目录](#zh) · [催答复](#zh-02)
+
+**明确拒绝 · Direct refusal**　直说无法接受的任务和时间范围。　[术语表](#zh-terms)
 
 **适合**　写一句不能到场的回复。
 
@@ -79,6 +128,8 @@
 
 [English](#en-02) · [本页目录](#zh) · [修复误会](#zh-03)
 
+**回复期限 · Response deadline**　对方最迟需要答复的时刻。　[术语表](#zh-terms)
+
 **适合**　问是否还要借。
 
 **初阶**
@@ -113,6 +164,8 @@
 ### 03　修复误会
 
 [English](#en-03) · [本页目录](#zh) · [拒绝请求](#zh-01)
+
+**会话修复 · Conversational repair**　指出并纠正双方理解上的偏差。　[术语表](#zh-terms)
 
 **适合**　澄清借设备不等于到场。
 
@@ -153,6 +206,8 @@
 
 [English](#en-04) · [本页目录](#zh) · [对话目标](01-对话目标.md) · [尚未确定](#zh-11)
 
+**澄清性问题 · Clarifying question**　请对方具体说明含糊的要求。　[术语表](#zh-terms)
+
 **适合**　问最优先修改的部分。
 
 **初阶**
@@ -187,6 +242,8 @@
 ### 05　关系语气
 
 [English](#en-05) · [本页目录](#zh) · [关系与称呼](02-关系与称呼.md) · [经理收件](#zh-12)
+
+**礼貌策略 · Politeness strategy**　根据关系调整措辞以减少冒犯。　[术语表](#zh-terms)
 
 **适合**　给熟客和新客各一版。
 
@@ -223,6 +280,8 @@
 
 [English](#en-06) · [本页目录](#zh) · [隐私与理由](03-隐私与理由.md) · [仅确认时段](#zh-13)
 
+**选择性披露 · Selective disclosure**　有意识地限定要分享的信息。　[术语表](#zh-terms)
+
 **适合**　解释只能交一版。
 
 **初阶**
@@ -257,6 +316,8 @@
 ### 07　版本定义
 
 [English](#en-07) · [本页目录](#zh) · [承诺范围](04-承诺范围.md) · [额外询问一人](#zh-14)
+
+**工作范围 · Scope of work**　明确交付物、数量和不包含的服务。　[术语表](#zh-terms)
 
 **适合**　界定改一版指什么？
 
@@ -293,6 +354,8 @@
 
 [English](#en-08) · [本页目录](#zh) · [替代方案](05-替代方案.md) · [不公开求助](#zh-15)
 
+**权衡 · Trade-off**　得到一项好处所要放弃的另一项好处。　[术语表](#zh-terms)
+
 **适合**　给两个可行安排。
 
 **初阶**
@@ -328,6 +391,8 @@
 
 [English](#en-09) · [本页目录](#zh) · [追问回应](06-追问回应.md) · [改问周日](#zh-16)
 
+**异议处理 · Objection handling**　预想对方疑问并回应实际顾虑。　[术语表](#zh-terms)
+
 **适合**　回应加急是否能做两版。
 
 **初阶**
@@ -362,6 +427,8 @@
 ### 10　歧义审校
 
 [English](#en-10) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [省掉问句](#zh-17)
+
+**消歧 · Disambiguation**　给可能有多种理解的话加上明确边界。　[术语表](#zh-terms)
 
 **适合**　检查尽快给你这句话。
 
@@ -401,6 +468,8 @@
 ### 11　尚未确定
 
 [English](#en-11) · [本页目录](#zh) · [对话目标](01-对话目标.md) · [确认需求](#zh-04)
+
+**条件承诺 · Conditional commitment**　说明承诺成立所需的条件。　[术语表](#zh-terms)
 
 **变化**　若我只是暂时不确定，需补一个什么时间点？
 
@@ -447,6 +516,8 @@
 
 [English](#en-12) · [本页目录](#zh) · [关系与称呼](02-关系与称呼.md) · [关系语气](#zh-05)
 
+**收件人分析 · Recipient analysis**　按对方职责筛选所需信息。　[术语表](#zh-terms)
+
 **变化**　换成发给排班经理，哪句可以更直接？
 
 **初阶**
@@ -491,6 +562,8 @@
 ### 13　仅确认时段
 
 [English](#en-13) · [本页目录](#zh) · [隐私与理由](03-隐私与理由.md) · [理由边界](#zh-06)
+
+**最少必要信息 · Minimum necessary information**　只保留完成当前任务需要的内容。　[术语表](#zh-terms)
 
 **变化**　如果对方只需确认时间范围，哪些细节仍可省略？
 
@@ -537,6 +610,8 @@
 
 [English](#en-14) · [本页目录](#zh) · [承诺范围](04-承诺范围.md) · [版本定义](#zh-07)
 
+**责任边界 · Responsibility boundaries**　区分自己控制的动作和依赖他人的结果。　[术语表](#zh-terms)
+
 **变化**　若我愿意多问一位同事，如何限定新增动作？
 
 **初阶**
@@ -581,6 +656,8 @@
 ### 15　不公开求助
 
 [English](#en-15) · [本页目录](#zh) · [替代方案](05-替代方案.md) · [协商选项](#zh-08)
+
+**渠道选择 · Channel selection**　按信息敏感程度和受众选择公开或私下沟通。　[术语表](#zh-terms)
 
 **变化**　若对方不想公开求助，应撤回哪一项建议？
 
@@ -627,6 +704,8 @@
 
 [English](#en-16) · [本页目录](#zh) · [追问回应](06-追问回应.md) · [追问预演](#zh-09)
 
+**范围变更 · Scope change**　新日期或新要求改变原先约定。　[术语表](#zh-terms)
+
 **变化**　换成对方询问周日，原先的答复能否直接沿用？
 
 **初阶**
@@ -671,6 +750,8 @@
 ### 17　省掉问句
 
 [English](#en-17) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [歧义审校](#zh-10)
+
+**明确同意 · Explicit consent**　对具体行动给出清楚肯定的回应。　[术语表](#zh-terms)
 
 **变化**　去掉最后的问句，还需要对方批准转发吗？
 
@@ -721,6 +802,8 @@
 
 [English](#en-18) · [本页目录](#zh) · [私下核对](#zh-19)
 
+**失物招领启事 · Found-item notice**　公布足够让失主联系的物品线索。　[术语表](#zh-terms)
+
 **适合**　写失物群公告。
 
 **初阶**
@@ -756,6 +839,8 @@
 
 [English](#en-19) · [本页目录](#zh) · [结案更新](#zh-20)
 
+**开放式提问 · Open-ended question**　让对方自行描述，避免泄露答案。　[术语表](#zh-terms)
+
 **适合**　写一句核对问题。
 
 **初阶**
@@ -790,6 +875,8 @@
 ### 20　结案更新
 
 [English](#en-20) · [本页目录](#zh) · [公开通知](#zh-18)
+
+**结案通知 · Closure notice**　告知事项已处理，停止后续重复行动。　[术语表](#zh-terms)
 
 **适合**　拟归还后的群消息。
 
@@ -832,6 +919,8 @@
 
 # Difficult messages · 20 choices at three levels
 
+> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t09)
+
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
 **Start with your goal**　[Decline](#en-01) · [Follow up](#en-02) · [Clarify](#en-03)
@@ -841,6 +930,51 @@
 **Change a constraint**　[Availability pending](#en-11) · [Manager audience](#en-12) · [Time window only](#en-13) · [One more inquiry](#en-14) · [Private handling](#en-15) · [Sunday instead](#en-16) · [Missing permission](#en-17)
 
 **Check before delivery**　[Public notice](#en-18) · [Private check](#en-19) · [Closure](#en-20)
+
+<a id="en-terms"></a>
+
+## Terminology at a glance
+
+Select a term for its exercise. The last column shows one application of the concept.
+
+| Term | 中文 | Plain meaning | Exercise |
+| --- | --- | --- | --- |
+| [Direct refusal](#en-01) | 明确拒绝 | State which request and time cannot be accepted. | Decline |
+| [Response deadline](#en-02) | 回复期限 | The latest time a reply is needed. | Follow up |
+| [Conversational repair](#en-03) | 会话修复 | Identify and correct a misunderstanding. | Clarify |
+| [Clarifying question](#en-04) | 澄清性问题 | Ask for specifics behind a vague request. | Clarify scope |
+| [Politeness strategy](#en-05) | 礼貌策略 | Adapt wording to the relationship to reduce friction. | Register |
+| [Selective disclosure](#en-06) | 选择性披露 | Deliberately limit what is shared. | Private context |
+| [Scope of work](#en-07) | 工作范围 | Define deliverables, quantities and exclusions. | Version scope |
+| [Trade-off](#en-08) | 权衡 | What must be given up to obtain a benefit. | Negotiate |
+| [Objection handling](#en-09) | 异议处理 | Anticipate questions and address the underlying concern. | Pushback |
+| [Disambiguation](#en-10) | 消歧 | Clarify wording that supports multiple readings. | Ambiguity audit |
+| [Conditional commitment](#en-11) | 条件承诺 | State what must happen for a promise to apply. | Availability pending |
+| [Recipient analysis](#en-12) | 收件人分析 | Select details based on the recipient's role. | Manager audience |
+| [Minimum necessary information](#en-13) | 最少必要信息 | Retain only what the current task requires. | Time window only |
+| [Responsibility boundaries](#en-14) | 责任边界 | Separate controlled actions from outcomes dependent on others. | One more inquiry |
+| [Channel selection](#en-15) | 渠道选择 | Choose public or private communication for the audience and content. | Private handling |
+| [Scope change](#en-16) | 范围变更 | A new date or requirement changes the agreement. | Sunday instead |
+| [Explicit consent](#en-17) | 明确同意 | Clear affirmative agreement to a specific action. | Missing permission |
+| [Found-item notice](#en-18) | 失物招领启事 | Publish enough clues for an owner to make contact. | Public notice |
+| [Open-ended question](#en-19) | 开放式提问 | Let someone describe details without supplying the answer. | Private check |
+| [Closure notice](#en-20) | 结案通知 | Report resolution to stop repeated follow-up. | Closure |
+
+<a id="en-more"></a>
+
+**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+
+| Related concept | 中文 | Plain meaning | Lesson |
+| --- | --- | --- | --- |
+| Speech act | 言语行为 | An utterance performing a request, refusal or promise. | [Desired outcome](01-对话目标.md#english) |
+| Form of address | 称谓 | Wording that addresses someone and signals relationship. | [Familiarity and tone](02-关系与称呼.md#english) |
+| Privacy boundary | 信息边界 | What may be shared with which people. | [Privacy](03-隐私与理由.md#english) |
+| Degree of commitment | 承诺强度 | Wording distinguishing wishes, intentions and firm commitments. | [Scope of a promise](04-承诺范围.md#english) |
+| Alternative proposal | 备选方案 | Another plan when the original request cannot be met. | [Alternatives](05-替代方案.md#english) |
+| Check-back | 复述确认 | Repeat essentials and ask for verification. | [Follow-up replies](06-追问回应.md#english) |
+| Ambiguity | 歧义 | Wording permits multiple plausible interpretations. | [Final edit](07-发送前检查.md#english) |
+
+[Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t09)
 
 ## One edit that matters
 
@@ -869,6 +1003,8 @@
 ### 01　Decline
 
 [简体中文](#zh-01) · [Contents](#english) · [Follow up](#en-02)
+
+**Direct refusal · 明确拒绝**　State which request and time cannot be accepted.　[Glossary](#en-terms)
 
 **Use for**　Decline attendance in one line.
 
@@ -911,6 +1047,8 @@ deadline.
 
 [简体中文](#zh-02) · [Contents](#english) · [Clarify](#en-03)
 
+**Response deadline · 回复期限**　The latest time a reply is needed.　[Glossary](#en-terms)
+
 **Use for**　Ask if the loan is needed.
 
 **Beginner**
@@ -949,6 +1087,8 @@ deadline.
 ### 03　Clarify
 
 [简体中文](#zh-03) · [Contents](#english) · [Decline](#en-01)
+
+**Conversational repair · 会话修复**　Identify and correct a misunderstanding.　[Glossary](#en-terms)
 
 **Use for**　Clarify loan versus attendance.
 
@@ -993,6 +1133,8 @@ deadline.
 
 [简体中文](#zh-04) · [Contents](#english) · [Desired outcome](01-对话目标.md#english) · [Availability pending](#en-11)
 
+**Clarifying question · 澄清性问题**　Ask for specifics behind a vague request.　[Glossary](#en-terms)
+
 **Use for**　Ask what matters first.
 
 **Beginner**
@@ -1031,6 +1173,8 @@ open.
 ### 05　Register
 
 [简体中文](#zh-05) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Manager audience](#en-12)
+
+**Politeness strategy · 礼貌策略**　Adapt wording to the relationship to reduce friction.　[Glossary](#en-terms)
 
 **Use for**　Write for repeat and new clients.
 
@@ -1073,6 +1217,8 @@ open.
 
 [简体中文](#zh-06) · [Contents](#english) · [Privacy](03-隐私与理由.md#english) · [Time window only](#en-13)
 
+**Selective disclosure · 选择性披露**　Deliberately limit what is shared.　[Glossary](#en-terms)
+
 **Use for**　Explain the one-version limit.
 
 **Beginner**
@@ -1112,6 +1258,8 @@ open.
 
 [简体中文](#zh-07) · [Contents](#english) · [Scope of a promise](04-承诺范围.md#english) · [One more inquiry](#en-14)
 
+**Scope of work · 工作范围**　Define deliverables, quantities and exclusions.　[Glossary](#en-terms)
+
 **Use for**　Define one revision.
 
 **Beginner**
@@ -1150,6 +1298,8 @@ open.
 ### 08　Negotiate
 
 [简体中文](#zh-08) · [Contents](#english) · [Alternatives](05-替代方案.md#english) · [Private handling](#en-15)
+
+**Trade-off · 权衡**　What must be given up to obtain a benefit.　[Glossary](#en-terms)
 
 **Use for**　Offer two workable paths.
 
@@ -1192,6 +1342,8 @@ open.
 
 [简体中文](#zh-09) · [Contents](#english) · [Follow-up replies](06-追问回应.md#english) · [Sunday instead](#en-16)
 
+**Objection handling · 异议处理**　Anticipate questions and address the underlying concern.　[Glossary](#en-terms)
+
 **Use for**　Answer a rush request.
 
 **Beginner**
@@ -1230,6 +1382,8 @@ open.
 ### 10　Ambiguity audit
 
 [简体中文](#zh-10) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Missing permission](#en-17)
+
+**Disambiguation · 消歧**　Clarify wording that supports multiple readings.　[Glossary](#en-terms)
 
 **Use for**　Review as soon as possible.
 
@@ -1273,6 +1427,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 ### 11　Availability pending
 
 [简体中文](#zh-11) · [Contents](#english) · [Desired outcome](01-对话目标.md#english) · [Clarify scope](#en-04)
+
+**Conditional commitment · 条件承诺**　State what must happen for a promise to apply.　[Glossary](#en-terms)
 
 **Change**　What if you're genuinely unsure?
 
@@ -1323,6 +1479,8 @@ Commit to a reply time, such as Friday at 8 pm, without promising attendance.
 ### 12　Manager audience
 
 [简体中文](#zh-12) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Register](#en-05)
+
+**Recipient analysis · 收件人分析**　Select details based on the recipient's role.　[Glossary](#en-terms)
 
 **Change**　What can be more direct with a scheduling manager?
 
@@ -1377,6 +1535,8 @@ Start with “I'm unavailable Saturday. Please arrange other cover.” Offer hel
 
 [简体中文](#zh-13) · [Contents](#english) · [Privacy](03-隐私与理由.md#english) · [Private context](#en-06)
 
+**Minimum necessary information · 最少必要信息**　Retain only what the current task requires.　[Glossary](#en-terms)
+
 **Change**　What if they only need the time range?
 
 **Beginner**
@@ -1426,6 +1586,8 @@ Give the unavailable hours. Omit location, companions and reasons.
 ### 14　One more inquiry
 
 [简体中文](#zh-14) · [Contents](#english) · [Scope of a promise](04-承诺范围.md#english) · [Version scope](#en-07)
+
+**Responsibility boundaries · 责任边界**　Separate controlled actions from outcomes dependent on others.　[Glossary](#en-terms)
 
 **Change**　What if you can ask one more person?
 
@@ -1477,6 +1639,8 @@ Name the extra action and leave final confirmation with the requester.
 
 [简体中文](#zh-15) · [Contents](#english) · [Alternatives](05-替代方案.md#english) · [Negotiate](#en-08)
 
+**Channel selection · 渠道选择**　Choose public or private communication for the audience and content.　[Glossary](#en-terms)
+
 **Change**　What if they want privacy?
 
 **Beginner**
@@ -1526,6 +1690,8 @@ Withdraw the group offer. Ask before approaching anyone individually.
 ### 16　Sunday instead
 
 [简体中文](#zh-16) · [Contents](#english) · [Follow-up replies](06-追问回应.md#english) · [Pushback](#en-09)
+
+**Scope change · 范围变更**　A new date or requirement changes the agreement.　[Glossary](#en-terms)
 
 **Change**　What if they ask about Sunday?
 
@@ -1579,6 +1745,8 @@ Treat Sunday as a new request and check availability. Saturday's answer stands.
 ### 17　Missing permission
 
 [简体中文](#zh-17) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Ambiguity audit](#en-10)
+
+**Explicit consent · 明确同意**　Clear affirmative agreement to a specific action.　[Glossary](#en-terms)
 
 **Change**　Can you drop the question and post anyway?
 
@@ -1637,6 +1805,8 @@ No. Establish what they agree to share. Removing a question mark doesn't create 
 
 [简体中文](#zh-18) · [Contents](#english) · [Private check](#en-19)
 
+**Found-item notice · 失物招领启事**　Publish enough clues for an owner to make contact.　[Glossary](#en-terms)
+
 **Use for**　Write a group notice.
 
 **Beginner**
@@ -1674,6 +1844,8 @@ Reply to a bare ownership claim without revealing the verification detail.
 ### 19　Private check
 
 [简体中文](#zh-19) · [Contents](#english) · [Closure](#en-20)
+
+**Open-ended question · 开放式提问**　Let someone describe details without supplying the answer.　[Glossary](#en-terms)
 
 **Use for**　Write a verification question.
 
@@ -1714,6 +1886,8 @@ Reply to a bare ownership claim without revealing the verification detail.
 ### 20　Closure
 
 [简体中文](#zh-20) · [Contents](#english) · [Public notice](#en-18)
+
+**Closure notice · 结案通知**　Report resolution to stop repeated follow-up.　[Glossary](#en-terms)
 
 **Use for**　Prepare a post-return note.
 
