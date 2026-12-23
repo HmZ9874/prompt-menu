@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../03-标志设计.md)
 
-# 标志设计 · 20 项分级菜单
+# 标志设计 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t03)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t03)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 图形标 | Pictorial mark | 以可识别物象代表品牌。 | [品牌联想](01-品牌联想.md#zh) |
-| 组合标 | Combination mark | 把图形与文字组合使用。 | [图形合并](02-图形合并.md#zh) |
-| 封闭性 | Closure | 视觉会补全轮廓中的部分缺口。 | [留白与负形](03-留白与负形.md#zh) |
-| 字偶距 | Kerning | 单独调整特定两字之间的间距。 | [字标关系](04-字标关系.md#zh) |
-| 最小使用尺寸 | Minimum size | 标志仍满足识别要求的最小尺寸。 | [小尺寸简化](05-小尺寸简化.md#zh) |
-| 单色稿 | One-color artwork | 用单一油墨关系表达标志。 | [单色印刷](06-单色印刷.md#zh) |
-| 矢量源文件 | Vector master | 保存可编辑路径的基准文件。 | [交付与验收](07-交付与验收.md#zh) |
+| [图形标](#zh-x01) | Pictorial mark | 以可识别物象代表品牌。 | [品牌联想](01-品牌联想.md#zh) |
+| [组合标](#zh-x02) | Combination mark | 把图形与文字组合使用。 | [图形合并](02-图形合并.md#zh) |
+| [封闭性](#zh-x03) | Closure | 视觉会补全轮廓中的部分缺口。 | [留白与负形](03-留白与负形.md#zh) |
+| [字偶距](#zh-x04) | Kerning | 单独调整特定两字之间的间距。 | [字标关系](04-字标关系.md#zh) |
+| [最小使用尺寸](#zh-x05) | Minimum size | 标志仍满足识别要求的最小尺寸。 | [小尺寸简化](05-小尺寸简化.md#zh) |
+| [单色稿](#zh-x06) | One-color artwork | 用单一油墨关系表达标志。 | [单色印刷](06-单色印刷.md#zh) |
+| [矢量源文件](#zh-x07) | Vector master | 保存可编辑路径的基准文件。 | [交付与验收](07-交付与验收.md#zh) |
+| [视觉补偿](#zh-x08) | Optical correction | 为让形状看起来等大而做的小幅修正。 | [本页示例](#zh-x08) |
+| [内白](#zh-x09) | Counter | 字形笔画围成的空白。 | [本页示例](#zh-x09) |
+| [布尔运算](#zh-x10) | Boolean operations | 把形状相加、相减或取重叠部分。 | [本页示例](#zh-x10) |
+| [贝塞尔曲线](#zh-x11) | Bézier curve | 通过锚点和控制柄调整的曲线。 | [本页示例](#zh-x11) |
+| [像素对齐](#zh-x12) | Pixel alignment | 把关键边缘对准像素网格。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t03)
 
@@ -907,6 +912,419 @@
 
 > **示例或检查点**　打样未回时保留待验标记。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　图形标 · Pictorial mark
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以可识别物象代表品牌。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画独立符号。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画独立符号。用扳手开口接出针眼，不依赖文字。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画独立符号。用扳手开口接出针眼，不依赖文字。
+写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「图形标」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　独立轮廓方便在方形头像里复用。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　组合标 · Combination mark
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把图形与文字组合使用。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。安排图文位置。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。安排图文位置。比较左图右字与上下叠排，
+标出共同对齐边。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。安排图文位置。比较左图右字与上下叠排，
+标出共同对齐边。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「组合标」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　标准组合减少门店各自拼版造成的漂移。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　封闭性 · Closure
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　视觉会补全轮廓中的部分缺口。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。用缺口暗示完整线圈。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。用缺口暗示完整线圈。比较两个缺口宽度，
+找出仍能认出圆环的一版。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。用缺口暗示完整线圈。比较两个缺口宽度，
+找出仍能认出圆环的一版。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「封闭性」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　适当缺口让眼睛补全形状，也能容纳第二层意思。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　字偶距 · Kerning
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　单独调整特定两字之间的间距。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。单调字母对。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。单调字母对。先检查 Pa 和 at 的空隙，
+再和全词节奏比较。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。单调字母对。先检查 Pa 和 at 的空隙，
+再和全词节奏比较。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「字偶距」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　相同数值不保证弧边和直边看起来等距。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　最小使用尺寸 · Minimum size
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　标志仍满足识别要求的最小尺寸。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。找出可用下限。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。找出可用下限。列出16、24、
+32像素的针眼可辨测试。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。找出可用下限。列出16、24、
+32像素的针眼可辨测试。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「最小使用尺寸」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　最先消失的关键部件决定何时切换简版。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　单色稿 · One-color artwork
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用单一油墨关系表达标志。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。给出单墨方案。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。给出单墨方案。用镂空区分线头和钳口，去掉渐变。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。给出单墨方案。用镂空区分线头和钳口，去掉渐变。
+写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「单色稿」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　依靠色差的结构在印章上会并在一起。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　矢量源文件 · Vector master
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　保存可编辑路径的基准文件。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。列出可编辑交付物。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。列出可编辑交付物。保留可改字版本和文字转轮廓副本，
+标记路径层。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。列出可编辑交付物。保留可改字版本和文字转轮廓副本，
+标记路径层。写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「矢量源文件」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　印厂缺字体仍能复现字形，后续也可改名。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　视觉补偿 · Optical correction
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　为让形状看起来等大而做的小幅修正。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。平衡圆和方的大小。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。平衡圆和方的大小。让圆稍微超出方框上下沿，
+比较原版。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。平衡圆和方的大小。让圆稍微超出方框上下沿，
+比较原版。写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「视觉补偿」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　圆在顶边接触面积小，等高时常显小。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　内白 · Counter
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　字形笔画围成的空白。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。检查字母内部空隙。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。检查字母内部空隙。
+测试粗体 P 的内白在缩小时能否保留。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。检查字母内部空隙。
+测试粗体 P 的内白在缩小时能否保留。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「内白」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　细小空洞会先被粗笔画填满。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　布尔运算 · Boolean operations
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把形状相加、相减或取重叠部分。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。拆解扳手几何形。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。拆解扳手几何形。先并合柄和圆头再减去钳口，
+检查碎片。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。拆解扳手几何形。先并合柄和圆头再减去钳口，
+检查碎片。写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「布尔运算」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　操作顺序会改变最终保留的区域。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　贝塞尔曲线 · Bézier curve
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　通过锚点和控制柄调整的曲线。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画出顺滑线头。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画出顺滑线头。在转折处分段，检查连接处切线和尖角。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。画出顺滑线头。在转折处分段，检查连接处切线和尖角。
+写出制图步骤，分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。
+以「贝塞尔曲线」为重点，解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　多余节点让微小波折在放大后更明显。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　像素对齐 · Pixel alignment
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把关键边缘对准像素网格。
+
+**初阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。让小图标直边清楚。
+```
+
+**中阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。让小图标直边清楚。在16像素版单独微调竖边，
+不改母版曲线。
+```
+
+**高阶**
+
+```text
+为社区修理铺「补丁 Patch」设计针线与扳手标志，
+应用在招牌和16像素图标。让小图标直边清楚。在16像素版单独微调竖边，
+不改母版曲线。写出制图步骤，
+分别列出招牌远看和图标原尺寸下要保留或舍弃的细节。以「像素对齐」为重点，
+解释一处判断及其依据。
+```
+
+**品牌设计师为什么这样做**　半像素覆盖容易让直边显得发虚。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../03-标志设计.md)
 
 ---
@@ -917,9 +1335,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../03-标志设计.md#english)
 
-# Logo design · 20 choices at three levels
+# Logo design · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t03)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t03)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -962,17 +1380,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Pictorial mark | 图形标 | A recognizable image represents a brand. | [Brand associations](01-品牌联想.md#english) |
-| Combination mark | 组合标 | Combine a symbol with lettering. | [Shared outlines](02-图形合并.md#english) |
-| Closure | 封闭性 | Perception fills gaps in a contour. | [Negative space](03-留白与负形.md#english) |
-| Kerning | 字偶距 | Spacing adjusted between a particular pair. | [Wordmark balance](04-字标关系.md#english) |
-| Minimum size | 最小使用尺寸 | Smallest approved size retaining recognition. | [Small icons](05-小尺寸简化.md#english) |
-| One-color artwork | 单色稿 | Reproduce a mark with one ink. | [One-color printing](06-单色印刷.md#english) |
-| Vector master | 矢量源文件 | Master file retaining editable paths. | [Handoff and acceptance](07-交付与验收.md#english) |
+| [Pictorial mark](#en-x01) | 图形标 | A recognizable image represents a brand. | [Brand associations](01-品牌联想.md#english) |
+| [Combination mark](#en-x02) | 组合标 | Combine a symbol with lettering. | [Shared outlines](02-图形合并.md#english) |
+| [Closure](#en-x03) | 封闭性 | Perception fills gaps in a contour. | [Negative space](03-留白与负形.md#english) |
+| [Kerning](#en-x04) | 字偶距 | Spacing adjusted between a particular pair. | [Wordmark balance](04-字标关系.md#english) |
+| [Minimum size](#en-x05) | 最小使用尺寸 | Smallest approved size retaining recognition. | [Small icons](05-小尺寸简化.md#english) |
+| [One-color artwork](#en-x06) | 单色稿 | Reproduce a mark with one ink. | [One-color printing](06-单色印刷.md#english) |
+| [Vector master](#en-x07) | 矢量源文件 | Master file retaining editable paths. | [Handoff and acceptance](07-交付与验收.md#english) |
+| [Optical correction](#en-x08) | 视觉补偿 | Small adjustments that make shapes look balanced. | [Worked example](#en-x08) |
+| [Counter](#en-x09) | 内白 | Space enclosed or partly enclosed by strokes. | [Worked example](#en-x09) |
+| [Boolean operations](#en-x10) | 布尔运算 | Combining, subtracting or intersecting shapes. | [Worked example](#en-x10) |
+| [Bézier curve](#en-x11) | 贝塞尔曲线 | A curve shaped by anchors and control handles. | [Worked example](#en-x11) |
+| [Pixel alignment](#en-x12) | 像素对齐 | Aligning critical edges to the pixel grid. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t03)
 
@@ -1890,5 +2313,427 @@ State what to retain and revise if the card passes but the door sign fails.
 **Professional reasoning · Brand designer**　Screen approval does not validate print. Test beyond polished mockups.
 
 > **Example or check**　Keep proof pending until received.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Pictorial mark · 图形标
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A recognizable image represents a brand.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sketch a standalone symbol.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sketch a standalone symbol. Link the wrench opening to a needle
+eye without lettering.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sketch a standalone symbol. Link the wrench opening to a needle
+eye without lettering. Give construction steps and specify what survives or
+gets cut at sign distance and actual icon size. Explain one decision about
+Pictorial mark and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　An independent silhouette fits a square avatar.
+
+<a id="en-x02"></a>
+
+### Extension 02　Combination mark · 组合标
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Combine a symbol with lettering.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Arrange symbol and name.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Arrange symbol and name. Compare horizontal and stacked versions
+with alignment guides.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Arrange symbol and name. Compare horizontal and stacked versions
+with alignment guides. Give construction steps and specify what survives or
+gets cut at sign distance and actual icon size. Explain one decision about
+Combination mark and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　A fixed arrangement keeps signs consistent.
+
+<a id="en-x03"></a>
+
+### Extension 03　Closure · 封闭性
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Perception fills gaps in a contour.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Suggest a loop through a gap.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Suggest a loop through a gap. Try two gap widths and identify
+which still suggests a ring.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Suggest a loop through a gap. Try two gap widths and identify
+which still suggests a ring. Give construction steps and specify what survives
+or gets cut at sign distance and actual icon size. Explain one decision about
+Closure and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Closure lets the eye complete a shape while leaving room for another reading.
+
+<a id="en-x04"></a>
+
+### Extension 04　Kerning · 字偶距
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Spacing adjusted between a particular pair.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Adjust individual letter pairs.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Adjust individual letter pairs. Inspect Pa and at against the
+rhythm of the word.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Adjust individual letter pairs. Inspect Pa and at against the
+rhythm of the word. Give construction steps and specify what survives or gets
+cut at sign distance and actual icon size. Explain one decision about Kerning
+and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Curves and stems can look uneven at equal spacing.
+
+<a id="en-x05"></a>
+
+### Extension 05　Minimum size · 最小使用尺寸
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Smallest approved size retaining recognition.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Find a usable size floor.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Find a usable size floor. Test the needle eye at 16, 24 and 32
+pixels.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Find a usable size floor. Test the needle eye at 16, 24 and 32
+pixels. Give construction steps and specify what survives or gets cut at sign
+distance and actual icon size. Explain one decision about Minimum size and the
+evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　The first critical detail to fail sets the switch point.
+
+<a id="en-x06"></a>
+
+### Extension 06　One-color artwork · 单色稿
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Reproduce a mark with one ink.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Specify a one-ink version.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Specify a one-ink version. Separate thread and jaw with cutouts
+and drop gradients.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Specify a one-ink version. Separate thread and jaw with cutouts
+and drop gradients. Give construction steps and specify what survives or gets
+cut at sign distance and actual icon size. Explain one decision about
+One-color artwork and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Color-dependent divisions merge on stamps.
+
+<a id="en-x07"></a>
+
+### Extension 07　Vector master · 矢量源文件
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Master file retaining editable paths.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. List editable deliverables.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. List editable deliverables. Keep editable type and an outlined
+copy with named paths.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. List editable deliverables. Keep editable type and an outlined
+copy with named paths. Give construction steps and specify what survives or
+gets cut at sign distance and actual icon size. Explain one decision about
+Vector master and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Outlines preserve appearance while live type allows edits.
+
+<a id="en-x08"></a>
+
+### Extension 08　Optical correction · 视觉补偿
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Small adjustments that make shapes look balanced.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Balance circle and square.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Balance circle and square. Extend the circle slightly beyond the
+square and compare.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Balance circle and square. Extend the circle slightly beyond the
+square and compare. Give construction steps and specify what survives or gets
+cut at sign distance and actual icon size. Explain one decision about Optical
+correction and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　A round top touches less area and can look smaller.
+
+<a id="en-x09"></a>
+
+### Extension 09　Counter · 内白
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Space enclosed or partly enclosed by strokes.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Check spaces inside letters.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Check spaces inside letters. Test whether the bold P stays open
+when reduced.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Check spaces inside letters. Test whether the bold P stays open
+when reduced. Give construction steps and specify what survives or gets cut at
+sign distance and actual icon size. Explain one decision about Counter and the
+evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Small counters fill in as strokes thicken.
+
+<a id="en-x10"></a>
+
+### Extension 10　Boolean operations · 布尔运算
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Combining, subtracting or intersecting shapes.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Break the wrench into shapes.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Break the wrench into shapes. Unite handle and head before
+subtracting the jaw and checking for slivers.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Break the wrench into shapes. Unite handle and head before
+subtracting the jaw and checking for slivers. Give construction steps and
+specify what survives or gets cut at sign distance and actual icon size.
+Explain one decision about Boolean operations and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Operation order changes what survives.
+
+<a id="en-x11"></a>
+
+### Extension 11　Bézier curve · 贝塞尔曲线
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A curve shaped by anchors and control handles.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Draw a smooth thread.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Draw a smooth thread. Place anchors at bends and inspect
+tangents at joins.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Draw a smooth thread. Place anchors at bends and inspect
+tangents at joins. Give construction steps and specify what survives or gets
+cut at sign distance and actual icon size. Explain one decision about Bézier
+curve and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Excess anchors can create ripples visible on signs.
+
+<a id="en-x12"></a>
+
+### Extension 12　Pixel alignment · 像素对齐
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Aligning critical edges to the pixel grid.
+
+**Beginner**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sharpen straight icon edges.
+```
+
+**Intermediate**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sharpen straight icon edges. Nudge stems on a dedicated 16 px
+copy and preserve master curves.
+```
+
+**Advanced**
+
+```text
+Design a needle and wrench logo for Patch, a local repair shop, for a sign and
+a 16 px icon. Sharpen straight icon edges. Nudge stems on a dedicated 16 px
+copy and preserve master curves. Give construction steps and specify what
+survives or gets cut at sign distance and actual icon size. Explain one
+decision about Pixel alignment and the evidence behind it.
+```
+
+**Professional reasoning · Brand designer**　Partial pixel coverage can blur a straight edge.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../03-标志设计.md#english)
