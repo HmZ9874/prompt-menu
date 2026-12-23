@@ -1,0 +1,1853 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../20-选购比较.md)
+
+# 选购比较 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[闲置功能](#zh-01) · [基础不够](#zh-02) · [维护顾虑](#zh-03)
+
+**拆开做一遍**　[任务清单](#zh-04) · [净空测量](#zh-05) · [单位对齐](#zh-06) · [排序规则](#zh-07) · [试用方案](#zh-08) · [到手成本](#zh-09) · [条件推荐](#zh-10)
+
+**换条件再试**　[步行缩短](#zh-11) · [带保护套](#zh-12) · [重量口径](#zh-13) · [都不合格](#zh-14) · [只试五分钟](#zh-15) · [可选附件](#zh-16) · [都能装下](#zh-17)
+
+**交付前检查**　[首年总价](#zh-18) · [使用频率](#zh-19) · [持平点](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 有胸带就选B。 | 先确认电脑和伞能装入，再同负重试背，B比A重300克。 | 一项卖点无法抵消装不下的风险。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [使用任务](01-使用任务.md) | [任务清单](#zh-04) | [步行缩短](#zh-11) |
+| [尺寸与兼容](02-尺寸与兼容.md) | [净空测量](#zh-05) | [带保护套](#zh-12) |
+| [统一比较](03-统一比较.md) | [单位对齐](#zh-06) | [重量口径](#zh-13) |
+| [取舍顺序](04-取舍顺序.md) | [排序规则](#zh-07) | [都不合格](#zh-14) |
+| [对照试背](05-对照试背.md) | [试用方案](#zh-08) | [只试五分钟](#zh-15) |
+| [总成本](06-总成本.md) | [到手成本](#zh-09) | [可选附件](#zh-16) |
+| [条件结论](07-条件结论.md) | [条件推荐](#zh-10) | [都能装下](#zh-17) |
+
+## 从用途开始
+
+> **选一盏书桌灯**　练习报价，甲120元两档亮度，乙180元可调方向带定时，桌面尺寸与照明表现未知。
+
+<a id="zh-01"></a>
+
+### 01　闲置功能
+
+[English](#en-01) · [本页目录](#zh) · [基础不够](#zh-02)
+
+**适合**　判断定时功能值多少。
+
+**初阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+判断定时功能值多少。
+```
+
+**中阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+判断定时功能值多少。按真实使用频率比较差价，不将全额差价归给定时。
+```
+
+**高阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+判断定时功能值多少。按真实使用频率比较差价，不将全额差价归给定时。
+先写还要核实什么，再给条件结论。
+列一项即便更贵也值得选乙的实测结果和一项应暂缓决定的缺失数据。
+```
+
+**采购顾问为什么这样做**　乙还包含方向调节。多功能不保证基本任务做得好。
+
+> **示例或检查点**　两项功能合计多60元。
+
+<a id="zh-02"></a>
+
+### 02　基础不够
+
+[English](#en-02) · [本页目录](#zh) · [维护顾虑](#zh-03)
+
+**适合**　检查是否够用。
+
+**初阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+检查是否够用。
+```
+
+**中阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+检查是否够用。先按书本覆盖范围设计实测，别用档数代替亮度。
+```
+
+**高阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+检查是否够用。先按书本覆盖范围设计实测，别用档数代替亮度。
+先写还要核实什么，再给条件结论。
+列一项即便更贵也值得选乙的实测结果和一项应暂缓决定的缺失数据。
+```
+
+**采购顾问为什么这样做**　档数不表达实际照明。多功能不保证基本任务做得好。
+
+> **示例或检查点**　两档是否够用待试。
+
+<a id="zh-03"></a>
+
+### 03　维护顾虑
+
+[English](#en-03) · [本页目录](#zh) · [闲置功能](#zh-01)
+
+**适合**　列购买前要问的事。
+
+**初阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+列购买前要问的事。
+```
+
+**中阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+列购买前要问的事。分别核对光源更换、配件获取和质保范围。
+```
+
+**高阶**
+
+```text
+选一盏书桌灯。练习报价，甲120元两档亮度，乙180元可调方向带定时，
+桌面尺寸与照明表现未知。
+列购买前要问的事。分别核对光源更换、配件获取和质保范围。
+先写还要核实什么，再给条件结论。
+列一项即便更贵也值得选乙的实测结果和一项应暂缓决定的缺失数据。
+```
+
+**采购顾问为什么这样做**　未知服务不能算零维护成本。多功能不保证基本任务做得好。
+
+> **示例或检查点**　未查到就标未知。
+
+## 拆开做一遍
+
+> **选购折叠桌**　虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。乙90×60，重6公斤，价280元。预算300元。
+
+<a id="zh-04"></a>
+
+### 04　任务清单
+
+[English](#en-04) · [本页目录](#zh) · [使用任务](01-使用任务.md) · [步行缩短](#zh-11)
+
+**适合**　分每天办公与周末搬动。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+分每天办公与周末搬动。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+分每天办公与周末搬动。列真实频次、最低空间要求和重量偏好。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+分每天办公与周末搬动。列真实频次、最低空间要求和重量偏好。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　使用频率决定软条件权重。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　先能摆下，再比搬动。
+
+<a id="zh-05"></a>
+
+### 05　净空测量
+
+[English](#en-05) · [本页目录](#zh) · [尺寸与兼容](02-尺寸与兼容.md) · [带保护套](#zh-12)
+
+**适合**　检查两张桌是否容得下。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+检查两张桌是否容得下。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+检查两张桌是否容得下。分开算宽深余量，另列展开腿需要的未知空间。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+检查两张桌是否容得下。分开算宽深余量，另列展开腿需要的未知空间。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　桌面尺寸未覆盖展开动作。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　甲宽余10深余5，乙深超5厘米。
+
+<a id="zh-06"></a>
+
+### 06　单位对齐
+
+[English](#en-06) · [本页目录](#zh) · [统一比较](03-统一比较.md) · [重量口径](#zh-13)
+
+**适合**　做可比规格表。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+做可比规格表。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+做可比规格表。用同单位和同一方向列尺寸，未知包装重不混入。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+做可比规格表。用同单位和同一方向列尺寸，未知包装重不混入。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　净重和运输重量用途不同。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　乙净重轻2公斤。
+
+<a id="zh-07"></a>
+
+### 07　排序规则
+
+[English](#en-07) · [本页目录](#zh) · [取舍顺序](04-取舍顺序.md) · [都不合格](#zh-14)
+
+**适合**　定义筛选顺序。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+定义筛选顺序。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+定义筛选顺序。先检查预算与空间，后比重量，不给已淘汰款加分。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+定义筛选顺序。先检查预算与空间，后比重量，不给已淘汰款加分。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　轻便不能修复尺寸冲突。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　乙轻但深度不合。
+
+<a id="zh-08"></a>
+
+### 08　试用方案
+
+[English](#en-08) · [本页目录](#zh) · [对照试背](05-对照试背.md) · [只试五分钟](#zh-15)
+
+**适合**　写实物试用步骤。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+写实物试用步骤。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+写实物试用步骤。同一把椅子下观察膝部空间，检查折叠收纳路径。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+写实物试用步骤。同一把椅子下观察膝部空间，检查折叠收纳路径。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　桌面放得下不保证坐得下。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　椅子扶手也要量。
+
+<a id="zh-09"></a>
+
+### 09　到手成本
+
+[English](#en-09) · [本页目录](#zh) · [总成本](06-总成本.md) · [可选附件](#zh-16)
+
+**适合**　若甲运费另收45怎么算。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+若甲运费另收45怎么算。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+若甲运费另收45怎么算。分已知费用和待选配件，算预算余量。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+若甲运费另收45怎么算。分已知费用和待选配件，算预算余量。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　预算按实际必付金额判断。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　甲共285，余15元。
+
+<a id="zh-10"></a>
+
+### 10　条件推荐
+
+[English](#en-10) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [都能装下](#zh-17)
+
+**适合**　给暂定结论。
+
+**初阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+给暂定结论。
+```
+
+**中阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+给暂定结论。写什么新信息会推翻当前推荐。
+```
+
+**高阶**
+
+```text
+选购折叠桌。虚构规格，空间宽90深55厘米。甲80×50，重8公斤，价240元。
+乙90×60，重6公斤，价280元。预算300元。
+给暂定结论。写什么新信息会推翻当前推荐。
+按正常朝向且桌面不可伸出计算，区分淘汰和偏好。
+如果商家只给折叠尺寸，标出哪些判断必须等展开尺寸确认。
+```
+
+**采购顾问为什么这样做**　可撤回条件能防止仓促下单。硬条件不宜被综合评分抵消。
+
+> **示例或检查点**　甲若展开受阻则两款都不选。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　步行缩短
+
+[English](#en-11) · [本页目录](#zh) · [使用任务](01-使用任务.md) · [任务清单](#zh-04)
+
+**变化**　若改成地铁通勤只走五分钟，哪项权重会下降？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　“容量够”可改成“放入带保护套的电脑后仍能顺利拉合拉链”。
+按以下新条件处理　若改成地铁通勤只走五分钟，哪项权重会下降？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　“容量够”可改成“放入带保护套的电脑后仍能顺利拉合拉链”。
+按以下新条件处理　若改成地铁通勤只走五分钟，哪项权重会下降？
+比较步行五分钟和四十分钟的优先顺序，保留硬条件。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　“容量够”可改成“放入带保护套的电脑后仍能顺利拉合拉链”。
+按以下新条件处理　若改成地铁通勤只走五分钟，哪项权重会下降？
+比较步行五分钟和四十分钟的优先顺序，保留硬条件。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　短步行减少连续背负的时间，车厢内取放却更频繁。按实际场景调整权重，不放宽预算和尺寸。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+长距离背负舒适度的权重可以降低。实际尺寸、预算和车厢里取放是否顺手仍要看。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　带保护套
+
+[English](#en-12) · [本页目录](#zh) · [尺寸与兼容](02-尺寸与兼容.md) · [净空测量](#zh-05)
+
+**变化**　如果还带硬壳保护套，应该重新测哪个尺寸？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　两款都在预算内，但都要用实际设备验证能否轻松通过包口。
+按以下新条件处理　如果还带硬壳保护套，应该重新测哪个尺寸？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　两款都在预算内，但都要用实际设备验证能否轻松通过包口。
+按以下新条件处理　如果还带硬壳保护套，应该重新测哪个尺寸？
+记录装套后三边尺寸、开口和内腔，不能只核屏幕对角线。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　两款都在预算内，但都要用实际设备验证能否轻松通过包口。
+按以下新条件处理　如果还带硬壳保护套，应该重新测哪个尺寸？
+记录装套后三边尺寸、开口和内腔，不能只核屏幕对角线。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　机身能放下也可能连保护套过不了拉链。先量装套后的最厚点，再测试整个放入路径。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+量装上保护套后的长、宽和最厚处，并用这个外形去试过包口、转角和拉链。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　重量口径
+
+[English](#en-13) · [本页目录](#zh) · [统一比较](03-统一比较.md) · [单位对齐](#zh-06)
+
+**变化**　如果一个重量含配件另一个不含，还能直接比吗？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　B 多 300 克、贵 60 元，B 有胸带，A 是否有胸带未知。
+按以下新条件处理　如果一个重量含配件另一个不含，还能直接比吗？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　B 多 300 克、贵 60 元，B 有胸带，A 是否有胸带未知。
+按以下新条件处理　如果一个重量含配件另一个不含，还能直接比吗？
+列裸包与装载后两栏，未统一附件前暂停排名。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　B 多 300 克、贵 60 元，B 有胸带，A 是否有胸带未知。
+按以下新条件处理　如果一个重量含配件另一个不含，还能直接比吗？
+列裸包与装载后两栏，未统一附件前暂停排名。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　若一边含附件，差额里混入了口径差。先统一实际携带的物件，才知道哪只包更轻。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+先统一随身携带状态，把每天必带的配件都算上，再比重量。口径无法对齐时只列原始数据。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　都不合格
+
+[English](#en-14) · [本页目录](#zh) · [取舍顺序](04-取舍顺序.md) · [排序规则](#zh-07)
+
+**变化**　若两款都放不下长伞，应该硬选一款吗？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　若两包都合身且稳定性接近，A 更轻更便宜。B 只有在试背优势明显时再考虑。
+按以下新条件处理　若两款都放不下长伞，应该硬选一款吗？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　若两包都合身且稳定性接近，A 更轻更便宜。B 只有在试背优势明显时再考虑。
+按以下新条件处理　若两款都放不下长伞，应该硬选一款吗？
+明确是否必须内置长伞，给重新筛选条件。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　若两包都合身且稳定性接近，A 更轻更便宜。B 只有在试背优势明显时再考虑。
+按以下新条件处理　若两款都放不下长伞，应该硬选一款吗？
+明确是否必须内置长伞，给重新筛选条件。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　硬条件决定候选是否可用。外置方案改变了任务本身，需要另算费用并验证固定方式。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+如果长伞必须装在包内，两款都不合格。若接受外置伞套，再把伞套的成本和稳定性算进去。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　只试五分钟
+
+[English](#en-15) · [本页目录](#zh) · [对照试背](05-对照试背.md) · [试用方案](#zh-08)
+
+**变化**　若只能试背五分钟，四十分钟的体验如何标记？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　第一轮 A 后 B，休息后 B 后 A，记录哪处反复需要重新调带。
+按以下新条件处理　若只能试背五分钟，四十分钟的体验如何标记？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　第一轮 A 后 B，休息后 B 后 A，记录哪处反复需要重新调带。
+按以下新条件处理　若只能试背五分钟，四十分钟的体验如何标记？
+分开当下感觉、长期未知与延长试背办法。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　第一轮 A 后 B，休息后 B 后 A，记录哪处反复需要重新调带。
+按以下新条件处理　若只能试背五分钟，四十分钟的体验如何标记？
+分开当下感觉、长期未知与延长试背办法。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　短测容易发现明显压点，却看不到负重累积。把已观察时长写进结论能防止外推到全程。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+标记为“已完成五分钟短测，四十分钟体验未知”。短测能发现明显压点，却不能排除长时间的不适。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　可选附件
+
+[English](#en-16) · [本页目录](#zh) · [总成本](06-总成本.md) · [到手成本](#zh-09)
+
+**变化**　若配件是可选的，能因此判定 B 不合格吗？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 还余 90 元，B 还余 30 元。必要配件若另需 40 元，
+B 会超预算。
+按以下新条件处理　若配件是可选的，能因此判定 B 不合格吗？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 还余 90 元，B 还余 30 元。必要配件若另需 40 元，
+B 会超预算。
+按以下新条件处理　若配件是可选的，能因此判定 B 不合格吗？
+分别列裸包必付总额与选配情境，计算剩余预算。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 还余 90 元，B 还余 30 元。必要配件若另需 40 元，
+B 会超预算。
+按以下新条件处理　若配件是可选的，能因此判定 B 不合格吗？
+分别列裸包必付总额与选配情境，计算剩余预算。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　可选件只有决定购买时才占预算。分别列两种总价，让读者看清是哪项选择使支出越界。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+不能。可选件不影响裸包在预算内的事实，应另算包含可选件的总价供选择。按40元选配件试算，A共300元，B共360元。B不加配件仍余30元。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　都能装下
+
+[English](#en-17) · [本页目录](#zh) · [条件结论](07-条件结论.md) · [条件推荐](#zh-10)
+
+**变化**　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
+
+**初阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 暂时占重量和价格优势，但若 A 包口过窄而 B 合适，先淘汰 A。
+按以下新条件处理　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
+```
+
+**中阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 暂时占重量和价格优势，但若 A 包口过窄而 B 合适，先淘汰 A。
+按以下新条件处理　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
+设计一次同负重同路线的对照，说明何时仍不宜选定。
+```
+
+**高阶**
+
+```text
+原任务　选一只通勤包，预算 350 元，每天背 14 英寸电脑和长伞走 40 分钟。
+A 重 600 克、260 元，B 重 900 克、320 元且有胸带。
+内部尺寸和试背体验未知。
+参考片段　A 暂时占重量和价格优势，但若 A 包口过窄而 B 合适，先淘汰 A。
+按以下新条件处理　若两款都通过尺寸测试，下一次比较最值得补的信息是什么？
+设计一次同负重同路线的对照，说明何时仍不宜选定。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+列一项否决条件和一项可协商偏好，说明缺哪项证据就应暂缓。
+```
+
+**采购顾问的判断依据**　两款都合身后，继续比较标称尺寸很难改变决定。相同负重下的滑带或压肩更能区分体验。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+先测同负载下是否反复滑带、是否局部压肩。若表现接近，A 的轻便和价格优势更有分量。
+
+</details>
+
+## 交付前检查
+
+> **比较滤芯壶成本**　练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。假定两款一年都用五芯。
+
+<a id="zh-18"></a>
+
+### 18　首年总价
+
+[English](#en-18) · [本页目录](#zh) · [使用频率](#zh-19)
+
+**适合**　算首年支出。
+
+**初阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+算首年支出。
+```
+
+**中阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+算首年支出。先扣自带一芯，写出两条公式。
+```
+
+**高阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+算首年支出。先扣自带一芯，写出两条公式。
+只比较支出，不推断性能。
+给出多用和少用一芯时的两款支出，写清总芯数与另购芯数的差别。
+```
+
+**采购顾问为什么这样做**　重复计算首芯会抬高成本。费用不能代替产品检测。
+
+> **示例或检查点**　两款均210元。
+
+<a id="zh-19"></a>
+
+### 19　使用频率
+
+[English](#en-19) · [本页目录](#zh) · [持平点](#zh-20)
+
+**适合**　改为一年三芯。
+
+**初阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+改为一年三芯。
+```
+
+**中阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+改为一年三芯。保持替芯价不变，说明排序变化。
+```
+
+**高阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+改为一年三芯。保持替芯价不变，说明排序变化。
+只比较支出，不推断性能。
+给出多用和少用一芯时的两款支出，写清总芯数与另购芯数的差别。
+```
+
+**采购顾问为什么这样做**　消耗频率影响累计费用。费用不能代替产品检测。
+
+> **示例或检查点**　甲150，乙170。
+
+<a id="zh-20"></a>
+
+### 20　持平点
+
+[English](#en-20) · [本页目录](#zh) · [首年总价](#zh-18)
+
+**适合**　找何时总支出相同。
+
+**初阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+找何时总支出相同。
+```
+
+**中阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+找何时总支出相同。设额外购买芯数为变量，换回总芯数。
+```
+
+**高阶**
+
+```text
+比较滤芯壶成本。练习数据，甲壶90元含一芯，替芯30元。乙壶130含一芯，替芯20元。
+假定两款一年都用五芯。
+找何时总支出相同。设额外购买芯数为变量，换回总芯数。
+只比较支出，不推断性能。
+给出多用和少用一芯时的两款支出，写清总芯数与另购芯数的差别。
+```
+
+**采购顾问为什么这样做**　购买量和消耗量相差一芯。费用不能代替产品检测。
+
+> **示例或检查点**　额外四芯，共五芯。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../20-选购比较.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../20-选购比较.md#english)
+
+# Product comparisons · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Unused extras](#en-01) · [Insufficient basics](#en-02) · [Maintenance](#en-03)
+
+**Work through one case**　[Use tasks](#en-04) · [Clearances](#en-05) · [Normalize units](#en-06) · [Decision order](#en-07) · [Trial](#en-08) · [Landed cost](#en-09) · [Conditional pick](#en-10)
+
+**Change a constraint**　[Short walk](#en-11) · [Laptop sleeve](#en-12) · [Weight basis](#en-13) · [Both fail](#en-14) · [Brief fitting](#en-15) · [Optional add-on](#en-16) · [Both fit](#en-17)
+
+**Check before delivery**　[First year](#en-18) · [Usage sensitivity](#en-19) · [Break-even](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| B wins because it has a chest strap. | Check laptop and umbrella fit first. Compare equal loads. B weighs 300 g more. | One feature cannot overcome poor fit. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Daily use](01-使用任务.md#english) | [Use tasks](#en-04) | [Short walk](#en-11) |
+| [Fit and compatibility](02-尺寸与兼容.md#english) | [Clearances](#en-05) | [Laptop sleeve](#en-12) |
+| [Comparable specifications](03-统一比较.md#english) | [Normalize units](#en-06) | [Weight basis](#en-13) |
+| [Trade-offs](04-取舍顺序.md#english) | [Decision order](#en-07) | [Both fail](#en-14) |
+| [Controlled try-on](05-对照试背.md#english) | [Trial](#en-08) | [Brief fitting](#en-15) |
+| [Total cost](06-总成本.md#english) | [Landed cost](#en-09) | [Optional add-on](#en-16) |
+| [Conditional recommendation](07-条件结论.md#english) | [Conditional pick](#en-10) | [Both fit](#en-17) |
+
+## Start with your goal
+
+> **Choose a desk lamp**　Practice quotes. A costs 120 with two settings, B costs 180 with angle adjustment and timer. Desk size and light performance unknown.
+
+<a id="en-01"></a>
+
+### 01　Unused extras
+
+[简体中文](#zh-01) · [Contents](#english) · [Insufficient basics](#en-02)
+
+**Use for**　Assess the timer.
+
+**Beginner**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Assess the timer.
+```
+
+**Intermediate**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Assess the timer. Compare actual frequency and price gap without attributing all
+of it to timing.
+```
+
+**Advanced**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Assess the timer. Compare actual frequency and price gap without attributing all
+of it to timing.
+List missing checks before a conditional verdict.
+Name a test result justifying B's premium and one missing fact that should pause
+the decision.
+```
+
+**Professional reasoning · Purchasing adviser**　B also adds angle adjustment. Features cannot guarantee core performance.
+
+> **Example or check**　The bundle costs 60 more.
+
+<a id="en-02"></a>
+
+### 02　Insufficient basics
+
+[简体中文](#zh-02) · [Contents](#english) · [Maintenance](#en-03)
+
+**Use for**　Check adequacy.
+
+**Beginner**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Check adequacy.
+```
+
+**Intermediate**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Check adequacy. Test page coverage instead of counting settings.
+```
+
+**Advanced**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+Check adequacy. Test page coverage instead of counting settings.
+List missing checks before a conditional verdict.
+Name a test result justifying B's premium and one missing fact that should pause
+the decision.
+```
+
+**Professional reasoning · Purchasing adviser**　Settings do not measure illumination. Features cannot guarantee core performance.
+
+> **Example or check**　Test whether two levels suffice.
+
+<a id="en-03"></a>
+
+### 03　Maintenance
+
+[简体中文](#zh-03) · [Contents](#english) · [Unused extras](#en-01)
+
+**Use for**　List presale questions.
+
+**Beginner**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+List presale questions.
+```
+
+**Intermediate**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+List presale questions. Check replacement, parts and warranty terms separately.
+```
+
+**Advanced**
+
+```text
+Choose a desk lamp. Practice quotes. A costs 120 with two settings, B costs 180
+with angle adjustment and timer. Desk size and light performance unknown.
+List presale questions. Check replacement, parts and warranty terms separately.
+List missing checks before a conditional verdict.
+Name a test result justifying B's premium and one missing fact that should pause
+the decision.
+```
+
+**Professional reasoning · Purchasing adviser**　Unknown service cannot imply free upkeep. Features cannot guarantee core performance.
+
+> **Example or check**　Mark unavailable information unknown.
+
+## Work through one case
+
+> **Folding desk comparison**　Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240 yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+
+<a id="en-04"></a>
+
+### 04　Use tasks
+
+[简体中文](#zh-04) · [Contents](#english) · [Daily use](01-使用任务.md#english) · [Short walk](#en-11)
+
+**Use for**　Distinguish daily work from weekend moves.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Distinguish daily work from weekend moves.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Distinguish daily work from weekend moves. List frequency, minimum space and
+weight preference.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Distinguish daily work from weekend moves. List frequency, minimum space and
+weight preference.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Frequency informs preference weights. Scores should not cancel a hard constraint.
+
+> **Example or check**　Fit before portability.
+
+<a id="en-05"></a>
+
+### 05　Clearances
+
+[简体中文](#zh-05) · [Contents](#english) · [Fit and compatibility](02-尺寸与兼容.md#english) · [Laptop sleeve](#en-12)
+
+**Use for**　Check both footprints.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Check both footprints.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Check both footprints. Compute width and depth margins and flag unknown leg
+deployment.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Check both footprints. Compute width and depth margins and flag unknown leg
+deployment.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Top size excludes folding motion. Scores should not cancel a hard constraint.
+
+> **Example or check**　A leaves 10 and 5 cm. B is 5 cm too deep.
+
+<a id="en-06"></a>
+
+### 06　Normalize units
+
+[简体中文](#zh-06) · [Contents](#english) · [Comparable specifications](03-统一比较.md#english) · [Weight basis](#en-13)
+
+**Use for**　Make a comparable table.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Make a comparable table.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Make a comparable table. Use common units and orientation. Exclude package weight.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Make a comparable table. Use common units and orientation. Exclude package weight.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Net and shipping weights serve different decisions. Scores should not cancel a hard constraint.
+
+> **Example or check**　B is 2 kg lighter.
+
+<a id="en-07"></a>
+
+### 07　Decision order
+
+[简体中文](#zh-07) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Both fail](#en-14)
+
+**Use for**　Set decision order.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Set decision order.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Set decision order. Screen price and fit before comparing weight.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Set decision order. Screen price and fit before comparing weight.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Low weight cannot fix overhang. Scores should not cancel a hard constraint.
+
+> **Example or check**　B is lighter but too deep.
+
+<a id="en-08"></a>
+
+### 08　Trial
+
+[简体中文](#zh-08) · [Contents](#english) · [Controlled try-on](05-对照试背.md#english) · [Brief fitting](#en-15)
+
+**Use for**　Design a trial.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Design a trial.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Design a trial. Use the same chair, check knee room and storage path.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Design a trial. Use the same chair, check knee room and storage path.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　A fitting top does not ensure seated clearance. Scores should not cancel a hard constraint.
+
+> **Example or check**　Measure chair arms too.
+
+<a id="en-09"></a>
+
+### 09　Landed cost
+
+[简体中文](#zh-09) · [Contents](#english) · [Total cost](06-总成本.md#english) · [Optional add-on](#en-16)
+
+**Use for**　Include 45 shipping for A.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Include 45 shipping for A.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Include 45 shipping for A. Separate confirmed fees from options and find headroom.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Include 45 shipping for A. Separate confirmed fees from options and find headroom.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Budget covers mandatory charges. Scores should not cancel a hard constraint.
+
+> **Example or check**　A totals 285 with 15 left.
+
+<a id="en-10"></a>
+
+### 10　Conditional pick
+
+[简体中文](#zh-10) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Both fit](#en-17)
+
+**Use for**　Offer a provisional choice.
+
+**Beginner**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Offer a provisional choice.
+```
+
+**Intermediate**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Offer a provisional choice. State what evidence would reverse the pick.
+```
+
+**Advanced**
+
+```text
+Folding desk comparison. Mock specs. Space 90 by 55 cm. A 80 by 50, 8 kg, 240
+yuan. B 90 by 60, 6 kg, 280 yuan. Budget 300 yuan.
+Offer a provisional choice. State what evidence would reverse the pick.
+Assume normal orientation with no overhang. Separate exclusion from preference.
+If the seller lists folded measurements only, mark decisions pending open
+dimensions.
+```
+
+**Professional reasoning · Purchasing adviser**　Reversal criteria prevent premature purchase. Scores should not cancel a hard constraint.
+
+> **Example or check**　If A cannot unfold choose neither.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Short walk
+
+[简体中文](#zh-11) · [Contents](#english) · [Daily use](01-使用任务.md#english) · [Use tasks](#en-04)
+
+**Change**　What if you walk only five minutes to the train?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — “Enough room” becomes “Zips easily with the laptop still in its
+sleeve.”
+Apply this change — What if you walk only five minutes to the train?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — “Enough room” becomes “Zips easily with the laptop still in its
+sleeve.”
+Apply this change — What if you walk only five minutes to the train?
+Compare five and forty minutes on foot while keeping hard requirements.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — “Enough room” becomes “Zips easily with the laptop still in its
+sleeve.”
+Apply this change — What if you walk only five minutes to the train?
+Compare five and forty minutes on foot while keeping hard requirements.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　Short walks reduce sustained load while transit may increase access needs. Reweight preferences while keeping budget and fit fixed.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Lower the emphasis on long-walk comfort. Keep fit, cost and access on the train.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Laptop sleeve
+
+[简体中文](#zh-12) · [Contents](#english) · [Fit and compatibility](02-尺寸与兼容.md#english) · [Clearances](#en-05)
+
+**Change**　What if you add a hard shell?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Both meet the budget. Test the actual device through the opening.
+Apply this change — What if you add a hard shell?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Both meet the budget. Test the actual device through the opening.
+Apply this change — What if you add a hard shell?
+Measure sleeved dimensions, opening and interior beyond screen diagonal.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Both meet the budget. Test the actual device through the opening.
+Apply this change — What if you add a hard shell?
+Measure sleeved dimensions, opening and interior beyond screen diagonal.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　A bare device may fit where a case catches the zipper. Measure the thickest cased point and test the entire insertion path.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Recheck overall dimensions, corners and thickest point against the opening and zipper.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Weight basis
+
+[简体中文](#zh-13) · [Contents](#english) · [Comparable specifications](03-统一比较.md#english) · [Normalize units](#en-06)
+
+**Change**　What if one weight includes accessories?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — B weighs 300 g more and costs ¥60 more. A's strap status is unknown.
+Apply this change — What if one weight includes accessories?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — B weighs 300 g more and costs ¥60 more. A's strap status is unknown.
+Apply this change — What if one weight includes accessories?
+Separate bare and loaded weights and defer ranking until accessories match.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — B weighs 300 g more and costs ¥60 more. A's strap status is unknown.
+Apply this change — What if one weight includes accessories?
+Separate bare and loaded weights and defer ranking until accessories match.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　Unequal accessory sets confound the weight difference. Match what the commuter actually carries before ranking the bags.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Compare weights with the accessories you will actually carry. Otherwise keep the original figures separate.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　Both fail
+
+[简体中文](#zh-14) · [Contents](#english) · [Trade-offs](04-取舍顺序.md#english) · [Decision order](#en-07)
+
+**Change**　What if neither holds the umbrella?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — If both fit and stability is similar, A is lighter and cheaper. B
+needs a demonstrated advantage.
+Apply this change — What if neither holds the umbrella?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — If both fit and stability is similar, A is lighter and cheaper. B
+needs a demonstrated advantage.
+Apply this change — What if neither holds the umbrella?
+Clarify internal umbrella storage and set conditions for a new search.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — If both fit and stability is similar, A is lighter and cheaper. B
+needs a demonstrated advantage.
+Apply this change — What if neither holds the umbrella?
+Clarify internal umbrella storage and set conditions for a new search.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　A hard requirement controls eligibility. External storage changes the task and needs its own cost and attachment check.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Reject both if internal storage is essential. Otherwise assess the cost and stability of an external sleeve.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Brief fitting
+
+[简体中文](#zh-15) · [Contents](#english) · [Controlled try-on](05-对照试背.md#english) · [Trial](#en-08)
+
+**Change**　How should you report a five-minute test?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Try A then B, rest, then B and A. Note repeated adjustments.
+Apply this change — How should you report a five-minute test?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Try A then B, rest, then B and A. Note repeated adjustments.
+Apply this change — How should you report a five-minute test?
+Separate immediate comfort, longer uncertainty and extended trial.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — Try A then B, rest, then B and A. Note repeated adjustments.
+Apply this change — How should you report a five-minute test?
+Separate immediate comfort, longer uncertainty and extended trial.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　A short test reveals immediate pressure but misses cumulative load. State the observed duration to limit the claim.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Record short-test results and flag 40-minute comfort as unknown.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Optional add-on
+
+[简体中文](#zh-16) · [Contents](#english) · [Total cost](06-总成本.md#english) · [Landed cost](#en-09)
+
+**Change**　What if the accessory is optional?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A has ¥90 left, B ¥30. A necessary ¥40 item puts B over budget.
+Apply this change — What if the accessory is optional?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A has ¥90 left, B ¥30. A necessary ¥40 item puts B over budget.
+Apply this change — What if the accessory is optional?
+Separate mandatory and optional totals and calculate budget headroom.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A has ¥90 left, B ¥30. A necessary ¥40 item puts B over budget.
+Apply this change — What if the accessory is optional?
+Separate mandatory and optional totals and calculate budget headroom.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　Optional extras consume budget only when selected. Two totals show which choice would cross the limit.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Show a second total. The base bag still meets the limit. With a 40 yuan add-on, A totals 300 and B totals 360. B leaves 30 yuan without it.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Both fit
+
+[简体中文](#zh-17) · [Contents](#english) · [Conditional recommendation](07-条件结论.md#english) · [Conditional pick](#en-10)
+
+**Change**　Both bags fit. What next?
+
+**Beginner**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A leads on weight and price. If only B fits the laptop, A is out.
+Apply this change — Both bags fit. What next?
+```
+
+**Intermediate**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A leads on weight and price. If only B fits the laptop, A is out.
+Apply this change — Both bags fit. What next?
+Design a matched-load route test and state when to defer.
+```
+
+**Advanced**
+
+```text
+Original task — I walk 40 minutes daily carrying a 14-inch laptop and long
+umbrella. Budget ¥350. Pack A weighs 600 g and costs ¥260. B weighs 900 g, costs
+¥320 and has a chest strap. Fit and comfort are unknown.
+Reference — A leads on weight and price. If only B fits the laptop, A is out.
+Apply this change — Both bags fit. What next?
+Design a matched-load route test and state when to defer.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Give one veto, one flexible preference and the missing evidence that warrants
+waiting.
+```
+
+**Professional reasoning · Purchasing adviser**　Once both fit, nominal dimensions have little decision value. Strap slip or shoulder pressure under matched loads can distinguish them.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Compare slippage and pressure under the same load. Similar performance preserves A's price and weight advantage.
+
+</details>
+
+## Check before delivery
+
+> **Compare pitcher costs**　Practice figures. A costs 90 including one cartridge, refill 30. B costs 130 including one, refill 20. Assume five total per year.
+
+<a id="en-18"></a>
+
+### 18　First year
+
+[简体中文](#zh-18) · [Contents](#english) · [Usage sensitivity](#en-19)
+
+**Use for**　Compute year-one costs.
+
+**Beginner**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Compute year-one costs.
+```
+
+**Intermediate**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Compute year-one costs. Subtract included cartridge before both formulas.
+```
+
+**Advanced**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Compute year-one costs. Subtract included cartridge before both formulas.
+Compare costs without inferring performance.
+Compare costs with one more and one fewer filter, separating total use from extra
+purchases.
+```
+
+**Professional reasoning · Purchasing adviser**　Counting the first twice overstates cost. Cost is no performance test.
+
+> **Example or check**　Both total 210.
+
+<a id="en-19"></a>
+
+### 19　Usage sensitivity
+
+[简体中文](#zh-19) · [Contents](#english) · [Break-even](#en-20)
+
+**Use for**　Test three per year.
+
+**Beginner**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Test three per year.
+```
+
+**Intermediate**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Test three per year. Hold refill prices fixed and explain ranking.
+```
+
+**Advanced**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Test three per year. Hold refill prices fixed and explain ranking.
+Compare costs without inferring performance.
+Compare costs with one more and one fewer filter, separating total use from extra
+purchases.
+```
+
+**Professional reasoning · Purchasing adviser**　Frequency shifts cumulative cost. Cost is no performance test.
+
+> **Example or check**　A 150, B 170.
+
+<a id="en-20"></a>
+
+### 20　Break-even
+
+[简体中文](#zh-20) · [Contents](#english) · [First year](#en-18)
+
+**Use for**　Find equal spend.
+
+**Beginner**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Find equal spend.
+```
+
+**Intermediate**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Find equal spend. Solve in refills purchased then convert to total cartridges.
+```
+
+**Advanced**
+
+```text
+Compare pitcher costs. Practice figures. A costs 90 including one cartridge,
+refill 30. B costs 130 including one, refill 20. Assume five total per year.
+Find equal spend. Solve in refills purchased then convert to total cartridges.
+Compare costs without inferring performance.
+Compare costs with one more and one fewer filter, separating total use from extra
+purchases.
+```
+
+**Professional reasoning · Purchasing adviser**　The first cartridge comes included. Cost is no performance test.
+
+> **Example or check**　Four refills, five total.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../20-选购比较.md#english)
