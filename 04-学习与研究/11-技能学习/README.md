@@ -104,6 +104,8 @@
 
 **独立表现 · Independent performance**　撤掉提示后独自完成任务的能力。　[术语表](#zh-terms)
 
+![独立表现示意图，撤掉提示后独自完成任务的能力](figures/11-01.png)
+
 **适合**　安排交付一段录音。
 
 **初阶**
@@ -141,6 +143,8 @@
 
 **分解练习 · Part practice**　单练整项技能中卡住的一段。　[术语表](#zh-terms)
 
+![分解练习示意图，单练整项技能中卡住的一段](figures/11-02.png)
+
 **适合**　解决说到一半卡住。
 
 **初阶**
@@ -177,6 +181,8 @@
 [English](#en-03) · [本页目录](#zh) · [独立作品](#zh-01)
 
 **模拟考核 · Mock assessment**　按正式任务的时间和标准预演。　[术语表](#zh-terms)
+
+![模拟考核示意图，按正式任务的时间和标准预演](figures/11-03.png)
 
 **适合**　设计限时演练。
 
@@ -219,6 +225,8 @@
 
 **学习成果 · Learning outcome**　学习后能实际展示的能力。　[术语表](#zh-terms)
 
+![学习成果示意图，学习后能实际展示的能力](figures/11-04.png)
+
 **适合**　写成片验收条目。
 
 **初阶**
@@ -255,6 +263,8 @@
 [English](#en-05) · [本页目录](#zh) · [起点诊断](02-起点诊断.md) · [整行错位](#zh-12)
 
 **诊断性评价 · Diagnostic assessment**　开始前找出已有能力和薄弱环节。　[术语表](#zh-terms)
+
+![诊断性评价示意图，开始前找出已有能力和薄弱环节](figures/11-05.png)
 
 **适合**　给五分钟摸底任务。
 
@@ -293,6 +303,8 @@
 
 **先备技能 · Prerequisite skill**　学下一步之前必须具备的能力。　[术语表](#zh-terms)
 
+![先备技能示意图，学下一步之前必须具备的能力](figures/11-06.png)
+
 **适合**　排剪辑入门顺序。
 
 **初阶**
@@ -329,6 +341,8 @@
 [English](#en-07) · [本页目录](#zh) · [练习设计](04-练习设计.md) · [练习减半](#zh-14)
 
 **刻意练习 · Deliberate practice**　针对具体弱点反复练习并获取反馈。　[术语表](#zh-terms)
+
+![刻意练习示意图，针对具体弱点反复练习并获取反馈](figures/11-07.png)
 
 **适合**　练一句话内的停顿。
 
@@ -367,6 +381,8 @@
 
 **形成性反馈 · Formative feedback**　在学习过程中给出下一次改正的线索。　[术语表](#zh-terms)
 
+![形成性反馈示意图，在学习过程中给出下一次改正的线索](figures/11-08.png)
+
 **适合**　检查切口突兀。
 
 **初阶**
@@ -404,6 +420,8 @@
 
 **间隔练习 · Spaced practice**　把多次练习分散到不同时间。　[术语表](#zh-terms)
 
+![间隔练习示意图，把多次练习分散到不同时间](figures/11-09.png)
+
 **适合**　排三次复练。
 
 **初阶**
@@ -440,6 +458,8 @@
 [English](#en-10) · [本页目录](#zh) · [独立验收](07-独立验收.md) · [同事复做](#zh-17)
 
 **盲听测试 · Blind listening test**　隐藏文字等提示，仅凭声音判断。　[术语表](#zh-terms)
+
+![盲听测试示意图，隐藏文字等提示，仅凭声音判断](figures/11-10.png)
 
 **适合**　让同伴验收。
 
@@ -481,6 +501,8 @@
 [English](#en-11) · [本页目录](#zh) · [成果定义](01-成果定义.md) · [成果定义](#zh-04)
 
 **任务分析 · Task analysis**　把目标拆成必要动作和先后条件。　[术语表](#zh-terms)
+
+![任务分析示意图，把目标拆成必要动作和先后条件](figures/11-11.png)
 
 **变化**　把目标换成只打印签到名单，哪些技能可推迟？
 
@@ -532,6 +554,8 @@
 
 **行完整性 · Row integrity**　排序后同一条记录的字段仍在一起。　[术语表](#zh-terms)
 
+![行完整性示意图，排序后同一条记录的字段仍在一起](figures/11-12.png)
+
 **变化**　若筛选正确但行错位，先回到哪一步？
 
 **初阶**
@@ -581,6 +605,8 @@
 [English](#en-13) · [本页目录](#zh) · [技能依赖](03-技能依赖.md) · [依赖顺序](#zh-06)
 
 **冲突消解 · Conflict resolution**　处理同一对象出现的互斥记录。　[术语表](#zh-terms)
+
+![冲突消解示意图，处理同一对象出现的互斥记录](figures/11-13.png)
 
 **变化**　同一编号两次更新时间相同，为什么要先核实？
 
@@ -632,6 +658,8 @@
 
 **单项练习 · Practice item**　能完整练到目标动作的一道小题。　[术语表](#zh-terms)
 
+![单项练习示意图，能完整练到目标动作的一道小题](figures/11-14.png)
+
 **变化**　若只有十分钟，能缩小数据量而保留独立练习吗？
 
 **初阶**
@@ -681,6 +709,8 @@
 [English](#en-15) · [本页目录](#zh) · [反馈纠错](05-反馈纠错.md) · [反馈纠偏](#zh-08)
 
 **缺失值 · Missing value**　本应记录却未提供的值。　[术语表](#zh-terms)
+
+![缺失值示意图，本应记录却未提供的值](figures/11-15.png)
 
 **变化**　如果分歧都出现在空白状态，先澄清哪条规则？
 
@@ -732,6 +762,8 @@
 
 **补救教学 · Remedial instruction**　针对未掌握的先备步骤重新教学。　[术语表](#zh-terms)
 
+![补救教学示意图，针对未掌握的先备步骤重新教学](figures/11-16.png)
+
 **变化**　若连续两次复测都错，减少哪个新任务？
 
 **初阶**
@@ -781,6 +813,8 @@
 [English](#en-17) · [本页目录](#zh) · [独立验收](07-独立验收.md) · [盲听验收](#zh-10)
 
 **可复现性 · Reproducibility**　别人按相同输入和步骤得到一致结果。　[术语表](#zh-terms)
+
+![可复现性示意图，别人按相同输入和步骤得到一致结果](figures/11-17.png)
 
 **变化**　让同事只看操作记录复做，他会在哪一步卡住？
 
@@ -836,6 +870,8 @@
 
 **支架渐撤 · Scaffold fading**　逐步减少示范、清单等外部帮助。　[术语表](#zh-terms)
 
+![支架渐撤示意图，逐步减少示范、清单等外部帮助](figures/11-18.png)
+
 **适合**　从跟做到独立制作。
 
 **初阶**
@@ -873,6 +909,8 @@
 
 **错误分析 · Error analysis**　定位错误类型并追查形成过程。　[术语表](#zh-terms)
 
+![错误分析示意图，定位错误类型并追查形成过程](figures/11-19.png)
+
 **适合**　给一张故意出错的图表描述。
 
 **初阶**
@@ -909,6 +947,8 @@
 [English](#en-20) · [本页目录](#zh) · [示范撤除](#zh-18)
 
 **迁移测验 · Transfer test**　换一份陌生材料检验能否独立应用。　[术语表](#zh-terms)
+
+![迁移测验示意图，换一份陌生材料检验能否独立应用](figures/11-20.png)
 
 **适合**　换成到馆人次再做。
 
@@ -949,6 +989,8 @@
 
 **通俗解释**　判断已掌握技能的可观察要求。
 
+![达标标准示意图，判断已掌握技能的可观察要求](figures/11-21.png)
+
 **初阶**
 
 ```text
@@ -980,6 +1022,8 @@
 [English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　训练开始前的表现。
+
+![起点水平示意图，训练开始前的表现](figures/11-22.png)
 
 **初阶**
 
@@ -1014,6 +1058,8 @@
 
 **通俗解释**　基础动作对复杂任务的支撑关系。
 
+![技能层级示意图，基础动作对复杂任务的支撑关系](figures/11-23.png)
+
 **初阶**
 
 ```text
@@ -1046,6 +1092,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　不看答案主动回忆和执行。
+
+![提取练习示意图，不看答案主动回忆和执行](figures/11-24.png)
 
 **初阶**
 
@@ -1080,6 +1128,8 @@
 
 **通俗解释**　指出错误并给出正确操作线索。
 
+![纠正性反馈示意图，指出错误并给出正确操作线索](figures/11-25.png)
+
 **初阶**
 
 ```text
@@ -1112,6 +1162,8 @@
 [English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　隔一段时间再检查是否仍会。
+
+![保持测验示意图，隔一段时间再检查是否仍会](figures/11-26.png)
 
 **初阶**
 
@@ -1146,6 +1198,8 @@
 
 **通俗解释**　给各个表现等级规定判断条件。
 
+![评分量规示意图，给各个表现等级规定判断条件](figures/11-27.png)
+
 **初阶**
 
 ```text
@@ -1179,6 +1233,8 @@
 
 **通俗解释**　把解题过程和每步理由完整展示的样例。
 
+![示范例题示意图，把解题过程和每步理由完整展示的样例](figures/11-28.png)
+
 **初阶**
 
 ```text
@@ -1211,6 +1267,8 @@
 
 **通俗解释**　把不同类型的题交替安排。
 
+![交错练习示意图，把不同类型的题交替安排](figures/11-29.png)
+
 **初阶**
 
 ```text
@@ -1242,6 +1300,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用自己的话说明每步为何有效。
+
+![自我解释示意图，用自己的话说明每步为何有效](figures/11-30.png)
 
 **初阶**
 
@@ -1276,6 +1336,8 @@
 
 **通俗解释**　完成任务时占用的心理加工资源。
 
+![认知负荷示意图，完成任务时占用的心理加工资源](figures/11-31.png)
+
 **初阶**
 
 ```text
@@ -1308,6 +1370,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　达成标准后再进入后续任务。
+
+![掌握学习示意图，达成标准后再进入后续任务](figures/11-32.png)
 
 **初阶**
 
@@ -1444,6 +1508,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Independent performance · 独立表现**　Ability to finish a task without prompts.　[Glossary](#en-terms)
 
+![Independent performance — Ability to finish a task without prompts](figures/11-01.png)
+
 **Use for**　Plan a finished recording.
 
 **Beginner**
@@ -1485,6 +1551,8 @@ to cut.
 
 **Part practice · 分解练习**　Rehearse a difficult component separately.　[Glossary](#en-terms)
 
+![Part practice — Rehearse a difficult component separately](figures/11-02.png)
+
 **Use for**　Address mid-speech stalls.
 
 **Beginner**
@@ -1525,6 +1593,8 @@ to cut.
 [简体中文](#zh-03) · [Contents](#english) · [Independent work](#en-01)
 
 **Mock assessment · 模拟考核**　Rehearse under target timing and scoring criteria.　[Glossary](#en-terms)
+
+![Mock assessment — Rehearse under target timing and scoring criteria](figures/11-03.png)
 
 **Use for**　Design a timed rehearsal.
 
@@ -1573,6 +1643,8 @@ to cut.
 
 **Learning outcome · 学习成果**　A capability learners can demonstrate after training.　[Glossary](#en-terms)
 
+![Learning outcome — A capability learners can demonstrate after training](figures/11-04.png)
+
 **Use for**　Define completion checks.
 
 **Beginner**
@@ -1613,6 +1685,8 @@ source and recut.
 [简体中文](#zh-05) · [Contents](#english) · [Starting level](02-起点诊断.md#english) · [Row misalignment](#en-12)
 
 **Diagnostic assessment · 诊断性评价**　Identify existing skills and gaps before training.　[Glossary](#en-terms)
+
+![Diagnostic assessment — Identify existing skills and gaps before training](figures/11-05.png)
 
 **Use for**　Design a five-minute baseline.
 
@@ -1655,6 +1729,8 @@ source and recut.
 
 **Prerequisite skill · 先备技能**　A skill required before the next task.　[Glossary](#en-terms)
 
+![Prerequisite skill — A skill required before the next task](figures/11-06.png)
+
 **Use for**　Sequence editing basics.
 
 **Beginner**
@@ -1695,6 +1771,8 @@ source and recut.
 [简体中文](#zh-07) · [Contents](#english) · [Lesson design](04-练习设计.md#english) · [Half session](#en-14)
 
 **Deliberate practice · 刻意练习**　Repeated targeted work on a weakness with feedback.　[Glossary](#en-terms)
+
+![Deliberate practice — Repeated targeted work on a weakness with feedback](figures/11-07.png)
 
 **Use for**　Practice a pause inside one sentence.
 
@@ -1739,6 +1817,8 @@ source and recut.
 
 **Formative feedback · 形成性反馈**　Guidance during learning that informs the next attempt.　[Glossary](#en-terms)
 
+![Formative feedback — Guidance during learning that informs the next attempt](figures/11-08.png)
+
 **Use for**　Diagnose abrupt edits.
 
 **Beginner**
@@ -1780,6 +1860,8 @@ source and recut.
 
 **Spaced practice · 间隔练习**　Distribute practice across separate sessions.　[Glossary](#en-terms)
 
+![Spaced practice — Distribute practice across separate sessions](figures/11-09.png)
+
 **Use for**　Schedule three revisits.
 
 **Beginner**
@@ -1820,6 +1902,8 @@ source and recut.
 [简体中文](#zh-10) · [Contents](#english) · [Independent assessment](07-独立验收.md#english) · [Peer reproduction](#en-17)
 
 **Blind listening test · 盲听测试**　Assess sound without transcript or other cues.　[Glossary](#en-terms)
+
+![Blind listening test — Assess sound without transcript or other cues](figures/11-10.png)
 
 **Use for**　Ask a peer to evaluate.
 
@@ -1865,6 +1949,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Defining success](01-成果定义.md#english) · [Completion target](#en-04)
 
 **Task analysis · 任务分析**　Break a goal into required actions and dependencies.　[Glossary](#en-terms)
+
+![Task analysis — Break a goal into required actions and dependencies](figures/11-11.png)
 
 **Change**　What can wait if I only need printed sign-in sheets?
 
@@ -1920,6 +2006,8 @@ Postpone charts, pivots and refresh automation. Keep eligibility, row order and 
 
 **Row integrity · 行完整性**　Keep fields of the same record together when sorting.　[Glossary](#en-terms)
 
+![Row integrity — Keep fields of the same record together when sorting](figures/11-12.png)
+
 **Change**　What if rows get mismatched?
 
 **Beginner**
@@ -1970,6 +2058,8 @@ Practice sorting the entire table on a copy. Confirm each name stays with its ID
 [简体中文](#zh-13) · [Contents](#english) · [Skill dependencies](03-技能依赖.md#english) · [Dependencies](#en-06)
 
 **Conflict resolution · 冲突消解**　Resolve incompatible records for one item.　[Glossary](#en-terms)
+
+![Conflict resolution — Resolve incompatible records for one item](figures/11-13.png)
 
 **Change**　What if conflicting records have identical times?
 
@@ -2025,6 +2115,8 @@ Sorting would make an arbitrary choice. Retain both and check the source.
 
 **Practice item · 单项练习**　A small task exercising a complete target action.　[Glossary](#en-terms)
 
+![Practice item — A small task exercising a complete target action](figures/11-14.png)
+
 **Change**　Can ten minutes still include independent practice?
 
 **Beginner**
@@ -2076,6 +2168,8 @@ Keep three rows and one tricky case. Use two minutes to demonstrate, five for pr
 
 **Missing value · 缺失值**　An expected observation that was not recorded.　[Glossary](#en-terms)
 
+![Missing value — An expected observation that was not recorded](figures/11-15.png)
+
 **Change**　What if every disagreement involves blanks?
 
 **Beginner**
@@ -2126,6 +2220,8 @@ Clarify whether blanks mean pending or missing. Keep them separate until confirm
 [简体中文](#zh-16) · [Contents](#english) · [Spaced practice](06-间隔复习.md#english) · [Spaced practice](#en-09)
 
 **Remedial instruction · 补救教学**　Reteach a prerequisite that remains weak.　[Glossary](#en-terms)
+
+![Remedial instruction — Reteach a prerequisite that remains weak](figures/11-16.png)
 
 **Change**　What if I fail twice?
 
@@ -2180,6 +2276,8 @@ Pause dependent tasks such as charts. Practice with fewer records until the rule
 [简体中文](#zh-17) · [Contents](#english) · [Independent assessment](07-独立验收.md#english) · [Listening test](#en-10)
 
 **Reproducibility · 可复现性**　Someone else obtains consistent results from the same inputs and steps.　[Glossary](#en-terms)
+
+![Reproducibility — Someone else obtains consistent results from the same inputs and steps](figures/11-17.png)
 
 **Change**　Could a colleague repeat the work from the notes?
 
@@ -2236,6 +2334,8 @@ Check that the notes specify sorting, duplicate resolution, blank status and con
 
 **Scaffold fading · 支架渐撤**　Gradually remove demonstrations and other support.　[Glossary](#en-terms)
 
+![Scaffold fading — Gradually remove demonstrations and other support](figures/11-18.png)
+
 **Use for**　Move from copying to production.
 
 **Beginner**
@@ -2276,6 +2376,8 @@ reviewer should read.
 
 **Error analysis · 错误分析**　Classify an error and trace how it arose.　[Glossary](#en-terms)
 
+![Error analysis — Classify an error and trace how it arose](figures/11-19.png)
+
 **Use for**　Describe a flawed chart.
 
 **Beginner**
@@ -2313,6 +2415,8 @@ reviewer should read.
 [简体中文](#zh-20) · [Contents](#english) · [Fade support](#en-18)
 
 **Transfer test · 迁移测验**　Test independent application on unfamiliar material.　[Glossary](#en-terms)
+
+![Transfer test — Test independent application on unfamiliar material](figures/11-20.png)
 
 **Use for**　Repeat with visitor counts.
 
@@ -2354,6 +2458,8 @@ reviewer should read.
 
 **Plain meaning**　Observable requirement for declaring mastery.
 
+![Mastery criterion — Observable requirement for declaring mastery](figures/11-21.png)
+
 **Beginner**
 
 ```text
@@ -2388,6 +2494,8 @@ the evidence behind it.
 [简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Performance measured before training.
+
+![Baseline performance — Performance measured before training](figures/11-22.png)
 
 **Beginner**
 
@@ -2424,6 +2532,8 @@ performance and the evidence behind it.
 
 **Plain meaning**　How prerequisite skills support complex tasks.
 
+![Skill hierarchy — How prerequisite skills support complex tasks](figures/11-23.png)
+
 **Beginner**
 
 ```text
@@ -2458,6 +2568,8 @@ about Skill hierarchy and the evidence behind it.
 [简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Recall or perform without looking up the answer.
+
+![Retrieval practice — Recall or perform without looking up the answer](figures/11-24.png)
 
 **Beginner**
 
@@ -2494,6 +2606,8 @@ Retrieval practice and the evidence behind it.
 
 **Plain meaning**　Identify an error and cue the correction.
 
+![Corrective feedback — Identify an error and cue the correction](figures/11-25.png)
+
 **Beginner**
 
 ```text
@@ -2528,6 +2642,8 @@ one decision about Corrective feedback and the evidence behind it.
 [简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Check learning again after a delay.
+
+![Retention test — Check learning again after a delay](figures/11-26.png)
 
 **Beginner**
 
@@ -2564,6 +2680,8 @@ decision about Retention test and the evidence behind it.
 
 **Plain meaning**　Criteria describing levels of performance.
 
+![Rubric — Criteria describing levels of performance](figures/11-27.png)
+
 **Beginner**
 
 ```text
@@ -2598,6 +2716,8 @@ about Rubric and the evidence behind it.
 [简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　A complete solution showing the reason for each step.
+
+![Worked example — A complete solution showing the reason for each step](figures/11-28.png)
 
 **Beginner**
 
@@ -2634,6 +2754,8 @@ Worked example and the evidence behind it.
 
 **Plain meaning**　Mixing multiple task types in a practice set.
 
+![Interleaving — Mixing multiple task types in a practice set](figures/11-29.png)
+
 **Beginner**
 
 ```text
@@ -2668,6 +2790,8 @@ one decision about Interleaving and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Explaining why each step works in one's own words.
+
+![Self-explanation — Explaining why each step works in one's own words](figures/11-30.png)
 
 **Beginner**
 
@@ -2704,6 +2828,8 @@ decision about Self-explanation and the evidence behind it.
 
 **Plain meaning**　Mental processing demands during a task.
 
+![Cognitive load — Mental processing demands during a task](figures/11-31.png)
+
 **Beginner**
 
 ```text
@@ -2738,6 +2864,8 @@ about Cognitive load and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Progression after meeting a stated criterion.
+
+![Mastery learning — Progression after meeting a stated criterion](figures/11-32.png)
 
 **Beginner**
 

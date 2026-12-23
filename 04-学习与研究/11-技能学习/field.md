@@ -91,6 +91,8 @@
 
 **通俗解释**　按先后相连的动作。
 
+![任务链示意图，按先后相连的动作](figures/11-33.png)
+
 **初阶**
 
 ```text
@@ -121,6 +123,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　逐步接近目标表现。
+
+![行为塑造示意图，逐步接近目标表现](figures/11-34.png)
 
 **初阶**
 
@@ -153,6 +157,8 @@
 
 **通俗解释**　展示目标行为。
 
+![示范教学示意图，展示目标行为](figures/11-35.png)
+
 **初阶**
 
 ```text
@@ -183,6 +189,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　说出判断过程。
+
+![出声思考示意图，说出判断过程](figures/11-36.png)
 
 **初阶**
 
@@ -215,6 +223,8 @@
 
 **通俗解释**　专家示范后指导实操。
 
+![认知学徒制示意图，专家示范后指导实操](figures/11-37.png)
+
 **初阶**
 
 ```text
@@ -245,6 +255,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　把细节编成少量组块。
+
+![分块示意图，把细节编成少量组块](figures/11-38.png)
 
 **初阶**
 
@@ -277,6 +289,8 @@
 
 **通俗解释**　完整走一遍任务。
 
+![整体练习示意图，完整走一遍任务](figures/11-39.png)
+
 **初阶**
 
 ```text
@@ -307,6 +321,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　短时间连续练习。
+
+![集中练习示意图，短时间连续练习](figures/11-40.png)
 
 **初阶**
 
@@ -339,6 +355,8 @@
 
 **通俗解释**　改变练习条件。
 
+![变式练习示意图，改变练习条件](figures/11-41.png)
+
 **初阶**
 
 ```text
@@ -369,6 +387,8 @@
 [English](#en-p10) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　达到标准后继续练习。
+
+![过度学习示意图，达到标准后继续练习](figures/11-42.png)
 
 **初阶**
 
@@ -401,6 +421,8 @@
 
 **通俗解释**　语言与图形共同表达。
 
+![双重编码示意图，语言与图形共同表达](figures/11-43.png)
+
 **初阶**
 
 ```text
@@ -431,6 +453,8 @@
 [English](#en-p12) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　把新知识联系已有经验。
+
+![精细加工示意图，把新知识联系已有经验](figures/11-44.png)
 
 **初阶**
 
@@ -463,6 +487,8 @@
 
 **通俗解释**　自己生成有助记忆。
 
+![生成效应示意图，自己生成有助记忆](figures/11-45.png)
+
 **初阶**
 
 ```text
@@ -493,6 +519,8 @@
 [English](#en-p14) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　看到选项后辨认。
+
+![再认示意图，看到选项后辨认](figures/11-46.png)
 
 **初阶**
 
@@ -525,6 +553,8 @@
 
 **通俗解释**　不提供候选答案回想。
 
+![自由回忆示意图，不提供候选答案回想](figures/11-47.png)
+
 **初阶**
 
 ```text
@@ -555,6 +585,8 @@
 [English](#en-p16) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　借提示提取记忆。
+
+![线索回忆示意图，借提示提取记忆](figures/11-48.png)
 
 **初阶**
 
@@ -587,6 +619,8 @@
 
 **通俗解释**　作答后马上回应。
 
+![即时反馈示意图，作答后马上回应](figures/11-49.png)
+
 **初阶**
 
 ```text
@@ -617,6 +651,8 @@
 [English](#en-p18) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　完成一组后再回应。
+
+![延迟反馈示意图，完成一组后再回应](figures/11-50.png)
 
 **初阶**
 
@@ -649,6 +685,8 @@
 
 **通俗解释**　告知结果对错。
 
+![结果反馈示意图，告知结果对错](figures/11-51.png)
+
 **初阶**
 
 ```text
@@ -680,6 +718,8 @@
 
 **通俗解释**　指出动作怎样完成。
 
+![过程反馈示意图，指出动作怎样完成](figures/11-52.png)
+
 **初阶**
 
 ```text
@@ -710,6 +750,8 @@
 [English](#en-p21) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　对照预定标准。
+
+![效标参照示意图，对照预定标准](figures/11-53.png)
 
 **初阶**
 
@@ -743,6 +785,8 @@
 
 **通俗解释**　与同类人群比较。
 
+![常模参照示意图，与同类人群比较](figures/11-54.png)
+
 **初阶**
 
 ```text
@@ -774,6 +818,8 @@
 [English](#en-p23) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　阶段结束判断成果。
+
+![总结性评价示意图，阶段结束判断成果](figures/11-55.png)
 
 **初阶**
 
@@ -807,6 +853,8 @@
 
 **通俗解释**　用于相似任务。
 
+![近迁移示意图，用于相似任务](figures/11-56.png)
+
 **初阶**
 
 ```text
@@ -837,6 +885,8 @@
 [English](#en-p25) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　跨情境应用原理。
+
+![远迁移示意图，跨情境应用原理](figures/11-57.png)
 
 **初阶**
 
@@ -869,6 +919,8 @@
 
 **通俗解释**　觉察和调节自己的学习。
 
+![元认知示意图，觉察和调节自己的学习](figures/11-58.png)
+
 **初阶**
 
 ```text
@@ -899,6 +951,8 @@
 [English](#en-p27) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　信心与表现的差距。
+
+![校准误差示意图，信心与表现的差距](figures/11-59.png)
 
 **初阶**
 
@@ -932,6 +986,8 @@
 
 **通俗解释**　高分挤在上限。
 
+![天花板效应示意图，高分挤在上限](figures/11-60.png)
+
 **初阶**
 
 ```text
@@ -964,6 +1020,8 @@
 
 **通俗解释**　低分挤在下限。
 
+![地板效应示意图，低分挤在下限](figures/11-61.png)
+
 **初阶**
 
 ```text
@@ -995,6 +1053,8 @@
 [English](#en-p30) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　不同人打分相符程度。
+
+![评分者一致性示意图，不同人打分相符程度](figures/11-62.png)
 
 **初阶**
 
@@ -1117,6 +1177,8 @@ Further reading　[Carnegie Mellon · Spaced practice](https://www.cmu.edu/teach
 
 **Plain meaning**　Ordered component actions.
 
+![Task chain — Ordered component actions](figures/11-33.png)
+
 **Beginner**
 
 ```text
@@ -1150,6 +1212,8 @@ and show where this rule could fail.
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Reinforcing successive approximations.
+
+![Shaping — Reinforcing successive approximations](figures/11-34.png)
 
 **Beginner**
 
@@ -1185,6 +1249,8 @@ show where this rule could fail.
 
 **Plain meaning**　Demonstrating target behavior.
 
+![Modeling — Demonstrating target behavior](figures/11-35.png)
+
 **Beginner**
 
 ```text
@@ -1218,6 +1284,8 @@ show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Verbalizing decisions.
+
+![Think-aloud — Verbalizing decisions](figures/11-36.png)
 
 **Beginner**
 
@@ -1253,6 +1321,8 @@ show where this rule could fail.
 
 **Plain meaning**　Expert modeling with coaching.
 
+![Cognitive apprenticeship — Expert modeling with coaching](figures/11-37.png)
+
 **Beginner**
 
 ```text
@@ -1286,6 +1356,8 @@ apprenticeship” and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Grouping details into units.
+
+![Chunking — Grouping details into units](figures/11-38.png)
 
 **Beginner**
 
@@ -1321,6 +1393,8 @@ show where this rule could fail.
 
 **Plain meaning**　Practicing the entire task.
 
+![Whole practice — Practicing the entire task](figures/11-39.png)
+
 **Beginner**
 
 ```text
@@ -1354,6 +1428,8 @@ and show where this rule could fail.
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Closely grouped attempts.
+
+![Massed practice — Closely grouped attempts](figures/11-40.png)
 
 **Beginner**
 
@@ -1389,6 +1465,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Varying practice conditions.
 
+![Variable practice — Varying practice conditions](figures/11-41.png)
+
 **Beginner**
 
 ```text
@@ -1422,6 +1500,8 @@ where this rule could fail.
 [中文](#zh-p10) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Practice beyond criterion.
+
+![Overlearning — Practice beyond criterion](figures/11-42.png)
 
 **Beginner**
 
@@ -1457,6 +1537,8 @@ and show where this rule could fail.
 
 **Plain meaning**　Paired visual and verbal representations.
 
+![Dual coding — Paired visual and verbal representations](figures/11-43.png)
+
 **Beginner**
 
 ```text
@@ -1490,6 +1572,8 @@ this rule could fail.
 [中文](#zh-p12) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Connecting new ideas to prior knowledge.
+
+![Elaboration — Connecting new ideas to prior knowledge](figures/11-44.png)
 
 **Beginner**
 
@@ -1525,6 +1609,8 @@ rule could fail.
 
 **Plain meaning**　Generating an answer may support memory.
 
+![Generation effect — Generating an answer may support memory](figures/11-45.png)
+
 **Beginner**
 
 ```text
@@ -1559,6 +1645,8 @@ this rule could fail.
 
 **Plain meaning**　Identifying a presented answer.
 
+![Recognition — Identifying a presented answer](figures/11-46.png)
+
 **Beginner**
 
 ```text
@@ -1591,6 +1679,8 @@ rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Recall without answer choices.
+
+![Free recall — Recall without answer choices](figures/11-47.png)
 
 **Beginner**
 
@@ -1625,6 +1715,8 @@ rule could fail.
 
 **Plain meaning**　Retrieval with a hint.
 
+![Cued recall — Retrieval with a hint](figures/11-48.png)
+
 **Beginner**
 
 ```text
@@ -1657,6 +1749,8 @@ rule could fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Response immediately after performance.
+
+![Immediate feedback — Response immediately after performance](figures/11-49.png)
 
 **Beginner**
 
@@ -1692,6 +1786,8 @@ where this rule could fail.
 
 **Plain meaning**　Feedback after a delay.
 
+![Delayed feedback — Feedback after a delay](figures/11-50.png)
+
 **Beginner**
 
 ```text
@@ -1725,6 +1821,8 @@ this rule could fail.
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Information about outcome.
+
+![Knowledge of results — Information about outcome](figures/11-51.png)
 
 **Beginner**
 
@@ -1760,6 +1858,8 @@ where this rule could fail.
 
 **Plain meaning**　Information about execution.
 
+![Knowledge of performance — Information about execution](figures/11-52.png)
+
 **Beginner**
 
 ```text
@@ -1794,6 +1894,8 @@ where this rule could fail.
 
 **Plain meaning**　Comparison with a standard.
 
+![Criterion referencing — Comparison with a standard](figures/11-53.png)
+
 **Beginner**
 
 ```text
@@ -1826,6 +1928,8 @@ the choice of “Criterion referencing” and show where this rule could fail.
 [中文](#zh-p22) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Comparison with peers.
+
+![Norm referencing — Comparison with peers](figures/11-54.png)
 
 **Beginner**
 
@@ -1861,6 +1965,8 @@ fail.
 
 **Plain meaning**　End-of-stage judgment.
 
+![Summative assessment — End-of-stage judgment](figures/11-55.png)
+
 **Beginner**
 
 ```text
@@ -1895,6 +2001,8 @@ fail.
 
 **Plain meaning**　Application to similar tasks.
 
+![Near transfer — Application to similar tasks](figures/11-56.png)
+
 **Beginner**
 
 ```text
@@ -1926,6 +2034,8 @@ of “Near transfer” and show where this rule could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Application in different contexts.
+
+![Far transfer — Application in different contexts](figures/11-57.png)
 
 **Beginner**
 
@@ -1960,6 +2070,8 @@ Explain the choice of “Far transfer” and show where this rule could fail.
 
 **Plain meaning**　Monitoring and regulating learning.
 
+![Metacognition — Monitoring and regulating learning](figures/11-58.png)
+
 **Beginner**
 
 ```text
@@ -1991,6 +2103,8 @@ of “Metacognition” and show where this rule could fail.
 [中文](#zh-p27) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Gap between confidence and accuracy.
+
+![Calibration error — Gap between confidence and accuracy](figures/11-59.png)
 
 **Beginner**
 
@@ -2025,6 +2139,8 @@ the choice of “Calibration error” and show where this rule could fail.
 
 **Plain meaning**　Scores compressed near maximum.
 
+![Ceiling effect — Scores compressed near maximum](figures/11-60.png)
+
 **Beginner**
 
 ```text
@@ -2057,6 +2173,8 @@ of “Ceiling effect” and show where this rule could fail.
 
 **Plain meaning**　Scores compressed near minimum.
 
+![Floor effect — Scores compressed near minimum](figures/11-61.png)
+
 **Beginner**
 
 ```text
@@ -2088,6 +2206,8 @@ the choice of “Floor effect” and show where this rule could fail.
 [中文](#zh-p30) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Agreement among assessors.
+
+![Inter-rater agreement — Agreement among assessors](figures/11-62.png)
 
 **Beginner**
 
