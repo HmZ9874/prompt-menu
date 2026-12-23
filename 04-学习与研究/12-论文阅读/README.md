@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../12-论文阅读.md)
 
-# 论文阅读 · 20 项分级菜单
+# 论文阅读 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t12)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t12)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 研究假设 | Research hypothesis | 可用数据检验的预期关系。 | [研究问题](01-研究问题.md#zh) |
-| 观察性研究 | Observational study | 研究者观察既有暴露或分组。 | [研究设计](02-研究设计.md#zh) |
-| 因变量 | Dependent variable | 研究试图解释或预测的结果变量。 | [指标含义](03-指标含义.md#zh) |
-| 置信区间 | Confidence interval | 按具有指定长期覆盖率的方法得到的参数区间。 | [差异与不确定性](04-差异与不确定性.md#zh) |
-| 选择偏差 | Selection bias | 进入样本或分析的方式造成系统偏差。 | [因果判断](05-因果判断.md#zh) |
-| 原始研究 | Primary study | 直接报告数据收集或分析的研究。 | [证据定位](06-证据定位.md#zh) |
-| 效应量 | Effect size | 表示差异或关联强弱的量。 | [组会表达](07-组会表达.md#zh) |
+| [研究假设](#zh-x01) | Research hypothesis | 可用数据检验的预期关系。 | [研究问题](01-研究问题.md#zh) |
+| [观察性研究](#zh-x02) | Observational study | 研究者观察既有暴露或分组。 | [研究设计](02-研究设计.md#zh) |
+| [因变量](#zh-x03) | Dependent variable | 研究试图解释或预测的结果变量。 | [指标含义](03-指标含义.md#zh) |
+| [置信区间](#zh-x04) | Confidence interval | 按具有指定长期覆盖率的方法得到的参数区间。 | [差异与不确定性](04-差异与不确定性.md#zh) |
+| [选择偏差](#zh-x05) | Selection bias | 进入样本或分析的方式造成系统偏差。 | [因果判断](05-因果判断.md#zh) |
+| [原始研究](#zh-x06) | Primary study | 直接报告数据收集或分析的研究。 | [证据定位](06-证据定位.md#zh) |
+| [效应量](#zh-x07) | Effect size | 表示差异或关联强弱的量。 | [组会表达](07-组会表达.md#zh) |
+| [协变量](#zh-x08) | Covariate | 分析中一并考虑的其他特征。 | [本页示例](#zh-x08) |
+| [缺失机制](#zh-x09) | Missingness mechanism | 决定哪些数据缺失的过程。 | [本页示例](#zh-x09) |
+| [预注册](#zh-x10) | Preregistration | 分析前公开或留存带时间戳的研究计划。 | [本页示例](#zh-x10) |
+| [稳健性检验](#zh-x11) | Robustness check | 改变合理分析设定看结论能否保持。 | [本页示例](#zh-x11) |
+| [实际意义](#zh-x12) | Practical significance | 差异是否大到值得改变做法。 | [本页示例](#zh-x12) |
 
 **延伸阅读**　[Penn State · Sampling](https://online.stat.psu.edu/stat800/Lesson03) · [Penn State · Comparative studies](https://online.stat.psu.edu/stat100/Lesson02)
 
@@ -951,6 +956,416 @@
 
 > **示例或检查点**　按时间窗组织段落。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　研究假设 · Research hypothesis
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　可用数据检验的预期关系。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。写出可检验的问题。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。写出可检验的问题。明确两组、
+分数和比较方向，不假装已预注册。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。写出可检验的问题。明确两组、
+分数和比较方向，不假装已预注册。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「研究假设」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　看完结果再写的假设不能充当事前预测。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　观察性研究 · Observational study
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　研究者观察既有暴露或分组。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。判断是否有干预分配。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。判断是否有干预分配。
+用自选一词解释研究设计。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。判断是否有干预分配。
+用自选一词解释研究设计。分列原文、推断、需查方法，改写一句不越过证据的结论。
+以「观察性研究」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　选择习惯也可能与成绩相关。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　因变量 · Dependent variable
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　研究试图解释或预测的结果变量。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。识别研究结果。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。识别研究结果。
+区分个人分数和两组均值差。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。识别研究结果。
+区分个人分数和两组均值差。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「因变量」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　测量对象和汇总量处在不同层级。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　置信区间 · Confidence interval
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按具有指定长期覆盖率的方法得到的参数区间。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。用日常话解释区间。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。用日常话解释区间。
+区分重复抽样覆盖率与学生分数分布。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。用日常话解释区间。
+区分重复抽样覆盖率与学生分数分布。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「置信区间」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　区间描述估计的不确定性，不能预测个体成绩。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　选择偏差 · Selection bias
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　进入样本或分析的方式造成系统偏差。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。检查入组过程。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。检查入组过程。
+列招募和纳入分析的未知项，另标自选造成的混杂可能。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。检查入组过程。
+列招募和纳入分析的未知项，另标自选造成的混杂可能。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「选择偏差」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　样本进入机制与组间原有差异需要分别核查。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　原始研究 · Primary study
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　直接报告数据收集或分析的研究。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。找直接分析数据的线索。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。找直接分析数据的线索。
+列出要回查的方法段和数据出处。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。找直接分析数据的线索。
+列出要回查的方法段和数据出处。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「原始研究」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　只有组均值不能证明作者亲自采集数据。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　效应量 · Effect size
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　表示差异或关联强弱的量。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。计算原始分差。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。计算原始分差。
+说明标准化分差还缺哪项离散信息。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。计算原始分差。
+说明标准化分差还缺哪项离散信息。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「效应量」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　原始单位便于解释，跨量表比较需要尺度。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　协变量 · Covariate
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　分析中一并考虑的其他特征。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。提出一个候选协变量。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。提出一个候选协变量。
+以早读前成绩为例，标明未提供。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。提出一个候选协变量。
+以早读前成绩为例，标明未提供。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「协变量」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　先前表现可能同时影响参与和结果。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　缺失机制 · Missingness mechanism
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　决定哪些数据缺失的过程。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。询问缺分原因。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。询问缺分原因。
+区分没报告和没测量，列追查问题。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。询问缺分原因。
+区分没报告和没测量，列追查问题。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「缺失机制」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　不同缺失过程对应不同偏差风险。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　预注册 · Preregistration
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　分析前公开或留存带时间戳的研究计划。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。查找事前计划。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。查找事前计划。
+核对主指标和分析日期，缺链接写待查。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。查找事前计划。
+核对主指标和分析日期，缺链接写待查。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「预注册」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　先后顺序能区分预定分析与探索。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　稳健性检验 · Robustness check
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　改变合理分析设定看结论能否保持。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。设计替代分析。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。设计替代分析。
+建议比较调整基线前后的结果，列需补的数据。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。设计替代分析。
+建议比较调整基线前后的结果，列需补的数据。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「稳健性检验」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　依赖特定设定的结论需要更谨慎。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　实际意义 · Practical significance
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　差异是否大到值得改变做法。
+
+**初阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。讨论四分有多重要。
+```
+
+**中阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。讨论四分有多重要。
+假设关心五分提升，把估计和区间与五分比较。
+```
+
+**高阶**
+
+```text
+模拟论文称40名自选早读的学生均分78，另40名未早读学生均分74，
+报告均值差的95%置信区间为1到7分，未报基线。讨论四分有多重要。
+假设关心五分提升，把估计和区间与五分比较。分列原文、推断、需查方法，
+改写一句不越过证据的结论。以「实际意义」为重点，解释一处判断及其依据。
+```
+
+**研究者为什么这样做**　排除零和超过实际门槛是两个问题。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../12-论文阅读.md)
 
 ---
@@ -961,9 +1376,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../12-论文阅读.md#english)
 
-# Reading papers · 20 choices at three levels
+# Reading papers · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t12)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t12)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1006,17 +1421,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Research hypothesis | 研究假设 | Expected relationship that data can test. | [Research question](01-研究问题.md#english) |
-| Observational study | 观察性研究 | Researchers observe existing exposures or groups. | [Study design](02-研究设计.md#english) |
-| Dependent variable | 因变量 | Outcome to explain or predict. | [Outcome measures](03-指标含义.md#english) |
-| Confidence interval | 置信区间 | Parameter interval from a procedure with stated long-run coverage. | [Differences and uncertainty](04-差异与不确定性.md#english) |
-| Selection bias | 选择偏差 | Systematic distortion from entry into a sample or analysis. | [Causal reasoning](05-因果判断.md#english) |
-| Primary study | 原始研究 | Study reporting original data collection or analysis. | [Tracing evidence](06-证据定位.md#english) |
-| Effect size | 效应量 | Measure of the magnitude of a difference or association. | [Journal club](07-组会表达.md#english) |
+| [Research hypothesis](#en-x01) | 研究假设 | Expected relationship that data can test. | [Research question](01-研究问题.md#english) |
+| [Observational study](#en-x02) | 观察性研究 | Researchers observe existing exposures or groups. | [Study design](02-研究设计.md#english) |
+| [Dependent variable](#en-x03) | 因变量 | Outcome to explain or predict. | [Outcome measures](03-指标含义.md#english) |
+| [Confidence interval](#en-x04) | 置信区间 | Parameter interval from a procedure with stated long-run coverage. | [Differences and uncertainty](04-差异与不确定性.md#english) |
+| [Selection bias](#en-x05) | 选择偏差 | Systematic distortion from entry into a sample or analysis. | [Causal reasoning](05-因果判断.md#english) |
+| [Primary study](#en-x06) | 原始研究 | Study reporting original data collection or analysis. | [Tracing evidence](06-证据定位.md#english) |
+| [Effect size](#en-x07) | 效应量 | Measure of the magnitude of a difference or association. | [Journal club](07-组会表达.md#english) |
+| [Covariate](#en-x08) | 协变量 | Another characteristic included in an analysis. | [Worked example](#en-x08) |
+| [Missingness mechanism](#en-x09) | 缺失机制 | The process governing which values go missing. | [Worked example](#en-x09) |
+| [Preregistration](#en-x10) | 预注册 | A time-stamped plan recorded before analysis. | [Worked example](#en-x10) |
+| [Robustness check](#en-x11) | 稳健性检验 | Checking a conclusion across reasonable analytic choices. | [Worked example](#en-x11) |
+| [Practical significance](#en-x12) | 实际意义 | Whether a difference matters enough to change practice. | [Worked example](#en-x12) |
 
 **Further reading**　[Penn State · Sampling](https://online.stat.psu.edu/stat800/Lesson03) · [Penn State · Comparative studies](https://online.stat.psu.edu/stat100/Lesson02)
 
@@ -2001,5 +2421,462 @@ narrows comparison.
 **Professional reasoning · Research reviewer**　Weights and comparable outcomes are missing. Shared percentages do not ensure common outcomes.
 
 > **Example or check**　Organize by time window.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Research hypothesis · 研究假设
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Expected relationship that data can test.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Pose a testable question.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Pose a testable question. Define groups, scores and direction
+without assuming preregistration.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Pose a testable question. Define groups, scores and direction
+without assuming preregistration. Separate reported facts, inferences and
+methods to check. Rewrite the conclusion within the evidence. Explain one
+decision about Research hypothesis and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　A retrospective hypothesis cannot serve as a prior prediction.
+
+<a id="en-x02"></a>
+
+### Extension 02　Observational study · 观察性研究
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Researchers observe existing exposures or groups.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify who assigned participation.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify who assigned participation. Use self-selection to classify
+the design.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify who assigned participation. Use self-selection to classify
+the design. Separate reported facts, inferences and methods to check. Rewrite
+the conclusion within the evidence. Explain one decision about Observational
+study and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Participation choices may relate to achievement.
+
+<a id="en-x03"></a>
+
+### Extension 03　Dependent variable · 因变量
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Outcome to explain or predict.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify the outcome.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify the outcome. Separate individual scores from the group
+contrast.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify the outcome. Separate individual scores from the group
+contrast. Separate reported facts, inferences and methods to check. Rewrite
+the conclusion within the evidence. Explain one decision about Dependent
+variable and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Measurements and summaries operate at different levels.
+
+<a id="en-x04"></a>
+
+### Extension 04　Confidence interval · 置信区间
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Parameter interval from a procedure with stated long-run coverage.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Explain the interval plainly.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Explain the interval plainly. Distinguish repeated-sampling coverage
+from a distribution of scores.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Explain the interval plainly. Distinguish repeated-sampling coverage
+from a distribution of scores. Separate reported facts, inferences and methods
+to check. Rewrite the conclusion within the evidence. Explain one decision
+about Confidence interval and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Uncertainty about a contrast does not predict individual scores.
+
+<a id="en-x05"></a>
+
+### Extension 05　Selection bias · 选择偏差
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Systematic distortion from entry into a sample or analysis.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Examine enrollment.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Examine enrollment. List recruitment and inclusion gaps and discuss
+possible self-selection confounding separately.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Examine enrollment. List recruitment and inclusion gaps and discuss
+possible self-selection confounding separately. Separate reported facts,
+inferences and methods to check. Rewrite the conclusion within the evidence.
+Explain one decision about Selection bias and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Sample selection and preexisting group differences require separate checks.
+
+<a id="en-x06"></a>
+
+### Extension 06　Primary study · 原始研究
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Study reporting original data collection or analysis.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify signs of original analysis.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify signs of original analysis. Identify methods and data
+provenance to verify.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Identify signs of original analysis. Identify methods and data
+provenance to verify. Separate reported facts, inferences and methods to
+check. Rewrite the conclusion within the evidence. Explain one decision about
+Primary study and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Group means alone do not prove firsthand collection.
+
+<a id="en-x07"></a>
+
+### Extension 07　Effect size · 效应量
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Measure of the magnitude of a difference or association.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Calculate the raw contrast.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Calculate the raw contrast. Identify missing spread information for
+a standardized contrast.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Calculate the raw contrast. Identify missing spread information for
+a standardized contrast. Separate reported facts, inferences and methods to
+check. Rewrite the conclusion within the evidence. Explain one decision about
+Effect size and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Raw units help interpretation while cross-scale comparisons need scale information.
+
+<a id="en-x08"></a>
+
+### Extension 08　Covariate · 协变量
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Another characteristic included in an analysis.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Propose a covariate.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Propose a covariate. Use prior achievement and mark it unavailable.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Propose a covariate. Use prior achievement and mark it unavailable.
+Separate reported facts, inferences and methods to check. Rewrite the
+conclusion within the evidence. Explain one decision about Covariate and the
+evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Prior performance may relate to both participation and outcome.
+
+<a id="en-x09"></a>
+
+### Extension 09　Missingness mechanism · 缺失机制
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The process governing which values go missing.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Ask about missing scores.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Ask about missing scores. Distinguish unreported from unmeasured and
+list questions.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Ask about missing scores. Distinguish unreported from unmeasured and
+list questions. Separate reported facts, inferences and methods to check.
+Rewrite the conclusion within the evidence. Explain one decision about
+Missingness mechanism and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Bias risks depend on how values go missing.
+
+<a id="en-x10"></a>
+
+### Extension 10　Preregistration · 预注册
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A time-stamped plan recorded before analysis.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Look for a prior plan.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Look for a prior plan. Compare primary outcome and dates and flag
+any missing link.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Look for a prior plan. Compare primary outcome and dates and flag
+any missing link. Separate reported facts, inferences and methods to check.
+Rewrite the conclusion within the evidence. Explain one decision about
+Preregistration and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Timing distinguishes planned from exploratory analyses.
+
+<a id="en-x11"></a>
+
+### Extension 11　Robustness check · 稳健性检验
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Checking a conclusion across reasonable analytic choices.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Design another analysis.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Design another analysis. Propose contrasts before and after baseline
+adjustment and list needed data.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Design another analysis. Propose contrasts before and after baseline
+adjustment and list needed data. Separate reported facts, inferences and
+methods to check. Rewrite the conclusion within the evidence. Explain one
+decision about Robustness check and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Specification-dependent findings require caution.
+
+<a id="en-x12"></a>
+
+### Extension 12　Practical significance · 实际意义
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Whether a difference matters enough to change practice.
+
+**Beginner**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Discuss whether four points matter.
+```
+
+**Intermediate**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Discuss whether four points matter. Compare estimate and interval
+with a hypothetical five-point threshold.
+```
+
+**Advanced**
+
+```text
+Mock paper. Forty students chose morning reading and averaged 78. Forty others
+averaged 74. Reported 95% CI for the difference is 1 to 7 points. No baseline
+reported. Discuss whether four points matter. Compare estimate and interval
+with a hypothetical five-point threshold. Separate reported facts, inferences
+and methods to check. Rewrite the conclusion within the evidence. Explain one
+decision about Practical significance and the evidence behind it.
+```
+
+**Professional reasoning · Researcher**　Excluding zero and clearing a useful threshold are distinct questions.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../12-论文阅读.md#english)
