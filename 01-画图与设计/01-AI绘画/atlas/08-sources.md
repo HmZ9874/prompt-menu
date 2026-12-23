@@ -1,0 +1,1093 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[景别](07-shots.md) · [全部选项](README.md) · [布光与方向](09-lighting.md)
+
+# 08　光源与时段
+
+哪些表面告诉观众光从哪里来？
+
+**区分一天中的时刻**　[清晨薄雾](#zh-08-01) · [阴雨白天](#zh-08-02) · [雨后放晴](#zh-08-03) · [黄昏金色时刻](#zh-08-04) · [日落后的蓝调时刻](#zh-08-05) · [深夜](#zh-08-06)
+
+**让光源有物理依据**　[阴天天光](#zh-08-07) · [店内窗光](#zh-08-08) · [钨丝灯泡](#zh-08-09) · [路灯](#zh-08-10) · [车灯](#zh-08-11) · [霓虹灯](#zh-08-12) · [闪光灯](#zh-08-13) · [反射补光](#zh-08-14) · [自然直射光](#zh-08-15) · [环境光](#zh-08-16)
+
+## 河口的白色渡船
+
+把白船当测光参照，分别看船体阴影、天际亮度和灯光倒影。要卖船身涂料时用阴天辨色，海报强调航程结束时用蓝调和舱灯。
+
+> 高光、投影和天空要像同一时刻。想比较时段就固定船位。
+
+<a id="zh-08-01"></a>
+
+### 08-01　清晨薄雾
+
+[English](#en-08-01) · [本章目录](#zh)
+
+**怎么选**　远山淡去，舱灯未熄。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
+
+**初阶**
+
+```text
+清晨薄雾。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+清晨薄雾。河口的白色渡船。远山淡去，舱灯未熄。
+```
+
+**高阶**
+
+```text
+清晨薄雾。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+远山淡去，舱灯未熄。船头线条清楚，船尾融入淡粉灰雾，水面反差极低。
+```
+
+**专业判断**　清晰度差异提示雾深。薄雾让远处对比下降，近灯仍有辨识度，适合表现未完全苏醒的港口。
+
+**调整与取舍**　像白屏就恢复船头暗线。
+
+<a id="zh-08-02"></a>
+
+### 08-02　阴雨白天
+
+[English](#en-08-02) · [本章目录](#zh)
+
+**怎么选**　船体受光均匀，水面泛银。想换成「云隙亮光只打中船头」，看[雨后放晴](08-sources.md#zh-08-03)。
+
+**初阶**
+
+```text
+阴雨白天。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+阴雨白天。河口的白色渡船。船体受光均匀，水面泛银。
+```
+
+**高阶**
+
+```text
+阴雨白天。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+船体受光均匀，水面泛银。舷窗下只有浅影，白漆仍有板缝，雨点打散亮面。
+```
+
+**专业判断**　大面积天空软化投影。水面映亮天，白船靠暗窗定位，窗户不宜与船体同亮。
+
+**调整与取舍**　太平就加深舱内。
+
+<a id="zh-08-03"></a>
+
+### 08-03　雨后放晴
+
+[English](#en-08-03) · [本章目录](#zh)
+
+**怎么选**　云隙亮光只打中船头。想换成「船体受光均匀，水面泛银」，看[阴雨白天](08-sources.md#zh-08-02)。
+
+**初阶**
+
+```text
+雨后放晴。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+雨后放晴。河口的白色渡船。云隙亮光只打中船头。
+```
+
+**高阶**
+
+```text
+雨后放晴。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+云隙亮光只打中船头。亮区延伸到近水，船尾和山体仍冷，水汽逐渐散去。
+```
+
+**专业判断**　局部明暗说明云层开口。一束光只覆盖部分水面，留下阴雨刚过去的证据。
+
+**调整与取舍**　若像舞台灯就柔化光区边缘。
+
+<a id="zh-08-04"></a>
+
+### 08-04　黄昏金色时刻
+
+[English](#en-08-04) · [本章目录](#zh)
+
+**怎么选**　低角度夕阳擦过船身。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
+
+**初阶**
+
+```text
+黄昏金色时刻。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+黄昏金色时刻。河口的白色渡船。低角度夕阳擦过船身。
+```
+
+**高阶**
+
+```text
+黄昏金色时刻。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+低角度夕阳擦过船身。护栏长影斜穿甲板，水上金带对准落日，背光白漆偏冷。
+```
+
+**专业判断**　长影说明太阳低。让护栏长影与太阳方向一致，可以用投影证明低角度照明。
+
+**调整与取舍**　若全黄，恢复阴面中性色。
+
+<a id="zh-08-05"></a>
+
+### 08-05　日落后的蓝调时刻
+
+[English](#en-08-05) · [本章目录](#zh)
+
+**怎么选**　深蓝天空下亮起暖舱灯。想换成「低角度夕阳擦过船身」，看[黄昏金色时刻](08-sources.md#zh-08-04)。
+
+**初阶**
+
+```text
+日落后的蓝调时刻。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+日落后的蓝调时刻。河口的白色渡船。深蓝天空下亮起暖舱灯。
+```
+
+**高阶**
+
+```text
+日落后的蓝调时刻。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+深蓝天空下亮起暖舱灯。山脊比天空暗一档，河面保留蓝色，窗下倒影短而断续。
+```
+
+**专业判断**　天空尚有亮度才像薄暮。冷天光与暖窗同时可读的时间感来自二者亮度接近。
+
+**调整与取舍**　发黑时抬高天际。
+
+<a id="zh-08-06"></a>
+
+### 08-06　深夜
+
+[English](#en-08-06) · [本章目录](#zh)
+
+**怎么选**　靠航灯辨认船身。想换成「深蓝天空下亮起暖舱灯」，看[日落后的蓝调时刻](08-sources.md#zh-08-05)。
+
+**初阶**
+
+```text
+深夜。河口的白色渡船。
+```
+
+**中阶**
+
+```text
+深夜。河口的白色渡船。靠航灯辨认船身。
+```
+
+**高阶**
+
+```text
+深夜。河口的白色渡船。岸边远景，船上有方窗，背景山脊，水面占下半。
+靠航灯辨认船身。远山只余轮廓，几扇方窗在水里拉出碎光，船底没入暗处。
+```
+
+**专业判断**　有限亮点暗示未照到的部分。深夜的河岸缺少细节，窗下重复的倒影帮助判断船的长度。
+
+**调整与取舍**　像漂灯就补舷侧暗线。
+
+## 夜班修车师傅在车库门口
+
+50 mm 腰部以上取景，让脸与扳手同时入画。扳手会映出周边明暗块，皮肤主要呈现体积。两者若出现相反的主光方向，先撤去装饰灯再加回补光。
+
+> 按主光位置核对眼神光和金属亮边。先放一个主光，再补暗部。
+
+<a id="zh-08-07"></a>
+
+### 08-07　阴天天光
+
+[English](#en-08-07) · [本章目录](#zh)
+
+**怎么选**　门外阴天漫射光包围肩头。想换成「午后太阳穿过车库门」，看[自然直射光](08-sources.md#zh-08-15)。
+
+**初阶**
+
+```text
+阴天天光。车库门口的修车师傅。
+```
+
+**中阶**
+
+```text
+阴天天光。车库门口的修车师傅。门外阴天漫射光包围肩头。
+```
+
+**高阶**
+
+```text
+阴天天光。车库门口的修车师傅。环境人像，湿地面，手持扳手，门框落在左侧。
+门外阴天漫射光包围肩头。车库深处渐暗，眼里映一块亮天，脚下只有短接触影。
+```
+
+**专业判断**　开口大小控制室内衰减。车库越深能看到的天空越少，所以门口和后墙不该等亮。
+
+**调整与取舍**　若太暗就靠近门口。
+
+<a id="zh-08-08"></a>
+
+### 08-08　店内窗光
+
+[English](#en-08-08) · [本章目录](#zh)
+
+**怎么选**　侧窗照亮一只手。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
+
+**初阶**
+
+```text
+店内窗光。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+店内窗光。夜班修车师傅在车库门口。侧窗照亮一只手。
+```
+
+**高阶**
+
+```text
+店内窗光。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+侧窗照亮一只手。窗框影止于手肘，扳手映矩形亮条，背景隔两步降暗。
+```
+
+**专业判断**　同形反射锁定来源。受光面被窗框分割，画外光源即使没入画也能被推断。
+
+**调整与取舍**　金属乱亮就删多余灯。
+
+<a id="zh-08-09"></a>
+
+### 08-09　钨丝灯泡
+
+[English](#en-08-09) · [本章目录](#zh)
+
+**怎么选**　小灯在头顶偏左发橙光。想换成「门外一圈路灯光池」，看[路灯](08-sources.md#zh-08-10)。
+
+**初阶**
+
+```text
+钨丝灯泡。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+钨丝灯泡。夜班修车师傅在车库门口。小灯在头顶偏左发橙光。
+```
+
+**高阶**
+
+```text
+钨丝灯泡。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+小灯在头顶偏左发橙光。近手暖亮，工具架迅速变暗，鼻影向右下，灯丝仍有轮廓。
+```
+
+**专业判断**　近灯有明显距离差。灯离手很近时，后墙相对远得多，亮度很快降下来。
+
+**调整与取舍**　像黄滤镜就让远墙回灰。
+
+<a id="zh-08-10"></a>
+
+### 08-10　路灯
+
+[English](#en-08-10) · [本章目录](#zh)
+
+**怎么选**　门外一圈路灯光池。想换成「小灯在头顶偏左发橙光」，看[钨丝灯泡](08-sources.md#zh-08-09)。
+
+**初阶**
+
+```text
+路灯。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+路灯。夜班修车师傅在车库门口。门外一圈路灯光池。
+```
+
+**高阶**
+
+```text
+路灯。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+门外一圈路灯光池。头发顶端亮，眼窝暗，湿地反光延向镜头，光池外车辆隐去。
+```
+
+**专业判断**　光池定义可见范围。只在光池里显示雨线，夜色就有了可以比较的亮暗区域。
+
+**调整与取舍**　认不出脸就抬下巴。
+
+<a id="zh-08-11"></a>
+
+### 08-11　车灯
+
+[English](#en-08-11) · [本章目录](#zh)
+
+**怎么选**　低处车灯横扫裤脚。想换成「青色灯管映在湿地」，看[霓虹灯](08-sources.md#zh-08-12)。
+
+**初阶**
+
+```text
+车灯。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+车灯。夜班修车师傅在车库门口。低处车灯横扫裤脚。
+```
+
+**高阶**
+
+```text
+车灯。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+低处车灯横扫裤脚。轮胎影向墙上抬升，扳手下缘接白光，脸留在蓝暗中。
+```
+
+**专业判断**　下亮上暗暴露灯高。扳手下缘亮、上缘暗能帮助观众认出画外车灯的低位置。
+
+**调整与取舍**　光束太高就把亮区压回膝下。
+
+<a id="zh-08-12"></a>
+
+### 08-12　霓虹灯
+
+[English](#en-08-12) · [本章目录](#zh)
+
+**怎么选**　青色灯管映在湿地。想换成「低处车灯横扫裤脚」，看[车灯](08-sources.md#zh-08-11)。
+
+**初阶**
+
+```text
+霓虹灯。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+霓虹灯。夜班修车师傅在车库门口。青色灯管映在湿地。
+```
+
+**高阶**
+
+```text
+霓虹灯。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+青色灯管映在湿地。细长青线沿工具弧面折转，脸只染一侧，对侧保留自然色。
+```
+
+**专业判断**　映色随曲率变形。湿地的彩色光带可以延伸招牌形状，但在干燥地面应断开。
+
+**调整与取舍**　太艳就缩小受光区。
+
+<a id="zh-08-13"></a>
+
+### 08-13　闪光灯
+
+[English](#en-08-13) · [本章目录](#zh)
+
+**怎么选**　机顶直闪照亮近处水滴。想换成「午后太阳穿过车库门」，看[自然直射光](08-sources.md#zh-08-15)。
+
+**初阶**
+
+```text
+闪光灯。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+闪光灯。夜班修车师傅在车库门口。机顶直闪照亮近处水滴。
+```
+
+**高阶**
+
+```text
+闪光灯。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+机顶直闪照亮近处水滴。扳手有小白点，人物后墙出现紧贴的硬影，远车保持昏暗。
+```
+
+**专业判断**　短促直闪突出近物。闪光占主导的水滴清晰，远处环境光照到的物体仍可能有拖影。
+
+**调整与取舍**　反光炸白就转动扳手。
+
+<a id="zh-08-14"></a>
+
+### 08-14　反射补光
+
+[English](#en-08-14) · [本章目录](#zh)
+
+**怎么选**　右侧白墙把左窗光反回脸上。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
+
+**初阶**
+
+```text
+反射补光。夜班修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+反射补光。夜班修车师傅在车库门口。右侧白墙把左窗光反回脸上。
+```
+
+**高阶**
+
+```text
+反射补光。夜班修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+右侧白墙把左窗光反回脸上。右颊仅露少量肤纹，左侧仍最亮，不加第二道硬鼻影。
+```
+
+**专业判断**　弱补光保留主次。白墙相当于大面积弱光源，能补暗部又不制造另一套硬阴影。
+
+**调整与取舍**　脸变平就把白墙移远。
+
+<a id="zh-08-15"></a>
+
+### 08-15　自然直射光
+
+[English](#en-08-15) · [本章目录](#zh)
+
+**怎么选**　午后太阳穿过车库门。想换成「门外阴天漫射光包围肩头」，看[阴天天光](08-sources.md#zh-08-07)。
+
+**初阶**
+
+```text
+自然直射光。午后的修车师傅在车库门口。
+```
+
+**中阶**
+
+```text
+自然直射光。午后的修车师傅在车库门口。午后太阳穿过车库门。
+```
+
+**高阶**
+
+```text
+自然直射光。午后的修车师傅在车库门口。环境人像，湿地面，手持扳手，门框落在左侧。
+午后太阳穿过车库门。门沿切出斜界，手背高亮，扳手在墙上投下清楚轮廓。
+```
+
+**专业判断**　直射保留遮挡形状。门框阴影方向应与手臂投影相容，让局部高光有共同来源。
+
+**调整与取舍**　过硬时让薄帘扩散。
+
+<a id="zh-08-16"></a>
+
+### 08-16　环境光
+
+[English](#en-08-16) · [本章目录](#zh)
+
+**怎么选**　让暮色填满没有灯照的区域。想换成「右侧白墙把左窗光反回脸上」，看[反射补光](08-sources.md#zh-08-14)。
+
+**初阶**
+
+```text
+环境光。车库门口的修车师傅。
+```
+
+**中阶**
+
+```text
+环境光。车库门口的修车师傅。让暮色填满没有灯照的区域。
+```
+
+**高阶**
+
+```text
+环境光。车库门口的修车师傅。环境人像，湿地面，手持扳手，门框落在左侧。
+让暮色填满没有灯照的区域。棚下暗蓝，近街的墙略亮，金属只映出宽泛天色。
+```
+
+**专业判断**　环境光决定阴影底色。把暗部照明写清楚，后加一盏工作灯时才能判断它改变了哪里。
+
+**调整与取舍**　暗部太艳时减蓝。
+
+[景别](07-shots.md) · [全部选项](README.md) · [布光与方向](09-lighting.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Shot sizes](07-shots.md#english) · [All options](README.md#english) · [Lighting patterns and direction](09-lighting.md#english)
+
+# 08　Sources and time of day
+
+Which surfaces reveal the source?
+
+**Distinguish times of day**　[Dawn mist](#en-08-01) · [Overcast rain](#en-08-02) · [Sunbreak](#en-08-03) · [Golden hour](#en-08-04) · [Blue hour](#en-08-05) · [Deep night](#en-08-06)
+
+**Motivate the light**　[Cloudy sky](#en-08-07) · [Shop window](#en-08-08) · [Incandescent bulb](#en-08-09) · [Streetlight](#en-08-10) · [Headlights](#en-08-11) · [Neon](#en-08-12) · [Flash](#en-08-13) · [Bounce fill](#en-08-14) · [Direct sunlight](#en-08-15) · [Ambient light](#en-08-16)
+
+## A white ferry at a river mouth
+
+Read hull shadows, horizon and reflected windows against white paint. Use overcast light to show finish or blue hour and cabin lamps to suggest the journey’s end.
+
+> Match highlights, shadows and sky to one time. Fix the boat when comparing.
+
+<a id="en-08-01"></a>
+
+### 08-01　Dawn mist
+
+[中文](#zh-08-01) · [Chapter menu](#english)
+
+**Choose by effect**　Fade the ridge with cabin lights still on. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
+
+**Beginner**
+
+```text
+Dawn mist. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Dawn mist. A white ferry at a river mouth. Fade the ridge with cabin lights
+still on.
+```
+
+**Advanced**
+
+```text
+Dawn mist. A white ferry at a river mouth. Wide view from shore with square
+cabin windows, ridge behind and water below.
+Fade the ridge with cabin lights still on. Resolve the bow, lose the stern in
+rose-gray mist and flatten water contrast.
+```
+
+**Why it works**　Edge loss gives fog depth. Muted distance and a visible lamp suggest a harbor just waking.
+
+**Adjust or reconsider**　Reinstate a dark bow if blank.
+
+<a id="en-08-02"></a>
+
+### 08-02　Overcast rain
+
+[中文](#zh-08-02) · [Chapter menu](#english)
+
+**Choose by effect**　Light hull evenly over silver water. For “Break sunlight onto the bow only” try [Sunbreak](08-sources.md#en-08-03).
+
+**Beginner**
+
+```text
+Overcast rain. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Overcast rain. A white ferry at a river mouth. Light hull evenly over silver
+water.
+```
+
+**Advanced**
+
+```text
+Overcast rain. A white ferry at a river mouth. Wide view from shore with
+square cabin windows, ridge behind and water below.
+Light hull evenly over silver water. Keep shallow shadows below windows, seams
+in white paint and stippled reflections.
+```
+
+**Why it works**　Broad sky softens shadows. Dark windows locate a white hull against sky reflections.
+
+**Adjust or reconsider**　Deepen the cabin if flat.
+
+<a id="en-08-03"></a>
+
+### 08-03　Sunbreak
+
+[中文](#zh-08-03) · [Chapter menu](#english)
+
+**Choose by effect**　Break sunlight onto the bow only. For “Light hull evenly over silver water” try [Overcast rain](08-sources.md#en-08-02).
+
+**Beginner**
+
+```text
+Sunbreak. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Sunbreak. A white ferry at a river mouth. Break sunlight onto the bow only.
+```
+
+**Advanced**
+
+```text
+Sunbreak. A white ferry at a river mouth. Wide view from shore with square
+cabin windows, ridge behind and water below.
+Break sunlight onto the bow only. Extend light onto near water, keep stern and
+ridge cool in clearing vapor.
+```
+
+**Why it works**　Localized light implies a cloud gap. A limited patch of sun preserves evidence of the passing storm.
+
+**Adjust or reconsider**　Soften boundaries if theatrical.
+
+<a id="en-08-04"></a>
+
+### 08-04　Golden hour
+
+[中文](#zh-08-04) · [Chapter menu](#english)
+
+**Choose by effect**　Skim the hull with low warm sun. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
+
+**Beginner**
+
+```text
+Golden hour. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Golden hour. A white ferry at a river mouth. Skim the hull with low warm sun.
+```
+
+**Advanced**
+
+```text
+Golden hour. A white ferry at a river mouth. Wide view from shore with square
+cabin windows, ridge behind and water below.
+Skim the hull with low warm sun. Stretch rail shadows over deck, align gold
+glitter with sun and cool shaded paint.
+```
+
+**Why it works**　Long shadows signal low sun. Align rail shadows away from the sun to establish a low source.
+
+**Adjust or reconsider**　Neutralize shade if uniformly yellow.
+
+<a id="en-08-05"></a>
+
+### 08-05　Blue hour
+
+[中文](#zh-08-05) · [Chapter menu](#english)
+
+**Choose by effect**　Light warm windows under deep blue sky. For “Skim the hull with low warm sun” try [Golden hour](08-sources.md#en-08-04).
+
+**Beginner**
+
+```text
+Blue hour. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Blue hour. A white ferry at a river mouth. Light warm windows under deep blue
+sky.
+```
+
+**Advanced**
+
+```text
+Blue hour. A white ferry at a river mouth. Wide view from shore with square
+cabin windows, ridge behind and water below.
+Light warm windows under deep blue sky. Darken ridge below sky, hold river
+blue and break short warm reflections beneath windows.
+```
+
+**Why it works**　Residual sky light signals dusk. Twilight reads when cool sky and warm windows remain comparable in brightness.
+
+**Adjust or reconsider**　Lift the horizon if black.
+
+<a id="en-08-06"></a>
+
+### 08-06　Deep night
+
+[中文](#zh-08-06) · [Chapter menu](#english)
+
+**Choose by effect**　Reveal the ferry by navigation lights. For “Light warm windows under deep blue sky” try [Blue hour](08-sources.md#en-08-05).
+
+**Beginner**
+
+```text
+Deep night. A white ferry at a river mouth.
+```
+
+**Intermediate**
+
+```text
+Deep night. A white ferry at a river mouth. Reveal the ferry by navigation
+lights.
+```
+
+**Advanced**
+
+```text
+Deep night. A white ferry at a river mouth. Wide view from shore with square
+cabin windows, ridge behind and water below.
+Reveal the ferry by navigation lights. Silhouette the ridge. Break window
+streaks in water and lose the keel in darkness.
+```
+
+**Why it works**　Sparse lights imply unseen mass. Repeated reflections help estimate hull length without shore detail.
+
+**Adjust or reconsider**　Trace a dim rail if lights float.
+
+## A mechanic at a garage entrance
+
+Frame waist up around 50 mm for face and wrench. Steel mirrors its surroundings while skin reveals volume. If the keys disagree, remove decorative lamps before restoring fill.
+
+> Match catchlights and tool highlights to a single key before adding fill.
+
+<a id="en-08-07"></a>
+
+### 08-07　Cloudy sky
+
+[中文](#zh-08-07) · [Chapter menu](#english)
+
+**Choose by effect**　Wrap shoulders in overcast daylight. For “Admit afternoon sun through the opening” try [Direct sunlight](08-sources.md#en-08-15).
+
+**Beginner**
+
+```text
+Cloudy sky. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Cloudy sky. A mechanic at a garage entrance. Wrap shoulders in overcast
+daylight.
+```
+
+**Advanced**
+
+```text
+Cloudy sky. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Wrap shoulders in overcast daylight. Fade into the garage. Reflect broad sky
+in eyes and keep short contact shadows.
+```
+
+**Why it works**　Opening size shapes interior falloff. Less sky reaches deep into a garage, so the wall should be darker.
+
+**Adjust or reconsider**　Move toward the door if dim.
+
+<a id="en-08-08"></a>
+
+### 08-08　Shop window
+
+[中文](#zh-08-08) · [Chapter menu](#english)
+
+**Choose by effect**　Light one hand through a side window. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
+
+**Beginner**
+
+```text
+Shop window. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Shop window. A mechanic at a garage entrance. Light one hand through a side
+window.
+```
+
+**Advanced**
+
+```text
+Shop window. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Light one hand through a side window. End frame shadow at elbow. Reflect a
+rectangle in steel and darken the background two steps back.
+```
+
+**Why it works**　Matching reflections identify the source. A frame pattern identifies a window even when the source stays off screen.
+
+**Adjust or reconsider**　Remove extra lamps if steel sparkles.
+
+<a id="en-08-09"></a>
+
+### 08-09　Incandescent bulb
+
+[中文](#zh-08-09) · [Chapter menu](#english)
+
+**Choose by effect**　Hang an amber bulb above left. For “Pool streetlight outside the entrance” try [Streetlight](08-sources.md#en-08-10).
+
+**Beginner**
+
+```text
+Incandescent bulb. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Incandescent bulb. A mechanic at a garage entrance. Hang an amber bulb above
+left.
+```
+
+**Advanced**
+
+```text
+Incandescent bulb. A mechanic at a garage entrance. Environmental portrait on
+wet pavement, wrench in hand, jamb on the left.
+Hang an amber bulb above left. Warm the near hand. Let racks fall dark fast.
+Cast nose shadow down right and retain filament shape.
+```
+
+**Why it works**　A close bulb creates falloff. With a bulb close to the hand, the back wall is proportionally much farther away.
+
+**Adjust or reconsider**　Gray the far wall if everything turns yellow.
+
+<a id="en-08-10"></a>
+
+### 08-10　Streetlight
+
+[中文](#zh-08-10) · [Chapter menu](#english)
+
+**Choose by effect**　Pool streetlight outside the entrance. For “Hang an amber bulb above left” try [Incandescent bulb](08-sources.md#en-08-09).
+
+**Beginner**
+
+```text
+Streetlight. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Streetlight. A mechanic at a garage entrance. Pool streetlight outside the
+entrance.
+```
+
+**Advanced**
+
+```text
+Streetlight. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Pool streetlight outside the entrance. Bright crown, dark sockets, a pavement
+streak toward camera and cars fading outside the pool.
+```
+
+**Why it works**　A pool limits visibility. Streaks confined to a pool create a readable boundary in the dark.
+
+**Adjust or reconsider**　Lift the chin to recover eyes.
+
+<a id="en-08-11"></a>
+
+### 08-11　Headlights
+
+[中文](#zh-08-11) · [Chapter menu](#english)
+
+**Choose by effect**　Sweep a low beam across trouser cuffs. For “Reflect cyan tubing on wet pavement” try [Neon](08-sources.md#en-08-12).
+
+**Beginner**
+
+```text
+Headlights. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Headlights. A mechanic at a garage entrance. Sweep a low beam across trouser
+cuffs.
+```
+
+**Advanced**
+
+```text
+Headlights. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Sweep a low beam across trouser cuffs. Project tire shadow up the wall, light
+the wrench below and keep face in blue shade.
+```
+
+**Why it works**　Bottom emphasis reveals lamp height. A lit lower rim and dark top imply the low headlight position.
+
+**Adjust or reconsider**　Limit the beam below knees.
+
+<a id="en-08-12"></a>
+
+### 08-12　Neon
+
+[中文](#zh-08-12) · [Chapter menu](#english)
+
+**Choose by effect**　Reflect cyan tubing on wet pavement. For “Sweep a low beam across trouser cuffs” try [Headlights](08-sources.md#en-08-11).
+
+**Beginner**
+
+```text
+Neon. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Neon. A mechanic at a garage entrance. Reflect cyan tubing on wet pavement.
+```
+
+**Advanced**
+
+```text
+Neon. A mechanic at a garage entrance. Environmental portrait on wet pavement,
+wrench in hand, jamb on the left.
+Reflect cyan tubing on wet pavement. Bend a cyan line around the tool, tint
+one cheek and preserve skin opposite.
+```
+
+**Why it works**　Reflections follow curvature. Colored streaks can extend a sign into wet pavement and stop where dry.
+
+**Adjust or reconsider**　Narrow the tint if garish.
+
+<a id="en-08-13"></a>
+
+### 08-13　Flash
+
+[中文](#zh-08-13) · [Chapter menu](#english)
+
+**Choose by effect**　Freeze near drops with direct on-camera flash. For “Admit afternoon sun through the opening” try [Direct sunlight](08-sources.md#en-08-15).
+
+**Beginner**
+
+```text
+Flash. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Flash. A mechanic at a garage entrance. Freeze near drops with direct
+on-camera flash.
+```
+
+**Advanced**
+
+```text
+Flash. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Freeze near drops with direct on-camera flash. Pin a glint on steel, cast a
+tight hard shadow on the wall and keep distant cars dim.
+```
+
+**Why it works**　Brief frontal flash favors near objects. Flash-lit drops can freeze while ambient-lit objects still streak.
+
+**Adjust or reconsider**　Turn the wrench if clipped.
+
+<a id="en-08-14"></a>
+
+### 08-14　Bounce fill
+
+[中文](#zh-08-14) · [Chapter menu](#english)
+
+**Choose by effect**　Bounce left window light from a white wall on the right. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
+
+**Beginner**
+
+```text
+Bounce fill. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Bounce fill. A mechanic at a garage entrance. Bounce left window light from a
+white wall on the right.
+```
+
+**Advanced**
+
+```text
+Bounce fill. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Bounce left window light from a white wall on the right. Reveal slight cheek
+texture on the right. Keep left brightest without a second hard nose shadow.
+```
+
+**Why it works**　Weak fill preserves form. A pale wall acts as broad weak light without a second hard shadow system.
+
+**Adjust or reconsider**　Move the reflector away if flat.
+
+<a id="en-08-15"></a>
+
+### 08-15　Direct sunlight
+
+[中文](#zh-08-15) · [Chapter menu](#english)
+
+**Choose by effect**　Admit afternoon sun through the opening. For “Wrap shoulders in overcast daylight” try [Cloudy sky](08-sources.md#en-08-07).
+
+**Beginner**
+
+```text
+Direct sunlight. A mechanic at a garage entrance in the afternoon.
+```
+
+**Intermediate**
+
+```text
+Direct sunlight. A mechanic at a garage entrance in the afternoon. Admit
+afternoon sun through the opening.
+```
+
+**Advanced**
+
+```text
+Direct sunlight. A mechanic at a garage entrance in the afternoon.
+Environmental portrait on wet pavement, wrench in hand, jamb on the left.
+Admit afternoon sun through the opening. Cut a diagonal boundary with the
+door. Light knuckles and project a clear wrench shadow.
+```
+
+**Why it works**　Direct rays preserve cutouts. Door and arm shadows should agree on the direction of the source.
+
+**Adjust or reconsider**　Diffuse through fabric if harsh.
+
+<a id="en-08-16"></a>
+
+### 08-16　Ambient light
+
+[中文](#zh-08-16) · [Chapter menu](#english)
+
+**Choose by effect**　Fill unlit areas with dusk. For “Bounce left window light from a white wall on the right” try [Bounce fill](08-sources.md#en-08-14).
+
+**Beginner**
+
+```text
+Ambient light. A mechanic at a garage entrance.
+```
+
+**Intermediate**
+
+```text
+Ambient light. A mechanic at a garage entrance. Fill unlit areas with dusk.
+```
+
+**Advanced**
+
+```text
+Ambient light. A mechanic at a garage entrance. Environmental portrait on wet
+pavement, wrench in hand, jamb on the left.
+Fill unlit areas with dusk. Keep canopy navy and street wall lighter. Reflect
+only broad sky in metal.
+```
+
+**Why it works**　Ambient sets shadow color. Define the shadow baseline before deciding what a work lamp changes.
+
+**Adjust or reconsider**　Reduce blue if saturated.
+
+[Shot sizes](07-shots.md#english) · [All options](README.md#english) · [Lighting patterns and direction](09-lighting.md#english)

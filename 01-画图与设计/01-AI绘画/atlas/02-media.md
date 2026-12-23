@@ -1,0 +1,1298 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[艺术风格](01-art.md) · [全部选项](README.md) · [摄影风格](03-photography.md)
+
+# 02　绘画媒介
+
+怎样让画法落实到纸纹、边缘和笔触？
+
+![左到右看蓝壶的反光。水彩留纸白，油画有隆起的厚笔触，木刻靠黑白刻线分出明暗。](media.png)
+
+左到右看蓝壶的反光。水彩留纸白，油画有隆起的厚笔触，木刻靠黑白刻线分出明暗。 [生成提示词与读图说明](gallery.md)
+
+**从笔痕判断材料**　[水彩](#zh-02-01) · [油画](#zh-02-02) · [水粉](#zh-02-03) · [彩铅](#zh-02-04) · [炭笔](#zh-02-05) · [木刻版画](#zh-02-06) · [数字厚涂](#zh-02-07) · [粗笔触](#zh-02-08) · [纸张纤维](#zh-02-09)
+
+**缩小仍能看懂形状**　[钢笔淡彩](#zh-02-10) · [水墨](#zh-02-11) · [平面矢量插画](#zh-02-12) · [手绘动画](#zh-02-13) · [漫画网点](#zh-02-14) · [像素画](#zh-02-15) · [纸雕拼贴](#zh-02-16) · [黏土定格](#zh-02-17) · [3D 微缩模型](#zh-02-18) · [3D 写实渲染](#zh-02-19)
+
+## 蓝壶和一颗橘子
+
+用 50 mm 静物视角，壶把朝左。写水彩要决定哪块留纸白，写油画则决定哪里堆出物理厚度。两者混用时指定各自区域，否则高光会混成一种质感。
+
+> 观察壶肩高光和桌边。做材质练习时固定物件位置，只换媒介。
+
+<a id="zh-02-01"></a>
+
+### 02-01　水彩
+
+[English](#en-02-01) · [本章目录](#zh)
+
+**怎么选**　透明蓝洗出壶腹，留纸白。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
+
+**初阶**
+
+```text
+水彩。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+水彩。蓝壶和一颗橘子。透明蓝洗出壶腹，留纸白。
+```
+
+**高阶**
+
+```text
+水彩。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+透明蓝洗出壶腹，留纸白。趁湿接入桌影，干透后再叠壶嘴的窄暗边，橘皮用干刷点出。
+```
+
+**专业判断**　软硬边区分空气和结构。留出的纸白比后来罩染的浅色更亮，适合小面积釉面反光。
+
+**调整与取舍**　若糊，只收紧壶口。
+
+<a id="zh-02-02"></a>
+
+### 02-02　油画
+
+[English](#en-02-02) · [本章目录](#zh)
+
+**怎么选**　暗面薄涂，亮部堆颜料。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
+
+**初阶**
+
+```text
+油画。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+油画。蓝壶和一颗橘子。暗面薄涂，亮部堆颜料。
+```
+
+**高阶**
+
+```text
+油画。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+暗面薄涂，亮部堆颜料。顺着壶腹弧线运笔，用画刀横刮一道桌面反光，橘子背光面露出暖底。
+```
+
+**专业判断**　厚度捕捉侧光。壶上弧线与桌面横痕相遇，靠笔向也能区别曲面与平面。
+
+**调整与取舍**　若像奶油，把厚涂收回高光。
+
+<a id="zh-02-03"></a>
+
+### 02-03　水粉
+
+[English](#en-02-03) · [本章目录](#zh)
+
+**怎么选**　不透明色块平铺壶身。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
+
+**初阶**
+
+```text
+水粉。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+水粉。蓝壶和一颗橘子。不透明色块平铺壶身。
+```
+
+**高阶**
+
+```text
+水粉。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+不透明色块平铺壶身。用三档钴蓝切出转折，浅橙盖住底色，桌影边缘保持哑光。
+```
+
+**专业判断**　覆盖力使轮廓可重画。把连续明暗归为三档，缩到书封大小仍能读出圆度。
+
+**调整与取舍**　发灰时缩减混色次数。
+
+<a id="zh-02-04"></a>
+
+### 02-04　彩铅
+
+[English](#en-02-04) · [本章目录](#zh)
+
+**怎么选**　沿壶身交叠细线。想换成「炭粉揉出桌影，壶口用硬线」，看[炭笔](02-media.md#zh-02-05)。
+
+**初阶**
+
+```text
+彩铅。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+彩铅。蓝壶和一颗橘子。沿壶身交叠细线。
+```
+
+**高阶**
+
+```text
+彩铅。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+沿壶身交叠细线。凹处交叉排线，橘皮以点代线，亮面让纸齿透出。
+```
+
+**专业判断**　笔压影响纸纹。排线绕着体积走，比横向铺满更能说明壶腹正在转向背光面。
+
+**调整与取舍**　若像塑料，亮处减压。
+
+<a id="zh-02-05"></a>
+
+### 02-05　炭笔
+
+[English](#en-02-05) · [本章目录](#zh)
+
+**怎么选**　炭粉揉出桌影，壶口用硬线。想换成「沿壶身交叠细线」，看[彩铅](02-media.md#zh-02-04)。
+
+**初阶**
+
+```text
+炭笔。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+炭笔。蓝壶和一颗橘子。炭粉揉出桌影，壶口用硬线。
+```
+
+**高阶**
+
+```text
+炭笔。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+炭粉揉出桌影，壶口用硬线。以炭条侧锋铺暗面，可塑橡皮提亮壶肩，保留手擦的灰痕。
+```
+
+**专业判断**　提亮能在深灰里雕形。让橡皮顺着窗形提亮，高光就能反过来交代画外窗的位置。
+
+**调整与取舍**　灰成一片就把最深黑收在壶底。
+
+<a id="zh-02-06"></a>
+
+### 02-06　木刻版画
+
+[English](#en-02-06) · [本章目录](#zh)
+
+**怎么选**　黑块里刻出白色弯线。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
+
+**初阶**
+
+```text
+木刻版画。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+木刻版画。蓝壶和一颗橘子。黑块里刻出白色弯线。
+```
+
+**高阶**
+
+```text
+木刻版画。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+黑块里刻出白色弯线。壶把保留完整黑桥，橘皮短刀点刻，桌纹水平留白，不用灰阶。
+```
+
+**专业判断**　线距代替灰度。壶把是最容易被细线切断的位置，留黑能保住小尺寸剪影。
+
+**调整与取舍**　小图糊黑时扩大刀口间隔。
+
+<a id="zh-02-07"></a>
+
+### 02-07　数字厚涂
+
+[English](#en-02-07) · [本章目录](#zh)
+
+**怎么选**　用不透明方笔刷切出大面。想换成「暗面薄涂，亮部堆颜料」，看[油画](02-media.md#zh-02-02)。
+
+**初阶**
+
+```text
+数字厚涂。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+数字厚涂。蓝壶和一颗橘子。用不透明方笔刷切出大面。
+```
+
+**高阶**
+
+```text
+数字厚涂。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+用不透明方笔刷切出大面。边缘只在壶嘴和果蒂变硬，暗面保留色块交叠，取消统一描边。
+```
+
+**专业判断**　选择性硬边节省细节。画面里只留两处硬边，观众会在壶嘴和果蒂之间往返。
+
+**调整与取舍**　太光滑就停用全局涂抹。
+
+<a id="zh-02-08"></a>
+
+### 02-08　粗笔触
+
+[English](#en-02-08) · [本章目录](#zh)
+
+**怎么选**　大笔概括壶腹。想换成「用不透明方笔刷切出大面」，看[数字厚涂](02-media.md#zh-02-07)。
+
+**初阶**
+
+```text
+粗笔触。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+粗笔触。蓝壶和一颗橘子。大笔概括壶腹。
+```
+
+**高阶**
+
+```text
+粗笔触。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+大笔概括壶腹。壶盖横压两笔，壶身弧扫，果蒂留一个短促深点。
+```
+
+**专业判断**　方向提示体积。小而重的点落在大笔触旁边，比把整只橘子描细更醒目。
+
+**调整与取舍**　像乱线就统一同一平面的笔向。
+
+<a id="zh-02-09"></a>
+
+### 02-09　纸张纤维
+
+[English](#en-02-09) · [本章目录](#zh)
+
+**怎么选**　纸纹从浅色里露出来。想换成「透明蓝洗出壶腹，留纸白」，看[水彩](02-media.md#zh-02-01)。
+
+**初阶**
+
+```text
+纸张纤维。蓝壶和一颗橘子。
+```
+
+**中阶**
+
+```text
+纸张纤维。蓝壶和一颗橘子。纸纹从浅色里露出来。
+```
+
+**高阶**
+
+```text
+纸张纤维。蓝壶和一颗橘子。方形静物，窗光从左侧落在木桌上，壶嘴朝右。
+纸纹从浅色里露出来。壶身薄色断在纸面凸点上，浓色压住纤维，纸纹尺度全幅一致。
+```
+
+**专业判断**　纸纹属于承载面。纤维不会随壶腹透视缩短，这一点能区分纸纹和釉面纹路。
+
+**调整与取舍**　若浮在物体上，降低深色区纹理。
+
+## 竹桥上的红伞
+
+正侧面能保留红伞的拱形。小图靠负形辨识，微缩摄影还要露出底座或支撑物。若要做图标，舍弃接缝和制作痕迹，保留伞面与桥之间的间隙。
+
+> 检查缩小后伞和桥是否粘连。要表现细腻皮肤时换近景写实。
+
+<a id="zh-02-10"></a>
+
+### 02-10　钢笔淡彩
+
+[English](#en-02-10) · [本章目录](#zh)
+
+**怎么选**　黑线搭桥，伞面上一层红。想换成「浓墨桥墩，留白作水」，看[水墨](02-media.md#zh-02-11)。
+
+**初阶**
+
+```text
+钢笔淡彩。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+钢笔淡彩。竹桥上的红伞。黑线搭桥，伞面上一层红。
+```
+
+**高阶**
+
+```text
+钢笔淡彩。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+黑线搭桥，伞面上一层红。近处竹节加重，远岸断线，水彩略过轮廓，水面只留短横线。
+```
+
+**专业判断**　线负责结构，色负责注意力。让墨线承担桥的连接关系，即使淡彩少许出界也不会失去结构。
+
+**调整与取舍**　拥挤就撤去远岸排线。
+
+<a id="zh-02-11"></a>
+
+### 02-11　水墨
+
+[English](#en-02-11) · [本章目录](#zh)
+
+**怎么选**　浓墨桥墩，留白作水。想换成「黑线搭桥，伞面上一层红」，看[钢笔淡彩](02-media.md#zh-02-10)。
+
+**初阶**
+
+```text
+水墨。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+水墨。竹桥上的红伞。浓墨桥墩，留白作水。
+```
+
+**高阶**
+
+```text
+水墨。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+浓墨桥墩，留白作水。枯笔擦竹，湿墨洇远岸，伞面一点朱砂，水线断在雾中。
+```
+
+**专业判断**　留白由岸线界定。一小点红足以在灰墨中建立尺度，远处的空白也因此有了距离。
+
+**调整与取舍**　像空洞就添一笔涟漪。
+
+<a id="zh-02-12"></a>
+
+### 02-12　平面矢量插画
+
+[English](#en-02-12) · [本章目录](#zh)
+
+**怎么选**　半圆伞和色块桥面。想换成「用色块拼阶梯形伞沿」，看[像素画](02-media.md#zh-02-15)。
+
+**初阶**
+
+```text
+平面矢量插画。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+平面矢量插画。竹桥上的红伞。半圆伞和色块桥面。
+```
+
+**高阶**
+
+```text
+平面矢量插画。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+半圆伞和色块桥面。伞柄和栏杆错开，限制四色，缩小仍能分清两者，边缘干净。
+```
+
+**专业判断**　负形让剪影可读。标志缩小时先消失的是窄缝，设计时可先在纯黑轮廓里测试。
+
+**调整与取舍**　粘连就加宽间隙。
+
+<a id="zh-02-13"></a>
+
+### 02-13　手绘动画
+
+[English](#en-02-13) · [本章目录](#zh)
+
+**怎么选**　伞用两档平涂，背景手绘。想换成「桥下阴影铺网点」，看[漫画网点](02-media.md#zh-02-14)。
+
+**初阶**
+
+```text
+手绘动画。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+手绘动画。竹桥上的红伞。伞用两档平涂，背景手绘。
+```
+
+**高阶**
+
+```text
+手绘动画。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+伞用两档平涂，背景手绘。伞骨跟随弧面，水滴甩向右侧，背景笔触柔和，动作外轮廓利落。
+```
+
+**专业判断**　前后层复杂度不同便于读动作。甩出的水滴表示前一拍伞刚转过，静止画面也能带出动作。
+
+**调整与取舍**　杂乱先减背景线。
+
+<a id="zh-02-14"></a>
+
+### 02-14　漫画网点
+
+[English](#en-02-14) · [本章目录](#zh)
+
+**怎么选**　桥下阴影铺网点。想换成「半圆伞和色块桥面」，看[平面矢量插画](02-media.md#zh-02-12)。
+
+**初阶**
+
+```text
+漫画网点。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+漫画网点。竹桥上的红伞。桥下阴影铺网点。
+```
+
+**高阶**
+
+```text
+漫画网点。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+桥下阴影铺网点。只用两档点密度，伞沿粗线，亮面留白，远岸用细线。
+```
+
+**专业判断**　密度形成灰阶。网点负责明暗，主轮廓负责形状，两者同时加重会堵住小面积高光。
+
+**调整与取舍**　缩放出波纹时改大点距。
+
+<a id="zh-02-15"></a>
+
+### 02-15　像素画
+
+[English](#en-02-15) · [本章目录](#zh)
+
+**怎么选**　用色块拼阶梯形伞沿。想换成「半圆伞和色块桥面」，看[平面矢量插画](02-media.md#zh-02-12)。
+
+**初阶**
+
+```text
+像素画。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+像素画。竹桥上的红伞。用色块拼阶梯形伞沿。
+```
+
+**高阶**
+
+```text
+像素画。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+用色块拼阶梯形伞沿。统一方格，桥面三档色，水光用孤立亮格，不做平滑插值。
+```
+
+**专业判断**　格距一致让斜线有节奏。亮格四周需要几格暗色才像水滴，连续亮线容易被读成栏杆。
+
+**调整与取舍**　模糊就去掉渐变。
+
+<a id="zh-02-16"></a>
+
+### 02-16　纸雕拼贴
+
+[English](#en-02-16) · [本章目录](#zh)
+
+**怎么选**　用剪纸分出桥与河岸。想换成「用软陶捏出圆钝伞尖」，看[黏土定格](02-media.md#zh-02-17)。
+
+**初阶**
+
+```text
+纸雕拼贴。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+纸雕拼贴。竹桥上的红伞。用剪纸分出桥与河岸。
+```
+
+**高阶**
+
+```text
+纸雕拼贴。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+用剪纸分出桥与河岸。纸层向右下投短影，伞面折线凸起，桥孔露出底层蓝纸。
+```
+
+**专业判断**　层间投影说明厚度。同一块纸板投影方向一致，影子越偏离边缘通常越显层间距离。
+
+**调整与取舍**　像平涂就露出切边。
+
+<a id="zh-02-17"></a>
+
+### 02-17　黏土定格
+
+[English](#en-02-17) · [本章目录](#zh)
+
+**怎么选**　用软陶捏出圆钝伞尖。想换成「桥架在桌面底座上」，看[3D 微缩模型](02-media.md#zh-02-18)。
+
+**初阶**
+
+```text
+黏土定格。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+黏土定格。竹桥上的红伞。用软陶捏出圆钝伞尖。
+```
+
+**高阶**
+
+```text
+黏土定格。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+用软陶捏出圆钝伞尖。伞柄根部留压痕，桥栏微弯，哑光表面点缀指纹。
+```
+
+**专业判断**　接缝证明手作。指纹只留在捏合处，能让人分辨制作痕迹和普通表面噪点。
+
+**调整与取舍**　像蜡就降低反光。
+
+<a id="zh-02-18"></a>
+
+### 02-18　3D 微缩模型
+
+[English](#en-02-18) · [本章目录](#zh)
+
+**怎么选**　桥架在桌面底座上。想换成「用软陶捏出圆钝伞尖」，看[黏土定格](02-media.md#zh-02-17)。
+
+**初阶**
+
+```text
+3D 微缩模型。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+3D 微缩模型。竹桥上的红伞。桥架在桌面底座上。
+```
+
+**高阶**
+
+```text
+3D 微缩模型。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+桥架在桌面底座上。露出树脂河流的侧切面，伞用细铜丝支撑，后缘轻微失焦。
+```
+
+**专业判断**　底座提供真实尺度。真实树脂切面配上假想的河水，观众能同时看到模型和模型里的空间。
+
+**调整与取舍**　像实景就露桌边。
+
+<a id="zh-02-19"></a>
+
+### 02-19　3D 写实渲染
+
+[English](#en-02-19) · [本章目录](#zh)
+
+**怎么选**　竹节、伞布和流水反光各异。想换成「桥架在桌面底座上」，看[3D 微缩模型](02-media.md#zh-02-18)。
+
+**初阶**
+
+```text
+3D 写实渲染。竹桥上的红伞。
+```
+
+**中阶**
+
+```text
+3D 写实渲染。竹桥上的红伞。竹节、伞布和流水反光各异。
+```
+
+**高阶**
+
+```text
+3D 写实渲染。竹桥上的红伞。横构图，桥从左下跨向右岸，伞停在桥中段。
+竹节、伞布和流水反光各异。竹面有细划痕，伞布透出伞骨暗影，水波切碎倒影，接缝留暗部。
+```
+
+**专业判断**　粗糙度差异分开表面。同一窗光在湿竹上细长、在布上宽散，统一光源才方便比较材料。
+
+**调整与取舍**　塑料感重时先减布面高光。
+
+[艺术风格](01-art.md) · [全部选项](README.md) · [摄影风格](03-photography.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Art direction](01-art.md#english) · [All options](README.md#english) · [Photographic approaches](03-photography.md#english)
+
+# 02　Media and mark making
+
+How do edges, surfaces and marks reveal the medium?
+
+![Read the pot left to right. Watercolor reserves paper, oils build ridges, and woodcut separates light with black and white marks.](media.png)
+
+Read the pot left to right. Watercolor reserves paper, oils build ridges, and woodcut separates light with black and white marks. [Generation prompts and reading notes](gallery.md#english)
+
+**Recognize the medium by its marks**　[Watercolor](#en-02-01) · [Oil painting](#en-02-02) · [Gouache](#en-02-03) · [Colored pencil](#en-02-04) · [Charcoal](#en-02-05) · [Woodcut](#en-02-06) · [Digital painting](#en-02-07) · [Broad strokes](#en-02-08) · [Paper fibers](#en-02-09)
+
+**Keep shapes readable when small**　[Ink and wash](#en-02-10) · [Chinese ink painting](#en-02-11) · [Flat vector illustration](#en-02-12) · [Hand-drawn animation still](#en-02-13) · [Comic halftone](#en-02-14) · [Pixel art](#en-02-15) · [Layered cut paper](#en-02-16) · [Clay stop-motion still](#en-02-17) · [Miniature diorama](#en-02-18) · [Realistic 3D render](#en-02-19)
+
+## A blue teapot and a tangerine
+
+Use a 50 mm still-life view with the handle left. Reserve paper for watercolor highlights or raise the paint for oils. Assign each medium a region in mixed work so highlights stay distinct.
+
+> Watch the shoulder highlight and table edge. Hold placement constant when comparing media.
+
+<a id="en-02-01"></a>
+
+### 02-01　Watercolor
+
+[中文](#zh-02-01) · [Chapter menu](#english)
+
+**Choose by effect**　Wash in transparent blue and reserve white paper. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
+
+**Beginner**
+
+```text
+Watercolor. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Watercolor. A blue teapot and a tangerine. Wash in transparent blue and
+reserve white paper.
+```
+
+**Advanced**
+
+```text
+Watercolor. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Wash in transparent blue and reserve white paper. Bleed shadow into the damp
+wash. Glaze a narrow spout edge once dry. Drybrush the peel.
+```
+
+**Why it works**　Soft and hard edges separate atmosphere from structure. Reserved paper outshines a tinted wash, ideal for a tiny glaze glint.
+
+**Adjust or reconsider**　Sharpen just the lip if muddy.
+
+<a id="en-02-02"></a>
+
+### 02-02　Oil painting
+
+[中文](#zh-02-02) · [Chapter menu](#english)
+
+**Choose by effect**　Thin shadows and raised impasto highlights. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
+
+**Beginner**
+
+```text
+Oil painting. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Oil painting. A blue teapot and a tangerine. Thin shadows and raised impasto
+highlights.
+```
+
+**Advanced**
+
+```text
+Oil painting. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Thin shadows and raised impasto highlights. Curve strokes around the pot.
+Scrape a horizontal table glint. Expose warm ground in shaded fruit.
+```
+
+**Why it works**　Raised paint catches side light. Curved pot strokes meet flat horizontal marks so direction alone distinguishes surfaces.
+
+**Adjust or reconsider**　Restrict impasto to glints if creamy.
+
+<a id="en-02-03"></a>
+
+### 02-03　Gouache
+
+[中文](#zh-02-03) · [Chapter menu](#english)
+
+**Choose by effect**　Block the body in opaque color. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
+
+**Beginner**
+
+```text
+Gouache. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Gouache. A blue teapot and a tangerine. Block the body in opaque color.
+```
+
+**Advanced**
+
+```text
+Gouache. A blue teapot and a tangerine. Square still life on a wooden table,
+window light from the left, spout pointing right.
+Block the body in opaque color. Turn the form in three cobalt values. Cover
+the base with pale orange. Keep cast shadows matte.
+```
+
+**Why it works**　Opacity permits clean revisions. Three value families keep roundness legible on a small cover.
+
+**Adjust or reconsider**　Mix fewer pigments if chalky.
+
+<a id="en-02-04"></a>
+
+### 02-04　Colored pencil
+
+[中文](#zh-02-04) · [Chapter menu](#english)
+
+**Choose by effect**　Layer fine pencil hatching around the pot. For “Smudge the table shadow and draw a crisp rim” try [Charcoal](02-media.md#en-02-05).
+
+**Beginner**
+
+```text
+Colored pencil. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Colored pencil. A blue teapot and a tangerine. Layer fine pencil hatching
+around the pot.
+```
+
+**Advanced**
+
+```text
+Colored pencil. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Layer fine pencil hatching around the pot. Crosshatch recesses, stipple peel
+and let paper tooth show in light.
+```
+
+**Why it works**　Pressure controls visible tooth. Contour hatching shows where the body turns away from light.
+
+**Adjust or reconsider**　Use lighter pressure if plastic.
+
+<a id="en-02-05"></a>
+
+### 02-05　Charcoal
+
+[中文](#zh-02-05) · [Chapter menu](#english)
+
+**Choose by effect**　Smudge the table shadow and draw a crisp rim. For “Layer fine pencil hatching around the pot” try [Colored pencil](02-media.md#en-02-04).
+
+**Beginner**
+
+```text
+Charcoal. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Charcoal. A blue teapot and a tangerine. Smudge the table shadow and draw a
+crisp rim.
+```
+
+**Advanced**
+
+```text
+Charcoal. A blue teapot and a tangerine. Square still life on a wooden table,
+window light from the left, spout pointing right.
+Smudge the table shadow and draw a crisp rim. Lay darks with the side of a
+stick. Lift the shoulder with kneaded eraser. Leave rubbed grays.
+```
+
+**Why it works**　Lifting sculpts midtones. Lift a window-shaped mark to imply a source outside the drawing.
+
+**Adjust or reconsider**　Anchor the darkest black under the pot if flat.
+
+<a id="en-02-06"></a>
+
+### 02-06　Woodcut
+
+[中文](#zh-02-06) · [Chapter menu](#english)
+
+**Choose by effect**　Carve white curves out of solid black. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
+
+**Beginner**
+
+```text
+Woodcut. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Woodcut. A blue teapot and a tangerine. Carve white curves out of solid black.
+```
+
+**Advanced**
+
+```text
+Woodcut. A blue teapot and a tangerine. Square still life on a wooden table,
+window light from the left, spout pointing right.
+Carve white curves out of solid black. Keep a black bridge at the handle, nick
+short dots into peel and cut horizontal white grain without gray.
+```
+
+**Why it works**　Spacing replaces gray. An unbroken ink bridge keeps the thin handle readable at small size.
+
+**Adjust or reconsider**　Widen cuts if the thumbnail fills in.
+
+<a id="en-02-07"></a>
+
+### 02-07　Digital painting
+
+[中文](#zh-02-07) · [Chapter menu](#english)
+
+**Choose by effect**　Block broad planes with an opaque square brush. For “Thin shadows and raised impasto highlights” try [Oil painting](02-media.md#en-02-02).
+
+**Beginner**
+
+```text
+Digital painting. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Digital painting. A blue teapot and a tangerine. Block broad planes with an
+opaque square brush.
+```
+
+**Advanced**
+
+```text
+Digital painting. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Block broad planes with an opaque square brush. Harden edges at spout and stem
+only. Overlap planes in shadow without uniform outlines.
+```
+
+**Why it works**　Selective edges ration detail. Two hard edges encourage the gaze to alternate between spout and stem.
+
+**Adjust or reconsider**　Stop global blending if slick.
+
+<a id="en-02-08"></a>
+
+### 02-08　Broad strokes
+
+[中文](#zh-02-08) · [Chapter menu](#english)
+
+**Choose by effect**　Describe the belly in broad strokes. For “Block broad planes with an opaque square brush” try [Digital painting](02-media.md#en-02-07).
+
+**Beginner**
+
+```text
+Broad strokes. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Broad strokes. A blue teapot and a tangerine. Describe the belly in broad
+strokes.
+```
+
+**Advanced**
+
+```text
+Broad strokes. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Describe the belly in broad strokes. Drag two horizontal marks across the lid.
+Sweep the belly in arcs. Dab one dark stem.
+```
+
+**Why it works**　Direction conveys volume. One dark dot beside broad strokes draws more attention than uniform detail.
+
+**Adjust or reconsider**　Align marks within each plane if chaotic.
+
+<a id="en-02-09"></a>
+
+### 02-09　Paper fibers
+
+[中文](#zh-02-09) · [Chapter menu](#english)
+
+**Choose by effect**　Expose fibers in pale pigment. For “Wash in transparent blue and reserve white paper” try [Watercolor](02-media.md#en-02-01).
+
+**Beginner**
+
+```text
+Paper fibers. A blue teapot and a tangerine.
+```
+
+**Intermediate**
+
+```text
+Paper fibers. A blue teapot and a tangerine. Expose fibers in pale pigment.
+```
+
+**Advanced**
+
+```text
+Paper fibers. A blue teapot and a tangerine. Square still life on a wooden
+table, window light from the left, spout pointing right.
+Expose fibers in pale pigment. Break pale color over raised tooth. Let dense
+pigment cover fibers. Keep grain size consistent.
+```
+
+**Why it works**　Grain belongs to the support. Paper fibers do not foreshorten with the pot, unlike glaze texture.
+
+**Adjust or reconsider**　Lower texture in dark paint if it floats.
+
+## A red umbrella on a bamboo bridge
+
+A side elevation preserves the canopy arc. Small images need gaps, while miniature photography benefits from a visible support. For an icon keep the gap over the bridge and sacrifice seams.
+
+> Check the canopy separates when small. For skin detail switch to a realistic close shot.
+
+<a id="en-02-10"></a>
+
+### 02-10　Ink and wash
+
+[中文](#zh-02-10) · [Chapter menu](#english)
+
+**Choose by effect**　Draw the bridge in ink and wash red over the canopy. For “Dark piers against untouched paper for water” try [Chinese ink painting](02-media.md#en-02-11).
+
+**Beginner**
+
+```text
+Ink and wash. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Ink and wash. A red umbrella on a bamboo bridge. Draw the bridge in ink and
+wash red over the canopy.
+```
+
+**Advanced**
+
+```text
+Ink and wash. A red umbrella on a bamboo bridge. Landscape format, bridge
+crossing from lower left to right bank, umbrella midway.
+Draw the bridge in ink and wash red over the canopy. Weight near joints, break
+distant lines, spill wash past contours and mark water with short dashes.
+```
+
+**Why it works**　Line carries structure, pigment directs attention. Ink carries the joints so wandering washes leave structure intact.
+
+**Adjust or reconsider**　Drop distant hatching if busy.
+
+<a id="en-02-11"></a>
+
+### 02-11　Chinese ink painting
+
+[中文](#zh-02-11) · [Chapter menu](#english)
+
+**Choose by effect**　Dark piers against untouched paper for water. For “Draw the bridge in ink and wash red over the canopy” try [Ink and wash](02-media.md#en-02-10).
+
+**Beginner**
+
+```text
+Chinese ink painting. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Chinese ink painting. A red umbrella on a bamboo bridge. Dark piers against
+untouched paper for water.
+```
+
+**Advanced**
+
+```text
+Chinese ink painting. A red umbrella on a bamboo bridge. Landscape format,
+bridge crossing from lower left to right bank, umbrella midway.
+Dark piers against untouched paper for water. Drag dry ink over bamboo. Bleed
+the bank into wet paper. Dot vermilion on the canopy and lose the shore in
+mist.
+```
+
+**Why it works**　Banks define the void. One red accent sets scale in gray ink and gives the void distance.
+
+**Adjust or reconsider**　Add one ripple if it reads as a hole.
+
+<a id="en-02-12"></a>
+
+### 02-12　Flat vector illustration
+
+[中文](#zh-02-12) · [Chapter menu](#english)
+
+**Choose by effect**　Build a semicircle above a flat bridge. For “Step the canopy edge in pixel clusters” try [Pixel art](02-media.md#en-02-15).
+
+**Beginner**
+
+```text
+Flat vector illustration. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Flat vector illustration. A red umbrella on a bamboo bridge. Build a
+semicircle above a flat bridge.
+```
+
+**Advanced**
+
+```text
+Flat vector illustration. A red umbrella on a bamboo bridge. Landscape format,
+bridge crossing from lower left to right bank, umbrella midway.
+Build a semicircle above a flat bridge. Offset handle and rail. Limit fills to
+four flat colors and keep a clear gap at icon size.
+```
+
+**Why it works**　Negative space preserves silhouettes. Narrow gaps close first in small logos. Test in solid black.
+
+**Adjust or reconsider**　Widen the gap if fused.
+
+<a id="en-02-13"></a>
+
+### 02-13　Hand-drawn animation still
+
+[中文](#zh-02-13) · [Chapter menu](#english)
+
+**Choose by effect**　Use two cel tones over a painted background. For “Tone the underside with dots” try [Comic halftone](02-media.md#en-02-14).
+
+**Beginner**
+
+```text
+Hand-drawn animation still. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Hand-drawn animation still. A red umbrella on a bamboo bridge. Use two cel
+tones over a painted background.
+```
+
+**Advanced**
+
+```text
+Hand-drawn animation still. A red umbrella on a bamboo bridge. Landscape
+format, bridge crossing from lower left to right bank, umbrella midway.
+Use two cel tones over a painted background. Follow canopy ribs, fling drops
+rightward and keep a clean action contour over softer brushwork.
+```
+
+**Why it works**　Different levels of complexity clarify motion. Trailing drops imply a preceding turn in a single frame.
+
+**Adjust or reconsider**　Simplify background lines first.
+
+<a id="en-02-14"></a>
+
+### 02-14　Comic halftone
+
+[中文](#zh-02-14) · [Chapter menu](#english)
+
+**Choose by effect**　Tone the underside with dots. For “Build a semicircle above a flat bridge” try [Flat vector illustration](02-media.md#en-02-12).
+
+**Beginner**
+
+```text
+Comic halftone. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Comic halftone. A red umbrella on a bamboo bridge. Tone the underside with
+dots.
+```
+
+**Advanced**
+
+```text
+Comic halftone. A red umbrella on a bamboo bridge. Landscape format, bridge
+crossing from lower left to right bank, umbrella midway.
+Tone the underside with dots. Use two dot densities, bold canopy edges, white
+highlights and fine lines on the bank.
+```
+
+**Why it works**　Density builds values. Dots carry tone while contours carry shape. Heavy use of both closes small lights.
+
+**Adjust or reconsider**　Increase dot spacing if resizing creates moiré.
+
+<a id="en-02-15"></a>
+
+### 02-15　Pixel art
+
+[中文](#zh-02-15) · [Chapter menu](#english)
+
+**Choose by effect**　Step the canopy edge in pixel clusters. For “Build a semicircle above a flat bridge” try [Flat vector illustration](02-media.md#en-02-12).
+
+**Beginner**
+
+```text
+Pixel art. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Pixel art. A red umbrella on a bamboo bridge. Step the canopy edge in pixel
+clusters.
+```
+
+**Advanced**
+
+```text
+Pixel art. A red umbrella on a bamboo bridge. Landscape format, bridge
+crossing from lower left to right bank, umbrella midway.
+Step the canopy edge in pixel clusters. Use a uniform grid, three bridge tones
+and isolated glint pixels without smoothing.
+```
+
+**Why it works**　A consistent grid gives diagonals rhythm. Dark neighbors isolate a drop. Continuous bright lines may read as rails.
+
+**Adjust or reconsider**　Drop gradients if fuzzy.
+
+<a id="en-02-16"></a>
+
+### 02-16　Layered cut paper
+
+[中文](#zh-02-16) · [Chapter menu](#english)
+
+**Choose by effect**　Cut separate paper planes for bridge and bank. For “Model a rounded clay umbrella tip” try [Clay stop-motion still](02-media.md#en-02-17).
+
+**Beginner**
+
+```text
+Layered cut paper. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Layered cut paper. A red umbrella on a bamboo bridge. Cut separate paper
+planes for bridge and bank.
+```
+
+**Advanced**
+
+```text
+Layered cut paper. A red umbrella on a bamboo bridge. Landscape format, bridge
+crossing from lower left to right bank, umbrella midway.
+Cut separate paper planes for bridge and bank. Cast short shadows down-right.
+Fold a raised canopy seam. Show blue backing through bridge gaps.
+```
+
+**Why it works**　Interlayer shadows signal thickness. Consistent shadow direction and larger offsets suggest wider gaps between paper layers.
+
+**Adjust or reconsider**　Expose cut edges if flat.
+
+<a id="en-02-17"></a>
+
+### 02-17　Clay stop-motion still
+
+[中文](#zh-02-17) · [Chapter menu](#english)
+
+**Choose by effect**　Model a rounded clay umbrella tip. For “Mount the bridge on a tabletop plinth” try [Miniature diorama](02-media.md#en-02-18).
+
+**Beginner**
+
+```text
+Clay stop-motion still. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Clay stop-motion still. A red umbrella on a bamboo bridge. Model a rounded
+clay umbrella tip.
+```
+
+**Advanced**
+
+```text
+Clay stop-motion still. A red umbrella on a bamboo bridge. Landscape format,
+bridge crossing from lower left to right bank, umbrella midway.
+Model a rounded clay umbrella tip. Press a dent at the handle joint, bow the
+rail and scatter fingerprints over matte clay.
+```
+
+**Why it works**　Seams show assembly. Prints at joined pieces read as handling marks rather than random noise.
+
+**Adjust or reconsider**　Reduce shine if waxy.
+
+<a id="en-02-18"></a>
+
+### 02-18　Miniature diorama
+
+[中文](#zh-02-18) · [Chapter menu](#english)
+
+**Choose by effect**　Mount the bridge on a tabletop plinth. For “Model a rounded clay umbrella tip” try [Clay stop-motion still](02-media.md#en-02-17).
+
+**Beginner**
+
+```text
+Miniature diorama. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Miniature diorama. A red umbrella on a bamboo bridge. Mount the bridge on a
+tabletop plinth.
+```
+
+**Advanced**
+
+```text
+Miniature diorama. A red umbrella on a bamboo bridge. Landscape format, bridge
+crossing from lower left to right bank, umbrella midway.
+Mount the bridge on a tabletop plinth. Expose a resin river cross-section,
+support the canopy with fine wire and soften the rear rim.
+```
+
+**Why it works**　The plinth sets scale. A resin edge lets viewers see the object and the landscape it represents.
+
+**Adjust or reconsider**　Reveal the table edge if life-size.
+
+<a id="en-02-19"></a>
+
+### 02-19　Realistic 3D render
+
+[中文](#zh-02-19) · [Chapter menu](#english)
+
+**Choose by effect**　Vary sheen across bamboo, fabric and water. For “Mount the bridge on a tabletop plinth” try [Miniature diorama](02-media.md#en-02-18).
+
+**Beginner**
+
+```text
+Realistic 3D render. A red umbrella on a bamboo bridge.
+```
+
+**Intermediate**
+
+```text
+Realistic 3D render. A red umbrella on a bamboo bridge. Vary sheen across
+bamboo, fabric and water.
+```
+
+**Advanced**
+
+```text
+Realistic 3D render. A red umbrella on a bamboo bridge. Landscape format,
+bridge crossing from lower left to right bank, umbrella midway.
+Vary sheen across bamboo, fabric and water. Scratch bamboo lightly, shadow
+ribs through cloth, fragment reflections in ripples and darken joints.
+```
+
+**Why it works**　Roughness separates surfaces. A shared window makes narrow bamboo glints comparable with broad fabric highlights.
+
+**Adjust or reconsider**　Reduce cloth highlights if plastic.
+
+[Art direction](01-art.md#english) · [All options](README.md#english) · [Photographic approaches](03-photography.md#english)

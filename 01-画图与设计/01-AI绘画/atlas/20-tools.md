@@ -1,0 +1,613 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[负面提示与修正](19-repairs.md) · [全部选项](README.md)
+
+# 20　模型适配
+
+同一个创意，怎样写成不同工具接受的输入？
+
+**适用范围**　以下参数仅用于标明的工具。Stable Diffusion 示例以 Hugging Face Diffusers 的 StableDiffusionPipeline 为准。实验值供对照，未逐平台实测。
+
+[OpenAI · Image prompting](https://developers.openai.com/api/docs/guides/image-prompting) · [Midjourney · Aspect ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio) · [Midjourney · No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No) · [Diffusers · Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)
+
+**让不同工具执行同一构图**　[GPT Image 文生图](#zh-20-01) · [GPT Image 参考图编辑](#zh-20-02) · [Midjourney 画幅](#zh-20-03) · [Midjourney 排除项](#zh-20-04) · [Stable Diffusion 正向提示](#zh-20-05) · [Stable Diffusion 负向提示](#zh-20-06) · [引导强度对照](#zh-20-07) · [随机种子对照](#zh-20-08)
+
+## 窗台上的蓝瓷壶
+
+比较工具时保持壶的位置、朝向、背景和比例一致。先检查轮廓是否完整，再比较质感。若使用编辑模式，先附有权使用的原图，纯文生图不自动继承原图。
+
+> 模型名是操作标签。复制内容时区分提示词、参数和操作步骤。界面与版本不同，先查本页官方文档。
+
+<a id="zh-20-01"></a>
+
+### 20-01　GPT Image 文生图
+
+[English](#en-20-01) · [本章目录](#zh)
+
+**怎么选**　画一张横向静物，光从左侧来。想换成「只把背景改为薄雾山谷」，看[GPT Image 参考图编辑](20-tools.md#zh-20-02)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。画一张横向静物，光从左侧来。
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。画一张横向静物，光从左侧来。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+画一张横向静物，光从左侧来。把壶放在左三分处，反光沿壶腹弯曲。右半边只保留浅灰墙，不加文字。
+```
+
+把提示词作为一段自然语言输入。横幅尺寸在可用输出设置里选，随后查看壶嘴是否完整。
+
+**专业判断**　自然语言交代空间关系。把用途和右侧空墙写在一起，方便下一轮只调整排版余量。
+
+**调整与取舍**　留白不足时写清哪一半空出。
+
+<a id="zh-20-02"></a>
+
+### 20-02　GPT Image 参考图编辑
+
+[English](#en-20-02) · [本章目录](#zh)
+
+**怎么选**　只把背景改为薄雾山谷。想换成「画一张横向静物，光从左侧来」，看[GPT Image 文生图](20-tools.md#zh-20-01)。
+
+**初阶**
+
+```text
+编辑所附的蓝壶照片。窗台上的蓝瓷壶。只把背景改为薄雾山谷。
+```
+
+**中阶**
+
+```text
+编辑所附的蓝壶照片。窗台上的蓝瓷壶。只把背景改为薄雾山谷。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+只把背景改为薄雾山谷。使用所附参考图，保留把手开口、原有取景和壶身反光，只在窗外出现远山。
+```
+
+先上传原图，再发送指令。检查壶盖、把手开口、接触影，漂移时退回原图。
+
+**专业判断**　列出不变量便于比对。编辑条件里区分可变背景与不可变的产品细节，复核时逐项对照。
+
+**调整与取舍**　若壶形变化，回原图缩小修改范围。
+
+<a id="zh-20-03"></a>
+
+### 20-03　Midjourney 画幅
+
+[English](#en-20-03) · [本章目录](#zh)
+
+**怎么选**　横向取景，壶放左边。想换成「窗台上只有一只壶」，看[Midjourney 排除项](20-tools.md#zh-20-04)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。横向取景，壶放左边。 --ar 3:2
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。横向取景，壶放左边。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。 --ar 3:2
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+横向取景，壶放左边。石窗台向右延伸，完整壶嘴远离裁边，右侧空墙。 --ar 3:2
+```
+
+末尾的 `--ar 3:2` 控制比例。只换成 `--ar 4:5` 再试，检查右侧留白还有多少。
+
+**专业判断**　比例决定画布边界，位置仍需文字交代。画布变窄时先让出背景空间，避免把手因居中裁切而消失。
+
+**调整与取舍**　裁边时加安全空间。
+
+<a id="zh-20-04"></a>
+
+### 20-04　Midjourney 排除项
+
+[English](#en-20-04) · [本章目录](#zh)
+
+**怎么选**　窗台上只有一只壶。想换成「横向取景，壶放左边」，看[Midjourney 画幅](20-tools.md#zh-20-03)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。窗台上只有一只壶。 --ar 3:2 --no flowers, books, lettering
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。窗台上只有一只壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。 --ar 3:2 --no flowers, books, lettering
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+窗台上只有一只壶。素色墙、空台面，壶与投影完整，窗外只有漫射天光。 --ar 3:2 --no flowers, books, lettering
+```
+
+`--no` 后各词会分别处理。只写希望移走的名词，先试去掉整段参数，再比较花和书是否减少。
+
+**专业判断**　短名词可独立排除。若排除整个短语时某个名词也是主角的一部分，排除效果可能反过来伤及主体。
+
+**调整与取舍**　若误删主体，检查排除列表是否含主体词。
+
+<a id="zh-20-05"></a>
+
+### 20-05　Stable Diffusion 正向提示
+
+[English](#en-20-05) · [本章目录](#zh)
+
+**怎么选**　蓝釉瓷壶，静物，侧光。想换成「干净的窗台，单只壶」，看[Stable Diffusion 负向提示](20-tools.md#zh-20-06)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。蓝釉瓷壶，静物，侧光。
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。蓝釉瓷壶，静物，侧光。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+蓝釉瓷壶，静物，侧光。哑光浅墙、弧状高光、清晰壶嘴、短接触影，构图偏左。
+```
+
+以上放入兼容的 `prompt` 字段。先固定模型、分辨率和随机种子。比较时只改最后一个构图要求。
+
+**专业判断**　把关键物件放在简短描述里。把主体、材质和空间关系放在同一条短描述中，便于单独替换其中一项。
+
+**调整与取舍**　风格压过产品就删装饰词。
+
+<a id="zh-20-06"></a>
+
+### 20-06　Stable Diffusion 负向提示
+
+[English](#en-20-06) · [本章目录](#zh)
+
+**怎么选**　干净的窗台，单只壶。想换成「蓝釉瓷壶，静物，侧光」，看[Stable Diffusion 正向提示](20-tools.md#zh-20-05)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。干净的窗台，单只壶。
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。干净的窗台，单只壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+干净的窗台，单只壶。壶嘴完整露出，提手与壶身间有清晰空隙，墙面无字。
+```
+
+以上是正向栏。另在兼容的 `negative_prompt` 栏试 `duplicate pot, letters, cropped spout`。仅列已观察到的错误。
+
+**专业判断**　负面栏分离已见错误。只对已经发生的错误做负面对照，才能看出该词是否也伤及产品轮廓。
+
+**调整与取舍**　若不起效先核实管线是否启用引导。
+
+<a id="zh-20-07"></a>
+
+### 20-07　引导强度对照
+
+[English](#en-20-07) · [本章目录](#zh)
+
+**怎么选**　只让壶呈蓝色。想换成「画一张左侧光静物」，看[随机种子对照](20-tools.md#zh-20-08)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。只让壶呈蓝色。
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。只让壶呈蓝色。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+只让壶呈蓝色。窗台与墙均为浅灰，壶面青蓝，最亮处仍看得见浅色釉斑。
+```
+
+在 Diffusers 的 StableDiffusionPipeline 中，固定其他设置，只比较 `guidance_scale=4` 和 `guidance_scale=7`。检查壶形、背景串色和釉斑。这是实验值。
+
+**专业判断**　引导过强可能损失质感。两版都满足构图时，比较釉面细节和边缘是否自然，比只看颜色强度更有用。
+
+**调整与取舍**　若颜色溢出，对照较低值。
+
+<a id="zh-20-08"></a>
+
+### 20-08　随机种子对照
+
+[English](#en-20-08) · [本章目录](#zh)
+
+**怎么选**　画一张左侧光静物。想换成「只让壶呈蓝色」，看[引导强度对照](20-tools.md#zh-20-07)。
+
+**初阶**
+
+```text
+窗台上的蓝瓷壶。画一张左侧光静物。
+```
+
+**中阶**
+
+```text
+窗台上的蓝瓷壶。画一张左侧光静物。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+```
+
+**高阶**
+
+```text
+窗台上的蓝瓷壶。产品静物，左窗光，右侧留白，保留壶盖与弧形提手。
+画一张左侧光静物。一束侧光沿壶腹形成窄亮弧，墙上有向右的投影，背景留白。
+```
+
+以 Diffusers 为例。每次用相同种子重新建立 generator，例如 `torch.Generator(device="cpu").manual_seed(42)`。把左光改右光并同步翻转影向。不同硬件、版本仍可能有差异。
+
+**专业判断**　锁定初始随机条件方便比较。固定种子也要固定采样流程和分辨率，否则结果差异无法只归因于光向。
+
+**调整与取舍**　换模型后相同种子不保证同图。
+
+[负面提示与修正](19-repairs.md) · [全部选项](README.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Exclusions and repairs](19-repairs.md#english) · [All options](README.md#english)
+
+# 20　Adapting to tools
+
+How do you translate one brief across tools?
+
+**Scope**　Use parameters only in their named tools. Stable Diffusion examples refer to Hugging Face Diffusers StableDiffusionPipeline. These experiments have not been run across all platforms.
+
+[OpenAI · Image prompting](https://developers.openai.com/api/docs/guides/image-prompting) · [Midjourney · Aspect ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio) · [Midjourney · No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No) · [Diffusers · Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)
+
+**Carry one layout across tools**　[GPT Image generation](#en-20-01) · [GPT Image reference edit](#en-20-02) · [Midjourney aspect ratio](#en-20-03) · [Midjourney exclusions](#en-20-04) · [Stable Diffusion positive prompt](#en-20-05) · [Stable Diffusion negative prompt](#en-20-06) · [Guidance scale test](#en-20-07) · [Seed comparison](#en-20-08)
+
+## A blue ceramic pot on a windowsill
+
+Hold placement, orientation, ground and ratio constant. Check the silhouette before texture. Attach an authorized source for edits. Text generation alone does not inherit that image.
+
+> Tool names label workflows. Separate prompt, settings and actions. Check linked documentation for your version.
+
+<a id="en-20-01"></a>
+
+### 20-01　GPT Image generation
+
+[中文](#zh-20-01) · [Chapter menu](#english)
+
+**Choose by effect**　Make a horizontal still life lit from the left. For “Replace only the background with a misty valley” try [GPT Image reference edit](20-tools.md#en-20-02).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. Make a horizontal still life lit from the
+left.
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. Make a horizontal still life lit from the
+left. Product still, left window light, copy space right, intact lid and
+curved handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Make a horizontal still life lit from the left. Place the pot on the left
+third with curved reflections. Reserve the right half for a plain gray wall
+without text.
+```
+
+Paste as prose. Select an available landscape size and check the spout.
+
+**Why it works**　Spatial language specifies layout. Link the blank wall to its use so later edits can target the margin alone.
+
+**Adjust or reconsider**　Name the empty half if cramped.
+
+<a id="en-20-02"></a>
+
+### 20-02　GPT Image reference edit
+
+[中文](#zh-20-02) · [Chapter menu](#english)
+
+**Choose by effect**　Replace only the background with a misty valley. For “Make a horizontal still life lit from the left” try [GPT Image generation](20-tools.md#en-20-01).
+
+**Beginner**
+
+```text
+Edit the supplied blue pot photograph. A blue ceramic pot on a windowsill.
+Replace only the background with a misty valley.
+```
+
+**Intermediate**
+
+```text
+Edit the supplied blue pot photograph. A blue ceramic pot on a windowsill.
+Replace only the background with a misty valley. Product still, left window
+light, copy space right, intact lid and curved handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Replace only the background with a misty valley. Use the supplied reference.
+Preserve handle opening, crop and reflections. Put hills only beyond the
+window.
+```
+
+Attach the source first. Check the lid, handle gap and contact shadow. Restart from the original if these drift.
+
+**Why it works**　Invariants allow comparison. Separate editable scenery from product invariants for review.
+
+**Adjust or reconsider**　Restart from the source with a smaller change if shape drifts.
+
+<a id="en-20-03"></a>
+
+### 20-03　Midjourney aspect ratio
+
+[中文](#zh-20-03) · [Chapter menu](#english)
+
+**Choose by effect**　Wide framing with pot on the left. For “One pot alone on the sill” try [Midjourney exclusions](20-tools.md#en-20-04).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. Wide framing with pot on the left. --ar
+3:2
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. Wide framing with pot on the left. Product
+still, left window light, copy space right, intact lid and curved handle. --ar
+3:2
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Wide framing with pot on the left. Extend stone sill to the right with
+complete spout inside frame and blank wall on the right. --ar 3:2
+```
+
+The trailing `--ar 3:2` sets aspect. Test `--ar 4:5` alone and inspect remaining space on the right.
+
+**Why it works**　Ratio sets boundaries. Give up background before losing the handle to a centered crop.
+
+**Adjust or reconsider**　State placement and add clearance if clipped.
+
+<a id="en-20-04"></a>
+
+### 20-04　Midjourney exclusions
+
+[中文](#zh-20-04) · [Chapter menu](#english)
+
+**Choose by effect**　One pot alone on the sill. For “Wide framing with pot on the left” try [Midjourney aspect ratio](20-tools.md#en-20-03).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. One pot alone on the sill. --ar 3:2 --no
+flowers, books, lettering
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. One pot alone on the sill. Product still,
+left window light, copy space right, intact lid and curved handle. --ar 3:2
+--no flowers, books, lettering
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+One pot alone on the sill. Plain wall, clear ledge, entire pot and shadow,
+diffuse sky beyond. --ar 3:2 --no flowers, books, lettering
+```
+
+Words after `--no` are interpreted independently. List unwanted nouns. Compare with a run without that parameter.
+
+**Why it works**　Independent nouns target extras. An exclusion containing part of the subject can inadvertently suppress it.
+
+**Adjust or reconsider**　Check for subject terms if it disappears.
+
+<a id="en-20-05"></a>
+
+### 20-05　Stable Diffusion positive prompt
+
+[中文](#zh-20-05) · [Chapter menu](#english)
+
+**Choose by effect**　Blue glazed pot, still life, side light. For “One pot on a clear ledge” try [Stable Diffusion negative prompt](20-tools.md#en-20-06).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. Blue glazed pot, still life, side light.
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. Blue glazed pot, still life, side light.
+Product still, left window light, copy space right, intact lid and curved
+handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Blue glazed pot, still life, side light. Matte pale wall, curved highlight,
+defined spout, short contact shadow, left-weighted composition.
+```
+
+Use the `prompt` field. Hold model, resolution and seed constant. Change only the final composition instruction.
+
+**Why it works**　A short brief keeps the product prominent. A compact subject, material and layout brief makes one-factor swaps easier.
+
+**Adjust or reconsider**　Drop decorative cues if style dominates.
+
+<a id="en-20-06"></a>
+
+### 20-06　Stable Diffusion negative prompt
+
+[中文](#zh-20-06) · [Chapter menu](#english)
+
+**Choose by effect**　One pot on a clear ledge. For “Blue glazed pot, still life, side light” try [Stable Diffusion positive prompt](20-tools.md#en-20-05).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. One pot on a clear ledge.
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. One pot on a clear ledge. Product still,
+left window light, copy space right, intact lid and curved handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+One pot on a clear ledge. Show the whole spout and a clear gap inside the
+handle against a blank wall.
+```
+
+The examples go in the positive field. Try `duplicate pot, letters, cropped spout` in a compatible `negative_prompt` field, limiting it to observed faults.
+
+**Why it works**　The negative field targets observed faults. Target observed failures to detect unwanted changes to the product outline.
+
+**Adjust or reconsider**　Check guidance support if ineffective.
+
+<a id="en-20-07"></a>
+
+### 20-07　Guidance scale test
+
+[中文](#zh-20-07) · [Chapter menu](#english)
+
+**Choose by effect**　Keep only the pot blue. For “Light the still life from the left” try [Seed comparison](20-tools.md#en-20-08).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. Keep only the pot blue.
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. Keep only the pot blue. Product still,
+left window light, copy space right, intact lid and curved handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Keep only the pot blue. Pale gray sill and wall, cyan-blue glaze with pale
+flecks visible even in highlights.
+```
+
+With Diffusers StableDiffusionPipeline compare `guidance_scale=4` and `guidance_scale=7` alone. Check shape, color spill and glaze texture. Treat these as tests.
+
+**Why it works**　Excess guidance may hurt texture. Once both compositions work, compare glaze detail and edge quality over color intensity.
+
+**Adjust or reconsider**　Compare a lower value if blue spills.
+
+<a id="en-20-08"></a>
+
+### 20-08　Seed comparison
+
+[中文](#zh-20-08) · [Chapter menu](#english)
+
+**Choose by effect**　Light the still life from the left. For “Keep only the pot blue” try [Guidance scale test](20-tools.md#en-20-07).
+
+**Beginner**
+
+```text
+A blue ceramic pot on a windowsill. Light the still life from the left.
+```
+
+**Intermediate**
+
+```text
+A blue ceramic pot on a windowsill. Light the still life from the left.
+Product still, left window light, copy space right, intact lid and curved
+handle.
+```
+
+**Advanced**
+
+```text
+A blue ceramic pot on a windowsill. Product still, left window light, copy
+space right, intact lid and curved handle.
+Light the still life from the left. Draw a thin arc of side light and a
+rightward shadow against an empty wall.
+```
+
+In Diffusers reset the generator for each run, e.g. `torch.Generator(device="cpu").manual_seed(42)`. Flip light and its shadow together. Hardware and version changes may still alter results.
+
+**Why it works**　A shared initial condition aids comparison. Hold sampling process and resolution too before attributing changes to light direction.
+
+**Adjust or reconsider**　Seeds do not guarantee matches across models.
+
+[Exclusions and repairs](19-repairs.md#english) · [All options](README.md#english)

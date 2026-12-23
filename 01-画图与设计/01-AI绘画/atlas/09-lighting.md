@@ -1,0 +1,926 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[光源与时段](08-sources.md) · [全部选项](README.md) · [光质与光效](10-quality.md)
+
+# 09　布光与方向
+
+光要落在哪一块脸上才有效？
+
+![从左到右观察暗侧脸颊。正面高光下双颊都亮，中间的伦勃朗光留下三角亮区，最右侧的分割光让半张脸进入阴影。](lighting.png)
+
+从左到右观察暗侧脸颊。正面高光下双颊都亮，中间的伦勃朗光留下三角亮区，最右侧的分割光让半张脸进入阴影。 [生成提示词与读图说明](gallery.md)
+
+**用暗颊判断光型**　[伦勃朗光](#zh-09-01) · [蝴蝶光](#zh-09-02) · [分割光](#zh-09-03) · [环形光](#zh-09-04) · [三点布光](#zh-09-05)
+
+**判断衣料与轮廓**　[顺光](#zh-09-06) · [前侧光](#zh-09-07) · [正侧光](#zh-09-08) · [侧逆光](#zh-09-09) · [逆光](#zh-09-10) · [顶光](#zh-09-11) · [底光](#zh-09-12) · [轮廓光](#zh-09-13)
+
+## 深灰衬衣的老作家
+
+固定脸的朝向，只横移主灯。环形光的鼻影和颊影分开，伦勃朗光让两者接上，分割光继续压暗背光半脸。若要正面展示妆容，优先试蝴蝶光。
+
+> 先检查鼻影是否接上颊影，再看暗侧眼睛。灯位相对脸部而定，转头后要重新判断。
+
+<a id="zh-09-01"></a>
+
+### 09-01　伦勃朗光
+
+[English](#en-09-01) · [本章目录](#zh)
+
+**怎么选**　从左前上方照脸，右眼下留三角亮区。想换成「鼻侧有短弯影，与颊影分开」，看[环形光](09-lighting.md#zh-09-04)。
+
+**初阶**
+
+```text
+伦勃朗光。深灰衬衣的老作家。
+```
+
+**中阶**
+
+```text
+伦勃朗光。深灰衬衣的老作家。从左前上方照脸，右眼下留三角亮区。
+```
+
+**高阶**
+
+```text
+伦勃朗光。深灰衬衣的老作家。黑白肩像，85 mm 视角，正面平视，深灰背景，保留自然皱纹。
+从左前上方照脸，右眼下留三角亮区。主光从侧前约45度起试，鼻影与暗颊连起来。背光侧眼球仍有微光，三角亮面不越过鼻底，弱反光保留颊纹。
+```
+
+**摄影师会怎样调灯**
+
+- 先定人物性格。老作家刚读完一封信，直视镜头，嘴角放松。拍证件照需要均匀展示五官时，换更正面的补光。
+- 再定位置。用平视肩像留下眼神和衣领，退到鼻尖和耳朵比例自然的位置。85 mm 是取景参考，脸部透视由距离决定。
+- 关掉补光先找三角。鼻影太短时把主灯稍稍升高或外移。要是右眼失去反光，把灯降低一点。两次调整之间保持脸不动。
+- 最后补暗部。白卡从远处逐步靠近，只提起眼下细纹。若三角形的界线开始消失，就退回上一步。对比图里先遮住亮侧，看看只靠暗眼还能否读出表情。
+
+**专业判断**　三角亮区在深影中保住表情。暗侧微光既保留目光，又让亮区和暗部有分界。
+
+**调整与取舍**　鼻影没接上就让灯往侧移，眼窝黑就稍降灯位。
+
+<a id="zh-09-02"></a>
+
+### 09-02　蝴蝶光
+
+[English](#en-09-02) · [本章目录](#zh)
+
+**怎么选**　主光居中高于镜头，鼻下留小蝶影。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
+
+**初阶**
+
+```text
+蝴蝶光。深灰衬衣的老作家。
+```
+
+**中阶**
+
+```text
+蝴蝶光。深灰衬衣的老作家。主光居中高于镜头，鼻下留小蝶影。
+```
+
+**高阶**
+
+```text
+蝴蝶光。深灰衬衣的老作家。黑白肩像，85 mm 视角，正面平视，深灰背景，保留自然皱纹。
+主光居中高于镜头，鼻下留小蝶影。双颧同亮，鼻下短影不碰上唇，下巴用白卡轻补，双眼都有高位亮点。
+```
+
+**专业判断**　对称光突出颧骨。灯太高会把眼窝压黑，鼻下短影和双眼亮点要同时检查。
+
+**调整与取舍**　鼻影偏斜先校正脸和灯的中轴。
+
+<a id="zh-09-03"></a>
+
+### 09-03　分割光
+
+[English](#en-09-03) · [本章目录](#zh)
+
+**怎么选**　左侧正侧光将脸分明暗两半。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
+
+**初阶**
+
+```text
+分割光。深灰衬衣的老作家。
+```
+
+**中阶**
+
+```text
+分割光。深灰衬衣的老作家。左侧正侧光将脸分明暗两半。
+```
+
+**高阶**
+
+```text
+分割光。深灰衬衣的老作家。黑白肩像，85 mm 视角，正面平视，深灰背景，保留自然皱纹。
+左侧正侧光将脸分明暗两半。鼻梁附近形成竖向明暗界，暗颊无三角光斑，只留很弱的眼神光。
+```
+
+**专业判断**　隐藏半脸增加距离感。鼻梁是面部中轴，分界沿中轴走会比斜穿脸颊更有对峙感。
+
+**调整与取舍**　要亲切就让灯向前转。
+
+<a id="zh-09-04"></a>
+
+### 09-04　环形光
+
+[English](#en-09-04) · [本章目录](#zh)
+
+**怎么选**　鼻侧有短弯影，与颊影分开。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
+
+**初阶**
+
+```text
+环形光。深灰衬衣的老作家。
+```
+
+**中阶**
+
+```text
+环形光。深灰衬衣的老作家。鼻侧有短弯影，与颊影分开。
+```
+
+**高阶**
+
+```text
+环形光。深灰衬衣的老作家。黑白肩像，85 mm 视角，正面平视，深灰背景，保留自然皱纹。
+鼻侧有短弯影，与颊影分开。主光略向左上偏，影尖朝右下，鼻翼到颊部有连续亮带。
+```
+
+**专业判断**　未闭合阴影显得开阔。鼻影与颊影之间的小亮带保留面颊宽度，适合轻松的人物访谈。
+
+**调整与取舍**　连成三角就把灯转向正面。
+
+<a id="zh-09-05"></a>
+
+### 09-05　三点布光
+
+[English](#en-09-05) · [本章目录](#zh)
+
+**怎么选**　左前主光、右侧弱补光、背后发光。想换成「从左前上方照脸，右眼下留三角亮区」，看[伦勃朗光](09-lighting.md#zh-09-01)。
+
+**初阶**
+
+```text
+三点布光。深灰衬衣的老作家。
+```
+
+**中阶**
+
+```text
+三点布光。深灰衬衣的老作家。左前主光、右侧弱补光、背后发丝光。
+```
+
+**高阶**
+
+```text
+三点布光。深灰衬衣的老作家。黑白肩像，85 mm 视角，正面平视，深灰背景，保留自然皱纹。
+左前主光、右侧弱补光、背后发丝光。主光塑出面部，补光只提暗眼，背灯绕开鼻尖，只分离右肩和灰发。
+```
+
+**专业判断**　三灯分别管体积、暗部和分离。独立调节发丝光能把灰发从灰墙中取出，又不用提亮整个背景。
+
+**调整与取舍**　出现双鼻影先柔化补光。
+
+## 穿立领外套的舞者
+
+看服装颜色用顺光，看纹理用侧光，看剪影用背光。薄纱让背光穿透，厚绒只留边光。若舞者表情也是重点，在正面加一块弱反光板。
+
+> 方向以相机为参考。先看衣领投影，再决定是否为脸补光。
+
+<a id="zh-09-06"></a>
+
+### 09-06　顺光
+
+[English](#en-09-06) · [本章目录](#zh)
+
+**怎么选**　光从镜头附近正照衣服。想换成「从右前方照亮面颊」，看[前侧光](09-lighting.md#zh-09-07)。
+
+**初阶**
+
+```text
+顺光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+顺光。穿立领外套的舞者。光从镜头附近正照衣服。
+```
+
+**高阶**
+
+```text
+顺光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+光从镜头附近正照衣服。胸前刺绣颜色完整，鼻影藏到鼻下，背景略暗。
+```
+
+**专业判断**　遮挡影少适合看图案。当光轴和观看轴接近，大部分投影藏在物体背后，适合记录图样。
+
+**调整与取舍**　缺体积就向侧移灯。
+
+<a id="zh-09-07"></a>
+
+### 09-07　前侧光
+
+[English](#en-09-07) · [本章目录](#zh)
+
+**怎么选**　从右前方照亮面颊。想换成「光从左侧贴着布料扫过」，看[正侧光](09-lighting.md#zh-09-08)。
+
+**初阶**
+
+```text
+前侧光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+前侧光。穿立领外套的舞者。从右前方照亮面颊。
+```
+
+**高阶**
+
+```text
+前侧光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+从右前方照亮面颊。衣领右亮左暗，左颊仍见肤色，鼻影向左偏。
+```
+
+**专业判断**　转折交代立体感。亮面保留颜色，暗面交代厚度，适合同时展示脸和服装。
+
+**调整与取舍**　过硬就增大光源视面积。
+
+<a id="zh-09-08"></a>
+
+### 09-08　正侧光
+
+[English](#en-09-08) · [本章目录](#zh)
+
+**怎么选**　光从左侧贴着布料扫过。想换成「从右前方照亮面颊」，看[前侧光](09-lighting.md#zh-09-07)。
+
+**初阶**
+
+```text
+正侧光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+正侧光。穿立领外套的舞者。光从左侧贴着布料扫过。
+```
+
+**高阶**
+
+```text
+正侧光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+光从左侧贴着布料扫过。凸起缝线明亮，沟槽狭暗，后幕压低两侧反光。
+```
+
+**专业判断**　掠射放大纹理。凸起会在相邻凹面留下微影，所以布纹和皮肤纹理都会被放大。
+
+**调整与取舍**　皮肤过粗就用更宽柔光。
+
+<a id="zh-09-09"></a>
+
+### 09-09　侧逆光
+
+[English](#en-09-09) · [本章目录](#zh)
+
+**怎么选**　右后光擦亮肩头和耳边。想换成「光从正后方穿透碎发」，看[逆光](09-lighting.md#zh-09-10)。
+
+**初阶**
+
+```text
+侧逆光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+侧逆光。穿立领外套的舞者。右后光擦亮肩头和耳边。
+```
+
+**高阶**
+
+```text
+侧逆光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+右后光擦亮肩头和耳边。一条亮边在下颌前停止，正面保留微弱反光，左肩沉入暗处。
+```
+
+**专业判断**　单侧亮边提示朝向。只点亮一侧能暗示舞者正在转向幕后，比完整包边更有方向。
+
+**调整与取舍**　轮廓过宽就把灯再往后移。
+
+<a id="zh-09-10"></a>
+
+### 09-10　逆光
+
+[English](#en-09-10) · [本章目录](#zh)
+
+**怎么选**　光从正后方穿透碎发。想换成「右后光擦亮肩头和耳边」，看[侧逆光](09-lighting.md#zh-09-09)。
+
+**初阶**
+
+```text
+逆光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+逆光。穿立领外套的舞者。光从正后方穿透碎发。
+```
+
+**高阶**
+
+```text
+逆光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+光从正后方穿透碎发。让头部挡住灯芯，发梢透亮，胸前只见大块明暗。
+```
+
+**专业判断**　遮光保住反差。只让碎发透光可以保住剪影，面部补得太亮会削弱匿名感。
+
+**调整与取舍**　想读表情就加正面反光板。
+
+<a id="zh-09-11"></a>
+
+### 09-11　顶光
+
+[English](#en-09-11) · [本章目录](#zh)
+
+**怎么选**　垂直光打亮头顶和肩峰。想换成「舞台脚灯从下托亮下巴」，看[底光](09-lighting.md#zh-09-12)。
+
+**初阶**
+
+```text
+顶光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+顶光。穿立领外套的舞者。垂直光打亮头顶和肩峰。
+```
+
+**高阶**
+
+```text
+顶光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+垂直光打亮头顶和肩峰。眉骨投影落入眼窝，立领在胸前压出深弧，脚边背景暗。
+```
+
+**专业判断**　上亮下暗强化骨骼。立领会挡住胸前的直射光，影子能体现服装离身体的距离。
+
+**调整与取舍**　眼神消失就让脸略抬。
+
+<a id="zh-09-12"></a>
+
+### 09-12　底光
+
+[English](#en-09-12) · [本章目录](#zh)
+
+**怎么选**　舞台脚灯从下托亮下巴。想换成「垂直光打亮头顶和肩峰」，看[顶光](09-lighting.md#zh-09-11)。
+
+**初阶**
+
+```text
+底光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+底光。穿立领外套的舞者。舞台脚灯从下托亮下巴。
+```
+
+**高阶**
+
+```text
+底光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+舞台脚灯从下托亮下巴。鼻影向上，眉间略暗，眼睛下部有小亮点，头顶保持暗色。
+```
+
+**专业判断**　反常影向制造不安。观众习惯光从上方来，鼻影翻向上方会让熟悉的脸突然陌生。
+
+**调整与取舍**　要自然就降低底光并补天光。
+
+<a id="zh-09-13"></a>
+
+### 09-13　轮廓光
+
+[English](#en-09-13) · [本章目录](#zh)
+
+**怎么选**　细光勾出肩线。想换成「右后光擦亮肩头和耳边」，看[侧逆光](09-lighting.md#zh-09-09)。
+
+**初阶**
+
+```text
+轮廓光。穿立领外套的舞者。
+```
+
+**中阶**
+
+```text
+轮廓光。穿立领外套的舞者。细光勾出肩线。
+```
+
+**高阶**
+
+```text
+轮廓光。穿立领外套的舞者。半身舞台肖像，深色幕布，肩膀斜转，脸正向镜头。
+细光勾出肩线。光只停在衣领绒毛和肩峰，避开面颊，暗幕在亮边后连续。
+```
+
+**专业判断**　亮边分离同色物。亮边只需落在主体与背景同样暗的地方，明亮背景处可省略。
+
+**调整与取舍**　像贴纸就截断部分亮线。
+
+[光源与时段](08-sources.md) · [全部选项](README.md) · [光质与光效](10-quality.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Sources and time of day](08-sources.md#english) · [All options](README.md#english) · [Light quality and effects](10-quality.md#english)
+
+# 09　Lighting patterns and direction
+
+Which part of the face should catch the light?
+
+![Watch the shaded cheek from left to right. High frontal light illuminates both cheeks, Rembrandt leaves a triangle, and split light shades half the face.](lighting.png)
+
+Watch the shaded cheek from left to right. High frontal light illuminates both cheeks, Rembrandt leaves a triangle, and split light shades half the face. [Generation prompts and reading notes](gallery.md#english)
+
+**Read a portrait pattern**　[Rembrandt lighting](#en-09-01) · [Butterfly lighting](#en-09-02) · [Split lighting](#en-09-03) · [Loop lighting](#en-09-04) · [Three-point lighting](#en-09-05)
+
+**Read cloth and contour**　[Front light](#en-09-06) · [Front-side light](#en-09-07) · [Side light](#en-09-08) · [Rear-side light](#en-09-09) · [Backlight](#en-09-10) · [Overhead light](#en-09-11) · [Underlighting](#en-09-12) · [Rim light](#en-09-13)
+
+## An older writer in a charcoal shirt
+
+Fix the pose and move the key sideways. Loop leaves nose and cheek shadows apart, Rembrandt joins them and split darkens half the face. For frontal makeup try butterfly light.
+
+> Check where nose and cheek shadows meet, then the far eye. Reassess the pattern whenever the face turns.
+
+<a id="en-09-01"></a>
+
+### 09-01　Rembrandt lighting
+
+[中文](#zh-09-01) · [Chapter menu](#english)
+
+**Choose by effect**　Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer. For “Cast a short curved nose shadow clear of the cheek shadow” try [Loop lighting](09-lighting.md#en-09-04).
+
+**Beginner**
+
+```text
+Rembrandt lighting. An older writer in a charcoal shirt.
+```
+
+**Intermediate**
+
+```text
+Rembrandt lighting. An older writer in a charcoal shirt. Light from upper
+camera left, leaving a lit triangle beneath the right eye as seen by the
+viewer.
+```
+
+**Advanced**
+
+```text
+Rembrandt lighting. An older writer in a charcoal shirt. Monochrome head and
+shoulders, 85 mm view, frontal eye level, gray backdrop, natural wrinkles.
+Light from upper camera left, leaving a lit triangle beneath the right eye as
+seen by the viewer. Start with key about 45 degrees to one side. Join nose and
+cheek shadows. Keep a glint in the far eye, end the triangle above the nose
+base and bounce faint light into the wrinkles.
+```
+
+**How a portrait photographer would adjust the setup**
+
+- Start from character. The writer has finished a letter and meets the lens with relaxed lips. For an identification portrait use more even frontal illumination.
+- Frame at eye level to keep gaze and collar. Back up until nose and ears look proportionate. The 85 mm cue guides framing while distance determines facial perspective.
+- Find the triangle without fill. For a short nose shadow raise the key slightly or move it out. Lower it if the far eye loses its catchlight. Hold the face still between adjustments.
+- Bring a white card closer until fine lines appear below the eye. Back off one step when the triangle fades. Hide the bright half in the illustration and check whether the far eye still communicates.
+
+**Why it works**　A lit cheek preserves expression in deep shade. A small catchlight preserves eye contact without dissolving the pattern.
+
+**Adjust or reconsider**　Move key sideways if shadows miss, lower it if sockets go dark.
+
+<a id="en-09-02"></a>
+
+### 09-02　Butterfly lighting
+
+[中文](#zh-09-02) · [Chapter menu](#english)
+
+**Choose by effect**　Center a high frontal key for a small butterfly shadow. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
+
+**Beginner**
+
+```text
+Butterfly lighting. An older writer in a charcoal shirt.
+```
+
+**Intermediate**
+
+```text
+Butterfly lighting. An older writer in a charcoal shirt. Center a high frontal
+key for a small butterfly shadow.
+```
+
+**Advanced**
+
+```text
+Butterfly lighting. An older writer in a charcoal shirt. Monochrome head and
+shoulders, 85 mm view, frontal eye level, gray backdrop, natural wrinkles.
+Center a high frontal key for a small butterfly shadow. Match cheek
+highlights. End the short nose shadow above the lip. Bounce under the chin and
+keep high catchlights.
+```
+
+**Why it works**　Symmetry emphasizes cheekbones. A high lamp can bury the sockets. Check nose shadow and catchlights together.
+
+**Adjust or reconsider**　Align nose and lamp if the shadow skews.
+
+<a id="en-09-03"></a>
+
+### 09-03　Split lighting
+
+[中文](#zh-09-03) · [Chapter menu](#english)
+
+**Choose by effect**　Divide the face with a light directly to the left. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
+
+**Beginner**
+
+```text
+Split lighting. An older writer in a charcoal shirt.
+```
+
+**Intermediate**
+
+```text
+Split lighting. An older writer in a charcoal shirt. Divide the face with a
+light directly to the left.
+```
+
+**Advanced**
+
+```text
+Split lighting. An older writer in a charcoal shirt. Monochrome head and
+shoulders, 85 mm view, frontal eye level, gray backdrop, natural wrinkles.
+Divide the face with a light directly to the left. Divide near the nose
+bridge. Leave the far cheek dark with only a faint eye glint.
+```
+
+**Why it works**　Half concealment creates distance. A division at the bridge feels more confrontational than an oblique cheek shadow.
+
+**Adjust or reconsider**　Bring the key forward for warmth.
+
+<a id="en-09-04"></a>
+
+### 09-04　Loop lighting
+
+[中文](#zh-09-04) · [Chapter menu](#english)
+
+**Choose by effect**　Cast a short curved nose shadow clear of the cheek shadow. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
+
+**Beginner**
+
+```text
+Loop lighting. An older writer in a charcoal shirt.
+```
+
+**Intermediate**
+
+```text
+Loop lighting. An older writer in a charcoal shirt. Cast a short curved nose
+shadow clear of the cheek shadow.
+```
+
+**Advanced**
+
+```text
+Loop lighting. An older writer in a charcoal shirt. Monochrome head and
+shoulders, 85 mm view, frontal eye level, gray backdrop, natural wrinkles.
+Cast a short curved nose shadow clear of the cheek shadow. Shift the key
+slightly up and left. Aim shadow down right and retain a lit strip from nose
+to cheek.
+```
+
+**Why it works**　Open shadows feel approachable. The lit gap keeps cheek width visible for an informal interview portrait.
+
+**Adjust or reconsider**　Rotate toward front if the triangle closes.
+
+<a id="en-09-05"></a>
+
+### 09-05　Three-point lighting
+
+[中文](#zh-09-05) · [Chapter menu](#english)
+
+**Choose by effect**　Use a front-left key, weak right fill and rear hair light. For “Light from upper camera left, leaving a lit triangle beneath the right eye as seen by the viewer” try [Rembrandt lighting](09-lighting.md#en-09-01).
+
+**Beginner**
+
+```text
+Three-point lighting. An older writer in a charcoal shirt.
+```
+
+**Intermediate**
+
+```text
+Three-point lighting. An older writer in a charcoal shirt. Use a front-left
+key, weak right fill and rear hair light.
+```
+
+**Advanced**
+
+```text
+Three-point lighting. An older writer in a charcoal shirt. Monochrome head and
+shoulders, 85 mm view, frontal eye level, gray backdrop, natural wrinkles.
+Use a front-left key, weak right fill and rear hair light. Model the face with
+key, lift the shaded eye with fill and skim gray hair and right shoulder
+without hitting the nose.
+```
+
+**Why it works**　Separate form, shadow detail and separation. An independent hair light separates gray hair without lifting the entire wall.
+
+**Adjust or reconsider**　Diffuse the fill if shadows double.
+
+## A dancer in a high collar
+
+Front light shows color, side light texture and backlight silhouette. Gauze transmits light while velvet catches edges. Add faint front bounce for expression.
+
+> Directions are camera-relative. Read the collar shadow before filling the face.
+
+<a id="en-09-06"></a>
+
+### 09-06　Front light
+
+[中文](#zh-09-06) · [Chapter menu](#english)
+
+**Choose by effect**　Light the garment from beside the camera. For “Light the cheek from front right” try [Front-side light](09-lighting.md#en-09-07).
+
+**Beginner**
+
+```text
+Front light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Front light. A dancer in a high collar. Light the garment from beside the
+camera.
+```
+
+**Advanced**
+
+```text
+Front light. A dancer in a high collar. Half-length stage portrait against
+dark curtains, shoulders turned and face forward.
+Light the garment from beside the camera. Preserve embroidery color, hide most
+nose shadow below the nose and dim the backdrop.
+```
+
+**Why it works**　Few shadows favor patterns. When light and viewing axes align, objects hide much of their own shadows.
+
+**Adjust or reconsider**　Move off axis for shape.
+
+<a id="en-09-07"></a>
+
+### 09-07　Front-side light
+
+[中文](#zh-09-07) · [Chapter menu](#english)
+
+**Choose by effect**　Light the cheek from front right. For “Rake fabric from camera left” try [Side light](09-lighting.md#en-09-08).
+
+**Beginner**
+
+```text
+Front-side light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Front-side light. A dancer in a high collar. Light the cheek from front right.
+```
+
+**Advanced**
+
+```text
+Front-side light. A dancer in a high collar. Half-length stage portrait
+against dark curtains, shoulders turned and face forward.
+Light the cheek from front right. Bright right collar, shaded left with skin
+color visible and nose shadow angled left.
+```
+
+**Why it works**　Graduation reveals form. Light preserves color while shadow describes thickness in a fashion portrait.
+
+**Adjust or reconsider**　Enlarge the apparent source if harsh.
+
+<a id="en-09-08"></a>
+
+### 09-08　Side light
+
+[中文](#zh-09-08) · [Chapter menu](#english)
+
+**Choose by effect**　Rake fabric from camera left. For “Light the cheek from front right” try [Front-side light](09-lighting.md#en-09-07).
+
+**Beginner**
+
+```text
+Side light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Side light. A dancer in a high collar. Rake fabric from camera left.
+```
+
+**Advanced**
+
+```text
+Side light. A dancer in a high collar. Half-length stage portrait against dark
+curtains, shoulders turned and face forward.
+Rake fabric from camera left. Light raised stitching, darken grooves and
+minimize curtain bounce.
+```
+
+**Why it works**　Raking light reveals relief. Raised threads cast tiny neighboring shadows that also emphasize skin texture.
+
+**Adjust or reconsider**　Broaden it if skin looks rough.
+
+<a id="en-09-09"></a>
+
+### 09-09　Rear-side light
+
+[中文](#zh-09-09) · [Chapter menu](#english)
+
+**Choose by effect**　Skim shoulder and ear from behind right. For “Send light through loose hair from directly behind” try [Backlight](09-lighting.md#en-09-10).
+
+**Beginner**
+
+```text
+Rear-side light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Rear-side light. A dancer in a high collar. Skim shoulder and ear from behind
+right.
+```
+
+**Advanced**
+
+```text
+Rear-side light. A dancer in a high collar. Half-length stage portrait against
+dark curtains, shoulders turned and face forward.
+Skim shoulder and ear from behind right. Stop a bright edge before the jaw.
+Keep faint bounce in front and lose the left shoulder.
+```
+
+**Why it works**　One edge suggests direction. One lit side suggests a turn backstage more clearly than a complete outline.
+
+**Adjust or reconsider**　Move farther behind to narrow it.
+
+<a id="en-09-10"></a>
+
+### 09-10　Backlight
+
+[中文](#zh-09-10) · [Chapter menu](#english)
+
+**Choose by effect**　Send light through loose hair from directly behind. For “Skim shoulder and ear from behind right” try [Rear-side light](09-lighting.md#en-09-09).
+
+**Beginner**
+
+```text
+Backlight. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Backlight. A dancer in a high collar. Send light through loose hair from
+directly behind.
+```
+
+**Advanced**
+
+```text
+Backlight. A dancer in a high collar. Half-length stage portrait against dark
+curtains, shoulders turned and face forward.
+Send light through loose hair from directly behind. Hide the lamp behind the
+head. Transmit light through hair and simplify the chest into broad tones.
+```
+
+**Why it works**　Blocking the lamp keeps contrast. Translucent hair preserves silhouette while excessive face fill removes anonymity.
+
+**Adjust or reconsider**　Add front bounce to read expression.
+
+<a id="en-09-11"></a>
+
+### 09-11　Overhead light
+
+[中文](#zh-09-11) · [Chapter menu](#english)
+
+**Choose by effect**　Light crown and shoulders from overhead. For “Lift the chin with footlights” try [Underlighting](09-lighting.md#en-09-12).
+
+**Beginner**
+
+```text
+Overhead light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Overhead light. A dancer in a high collar. Light crown and shoulders from
+overhead.
+```
+
+**Advanced**
+
+```text
+Overhead light. A dancer in a high collar. Half-length stage portrait against
+dark curtains, shoulders turned and face forward.
+Light crown and shoulders from overhead. Shade the sockets, arc a collar
+shadow over the chest and darken the lower backdrop.
+```
+
+**Why it works**　Top light sculpts bone. A collar blocks direct rays and its shadow suggests separation from the chest.
+
+**Adjust or reconsider**　Lift the face if eyes vanish.
+
+<a id="en-09-12"></a>
+
+### 09-12　Underlighting
+
+[中文](#zh-09-12) · [Chapter menu](#english)
+
+**Choose by effect**　Lift the chin with footlights. For “Light crown and shoulders from overhead” try [Overhead light](09-lighting.md#en-09-11).
+
+**Beginner**
+
+```text
+Underlighting. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Underlighting. A dancer in a high collar. Lift the chin with footlights.
+```
+
+**Advanced**
+
+```text
+Underlighting. A dancer in a high collar. Half-length stage portrait against
+dark curtains, shoulders turned and face forward.
+Lift the chin with footlights. Raise the nose shadow, dim the brow gap and put
+low glints in eyes beneath a dark crown.
+```
+
+**Why it works**　Reversed shadows unsettle. Reversing familiar nose shadows makes a known face uncanny.
+
+**Adjust or reconsider**　Reduce them under sky fill for realism.
+
+<a id="en-09-13"></a>
+
+### 09-13　Rim light
+
+[中文](#zh-09-13) · [Chapter menu](#english)
+
+**Choose by effect**　Outline the shoulder with a thin light. For “Skim shoulder and ear from behind right” try [Rear-side light](09-lighting.md#en-09-09).
+
+**Beginner**
+
+```text
+Rim light. A dancer in a high collar.
+```
+
+**Intermediate**
+
+```text
+Rim light. A dancer in a high collar. Outline the shoulder with a thin light.
+```
+
+**Advanced**
+
+```text
+Rim light. A dancer in a high collar. Half-length stage portrait against dark
+curtains, shoulders turned and face forward.
+Outline the shoulder with a thin light. Catch collar fibers and shoulder tips
+only against uninterrupted dark cloth.
+```
+
+**Why it works**　Rims separate similar values. A rim is useful where dark values merge and redundant against bright backing.
+
+**Adjust or reconsider**　Break the contour if sticker-like.
+
+[Sources and time of day](08-sources.md#english) · [All options](README.md#english) · [Light quality and effects](10-quality.md#english)

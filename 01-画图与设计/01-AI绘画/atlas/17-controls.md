@@ -1,0 +1,1032 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[情绪与叙事](16-mood.md) · [全部选项](README.md) · [商业应用](18-briefs.md)
+
+# 17　画面控制
+
+哪里清楚、清楚多少、时间停多久？
+
+**分配各层清晰度**　[眼睛对焦](#zh-17-01) · [黄雨衣和推门的手](#zh-17-02) · [玻璃上的雨滴](#zh-17-03) · [店内座位](#zh-17-04) · [水面倒影](#zh-17-05) · [极浅景深](#zh-17-06) · [浅景深](#zh-17-07) · [中等景深](#zh-17-08) · [深景深](#zh-17-09)
+
+**用相对位移表现时间**　[高速凝固](#zh-17-10) · [自然抓拍](#zh-17-11) · [慢快门](#zh-17-12) · [跟随拍摄](#zh-17-13) · [长曝光](#zh-17-14) · [曝光与高光](#zh-17-15)
+
+## 隔窗望向雨中的咖啡店
+
+先写观众必须读懂的部位，再写仍可认出的背景，最后指定可彻底虚掉的部分。想看清窗上水滴和远处人脸时，可拆成两个焦点版本。
+
+> 先选焦点，再选清晰范围。光圈只是线索，距离、焦距和背景位置也影响效果。
+
+<a id="zh-17-01"></a>
+
+### 17-01　眼睛对焦
+
+[English](#en-17-01) · [本章目录](#zh)
+
+**怎么选**　对准离镜头较近的眼睛。想换成「焦点落在一颗水珠上」，看[玻璃上的雨滴](17-controls.md#zh-17-03)。
+
+**初阶**
+
+```text
+隔窗望向雨中的咖啡店。对准离镜头较近的眼睛。
+```
+
+**中阶**
+
+```text
+隔窗望向雨中的咖啡店。对准离镜头较近的眼睛。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+```
+
+**高阶**
+
+```text
+隔窗望向雨中的咖啡店。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+对准离镜头较近的眼睛。把玻璃反光移出瞳孔，睫毛可数，耳际略软。
+```
+
+**专业判断**　眼神承载情绪。近眼轮廓清晰时即使远眼稍软，人仍能判断注视方向。
+
+**调整与取舍**　像对焦玻璃就弱化窗面细节。
+
+<a id="zh-17-02"></a>
+
+### 17-02　黄雨衣和推门的手
+
+[English](#en-17-02) · [本章目录](#zh)
+
+**怎么选**　对焦黄袖口和指尖。想换成「对准离镜头较近的眼睛」，看[眼睛对焦](17-controls.md#zh-17-01)。
+
+**初阶**
+
+```text
+隔窗望向雨中的咖啡店。对焦黄袖口和指尖。
+```
+
+**中阶**
+
+```text
+隔窗望向雨中的咖啡店。对焦黄袖口和指尖。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+```
+
+**高阶**
+
+```text
+隔窗望向雨中的咖啡店。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+对焦黄袖口和指尖。从侧面让袖口与门把近乎等距，压痕清楚，脸退后一层。
+```
+
+**专业判断**　同距提高共同清晰机会。焦面穿过袖口和抓握处，面料与手指就能共享一次触觉特写。
+
+**调整与取舍**　手虚就转到侧面。
+
+<a id="zh-17-03"></a>
+
+### 17-03　玻璃上的雨滴
+
+[English](#en-17-03) · [本章目录](#zh)
+
+**怎么选**　焦点落在一颗水珠上。想换成「椅背最清楚」，看[店内座位](17-controls.md#zh-17-04)。
+
+**初阶**
+
+```text
+隔窗望向雨中的咖啡店。焦点落在一颗水珠上。
+```
+
+**中阶**
+
+```text
+隔窗望向雨中的咖啡店。焦点落在一颗水珠上。雨天的街角咖啡店，黄雨衣和室内暖光。
+```
+
+**高阶**
+
+```text
+隔窗望向雨中的咖啡店。雨天的街角咖啡店，黄雨衣和室内暖光。
+焦点落在一颗水珠上。水珠边缘锐利，人物变黄块，窗内灯化圆斑。
+```
+
+**专业判断**　近焦让观看有阻隔。窗面和人物分层会让观众意识到自己正隔着窗看，适合表现距离感。
+
+**调整与取舍**　人脸仍清楚就加大人窗距离。
+
+<a id="zh-17-04"></a>
+
+### 17-04　店内座位
+
+[English](#en-17-04) · [本章目录](#zh)
+
+**怎么选**　椅背最清楚。想换成「对焦水里倒置的窗格」，看[水面倒影](17-controls.md#zh-17-05)。
+
+**初阶**
+
+```text
+从雨街望向店内空椅。椅背最清楚。
+```
+
+**中阶**
+
+```text
+从雨街望向店内空椅。椅背最清楚。雨天的街角咖啡店，黄雨衣和室内暖光。
+```
+
+**高阶**
+
+```text
+从雨街望向店内空椅。雨天的街角咖啡店，黄雨衣和室内暖光。
+椅背最清楚。透过门缝看到椅背木纹，黄衣客人只在近边留软轮廓。
+```
+
+**专业判断**　空位暗示等待。木纹比椅背形状更细，写出木纹可以明确哪里需要足够高的分辨率。
+
+**调整与取舍**　玻璃干扰时改从门缝看。
+
+<a id="zh-17-05"></a>
+
+### 17-05　水面倒影
+
+[English](#en-17-05) · [本章目录](#zh)
+
+**怎么选**　对焦水里倒置的窗格。想换成「焦点落在一颗水珠上」，看[玻璃上的雨滴](17-controls.md#zh-17-03)。
+
+**初阶**
+
+```text
+雨后窗格的倒影。对焦水里倒置的窗格。
+```
+
+**中阶**
+
+```text
+雨后窗格的倒影。对焦水里倒置的窗格。雨天的街角咖啡店，黄雨衣和室内暖光。
+```
+
+**高阶**
+
+```text
+雨后窗格的倒影。雨天的街角咖啡店，黄雨衣和室内暖光。
+对焦水里倒置的窗格。低头只取水面，倒映窗格线条明确，近处砂粒略虚。
+```
+
+**专业判断**　倒映景物与水面颗粒焦距位置可不同。把水面轻微涟漪留在画边，可以说明镜面性质而不破坏主体。
+
+**调整与取舍**　混乱就压低波纹。
+
+<a id="zh-17-06"></a>
+
+### 17-06　极浅景深
+
+[English](#en-17-06) · [本章目录](#zh)
+
+**怎么选**　仅一小片水珠清晰。想换成「地砖到屋檐都有细节」，看[深景深](17-controls.md#zh-17-09)。
+
+**初阶**
+
+```text
+极浅景深。雨天咖啡店的玻璃窗。
+```
+
+**中阶**
+
+```text
+极浅景深。雨天咖啡店的玻璃窗。仅一小片水珠清晰。
+```
+
+**高阶**
+
+```text
+极浅景深。雨天咖啡店的玻璃窗。雨天的街角咖啡店，黄雨衣和室内暖光。
+仅一小片水珠清晰。近摄，斜看玻璃，清晰带外前后迅速融成色团。
+```
+
+**专业判断**　倾斜表面显出焦带。放大比例高时清晰范围容易缩小，适合强调一滴水的轮廓。
+
+**调整与取舍**　找不到主体就加宽清晰区。
+
+<a id="zh-17-07"></a>
+
+### 17-07　浅景深
+
+[English](#en-17-07) · [本章目录](#zh)
+
+**怎么选**　人物清楚，远灯散开。想换成「人和门框清楚，座椅略虚」，看[中等景深](17-controls.md#zh-17-08)。
+
+**初阶**
+
+```text
+浅景深。隔窗望向雨中的咖啡店。
+```
+
+**中阶**
+
+```text
+浅景深。隔窗望向雨中的咖啡店。人物清楚，远灯散开。
+```
+
+**高阶**
+
+```text
+浅景深。隔窗望向雨中的咖啡店。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+人物清楚，远灯散开。85 mm 视角，模拟 f/2，眼眉清楚，背景拉远，灯点不盖住脸。
+```
+
+**专业判断**　背景距离帮助分离。把光斑移到人物轮廓外，可以避免背景亮圆与瞳孔争夺注意力。
+
+**调整与取舍**　若像抠图，保留中间过渡。
+
+<a id="zh-17-08"></a>
+
+### 17-08　中等景深
+
+[English](#en-17-08) · [本章目录](#zh)
+
+**怎么选**　人和门框清楚，座椅略虚。想换成「人物清楚，远灯散开」，看[浅景深](17-controls.md#zh-17-07)。
+
+**初阶**
+
+```text
+中等景深。隔窗望向雨中的咖啡店。
+```
+
+**中阶**
+
+```text
+中等景深。隔窗望向雨中的咖啡店。人和门框清楚，座椅略虚。
+```
+
+**高阶**
+
+```text
+中等景深。隔窗望向雨中的咖啡店。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+人和门框清楚，座椅略虚。35 mm 视角，模拟 f/5.6，袖口到门柱可读，椅背能辨但无木纹。
+```
+
+**专业判断**　地点与动作兼得。能认出椅背而看不到木纹，是判断中层信息是否合适的实际标准。
+
+**调整与取舍**　信息太多就减少椅背纹理。
+
+<a id="zh-17-09"></a>
+
+### 17-09　深景深
+
+[English](#en-17-09) · [本章目录](#zh)
+
+**怎么选**　地砖到屋檐都有细节。想换成「仅一小片水珠清晰」，看[极浅景深](17-controls.md#zh-17-06)。
+
+**初阶**
+
+```text
+深景深。隔窗望向雨中的咖啡店。
+```
+
+**中阶**
+
+```text
+深景深。隔窗望向雨中的咖啡店。地砖到屋檐都有细节。
+```
+
+**高阶**
+
+```text
+深景深。隔窗望向雨中的咖啡店。窗外一位黄衣客人正握住门把，店内空椅靠窗，地面有水洼。
+地砖到屋檐都有细节。广角模拟 f/11，最近地砖留一段距离，远店轮廓清楚，纹理随远近变小。
+```
+
+**专业判断**　清楚不等于同等抢眼。广角与较小光圈有助于扩大清晰范围，最近的砖仍不能无限靠近。
+
+**调整与取舍**　弱化远处反差让主角突出。
+
+## 雨中的自行车赛
+
+机位固定时栏杆清楚，跟车时栏杆拖线。需要识别号码时优先冻结车手，表达速度时容许轮辐和后景模糊。长曝光夜景把亮轨当主角。
+
+> 时间感来自静物和动体的差别。比较时锁定方向与背景。
+
+<a id="zh-17-10"></a>
+
+### 17-10　高速凝固
+
+[English](#en-17-10) · [本章目录](#zh)
+
+**怎么选**　冻结轮下水花。想换成「护栏清晰，人车拖影」，看[慢快门](17-controls.md#zh-17-12)。
+
+**初阶**
+
+```text
+高速凝固。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+高速凝固。雨中的自行车赛。冻结轮下水花。
+```
+
+**高阶**
+
+```text
+高速凝固。雨中的自行车赛。横向赛道，红衣骑手向右，背景固定护栏和应援灯。
+冻结轮下水花。每滴有分离边缘，轮辐可辨，红衣褶皱有受风方向。
+```
+
+**专业判断**　形变保留动势。轮辐和水珠都清楚，观众才会把它理解成截取高速中的一个瞬间。
+
+**调整与取舍**　像停放就抬起后轮水花。
+
+<a id="zh-17-11"></a>
+
+### 17-11　自然抓拍
+
+[English](#en-17-11) · [本章目录](#zh)
+
+**怎么选**　脸清楚，雨丝略拖。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
+
+**初阶**
+
+```text
+自然抓拍。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+自然抓拍。雨中的自行车赛。脸清楚，雨丝略拖。
+```
+
+**高阶**
+
+```text
+自然抓拍。雨中的自行车赛。横向赛道，红衣骑手向右，背景固定护栏和应援灯。
+脸清楚，雨丝略拖。焦点贴着头盔，脚踏略虚，单颗雨滴只有短尾。
+```
+
+**专业判断**　轻微模糊保留速度。脚踏相对头盔还有转动，二者保留不同程度的模糊更自然。
+
+**调整与取舍**　脸糊先缩短曝光感。
+
+<a id="zh-17-12"></a>
+
+### 17-12　慢快门
+
+[English](#en-17-12) · [本章目录](#zh)
+
+**怎么选**　护栏清晰，人车拖影。想换成「车手清楚，背景横拉」，看[跟随拍摄](17-controls.md#zh-17-13)。
+
+**初阶**
+
+```text
+慢快门。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+慢快门。雨中的自行车赛。护栏清晰，人车拖影。
+```
+
+**高阶**
+
+```text
+慢快门。雨中的自行车赛。横向赛道，红衣骑手向右，背景固定护栏和应援灯。
+护栏清晰，人车拖影。固定相机，沿行进方向延展红衣轮廓，车轮化弧。
+```
+
+**专业判断**　固定参照强调流动。静止护栏是判断快门效果的参照，连它也拖影就像相机抖动。
+
+**调整与取舍**　全糊时点名护栏螺钉清楚。
+
+<a id="zh-17-13"></a>
+
+### 17-13　跟随拍摄
+
+[English](#en-17-13) · [本章目录](#zh)
+
+**怎么选**　车手清楚，背景横拉。想换成「护栏清晰，人车拖影」，看[慢快门](17-controls.md#zh-17-12)。
+
+**初阶**
+
+```text
+跟随拍摄。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+跟随拍摄。雨中的自行车赛。车手清楚，背景横拉。
+```
+
+**高阶**
+
+```text
+跟随拍摄。雨中的自行车赛。横向赛道，红衣骑手向右，背景固定护栏和应援灯。
+车手清楚，背景横拉。镜头跟住头盔，护栏水平拉丝，轮辐仍有旋转模糊。
+```
+
+**专业判断**　跟拍抵消部分平移。车轮既平移又旋转，追随车架时辐条仍可能形成弧线。
+
+**调整与取舍**　背景竖拖就重申运动方向。
+
+<a id="zh-17-14"></a>
+
+### 17-14　长曝光
+
+[English](#en-17-14) · [本章目录](#zh)
+
+**怎么选**　固定栏杆间有连续车灯轨迹。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
+
+**初阶**
+
+```text
+长曝光。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+长曝光。雨中的自行车赛。固定栏杆间有连续车灯轨迹。
+```
+
+**高阶**
+
+```text
+长曝光。雨中的自行车赛。夜间赛道，红衣骑手向右，车尾有红灯，固定护栏。
+固定栏杆间有连续车灯轨迹。夜赛车尾灯拉出长红线，骑手只留淡影，路面标线清楚。
+```
+
+**专业判断**　光源能累积，移动实体变淡。固定标线给长灯轨提供尺度，同时说明整条街并未移动。
+
+**调整与取舍**　要认人改跟拍。
+
+<a id="zh-17-15"></a>
+
+### 17-15　曝光与高光
+
+[English](#en-17-15) · [本章目录](#zh)
+
+**怎么选**　白头盔保留纹理。想换成「冻结轮下水花」，看[高速凝固](17-controls.md#zh-17-10)。
+
+**初阶**
+
+```text
+曝光与高光。雨中的自行车赛。
+```
+
+**中阶**
+
+```text
+曝光与高光。雨中的自行车赛。白头盔保留纹理。
+```
+
+**高阶**
+
+```text
+曝光与高光。雨中的自行车赛。横向赛道，红衣骑手向右，背景固定护栏和应援灯。
+白头盔保留纹理。压住反光贴亮度，白漆仍分亮面和灰面，黑轮胎留胎纹。
+```
+
+**专业判断**　先保护必要细节。白头盔有曲面，最亮点外仍应看见浅灰转折才能读出体积。
+
+**调整与取舍**　反差太大就减弱正面强光。
+
+[情绪与叙事](16-mood.md) · [全部选项](README.md) · [商业应用](18-briefs.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Mood and visual storytelling](16-mood.md#english) · [All options](README.md#english) · [Production briefs](18-briefs.md#english)
+
+# 17　Focus, motion and exposure
+
+What is sharp, over what depth and for how long?
+
+**Assign sharpness by plane**　[Focus on eyes](#en-17-01) · [Coat and hand](#en-17-02) · [Glass droplets](#en-17-03) · [Interior seat](#en-17-04) · [Reflected image](#en-17-05) · [Very shallow depth](#en-17-06) · [Shallow depth](#en-17-07) · [Moderate depth](#en-17-08) · [Deep focus](#en-17-09)
+
+**Express time through relative motion**　[Freeze action](#en-17-10) · [Natural capture](#en-17-11) · [Slow shutter](#en-17-12) · [Panning](#en-17-13) · [Long exposure](#en-17-14) · [Exposure protection](#en-17-15)
+
+## Looking through glass at a rainy café
+
+Name essential detail, recognizable background and disposable blur in order. For near glass and a distant face, make two focus versions.
+
+> Choose the focal point before depth. Aperture is a cue alongside distance, focal length and background placement.
+
+<a id="en-17-01"></a>
+
+### 17-01　Focus on eyes
+
+[中文](#zh-17-01) · [Chapter menu](#english)
+
+**Choose by effect**　Focus on the nearer eye. For “Focus on one drop on the pane” try [Glass droplets](17-controls.md#en-17-03).
+
+**Beginner**
+
+```text
+Looking through glass at a rainy café. Focus on the nearer eye.
+```
+
+**Intermediate**
+
+```text
+Looking through glass at a rainy café. Focus on the nearer eye. A visitor in
+yellow grips the door handle outside. A vacant chair sits inside and a puddle
+lies below.
+```
+
+**Advanced**
+
+```text
+Looking through glass at a rainy café. A visitor in yellow grips the door
+handle outside. A vacant chair sits inside and a puddle lies below.
+Focus on the nearer eye. Move reflections off the pupil, resolve lashes and
+soften the ear.
+```
+
+**Why it works**　Eyes carry emotion. The nearer eye can convey gaze even when the far one softens.
+
+**Adjust or reconsider**　Suppress glass detail if focus slips.
+
+<a id="en-17-02"></a>
+
+### 17-02　Coat and hand
+
+[中文](#zh-17-02) · [Chapter menu](#english)
+
+**Choose by effect**　Focus on yellow cuff and fingertips. For “Focus on the nearer eye” try [Focus on eyes](17-controls.md#en-17-01).
+
+**Beginner**
+
+```text
+Looking through glass at a rainy café. Focus on yellow cuff and fingertips.
+```
+
+**Intermediate**
+
+```text
+Looking through glass at a rainy café. Focus on yellow cuff and fingertips. A
+visitor in yellow grips the door handle outside. A vacant chair sits inside
+and a puddle lies below.
+```
+
+**Advanced**
+
+```text
+Looking through glass at a rainy café. A visitor in yellow grips the door
+handle outside. A vacant chair sits inside and a puddle lies below.
+Focus on yellow cuff and fingertips. Align cuff and grip at similar distance
+from the side. Resolve pressure marks and soften the face behind.
+```
+
+**Why it works**　Similar distances help shared sharpness. A common plane unites fabric and fingertip texture in one tactile shot.
+
+**Adjust or reconsider**　Rotate sideways if hand blurs.
+
+<a id="en-17-03"></a>
+
+### 17-03　Glass droplets
+
+[中文](#zh-17-03) · [Chapter menu](#english)
+
+**Choose by effect**　Focus on one drop on the pane. For “Focus on the chair back” try [Interior seat](17-controls.md#en-17-04).
+
+**Beginner**
+
+```text
+Looking through glass at a rainy café. Focus on one drop on the pane.
+```
+
+**Intermediate**
+
+```text
+Looking through glass at a rainy café. Focus on one drop on the pane. Rainy
+corner café, a yellow raincoat and warm indoor light.
+```
+
+**Advanced**
+
+```text
+Looking through glass at a rainy café. Rainy corner café, a yellow raincoat
+and warm indoor light.
+Focus on one drop on the pane. Resolve the droplet edge over a yellow figure
+shape and circular lights.
+```
+
+**Why it works**　Near focus creates a barrier. Separate glass and figure make the observer conscious of a barrier.
+
+**Adjust or reconsider**　Separate visitor and glass if the face persists.
+
+<a id="en-17-04"></a>
+
+### 17-04　Interior seat
+
+[中文](#zh-17-04) · [Chapter menu](#english)
+
+**Choose by effect**　Focus on the chair back. For “Focus on reflected window bars” try [Reflected image](17-controls.md#en-17-05).
+
+**Beginner**
+
+```text
+Looking into the café at an empty chair from a rainy street. Focus on the
+chair back.
+```
+
+**Intermediate**
+
+```text
+Looking into the café at an empty chair from a rainy street. Focus on the
+chair back. Rainy corner café, a yellow raincoat and warm indoor light.
+```
+
+**Advanced**
+
+```text
+Looking into the café at an empty chair from a rainy street. Rainy corner
+café, a yellow raincoat and warm indoor light.
+Focus on the chair back. Reveal wood grain through the door beside a soft
+yellow foreground edge.
+```
+
+**Why it works**　An empty chair suggests waiting. Wood grain requires finer detail than chair shape and names the critical plane.
+
+**Adjust or reconsider**　Use the door gap to avoid glare.
+
+<a id="en-17-05"></a>
+
+### 17-05　Reflected image
+
+[中文](#zh-17-05) · [Chapter menu](#english)
+
+**Choose by effect**　Focus on reflected window bars. For “Focus on one drop on the pane” try [Glass droplets](17-controls.md#en-17-03).
+
+**Beginner**
+
+```text
+Reflected windows after rain. Focus on reflected window bars.
+```
+
+**Intermediate**
+
+```text
+Reflected windows after rain. Focus on reflected window bars. Rainy corner
+café, a yellow raincoat and warm indoor light.
+```
+
+**Advanced**
+
+```text
+Reflected windows after rain. Rainy corner café, a yellow raincoat and warm
+indoor light.
+Focus on reflected window bars. Frame water alone with defined inverted bars
+above soft near grit.
+```
+
+**Why it works**　Reflected scene and surface can focus at different distances. Edge ripples identify the surface without disrupting the central reflection.
+
+**Adjust or reconsider**　Calm ripples if busy.
+
+<a id="en-17-06"></a>
+
+### 17-06　Very shallow depth
+
+[中文](#zh-17-06) · [Chapter menu](#english)
+
+**Choose by effect**　Resolve one patch of droplets only. For “Hold detail from paving to eaves” try [Deep focus](17-controls.md#en-17-09).
+
+**Beginner**
+
+```text
+Very shallow depth. A rain-streaked café window.
+```
+
+**Intermediate**
+
+```text
+Very shallow depth. A rain-streaked café window. Resolve one patch of droplets
+only.
+```
+
+**Advanced**
+
+```text
+Very shallow depth. A rain-streaked café window. Rainy corner café, a yellow
+raincoat and warm indoor light.
+Resolve one patch of droplets only. Close oblique glass view, rapid blur on
+either side of a narrow sharp strip.
+```
+
+**Why it works**　Oblique surfaces reveal the sharp band. High magnification narrows the useful sharp range around a single drop.
+
+**Adjust or reconsider**　Broaden it if subject disappears.
+
+<a id="en-17-07"></a>
+
+### 17-07　Shallow depth
+
+[中文](#zh-17-07) · [Chapter menu](#english)
+
+**Choose by effect**　Resolve visitor against diffuse lights. For “Keep visitor and frame sharp, chair softer” try [Moderate depth](17-controls.md#en-17-08).
+
+**Beginner**
+
+```text
+Shallow depth. Looking through glass at a rainy café.
+```
+
+**Intermediate**
+
+```text
+Shallow depth. Looking through glass at a rainy café. Resolve visitor against
+diffuse lights.
+```
+
+**Advanced**
+
+```text
+Shallow depth. Looking through glass at a rainy café. A visitor in yellow
+grips the door handle outside. A vacant chair sits inside and a puddle lies
+below.
+Resolve visitor against diffuse lights. 85 mm look around f/2, sharp brow and
+eye, distant lights clear of the face.
+```
+
+**Why it works**　Distance helps separation. Moving discs outside the face keeps highlights from competing with pupils.
+
+**Adjust or reconsider**　Keep intermediate blur to avoid cutout edges.
+
+<a id="en-17-08"></a>
+
+### 17-08　Moderate depth
+
+[中文](#zh-17-08) · [Chapter menu](#english)
+
+**Choose by effect**　Keep visitor and frame sharp, chair softer. For “Resolve visitor against diffuse lights” try [Shallow depth](17-controls.md#en-17-07).
+
+**Beginner**
+
+```text
+Moderate depth. Looking through glass at a rainy café.
+```
+
+**Intermediate**
+
+```text
+Moderate depth. Looking through glass at a rainy café. Keep visitor and frame
+sharp, chair softer.
+```
+
+**Advanced**
+
+```text
+Moderate depth. Looking through glass at a rainy café. A visitor in yellow
+grips the door handle outside. A vacant chair sits inside and a puddle lies
+below.
+Keep visitor and frame sharp, chair softer. 35 mm feel around f/5.6. Resolve
+cuff through jamb, preserve chair shape without grain.
+```
+
+**Why it works**　Context and action coexist. Recognizing chairs without their grain tests middle-plane detail.
+
+**Adjust or reconsider**　Simplify chair grain if busy.
+
+<a id="en-17-09"></a>
+
+### 17-09　Deep focus
+
+[中文](#zh-17-09) · [Chapter menu](#english)
+
+**Choose by effect**　Hold detail from paving to eaves. For “Resolve one patch of droplets only” try [Very shallow depth](17-controls.md#en-17-06).
+
+**Beginner**
+
+```text
+Deep focus. Looking through glass at a rainy café.
+```
+
+**Intermediate**
+
+```text
+Deep focus. Looking through glass at a rainy café. Hold detail from paving to
+eaves.
+```
+
+**Advanced**
+
+```text
+Deep focus. Looking through glass at a rainy café. A visitor in yellow grips
+the door handle outside. A vacant chair sits inside and a puddle lies below.
+Hold detail from paving to eaves. Wide view around f/11. Keep near tiles at a
+distance and resolve the shop with finer distant patterns.
+```
+
+**Why it works**　Sharp planes still need hierarchy. Wide views and stopped-down lenses help, though near tiles still need distance.
+
+**Adjust or reconsider**　Reduce distant contrast.
+
+## A rainy cycle race
+
+Static cameras hold rails, tracking smears them. Freeze for race numbers and allow wheel and background blur for speed. Feature light trails for night exposures.
+
+> Motion reads against stillness. Keep direction and background fixed.
+
+<a id="en-17-10"></a>
+
+### 17-10　Freeze action
+
+[中文](#zh-17-10) · [Chapter menu](#english)
+
+**Choose by effect**　Freeze spray under the tire. For “Hold rails crisp behind a streaked cyclist” try [Slow shutter](17-controls.md#en-17-12).
+
+**Beginner**
+
+```text
+Freeze action. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Freeze action. A rainy cycle race. Freeze spray under the tire.
+```
+
+**Advanced**
+
+```text
+Freeze action. A rainy cycle race. Side view, red rider moving right past
+rails and spectator lights.
+Freeze spray under the tire. Separate droplets, resolve spokes and pull jersey
+folds downwind.
+```
+
+**Why it works**　Deformation retains energy. Crisp spokes and suspended spray jointly suggest a frozen instant.
+
+**Adjust or reconsider**　Raise a wake if parked.
+
+<a id="en-17-11"></a>
+
+### 17-11　Natural capture
+
+[中文](#zh-17-11) · [Chapter menu](#english)
+
+**Choose by effect**　Keep face clear with short rain trails. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
+
+**Beginner**
+
+```text
+Natural capture. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Natural capture. A rainy cycle race. Keep face clear with short rain trails.
+```
+
+**Advanced**
+
+```text
+Natural capture. A rainy cycle race. Side view, red rider moving right past
+rails and spectator lights.
+Keep face clear with short rain trails. Track helmet with slight pedal blur
+and short tails on drops.
+```
+
+**Why it works**　Mild blur keeps pace. Pedals rotate relative to the helmet, so unequal blur feels natural.
+
+**Adjust or reconsider**　Shorten the simulated exposure if faces smear.
+
+<a id="en-17-12"></a>
+
+### 17-12　Slow shutter
+
+[中文](#zh-17-12) · [Chapter menu](#english)
+
+**Choose by effect**　Hold rails crisp behind a streaked cyclist. For “Track rider against horizontal streaks” try [Panning](17-controls.md#en-17-13).
+
+**Beginner**
+
+```text
+Slow shutter. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Slow shutter. A rainy cycle race. Hold rails crisp behind a streaked cyclist.
+```
+
+**Advanced**
+
+```text
+Slow shutter. A rainy cycle race. Side view, red rider moving right past rails
+and spectator lights.
+Hold rails crisp behind a streaked cyclist. Lock camera, stretch jersey
+horizontally and arc spinning wheels.
+```
+
+**Why it works**　Stationary references reveal motion. A sharp rail distinguishes subject motion from camera shake.
+
+**Adjust or reconsider**　Resolve rail bolts if all blurred.
+
+<a id="en-17-13"></a>
+
+### 17-13　Panning
+
+[中文](#zh-17-13) · [Chapter menu](#english)
+
+**Choose by effect**　Track rider against horizontal streaks. For “Hold rails crisp behind a streaked cyclist” try [Slow shutter](17-controls.md#en-17-12).
+
+**Beginner**
+
+```text
+Panning. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Panning. A rainy cycle race. Track rider against horizontal streaks.
+```
+
+**Advanced**
+
+```text
+Panning. A rainy cycle race. Side view, red rider moving right past rails and
+spectator lights.
+Track rider against horizontal streaks. Follow helmet, streak rails
+horizontally and retain spoke rotation blur.
+```
+
+**Why it works**　Tracking offsets translation. Wheels spin while translating, leaving curved spokes even when the frame is tracked.
+
+**Adjust or reconsider**　Restate direction if streaks go vertical.
+
+<a id="en-17-14"></a>
+
+### 17-14　Long exposure
+
+[中文](#zh-17-14) · [Chapter menu](#english)
+
+**Choose by effect**　Draw continuous light trails across fixed rails. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
+
+**Beginner**
+
+```text
+Long exposure. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Long exposure. A rainy cycle race. Draw continuous light trails across fixed
+rails.
+```
+
+**Advanced**
+
+```text
+Long exposure. A rainy cycle race. Night race, red rider moving right with a
+rear light past fixed rails.
+Draw continuous light trails across fixed rails. At night trail red rear
+lights behind faint riders above sharp road markings.
+```
+
+**Why it works**　Moving lights accumulate while bodies fade. Fixed road paint scales light trails and establishes a stationary world.
+
+**Adjust or reconsider**　Pan for identity.
+
+<a id="en-17-15"></a>
+
+### 17-15　Exposure protection
+
+[中文](#zh-17-15) · [Chapter menu](#english)
+
+**Choose by effect**　Keep texture in a white helmet. For “Freeze spray under the tire” try [Freeze action](17-controls.md#en-17-10).
+
+**Beginner**
+
+```text
+Exposure protection. A rainy cycle race.
+```
+
+**Intermediate**
+
+```text
+Exposure protection. A rainy cycle race. Keep texture in a white helmet.
+```
+
+**Advanced**
+
+```text
+Exposure protection. A rainy cycle race. Side view, red rider moving right
+past rails and spectator lights.
+Keep texture in a white helmet. Tame reflective patches. Separate white and
+gray planes and hold tread in black tires.
+```
+
+**Why it works**　Prioritize essential detail. A helmet needs pale transitions around its brightest point to read as curved.
+
+**Adjust or reconsider**　Reduce frontal intensity if contrast clips.
+
+[Mood and visual storytelling](16-mood.md#english) · [All options](README.md#english) · [Production briefs](18-briefs.md#english)
