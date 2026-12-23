@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../18-表格分析.md)
 
-# 表格分析 · 20 项分级菜单
+# 表格分析 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t18)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t18)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,24 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 统计粒度 | Granularity | 每条记录所代表的最小观察单位。 | [问题与口径](01-问题与口径.md#zh) |
-| 唯一键 | Unique key | 能唯一区分记录的字段或字段组合。 | [数据核对](02-数据核对.md#zh) |
-| 独立访客 | Unique visitors · UV | 指定时段按同一身份规则去重的访客。 | [报名率](03-报名率.md#zh) |
-| 基数效应 | Base effect | 基期大小使相同增量对应不同相对变化。 | [变化幅度](04-变化幅度.md#zh) |
-| 加权平均 | Weighted average | 按各自权重合并数值并除以权重总和。 | [跨日汇总](05-跨日汇总.md#zh) |
-| 双轴图 | Dual-axis chart | 同一图上使用两套尺度，视觉相关需谨慎解释。 | [图表表达](06-图表表达.md#zh) |
-| 辛普森悖论 | Simpson’s paradox | 分组内关系在合并后可能反转。 | [原因排查](07-原因排查.md#zh) |
+| [统计粒度](#zh-x01) | Granularity | 每条记录所代表的最小观察单位。 | [问题与口径](01-问题与口径.md#zh) |
+| [唯一键](#zh-x02) | Unique key | 能唯一区分记录的字段或字段组合。 | [数据核对](02-数据核对.md#zh) |
+| [独立访客](#zh-x03) | Unique visitors · UV | 指定时段按同一身份规则去重的访客。 | [报名率](03-报名率.md#zh) |
+| [基数效应](#zh-x04) | Base effect | 基期大小使相同增量对应不同相对变化。 | [变化幅度](04-变化幅度.md#zh) |
+| [加权平均](#zh-x05) | Weighted average | 按各自权重合并数值并除以权重总和。 | [跨日汇总](05-跨日汇总.md#zh) |
+| [双轴图](#zh-x06) | Dual-axis chart | 同一图上使用两套尺度，视觉相关需谨慎解释。 | [图表表达](06-图表表达.md#zh) |
+| [辛普森悖论](#zh-x07) | Simpson’s paradox | 分组内关系在合并后可能反转。 | [原因排查](07-原因排查.md#zh) |
+| [直接标准化](#zh-x08) | Direct standardization | 把各组分层率套到同一套权重下比较。 | [本页示例](#zh-x08) |
+| [列联表](#zh-x09) | Contingency table | 按多个分类交叉统计频数的表。 | [本页示例](#zh-x09) |
+| [边际合计](#zh-x10) | Marginal total | 沿某个维度汇总其他类别得到的合计。 | [本页示例](#zh-x10) |
+| [透视表](#zh-x11) | Pivot table | 按指定字段重排并汇总数据的表。 | [本页示例](#zh-x11) |
+| [长表](#zh-x12) | Long format | 把同类的不同观测放在多行中的结构。 | [本页示例](#zh-x12) |
+
+延伸阅读 · [Berkeley Math Circle · Simpson’s paradox](https://mathcircle.berkeley.edu/sites/default/files/handouts/2019/Simpson%20Paradox%20-%20Lisa%20Goldberg%20BMC%20Dec%2015%202019_0.pdf)
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t18)
 
@@ -952,6 +959,428 @@
 
 > **示例或检查点**　先查最后三笔的时间。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　统计粒度 · Granularity
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　每条记录所代表的最小观察单位。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。说明每格代表什么。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。说明每格代表什么。
+区分作答次数和答题人数。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。说明每格代表什么。
+区分作答次数和答题人数。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「统计粒度」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　同一人可多次作答。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　唯一键 · Unique key
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　能唯一区分记录的字段或字段组合。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。选择汇总表的键。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。选择汇总表的键。
+验证组别与难度组合能否唯一标记四行。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。选择汇总表的键。
+验证组别与难度组合能否唯一标记四行。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「唯一键」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　只按组别会混在一起计算不同难度。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　独立访客 · Unique visitors · UV
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　指定时段按同一身份规则去重的访客。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。判断能否算独立访客。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。判断能否算独立访客。
+列出按人去重还缺的标识和时间范围。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。判断能否算独立访客。
+列出按人去重还缺的标识和时间范围。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「独立访客」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　汇总次数无法还原不同身份数。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　基数效应 · Base effect
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　基期大小使相同增量对应不同相对变化。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较多答对一题的影响。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较多答对一题的影响。总题数固定，
+分别把9和30加一，算百分点变化。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较多答对一题的影响。总题数固定，
+分别把9和30加一，算百分点变化。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「基数效应」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　同样多答对一次在小分母上更显眼。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　加权平均 · Weighted average
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按各自权重合并数值并除以权重总和。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。算两组总体正确率。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。算两组总体正确率。
+用各难度作答数为权重，与直接相加分子分母核对。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。算两组总体正确率。
+用各难度作答数为权重，与直接相加分子分母核对。列出四格和两组合计，
+重算正确率，解释题型比例怎样影响结论，别推断个人能力。以「加权平均」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　简单平均会假设两种难度占比相同。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　双轴图 · Dual-axis chart
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同一图上使用两套尺度，视觉相关需谨慎解释。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。草拟次数和正确率图。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。草拟次数和正确率图。
+比较双轴与上下两图，标出尺度造成的假关联。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。草拟次数和正确率图。
+比较双轴与上下两图，标出尺度造成的假关联。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「双轴图」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　两套刻度可人为制造同步变化的印象。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　辛普森悖论 · Simpson’s paradox
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　分组内关系在合并后可能反转。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较分层和总体排名。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较分层和总体排名。先分难度比，
+再比较39/110和82/110。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。比较分层和总体排名。先分难度比，
+再比较39/110和82/110。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「辛普森悖论」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　A在两层都更高，但难题权重更大拉低了总率。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　直接标准化 · Direct standardization
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把各组分层率套到同一套权重下比较。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。用相同比例重算。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。用相同比例重算。两类题各占一半，
+比较标准化结果和实际结果。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。用相同比例重算。两类题各占一半，
+比较标准化结果和实际结果。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「直接标准化」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　共同权重能隔离构成差异的影响。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　列联表 · Contingency table
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按多个分类交叉统计频数的表。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。列出对错次数表。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。列出对错次数表。
+按难度各建组别乘结果表，补算答错数。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。列出对错次数表。
+按难度各建组别乘结果表，补算答错数。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「列联表」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　列齐两类结果可以反查分母。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　边际合计 · Marginal total
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　沿某个维度汇总其他类别得到的合计。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。计算行列合计。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。计算行列合计。
+分别按组别和难度合计作答数，两路对总数。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。计算行列合计。
+分别按组别和难度合计作答数，两路对总数。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「边际合计」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　不同路径合计应回到同一批观察。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　透视表 · Pivot table
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按指定字段重排并汇总数据的表。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。写透视表配置。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。写透视表配置。组别放行、难度放列，
+答对和作答分别求和后相除。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。写透视表配置。组别放行、难度放列，
+答对和作答分别求和后相除。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「透视表」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　直接平均明细比例会扭曲小组权重。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　长表 · Long format
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把同类的不同观测放在多行中的结构。
+
+**初阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。改写成长表。
+```
+
+**中阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。改写成长表。用组别、难度、答对、
+作答四列，一种组合一行。
+```
+
+**高阶**
+
+```text
+模拟答题表，数字为答对数/作答数。A组简单题9/10、难题30/100，
+B组简单题80/100、难题2/10。改写成长表。用组别、难度、答对、
+作答四列，一种组合一行。列出四格和两组合计，重算正确率，
+解释题型比例怎样影响结论，别推断个人能力。以「长表」为重点，
+解释一处判断及其依据。
+```
+
+**数据分析师为什么这样做**　增加新难度时只需添行，计算逻辑可复用。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../18-表格分析.md)
 
 ---
@@ -962,9 +1391,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../18-表格分析.md#english)
 
-# Table analysis · 20 choices at three levels
+# Table analysis · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t18)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t18)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1007,17 +1436,24 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Granularity | 统计粒度 | The observation level represented by each row. | [Defining success](01-问题与口径.md#english) |
-| Unique key | 唯一键 | A field or combination identifying a record uniquely. | [Data checks](02-数据核对.md#english) |
-| Unique visitors · UV | 独立访客 | Visitors deduplicated within a period by one identity rule. | [Registration rate](03-报名率.md#english) |
-| Base effect | 基数效应 | Equal changes produce different rates on different bases. | [Measuring change](04-变化幅度.md#english) |
-| Weighted average | 加权平均 | Sum weighted values and divide by total weight. | [Combining days](05-跨日汇总.md#english) |
-| Dual-axis chart | 双轴图 | Two scales share a chart and may suggest misleading associations. | [Charts](06-图表表达.md#english) |
-| Simpson’s paradox | 辛普森悖论 | An association within groups can reverse after aggregation. | [Investigating causes](07-原因排查.md#english) |
+| [Granularity](#en-x01) | 统计粒度 | The observation level represented by each row. | [Defining success](01-问题与口径.md#english) |
+| [Unique key](#en-x02) | 唯一键 | A field or combination identifying a record uniquely. | [Data checks](02-数据核对.md#english) |
+| [Unique visitors · UV](#en-x03) | 独立访客 | Visitors deduplicated within a period by one identity rule. | [Registration rate](03-报名率.md#english) |
+| [Base effect](#en-x04) | 基数效应 | Equal changes produce different rates on different bases. | [Measuring change](04-变化幅度.md#english) |
+| [Weighted average](#en-x05) | 加权平均 | Sum weighted values and divide by total weight. | [Combining days](05-跨日汇总.md#english) |
+| [Dual-axis chart](#en-x06) | 双轴图 | Two scales share a chart and may suggest misleading associations. | [Charts](06-图表表达.md#english) |
+| [Simpson’s paradox](#en-x07) | 辛普森悖论 | An association within groups can reverse after aggregation. | [Investigating causes](07-原因排查.md#english) |
+| [Direct standardization](#en-x08) | 直接标准化 | Applying each group’s stratum rates to common weights. | [Worked example](#en-x08) |
+| [Contingency table](#en-x09) | 列联表 | A table of counts cross-classified by categories. | [Worked example](#en-x09) |
+| [Marginal total](#en-x10) | 边际合计 | A total across the categories of another dimension. | [Worked example](#en-x10) |
+| [Pivot table](#en-x11) | 透视表 | A table regrouping and aggregating data by chosen fields. | [Worked example](#en-x11) |
+| [Long format](#en-x12) | 长表 | A layout storing related observations in separate rows. | [Worked example](#en-x12) |
+
+Further reading · [Berkeley Math Circle · Simpson’s paradox](https://mathcircle.berkeley.edu/sites/default/files/handouts/2019/Simpson%20Paradox%20-%20Lisa%20Goldberg%20BMC%20Dec%2015%202019_0.pdf)
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t18)
 
@@ -1994,5 +2430,431 @@ the difference.
 **Professional reasoning · Data analyst**　One transaction can cross a cutoff. Overwriting destroys discrepancy evidence.
 
 > **Example or check**　Check timestamps of the last three transactions.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Granularity · 统计粒度
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　The observation level represented by each row.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Define one cell.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Define one cell. Distinguish attempts from people.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Define one cell. Distinguish attempts from people. Show
+four cells and both group totals, recompute accuracy and explain the task mix
+without inferring individual ability. Explain one decision about Granularity
+and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　One person can submit multiple attempts.
+
+<a id="en-x02"></a>
+
+### Extension 02　Unique key · 唯一键
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A field or combination identifying a record uniquely.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Choose a summary key.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Choose a summary key. Test whether group and difficulty
+together distinguish all four rows.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Choose a summary key. Test whether group and difficulty
+together distinguish all four rows. Show four cells and both group totals,
+recompute accuracy and explain the task mix without inferring individual
+ability. Explain one decision about Unique key and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Group alone merges difficulty levels.
+
+<a id="en-x03"></a>
+
+### Extension 03　Unique visitors · UV · 独立访客
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Visitors deduplicated within a period by one identity rule.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Assess unique visitor availability.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Assess unique visitor availability. Specify missing
+identity and period information for deduplication.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Assess unique visitor availability. Specify missing
+identity and period information for deduplication. Show four cells and both
+group totals, recompute accuracy and explain the task mix without inferring
+individual ability. Explain one decision about Unique visitors · UV and the
+evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Aggregates cannot recover distinct identities.
+
+<a id="en-x04"></a>
+
+### Extension 04　Base effect · 基数效应
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Equal changes produce different rates on different bases.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare one more correct answer.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare one more correct answer. Hold totals fixed and
+increment 9 and 30 separately in percentage points.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare one more correct answer. Hold totals fixed and
+increment 9 and 30 separately in percentage points. Show four cells and both
+group totals, recompute accuracy and explain the task mix without inferring
+individual ability. Explain one decision about Base effect and the evidence
+behind it.
+```
+
+**Professional reasoning · Data analyst**　One correction has more impact on a small base.
+
+<a id="en-x05"></a>
+
+### Extension 05　Weighted average · 加权平均
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Sum weighted values and divide by total weight.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compute overall group rates.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compute overall group rates. Weight by attempts and verify
+against pooled counts.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compute overall group rates. Weight by attempts and verify
+against pooled counts. Show four cells and both group totals, recompute
+accuracy and explain the task mix without inferring individual ability.
+Explain one decision about Weighted average and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　A simple mean gives both difficulties equal influence.
+
+<a id="en-x06"></a>
+
+### Extension 06　Dual-axis chart · 双轴图
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Two scales share a chart and may suggest misleading associations.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Sketch attempts and accuracy.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Sketch attempts and accuracy. Compare dual axes with
+aligned panels and flag misleading alignment.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Sketch attempts and accuracy. Compare dual axes with
+aligned panels and flag misleading alignment. Show four cells and both group
+totals, recompute accuracy and explain the task mix without inferring
+individual ability. Explain one decision about Dual-axis chart and the
+evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Independent scales can create apparent co-movement.
+
+<a id="en-x07"></a>
+
+### Extension 07　Simpson’s paradox · 辛普森悖论
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An association within groups can reverse after aggregation.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare subgroup and overall ranks.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare subgroup and overall ranks. Compare by difficulty
+before comparing 39/110 with 82/110.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Compare subgroup and overall ranks. Compare by difficulty
+before comparing 39/110 with 82/110. Show four cells and both group totals,
+recompute accuracy and explain the task mix without inferring individual
+ability. Explain one decision about Simpson’s paradox and the evidence behind
+it.
+```
+
+**Professional reasoning · Data analyst**　A leads in both strata yet a heavier hard-task mix pulls its overall rate down.
+
+<a id="en-x08"></a>
+
+### Extension 08　Direct standardization · 直接标准化
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Applying each group’s stratum rates to common weights.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Recompute at a common mix.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Recompute at a common mix. Use half easy and half hard and
+compare with observed rates.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Recompute at a common mix. Use half easy and half hard and
+compare with observed rates. Show four cells and both group totals, recompute
+accuracy and explain the task mix without inferring individual ability.
+Explain one decision about Direct standardization and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Shared weights remove the effect of differing mixes in the comparison.
+
+<a id="en-x09"></a>
+
+### Extension 09　Contingency table · 列联表
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A table of counts cross-classified by categories.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Tabulate correct and incorrect counts.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Tabulate correct and incorrect counts. Build a
+group-by-outcome table per difficulty and derive misses.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Tabulate correct and incorrect counts. Build a
+group-by-outcome table per difficulty and derive misses. Show four cells and
+both group totals, recompute accuracy and explain the task mix without
+inferring individual ability. Explain one decision about Contingency table and
+the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Both outcomes allow denominator checks.
+
+<a id="en-x10"></a>
+
+### Extension 10　Marginal total · 边际合计
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A total across the categories of another dimension.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Calculate marginal totals.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Calculate marginal totals. Sum attempts separately by group
+and difficulty and reconcile.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Calculate marginal totals. Sum attempts separately by group
+and difficulty and reconcile. Show four cells and both group totals, recompute
+accuracy and explain the task mix without inferring individual ability.
+Explain one decision about Marginal total and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Both paths should recover the same observations.
+
+<a id="en-x11"></a>
+
+### Extension 11　Pivot table · 透视表
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A table regrouping and aggregating data by chosen fields.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Specify a pivot layout.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Specify a pivot layout. Put groups in rows and difficulty
+in columns and divide summed counts.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Specify a pivot layout. Put groups in rows and difficulty
+in columns and divide summed counts. Show four cells and both group totals,
+recompute accuracy and explain the task mix without inferring individual
+ability. Explain one decision about Pivot table and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　Averaging row rates can distort subgroup weights.
+
+<a id="en-x12"></a>
+
+### Extension 12　Long format · 长表
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A layout storing related observations in separate rows.
+
+**Beginner**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Convert to long form.
+```
+
+**Intermediate**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Convert to long form. Use group, difficulty, correct and
+attempts with one row per pair.
+```
+
+**Advanced**
+
+```text
+Mock quiz table, correct over attempts. A easy 9/10, hard 30/100. B easy
+80/100, hard 2/10. Convert to long form. Use group, difficulty, correct and
+attempts with one row per pair. Show four cells and both group totals,
+recompute accuracy and explain the task mix without inferring individual
+ability. Explain one decision about Long format and the evidence behind it.
+```
+
+**Professional reasoning · Data analyst**　New difficulty levels can use the same calculation on added rows.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../18-表格分析.md#english)
