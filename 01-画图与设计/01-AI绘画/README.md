@@ -1,3 +1,7 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
 [提示词菜单](../../README.md)　/　[画图与设计](../README.md)　/　AI 绘画
 
 # AI 绘画
@@ -64,3 +68,74 @@
 相机参数是提示线索，生成结果取决于绘图工具。建议同时写出可见效果。做对照时保持模型和画幅一致，支持固定随机种子的工具可以沿用同一种子。
 
 [让 AI 带我选](跟着选.md)　·　[看三套完整搭配](../../AI绘画菜单.md#recipes)　·　[查全部绘画选项](../../AI绘画菜单.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Prompt Menu](../../README.md#english) · [Art & design](../README.md#english) · AI illustration
+
+# AI illustration
+
+Try the same café in the rain at three levels. Change one choice at a time.
+
+## Beginner · Subject, action and place
+
+```text
+Paint someone in a yellow raincoat pushing open the door of a corner café in
+the rain.
+```
+
+A hand pushing a door gives the viewer more to read than a person standing outside.
+
+## Intermediate · Viewpoint and light
+
+```text
+Eye level from the street. A visitor in yellow on the right opens the café
+door. Warm light touches the hood. An empty blue-gray street fills the left
+side.
+```
+
+Move the camera to a seat inside for the feeling that someone is waiting.
+
+## Advanced · Guide the first glance
+
+```text
+16:9 street photograph at dusk in light rain. A visitor in yellow cracks open
+the café door. See the whole figure diagonally from the sidewalk on the right
+third, with a 35 mm field of view.
+Warm indoor light skims the hood and right shoulder. Cool skylight preserves
+the folds on the back. The hand and handle are sharp. Beyond them, a slightly
+softer empty chair faces the visitor. Two steaming cups sit on the table.
+An empty street fades into mist on the left. Keep the broken gold reflection
+dimmer than the figure.
+```
+
+Let viewers find the visitor before noticing the welcome. If the second cup disappears, frame the visitor from the waist up. To keep the wide street, suggest the welcome with one pulled-out chair.
+
+## Choose a lesson
+
+| Desired effect | Lesson | Reference |
+| --- | --- | --- |
+| Make raindrops visible without losing detail in the coat. | [Lighting](01-光影.md#english) | [Browse options](../../AI绘画菜单.md#en-light) |
+| Place the viewer in the seat of someone waiting for a friend. | [Camera position](02-角度与机位.md#english) | [Browse options](../../AI绘画菜单.md#en-camera) |
+| Keep a hand in focus while retaining a recognizable café. | [Lenses & depth of field](03-镜头与景深.md#english) | [Browse options](../../AI绘画菜单.md#en-camera) |
+| Lead the eye from the visitor into the street. | [Composition & framing](04-构图与画幅.md#english) | [Browse options](../../AI绘画菜单.md#en-composition) |
+| Make brushwork visible without losing the action. | [Style & technique](05-风格与画法.md#english) | [Browse options](../../AI绘画菜单.md#en-style) |
+| Make yellow stand out without tinting the whole street. | [Color & mood](06-色彩与氛围.md#english) | [Browse options](../../AI绘画菜单.md#en-details) |
+| Distinguish wet glass, paving and fabric. | [Materials & weather](07-材质与天气.md#english) | [Browse options](../../AI绘画菜单.md#en-details) |
+
+## Combine a few decisions
+
+```text
+Make a [format] image in [medium]. Show [subject] doing [action] in [place].
+From [position and angle], put [subject] at [location in frame]. First show
+[detail]. Light [surface] from [direction and source]. Keep [focus] sharp and
+[background clue] visible.
+```
+
+An extreme close-up of a fingertip and a view of the whole street compete for space. Choose a priority or make two images. Camera settings are cues. Describe the intended effect too. Hold the model, aspect ratio and seed constant where supported.
+
+[Let AI guide me](跟着选.md#english) · [Three complete recipes](../../AI绘画菜单.md#en-recipes) · [Full visual glossary](../../AI绘画菜单.md#english)
