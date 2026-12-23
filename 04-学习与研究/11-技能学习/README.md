@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../11-技能学习.md)
 
-# 技能学习 · 20 项分级菜单
+# 技能学习 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t11)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t11)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 达标标准 | Mastery criterion | 判断已掌握技能的可观察要求。 | [成果定义](01-成果定义.md#zh) |
-| 起点水平 | Baseline performance | 训练开始前的表现。 | [起点诊断](02-起点诊断.md#zh) |
-| 技能层级 | Skill hierarchy | 基础动作对复杂任务的支撑关系。 | [技能依赖](03-技能依赖.md#zh) |
-| 提取练习 | Retrieval practice | 不看答案主动回忆和执行。 | [练习设计](04-练习设计.md#zh) |
-| 纠正性反馈 | Corrective feedback | 指出错误并给出正确操作线索。 | [反馈纠错](05-反馈纠错.md#zh) |
-| 保持测验 | Retention test | 隔一段时间再检查是否仍会。 | [间隔复习](06-间隔复习.md#zh) |
-| 评分量规 | Rubric | 给各个表现等级规定判断条件。 | [独立验收](07-独立验收.md#zh) |
+| [达标标准](#zh-x01) | Mastery criterion | 判断已掌握技能的可观察要求。 | [成果定义](01-成果定义.md#zh) |
+| [起点水平](#zh-x02) | Baseline performance | 训练开始前的表现。 | [起点诊断](02-起点诊断.md#zh) |
+| [技能层级](#zh-x03) | Skill hierarchy | 基础动作对复杂任务的支撑关系。 | [技能依赖](03-技能依赖.md#zh) |
+| [提取练习](#zh-x04) | Retrieval practice | 不看答案主动回忆和执行。 | [练习设计](04-练习设计.md#zh) |
+| [纠正性反馈](#zh-x05) | Corrective feedback | 指出错误并给出正确操作线索。 | [反馈纠错](05-反馈纠错.md#zh) |
+| [保持测验](#zh-x06) | Retention test | 隔一段时间再检查是否仍会。 | [间隔复习](06-间隔复习.md#zh) |
+| [评分量规](#zh-x07) | Rubric | 给各个表现等级规定判断条件。 | [独立验收](07-独立验收.md#zh) |
+| [示范例题](#zh-x08) | Worked example | 把解题过程和每步理由完整展示的样例。 | [本页示例](#zh-x08) |
+| [交错练习](#zh-x09) | Interleaving | 把不同类型的题交替安排。 | [本页示例](#zh-x09) |
+| [自我解释](#zh-x10) | Self-explanation | 用自己的话说明每步为何有效。 | [本页示例](#zh-x10) |
+| [认知负荷](#zh-x11) | Cognitive load | 完成任务时占用的心理加工资源。 | [本页示例](#zh-x11) |
+| [掌握学习](#zh-x12) | Mastery learning | 达成标准后再进入后续任务。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t11)
 
@@ -928,6 +933,401 @@
 
 > **示例或检查点**　图题不能还写借阅。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　达标标准 · Mastery criterion
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　判断已掌握技能的可观察要求。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+定义通过条件。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+定义通过条件。同时检查顺序和三个配对。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+定义通过条件。同时检查顺序和三个配对。给出操作题、答案和出错后的下一题，
+检查只排数字的错误能否被发现。以「达标标准」为重点，解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　只看数字递增会放过错行。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　起点水平 · Baseline performance
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　训练开始前的表现。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道摸底题。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道摸底题。不提示操作，先让学员预测首行。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道摸底题。不提示操作，先让学员预测首行。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「起点水平」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　预测能区分概念不清和操作失误。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　技能层级 · Skill hierarchy
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　基础动作对复杂任务的支撑关系。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排学习顺序。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排学习顺序。从辨认整行到选择范围再到复核。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排学习顺序。从辨认整行到选择范围再到复核。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「技能层级」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　前置技能薄弱会拖累综合表现。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　提取练习 · Retrieval practice
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　不看答案主动回忆和执行。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道闭卷题。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道闭卷题。合上示范，凭记忆说出步骤再实操。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+出一道闭卷题。合上示范，凭记忆说出步骤再实操。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「提取练习」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　回忆比照抄更能暴露遗漏。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　纠正性反馈 · Corrective feedback
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　指出错误并给出正确操作线索。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+纠正甲1的错误结果。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+纠正甲1的错误结果。指出原配对并提示回到原表重选。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+纠正甲1的错误结果。指出原配对并提示回到原表重选。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「纠正性反馈」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　定位错误步骤能避免反复试错。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　保持测验 · Retention test
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　隔一段时间再检查是否仍会。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排延时复测。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排延时复测。两天后用同难度新数据无提示测试。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+安排延时复测。两天后用同难度新数据无提示测试。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「保持测验」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　即时成功可能依赖短时记忆。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　评分量规 · Rubric
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　给各个表现等级规定判断条件。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+制作评分表。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+制作评分表。分别为排序、配对和检查写可观察标准。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+制作评分表。分别为排序、配对和检查写可观察标准。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「评分量规」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　拆开评分才能看到哪项需要补练。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　示范例题 · Worked example
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把解题过程和每步理由完整展示的样例。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+写一遍示范。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+写一遍示范。列出每步前后的整行对应关系。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+写一遍示范。列出每步前后的整行对应关系。给出操作题、答案和出错后的下一题，
+检查只排数字的错误能否被发现。以「示范例题」为重点，解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　可见的中间状态减轻初学者推断负担。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　交错练习 · Interleaving
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把不同类型的题交替安排。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+交替练升序降序。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+交替练升序降序。打乱题序让学员先辨认要求。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+交替练升序降序。打乱题序让学员先辨认要求。给出操作题、答案和出错后的下一题，
+检查只排数字的错误能否被发现。以「交错练习」为重点，解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　切换任务迫使学习者选择策略。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　自我解释 · Self-explanation
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用自己的话说明每步为何有效。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+让学员解释选择范围。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+让学员解释选择范围。要求举例说明漏选姓名列会发生什么。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+让学员解释选择范围。要求举例说明漏选姓名列会发生什么。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「自我解释」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　解释后果能看出是否理解数据关系。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　认知负荷 · Cognitive load
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　完成任务时占用的心理加工资源。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+简化教学画面。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+简化教学画面。一次只引入一个排序键，隐藏无关列。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+简化教学画面。一次只引入一个排序键，隐藏无关列。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「认知负荷」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　无关选择会挤占记住配对的注意力。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　掌握学习 · Mastery learning
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　达成标准后再进入后续任务。
+
+**初阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+设计过关条件。
+```
+
+**中阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+设计过关条件。两次独立全对再加同分项，否则回练。
+```
+
+**高阶**
+
+```text
+教新手给整张表按数量升序排列。甲3、乙1、丙2，姓名必须跟着数量走。
+设计过关条件。两次独立全对再加同分项，否则回练。给出操作题、
+答案和出错后的下一题，检查只排数字的错误能否被发现。以「掌握学习」为重点，
+解释一处判断及其依据。
+```
+
+**培训师为什么这样做**　稳定正确后再加难度有助隔离新错误。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../11-技能学习.md)
 
 ---
@@ -938,9 +1338,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../11-技能学习.md#english)
 
-# Learning a skill · 20 choices at three levels
+# Learning a skill · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t11)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t11)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1383,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Mastery criterion | 达标标准 | Observable requirement for declaring mastery. | [Defining success](01-成果定义.md#english) |
-| Baseline performance | 起点水平 | Performance measured before training. | [Starting level](02-起点诊断.md#english) |
-| Skill hierarchy | 技能层级 | How prerequisite skills support complex tasks. | [Skill dependencies](03-技能依赖.md#english) |
-| Retrieval practice | 提取练习 | Recall or perform without looking up the answer. | [Lesson design](04-练习设计.md#english) |
-| Corrective feedback | 纠正性反馈 | Identify an error and cue the correction. | [Corrective feedback](05-反馈纠错.md#english) |
-| Retention test | 保持测验 | Check learning again after a delay. | [Spaced practice](06-间隔复习.md#english) |
-| Rubric | 评分量规 | Criteria describing levels of performance. | [Independent assessment](07-独立验收.md#english) |
+| [Mastery criterion](#en-x01) | 达标标准 | Observable requirement for declaring mastery. | [Defining success](01-成果定义.md#english) |
+| [Baseline performance](#en-x02) | 起点水平 | Performance measured before training. | [Starting level](02-起点诊断.md#english) |
+| [Skill hierarchy](#en-x03) | 技能层级 | How prerequisite skills support complex tasks. | [Skill dependencies](03-技能依赖.md#english) |
+| [Retrieval practice](#en-x04) | 提取练习 | Recall or perform without looking up the answer. | [Lesson design](04-练习设计.md#english) |
+| [Corrective feedback](#en-x05) | 纠正性反馈 | Identify an error and cue the correction. | [Corrective feedback](05-反馈纠错.md#english) |
+| [Retention test](#en-x06) | 保持测验 | Check learning again after a delay. | [Spaced practice](06-间隔复习.md#english) |
+| [Rubric](#en-x07) | 评分量规 | Criteria describing levels of performance. | [Independent assessment](07-独立验收.md#english) |
+| [Worked example](#en-x08) | 示范例题 | A complete solution showing the reason for each step. | [Worked example](#en-x08) |
+| [Interleaving](#en-x09) | 交错练习 | Mixing multiple task types in a practice set. | [Worked example](#en-x09) |
+| [Self-explanation](#en-x10) | 自我解释 | Explaining why each step works in one's own words. | [Worked example](#en-x10) |
+| [Cognitive load](#en-x11) | 认知负荷 | Mental processing demands during a task. | [Worked example](#en-x11) |
+| [Mastery learning](#en-x12) | 掌握学习 | Progression after meeting a stated criterion. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t11)
 
@@ -1926,5 +2331,427 @@ reviewer should read.
 **Professional reasoning · Instructional designer**　Templates retain old meanings. Others must be able to recover the data.
 
 > **Example or check**　Remove loan wording from the title.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Mastery criterion · 达标标准
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Observable requirement for declaring mastery.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define passing criteria.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define passing criteria. Check order and all three
+pairs.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define passing criteria. Check order and all three
+pairs. Supply a task, answer key and remedial task. Check whether sorting only
+numbers would be detected. Explain one decision about Mastery criterion and
+the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Ascending values can mask broken rows.
+
+<a id="en-x02"></a>
+
+### Extension 02　Baseline performance · 起点水平
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Performance measured before training.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Set a baseline task.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Set a baseline task. Ask for the first row without
+procedural hints.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Set a baseline task. Ask for the first row without
+procedural hints. Supply a task, answer key and remedial task. Check whether
+sorting only numbers would be detected. Explain one decision about Baseline
+performance and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Prediction separates conceptual and execution errors.
+
+<a id="en-x03"></a>
+
+### Extension 03　Skill hierarchy · 技能层级
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　How prerequisite skills support complex tasks.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Sequence the skills.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Sequence the skills. Progress from identifying rows
+to selection and verification.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Sequence the skills. Progress from identifying rows
+to selection and verification. Supply a task, answer key and remedial task.
+Check whether sorting only numbers would be detected. Explain one decision
+about Skill hierarchy and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Weak prerequisites hinder combined performance.
+
+<a id="en-x04"></a>
+
+### Extension 04　Retrieval practice · 提取练习
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Recall or perform without looking up the answer.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Design a recall task.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Design a recall task. Hide the example and recall
+steps before sorting.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Design a recall task. Hide the example and recall
+steps before sorting. Supply a task, answer key and remedial task. Check
+whether sorting only numbers would be detected. Explain one decision about
+Retrieval practice and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Unaided recall exposes missing steps.
+
+<a id="en-x05"></a>
+
+### Extension 05　Corrective feedback · 纠正性反馈
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Identify an error and cue the correction.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Correct the result A with 1.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Correct the result A with 1. Show the original pair
+and cue a fresh selection from the source.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Correct the result A with 1. Show the original pair
+and cue a fresh selection from the source. Supply a task, answer key and
+remedial task. Check whether sorting only numbers would be detected. Explain
+one decision about Corrective feedback and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Locating the faulty step reduces guessing.
+
+<a id="en-x06"></a>
+
+### Extension 06　Retention test · 保持测验
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Check learning again after a delay.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Schedule delayed retesting.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Schedule delayed retesting. Test unaided on
+comparable fresh data after two days.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Schedule delayed retesting. Test unaided on
+comparable fresh data after two days. Supply a task, answer key and remedial
+task. Check whether sorting only numbers would be detected. Explain one
+decision about Retention test and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Immediate success may depend on short-term memory.
+
+<a id="en-x07"></a>
+
+### Extension 07　Rubric · 评分量规
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Criteria describing levels of performance.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Create a rubric.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Create a rubric. Write observable criteria for
+order, pairing and checking.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Create a rubric. Write observable criteria for
+order, pairing and checking. Supply a task, answer key and remedial task.
+Check whether sorting only numbers would be detected. Explain one decision
+about Rubric and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Separate scores direct remedial practice.
+
+<a id="en-x08"></a>
+
+### Extension 08　Worked example · 示范例题
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A complete solution showing the reason for each step.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Walk through a solution.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Walk through a solution. Show row mappings before
+and after each step.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Walk through a solution. Show row mappings before
+and after each step. Supply a task, answer key and remedial task. Check
+whether sorting only numbers would be detected. Explain one decision about
+Worked example and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Visible intermediate states reduce inference demands.
+
+<a id="en-x09"></a>
+
+### Extension 09　Interleaving · 交错练习
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Mixing multiple task types in a practice set.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Alternate ascending and descending.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Alternate ascending and descending. Shuffle tasks
+and ask learners to identify the rule first.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Alternate ascending and descending. Shuffle tasks
+and ask learners to identify the rule first. Supply a task, answer key and
+remedial task. Check whether sorting only numbers would be detected. Explain
+one decision about Interleaving and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Switching forces strategy selection.
+
+<a id="en-x10"></a>
+
+### Extension 10　Self-explanation · 自我解释
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Explaining why each step works in one's own words.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Ask learners to explain the selection.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Ask learners to explain the selection. Ask what
+happens if the name column is omitted.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Ask learners to explain the selection. Ask what
+happens if the name column is omitted. Supply a task, answer key and remedial
+task. Check whether sorting only numbers would be detected. Explain one
+decision about Self-explanation and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Describing consequences reveals understanding of relationships.
+
+<a id="en-x11"></a>
+
+### Extension 11　Cognitive load · 认知负荷
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Mental processing demands during a task.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Simplify the teaching view.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Simplify the teaching view. Introduce one sort key
+and hide irrelevant columns.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Simplify the teaching view. Introduce one sort key
+and hide irrelevant columns. Supply a task, answer key and remedial task.
+Check whether sorting only numbers would be detected. Explain one decision
+about Cognitive load and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Irrelevant options compete with tracking pairs.
+
+<a id="en-x12"></a>
+
+### Extension 12　Mastery learning · 掌握学习
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Progression after meeting a stated criterion.
+
+**Beginner**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define a mastery gate.
+```
+
+**Intermediate**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define a mastery gate. Require two independent clean
+runs before introducing ties and retry on errors.
+```
+
+**Advanced**
+
+```text
+Teach a beginner to sort whole rows by quantity ascending. A has 3, B has 1, C
+has 2. Keep pairs intact. Define a mastery gate. Require two independent clean
+runs before introducing ties and retry on errors. Supply a task, answer key
+and remedial task. Check whether sorting only numbers would be detected.
+Explain one decision about Mastery learning and the evidence behind it.
+```
+
+**Professional reasoning · Trainer**　Stable performance makes new errors easier to isolate.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../11-技能学习.md#english)
