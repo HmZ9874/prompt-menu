@@ -6,6 +6,8 @@
 
 # 画图与设计
 
+> **按细节选提示词**　[AI 绘画 · 248 项](01-AI绘画/atlas/README.md) · [活动海报 · 20 项](02-活动海报/README.md) · [标志设计 · 20 项](03-标志设计/README.md)
+
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
 | [AI 绘画](01-AI绘画/README.md) | 画出脑子里的画面 | 远远看完整个场景、站在主角身边、只盯着一个细节 |
@@ -31,6 +33,8 @@
 [Prompt Menu](../README.md#english)
 
 # Art & design
+
+> **Browse individual choices**　[AI illustration · 248](01-AI绘画/atlas/README.md#english) · [Event posters · 20](02-活动海报/README.md#english) · [Logo design · 20](03-标志设计/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
