@@ -6,7 +6,7 @@
 
 # 写作与视频
 
-> **按细节选提示词**　[文章写作 · 32 项](04-文章写作/README.md) · [小红书笔记 · 32 项](05-小红书笔记/README.md) · [短视频脚本 · 32 项](06-短视频脚本/README.md)
+> **按细节选提示词**　[文章写作 · 67 项](04-文章写作/README.md) · [小红书笔记 · 60 项](05-小红书笔记/README.md) · [短视频脚本 · 68 项](06-短视频脚本/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 # Writing & video
 
-> **Browse individual choices**　[Article writing · 32](04-文章写作/README.md#english) · [Xiaohongshu posts · 32](05-小红书笔记/README.md#english) · [Short video scripts · 32](06-短视频脚本/README.md#english)
+> **Browse individual choices**　[Article writing · 67](04-文章写作/README.md#english) · [Xiaohongshu posts · 60](05-小红书笔记/README.md#english) · [Short video scripts · 68](06-短视频脚本/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
