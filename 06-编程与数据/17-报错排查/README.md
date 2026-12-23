@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../17-报错排查.md)
 
-# 报错排查 · 20 项分级菜单
+# 报错排查 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t17)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t17)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 错误消息 | Error message | 程序对失败情况给出的可见说明。 | [描述现象](01-描述现象.md#zh) |
-| 调用点 | Call site | 代码中发起某次函数调用的位置。 | [阅读堆栈](02-阅读堆栈.md#zh) |
-| 相对路径 | Relative path | 需结合基准目录才能解释的路径。 | [复现条件](03-复现条件.md#zh) |
-| 绝对路径 | Absolute path | 从文件系统根位置指定的完整路径。 | [验证假设](04-验证假设.md#zh) |
-| 异常处理 | Exception handling | 发生异常后报告、恢复或中止的逻辑。 | [最小修复](05-最小修复.md#zh) |
-| 测试夹具 | Test fixture | 复测需要的已知数据和环境。 | [回归测试](06-回归测试.md#zh) |
-| 回滚 | Rollback | 把改动恢复到之前可用的版本或状态。 | [交接记录](07-交接记录.md#zh) |
+| [错误消息](#zh-x01) | Error message | 程序对失败情况给出的可见说明。 | [描述现象](01-描述现象.md#zh) |
+| [调用点](#zh-x02) | Call site | 代码中发起某次函数调用的位置。 | [阅读堆栈](02-阅读堆栈.md#zh) |
+| [相对路径](#zh-x03) | Relative path | 需结合基准目录才能解释的路径。 | [复现条件](03-复现条件.md#zh) |
+| [绝对路径](#zh-x04) | Absolute path | 从文件系统根位置指定的完整路径。 | [验证假设](04-验证假设.md#zh) |
+| [异常处理](#zh-x05) | Exception handling | 发生异常后报告、恢复或中止的逻辑。 | [最小修复](05-最小修复.md#zh) |
+| [测试夹具](#zh-x06) | Test fixture | 复测需要的已知数据和环境。 | [回归测试](06-回归测试.md#zh) |
+| [回滚](#zh-x07) | Rollback | 把改动恢复到之前可用的版本或状态。 | [交接记录](07-交接记录.md#zh) |
+| [前置条件](#zh-x08) | Precondition | 运行某一步之前必须满足的条件。 | [本页示例](#zh-x08) |
+| [路径拼接](#zh-x09) | Path joining | 按目录层级组合文件位置。 | [本页示例](#zh-x09) |
+| [文件编码](#zh-x10) | File encoding | 文本字符与存储字节之间的对应规则。 | [本页示例](#zh-x10) |
+| [断言](#zh-x11) | Assertion | 把预期条件写成可自动检查的表达式。 | [本页示例](#zh-x11) |
+| [资源释放](#zh-x12) | Resource cleanup | 用完后关闭文件等资源。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t17)
 
@@ -982,6 +987,473 @@
 
 > **示例或检查点**　每次有效点击仅增加1。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　错误消息 · Error message
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　程序对失败情况给出的可见说明。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。解释异常含义。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。解释异常含义。
+区分哪个路径没找到和为何没找到。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。解释异常含义。
+区分哪个路径没找到和为何没找到。给出最小修改和两个启动位置的验证步骤，
+保留文件真的缺失时的报错，不改原始数据。以「错误消息」为重点，
+解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　错误类别本身不能确定文件是否被删除。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　调用点 · Call site
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　代码中发起某次函数调用的位置。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+定位读取发生处。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+定位读取发生处。示意标出打开文件的那一行和实参。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+定位读取发生处。示意标出打开文件的那一行和实参。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「调用点」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　传入的值可能与程序员预想不同。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　相对路径 · Relative path
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　需结合基准目录才能解释的路径。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+解释相对于哪里。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+解释相对于哪里。对比从项目与上级目录启动的查找位置。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+解释相对于哪里。对比从项目与上级目录启动的查找位置。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「相对路径」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　启动位置会改变相对查找基准。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　绝对路径 · Absolute path
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　从文件系统根位置指定的完整路径。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+展示完整查找位置。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+展示完整查找位置。示例用脚本位置拼路径，避免写死个人目录。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+展示完整查找位置。示例用脚本位置拼路径，避免写死个人目录。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「绝对路径」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　绝对路径可用于诊断，固定电脑路径难迁移。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　异常处理 · Exception handling
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　发生异常后报告、恢复或中止的逻辑。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。加上缺失提示。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。加上缺失提示。
+仅捕获目标异常，补充候选路径再抛出。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。加上缺失提示。
+仅捕获目标异常，补充候选路径再抛出。给出最小修改和两个启动位置的验证步骤，
+保留文件真的缺失时的报错，不改原始数据。以「异常处理」为重点，
+解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　吞掉异常会把读失败伪装成空名单。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　测试夹具 · Test fixture
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　复测需要的已知数据和环境。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。搭建临时样例。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。搭建临时样例。
+在临时目录建立同样层级并写入一行已知内容。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。搭建临时样例。
+在临时目录建立同样层级并写入一行已知内容。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「测试夹具」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　可控数据便于区分路径错和内容错。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　回滚 · Rollback
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把改动恢复到之前可用的版本或状态。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+写撤销修复方案。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+写撤销修复方案。保留单处路径变更的差异，列恢复后预期。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+写撤销修复方案。保留单处路径变更的差异，列恢复后预期。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「回滚」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　只回退相关代码能保护其他修改。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　前置条件 · Precondition
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　运行某一步之前必须满足的条件。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。列读取前提。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。列读取前提。
+先确认脚本以文件运行且样例层级正确。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。列读取前提。
+先确认脚本以文件运行且样例层级正确。给出最小修改和两个启动位置的验证步骤，
+保留文件真的缺失时的报错，不改原始数据。以「前置条件」为重点，
+解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　交互环境可能没有脚本文件位置。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　路径拼接 · Path joining
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按目录层级组合文件位置。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+用路径对象组装位置。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+用路径对象组装位置。
+从Path(__file__).resolve().parent依次接data和文件名。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+用路径对象组装位置。
+从Path(__file__).resolve().parent依次接data和文件名。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「路径拼接」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　按组件组合能减少分隔符错误。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　文件编码 · File encoding
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　文本字符与存储字节之间的对应规则。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+指定示例文本编码。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+指定示例文本编码。读写样例统一用UTF-8，区分解码错与路径错。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+指定示例文本编码。读写样例统一用UTF-8，区分解码错与路径错。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「文件编码」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　文件找到后才会暴露内容解码问题。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　断言 · Assertion
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把预期条件写成可自动检查的表达式。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+验证读出的名单。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+验证读出的名单。在测试中比较两处启动的完整结果与预期。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。
+验证读出的名单。在测试中比较两处启动的完整结果与预期。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「断言」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　两次都读空也可能彼此相同。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　资源释放 · Resource cleanup
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用完后关闭文件等资源。
+
+**初阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。确保文件关闭。
+```
+
+**中阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。确保文件关闭。
+使用with打开文件，说明读取异常时如何退出。
+```
+
+**高阶**
+
+```text
+本地Python练习。项目里有data/list.txt，
+脚本放在项目根目录，
+换目录运行时读取相对路径报FileNotFoundError。确保文件关闭。
+使用with打开文件，说明读取异常时如何退出。
+给出最小修改和两个启动位置的验证步骤，保留文件真的缺失时的报错，
+不改原始数据。以「资源释放」为重点，解释一处判断及其依据。
+```
+
+**维护者为什么这样做**　异常路径也必须结束对文件的占用。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../17-报错排查.md)
 
 ---
@@ -992,9 +1464,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../17-报错排查.md#english)
 
-# Debugging · 20 choices at three levels
+# Debugging · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t17)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t17)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -1037,17 +1509,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Error message | 错误消息 | A program's visible description of a failure. | [Describe the symptom](01-描述现象.md#english) |
-| Call site | 调用点 | Location in code where a function is invoked. | [Reading the traceback](02-阅读堆栈.md#english) |
-| Relative path | 相对路径 | A path interpreted from a base directory. | [Controlled reproduction](03-复现条件.md#english) |
-| Absolute path | 绝对路径 | A complete path starting from a filesystem root. | [Testing a hypothesis](04-验证假设.md#english) |
-| Exception handling | 异常处理 | Logic for reporting, recovering or stopping after exceptions. | [Minimal fix](05-最小修复.md#english) |
-| Test fixture | 测试夹具 | Known data and environment for repeated tests. | [Regression testing](06-回归测试.md#english) |
-| Rollback | 回滚 | Restore a prior working state or version. | [Handoff notes](07-交接记录.md#english) |
+| [Error message](#en-x01) | 错误消息 | A program's visible description of a failure. | [Describe the symptom](01-描述现象.md#english) |
+| [Call site](#en-x02) | 调用点 | Location in code where a function is invoked. | [Reading the traceback](02-阅读堆栈.md#english) |
+| [Relative path](#en-x03) | 相对路径 | A path interpreted from a base directory. | [Controlled reproduction](03-复现条件.md#english) |
+| [Absolute path](#en-x04) | 绝对路径 | A complete path starting from a filesystem root. | [Testing a hypothesis](04-验证假设.md#english) |
+| [Exception handling](#en-x05) | 异常处理 | Logic for reporting, recovering or stopping after exceptions. | [Minimal fix](05-最小修复.md#english) |
+| [Test fixture](#en-x06) | 测试夹具 | Known data and environment for repeated tests. | [Regression testing](06-回归测试.md#english) |
+| [Rollback](#en-x07) | 回滚 | Restore a prior working state or version. | [Handoff notes](07-交接记录.md#english) |
+| [Precondition](#en-x08) | 前置条件 | A condition required before a step runs. | [Worked example](#en-x08) |
+| [Path joining](#en-x09) | 路径拼接 | Combining directory and file components. | [Worked example](#en-x09) |
+| [File encoding](#en-x10) | 文件编码 | A mapping between text and bytes. | [Worked example](#en-x10) |
+| [Assertion](#en-x11) | 断言 | An automatically checked expectation. | [Worked example](#en-x11) |
+| [Resource cleanup](#en-x12) | 资源释放 | Releasing resources such as open files after use. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t17)
 
@@ -2028,5 +2505,467 @@ explanation.
 **Professional reasoning · Software maintainer**　One pass may miss accumulated state. Preserved behavior supports comparison.
 
 > **Example or check**　Each valid click adds exactly one.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Error message · 错误消息
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A program's visible description of a failure.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Explain the error.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Explain the error. Separate the missing path from the
+reason.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Explain the error. Separate the missing path from the
+reason. Give a minimal patch and tests from two launch directories. Preserve
+true missing-file errors and leave source data untouched. Explain one decision
+about Error message and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　An exception type cannot establish deletion.
+
+<a id="en-x02"></a>
+
+### Extension 02　Call site · 调用点
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Location in code where a function is invoked.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Locate the read.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Locate the read. Illustrate the open call and actual
+argument.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Locate the read. Illustrate the open call and actual
+argument. Give a minimal patch and tests from two launch directories. Preserve
+true missing-file errors and leave source data untouched. Explain one decision
+about Call site and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Arguments can differ from expectations.
+
+<a id="en-x03"></a>
+
+### Extension 03　Relative path · 相对路径
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A path interpreted from a base directory.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Identify the reference directory.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Identify the reference directory. Compare lookups from
+project and parent directories.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Identify the reference directory. Compare lookups from
+project and parent directories. Give a minimal patch and tests from two launch
+directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Relative path and the evidence behind
+it.
+```
+
+**Professional reasoning · Maintainer**　Launch location changes relative lookup.
+
+<a id="en-x04"></a>
+
+### Extension 04　Absolute path · 绝对路径
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A complete path starting from a filesystem root.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Show the full lookup path.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Show the full lookup path. Build from the script location
+without hardcoding a home directory.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Show the full lookup path. Build from the script location
+without hardcoding a home directory. Give a minimal patch and tests from two
+launch directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Absolute path and the evidence behind
+it.
+```
+
+**Professional reasoning · Maintainer**　A full diagnostic path helps while machine-specific constants limit portability.
+
+<a id="en-x05"></a>
+
+### Extension 05　Exception handling · 异常处理
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Logic for reporting, recovering or stopping after exceptions.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Add a missing-file hint.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Add a missing-file hint. Catch only the relevant exception
+and re-raise with path context.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Add a missing-file hint. Catch only the relevant exception
+and re-raise with path context. Give a minimal patch and tests from two launch
+directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Exception handling and the evidence
+behind it.
+```
+
+**Professional reasoning · Maintainer**　Swallowing errors turns failure into an apparently empty list.
+
+<a id="en-x06"></a>
+
+### Extension 06　Test fixture · 测试夹具
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Known data and environment for repeated tests.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Create a temporary fixture.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Create a temporary fixture. Mirror the tree in a temporary
+directory with one known line.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Create a temporary fixture. Mirror the tree in a temporary
+directory with one known line. Give a minimal patch and tests from two launch
+directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Test fixture and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Controlled input isolates location from data problems.
+
+<a id="en-x07"></a>
+
+### Extension 07　Rollback · 回滚
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Restore a prior working state or version.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Plan a rollback.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Plan a rollback. Keep the isolated path diff and specify
+expected behavior on reversal.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Plan a rollback. Keep the isolated path diff and specify
+expected behavior on reversal. Give a minimal patch and tests from two launch
+directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Rollback and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　A narrow reversal preserves unrelated edits.
+
+<a id="en-x08"></a>
+
+### Extension 08　Precondition · 前置条件
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A condition required before a step runs.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. List read prerequisites.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. List read prerequisites. Confirm file-based execution and
+fixture layout.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. List read prerequisites. Confirm file-based execution and
+fixture layout. Give a minimal patch and tests from two launch directories.
+Preserve true missing-file errors and leave source data untouched. Explain one
+decision about Precondition and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Interactive environments may lack a script path.
+
+<a id="en-x09"></a>
+
+### Extension 09　Path joining · 路径拼接
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Combining directory and file components.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Join path components.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Join path components. Join data and the filename to
+Path(__file__).resolve().parent.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Join path components. Join data and the filename to
+Path(__file__).resolve().parent. Give a minimal patch and tests from two
+launch directories. Preserve true missing-file errors and leave source data
+untouched. Explain one decision about Path joining and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Component joins reduce separator mistakes.
+
+<a id="en-x10"></a>
+
+### Extension 10　File encoding · 文件编码
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A mapping between text and bytes.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Set the fixture encoding.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Set the fixture encoding. Use UTF-8 for fixture I/O and
+separate decoding errors from lookup failures.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Set the fixture encoding. Use UTF-8 for fixture I/O and
+separate decoding errors from lookup failures. Give a minimal patch and tests
+from two launch directories. Preserve true missing-file errors and leave
+source data untouched. Explain one decision about File encoding and the
+evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Decoding can fail after lookup succeeds.
+
+<a id="en-x11"></a>
+
+### Extension 11　Assertion · 断言
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An automatically checked expectation.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Verify the loaded list.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Verify the loaded list. Assert both launches match the full
+expected output.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Verify the loaded list. Assert both launches match the full
+expected output. Give a minimal patch and tests from two launch directories.
+Preserve true missing-file errors and leave source data untouched. Explain one
+decision about Assertion and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Two empty outputs can match each other.
+
+<a id="en-x12"></a>
+
+### Extension 12　Resource cleanup · 资源释放
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Releasing resources such as open files after use.
+
+**Beginner**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Ensure the file closes.
+```
+
+**Intermediate**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Ensure the file closes. Use a with block and explain exit
+on read failure.
+```
+
+**Advanced**
+
+```text
+Local Python exercise. The project contains data/list.txt and a root-level
+script. Reading the relative path from another directory raises
+FileNotFoundError. Ensure the file closes. Use a with block and explain exit
+on read failure. Give a minimal patch and tests from two launch directories.
+Preserve true missing-file errors and leave source data untouched. Explain one
+decision about Resource cleanup and the evidence behind it.
+```
+
+**Professional reasoning · Maintainer**　Failure paths also need to release files.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../17-报错排查.md#english)
