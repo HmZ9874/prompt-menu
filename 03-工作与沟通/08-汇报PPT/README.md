@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../08-汇报PPT.md)
 
-# 汇报PPT · 20 项分级菜单
+# 汇报PPT · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t08)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t08)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 决策摘要 | Executive summary | 让决策者快速看清结论和请求的短文。 | [决策目标](01-决策目标.md#zh) |
-| 金字塔结构 | Pyramid structure | 用下层证据分组支撑上层结论。 | [论证顺序](02-论证顺序.md#zh) |
-| 论断与证据 | Assertion–evidence | 以可验证的判断配支持它的图表。 | [结论式标题](03-结论式标题.md#zh) |
-| 小多图 | Small multiples | 同尺度并列多张同类图表。 | [图表选择](04-图表选择.md#zh) |
-| 敏感性分析 | Sensitivity analysis | 检验关键假设变化会不会改变结论。 | [方案与反例](05-方案与反例.md#zh) |
-| 讲者备注 | Speaker notes | 仅供讲者提醒内容和节奏的文字。 | [讲稿与控时](06-讲稿与控时.md#zh) |
-| 附录 | Appendix | 正文之外供复核的详细材料。 | [答疑与附录](07-答疑与附录.md#zh) |
+| [决策摘要](#zh-x01) | Executive summary | 让决策者快速看清结论和请求的短文。 | [决策目标](01-决策目标.md#zh) |
+| [金字塔结构](#zh-x02) | Pyramid structure | 用下层证据分组支撑上层结论。 | [论证顺序](02-论证顺序.md#zh) |
+| [论断与证据](#zh-x03) | Assertion–evidence | 以可验证的判断配支持它的图表。 | [结论式标题](03-结论式标题.md#zh) |
+| [小多图](#zh-x04) | Small multiples | 同尺度并列多张同类图表。 | [图表选择](04-图表选择.md#zh) |
+| [敏感性分析](#zh-x05) | Sensitivity analysis | 检验关键假设变化会不会改变结论。 | [方案与反例](05-方案与反例.md#zh) |
+| [讲者备注](#zh-x06) | Speaker notes | 仅供讲者提醒内容和节奏的文字。 | [讲稿与控时](06-讲稿与控时.md#zh) |
+| [附录](#zh-x07) | Appendix | 正文之外供复核的详细材料。 | [答疑与附录](07-答疑与附录.md#zh) |
+| [瀑布图](#zh-x08) | Waterfall chart | 逐步展示增减如何得到最终值的图。 | [本页示例](#zh-x08) |
+| [哑铃图](#zh-x09) | Dumbbell plot | 用线连接同一对象两个数值的图。 | [本页示例](#zh-x09) |
+| [直接标注](#zh-x10) | Direct labeling | 把说明放在对应图形旁。 | [本页示例](#zh-x10) |
+| [渐进呈现](#zh-x11) | Progressive disclosure | 按讲述顺序逐步展示信息。 | [本页示例](#zh-x11) |
+| [无提示回忆测试](#zh-x12) | Unaided recall test | 移开页面后请观众复述关键信息。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t08)
 
@@ -928,6 +933,408 @@
 
 > **示例或检查点**　下轮记录同口径非试吃时段。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　决策摘要 · Executive summary
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　让决策者快速看清结论和请求的短文。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写一句调配请求。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写一句调配请求。含数量、调出日和调入日。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写一句调配请求。含数量、调出日和调入日。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「决策摘要」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　只写缺口无法直接批准行动。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　金字塔结构 · Pyramid structure
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用下层证据分组支撑上层结论。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。按结论和理由排版。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。按结论和理由排版。顶层给方案，下分需求和可调量。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。按结论和理由排版。顶层给方案，下分需求和可调量。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「金字塔结构」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　听众先知道要判断什么才好评估数字。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　论断与证据 · Assertion–evidence
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　以可验证的判断配支持它的图表。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。给建议配数据。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。给建议配数据。把两个日期的供需紧贴建议摆放。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。给建议配数据。把两个日期的供需紧贴建议摆放。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「论断与证据」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　相邻证据减少翻页核对成本。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　小多图 · Small multiples
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　同尺度并列多张同类图表。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。画两张并排小图的草图。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。画两张并排小图的草图。两天共用从零起的刻度和同一图例。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。画两张并排小图的草图。两天共用从零起的刻度和同一图例。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「小多图」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　不同尺度会放大较小差异。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　敏感性分析 · Sensitivity analysis
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　检验关键假设变化会不会改变结论。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。测试需求变化。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。测试需求变化。保持调8席，
+周二需求改为22和23分别重算。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。测试需求变化。保持调8席，
+周二需求改为22和23分别重算。交付投影页文字和口头备注，
+复算两日调动前后余量并标明假设。以「敏感性分析」为重点，
+解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　临界情形暴露方案何时失效。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　讲者备注 · Speaker notes
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　仅供讲者提醒内容和节奏的文字。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写台上补充说明。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写台上补充说明。口头解释为何不调满十席，
+页上只放关键数字。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。写台上补充说明。口头解释为何不调满十席，
+页上只放关键数字。交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「讲者备注」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　屏幕与口述分工减少重复阅读。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　附录 · Appendix
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　正文之外供复核的详细材料。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。列出备查材料。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。列出备查材料。把逐项算式移到备查页，主张留在正文。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。列出备查材料。把逐项算式移到备查页，主张留在正文。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。以「附录」为重点，
+解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　细节可核查而不拖慢主线。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　瀑布图 · Waterfall chart
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　逐步展示增减如何得到最终值的图。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。拆出周一容量变化。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。拆出周一容量变化。从32开始，加调入量，
+再标最终席位与目标。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。拆出周一容量变化。从32开始，加调入量，
+再标最终席位与目标。交付投影页文字和口头备注，
+复算两日调动前后余量并标明假设。以「瀑布图」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　起点与增量分开能防止重复相加。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　哑铃图 · Dumbbell plot
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用线连接同一对象两个数值的图。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。连接调整前后容量。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。连接调整前后容量。每行一天，端点标明前后且注明单位。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。连接调整前后容量。每行一天，端点标明前后且注明单位。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「哑铃图」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　方向相反的变化在同轴上更易比较。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　直接标注 · Direct labeling
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　把说明放在对应图形旁。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。直接标数字。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。直接标数字。给供需各标名称，避免只靠颜色。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。直接标数字。给供需各标名称，避免只靠颜色。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「直接标注」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　现场投影可能削弱颜色差异。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　渐进呈现 · Progressive disclosure
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按讲述顺序逐步展示信息。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。分两步展示。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。分两步展示。先显示缺口，再叠加调配，保留原始基准。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。分两步展示。先显示缺口，再叠加调配，保留原始基准。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「渐进呈现」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　稳定参照帮助观众跟上变化。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　无提示回忆测试 · Unaided recall test
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　移开页面后请观众复述关键信息。
+
+**初阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。设计复述测试。
+```
+
+**中阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。设计复述测试。请听众复述数量和方向，提供判分答案。
+```
+
+**高阶**
+
+```text
+做一页排班决策。周一需40席现有32席，周二需20席现有30席，
+可从周二调最多10席。设计复述测试。请听众复述数量和方向，提供判分答案。
+交付投影页文字和口头备注，复算两日调动前后余量并标明假设。
+以「无提示回忆测试」为重点，解释一处判断及其依据。
+```
+
+**演示设计师为什么这样做**　记住数字却记反方向仍会调错资源。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../08-汇报PPT.md)
 
 ---
@@ -938,9 +1345,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../08-汇报PPT.md#english)
 
-# Presentation planning · 20 choices at three levels
+# Presentation planning · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t08)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t08)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -983,17 +1390,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Executive summary | 决策摘要 | Brief summary of findings and requested action. | [Decision first](01-决策目标.md#english) |
-| Pyramid structure | 金字塔结构 | Group evidence beneath a main conclusion. | [Argument order](02-论证顺序.md#english) |
-| Assertion–evidence | 论断与证据 | Pair a testable claim with supporting visuals. | [Takeaway titles](03-结论式标题.md#english) |
-| Small multiples | 小多图 | Repeat comparable charts on a common scale. | [Chart choice](04-图表选择.md#english) |
-| Sensitivity analysis | 敏感性分析 | Test whether changed assumptions alter the decision. | [Stress-testing a plan](05-方案与反例.md#english) |
-| Speaker notes | 讲者备注 | Private presentation cues for content and timing. | [Timing the talk](06-讲稿与控时.md#english) |
-| Appendix | 附录 | Detailed material for verification outside the main talk. | [Questions and evidence](07-答疑与附录.md#english) |
+| [Executive summary](#en-x01) | 决策摘要 | Brief summary of findings and requested action. | [Decision first](01-决策目标.md#english) |
+| [Pyramid structure](#en-x02) | 金字塔结构 | Group evidence beneath a main conclusion. | [Argument order](02-论证顺序.md#english) |
+| [Assertion–evidence](#en-x03) | 论断与证据 | Pair a testable claim with supporting visuals. | [Takeaway titles](03-结论式标题.md#english) |
+| [Small multiples](#en-x04) | 小多图 | Repeat comparable charts on a common scale. | [Chart choice](04-图表选择.md#english) |
+| [Sensitivity analysis](#en-x05) | 敏感性分析 | Test whether changed assumptions alter the decision. | [Stress-testing a plan](05-方案与反例.md#english) |
+| [Speaker notes](#en-x06) | 讲者备注 | Private presentation cues for content and timing. | [Timing the talk](06-讲稿与控时.md#english) |
+| [Appendix](#en-x07) | 附录 | Detailed material for verification outside the main talk. | [Questions and evidence](07-答疑与附录.md#english) |
+| [Waterfall chart](#en-x08) | 瀑布图 | A chart bridging an initial value to a final value through changes. | [Worked example](#en-x08) |
+| [Dumbbell plot](#en-x09) | 哑铃图 | A line joining two values for each item. | [Worked example](#en-x09) |
+| [Direct labeling](#en-x10) | 直接标注 | Placing labels beside the marks they describe. | [Worked example](#en-x10) |
+| [Progressive disclosure](#en-x11) | 渐进呈现 | Revealing information in stages. | [Worked example](#en-x11) |
+| [Unaided recall test](#en-x12) | 无提示回忆测试 | Asking for recall after a slide disappears. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t08)
 
@@ -1922,5 +2334,440 @@ Specify the record needed to count purchasers separately from boxes.
 **Professional reasoning · Presentation designer**　No comparison isolates baseline sales. Juxtaposition can imply linkage.
 
 > **Example or check**　Track comparable periods without sampling.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Executive summary · 决策摘要
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Brief summary of findings and requested action.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write a transfer request.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write a transfer request. Include
+quantity, source and destination days.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write a transfer request. Include
+quantity, source and destination days. Supply slide text and speaker notes.
+Recalculate both daily margins before and after the move and state
+assumptions. Explain one decision about Executive summary and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　A gap alone leaves no action to approve.
+
+<a id="en-x02"></a>
+
+### Extension 02　Pyramid structure · 金字塔结构
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Group evidence beneath a main conclusion.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Organize by conclusion and
+reasons.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Organize by conclusion and
+reasons. Put the plan above demand and transferable capacity.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Organize by conclusion and
+reasons. Put the plan above demand and transferable capacity. Supply slide
+text and speaker notes. Recalculate both daily margins before and after the
+move and state assumptions. Explain one decision about Pyramid structure and
+the evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　The decision gives numbers a purpose.
+
+<a id="en-x03"></a>
+
+### Extension 03　Assertion–evidence · 论断与证据
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Pair a testable claim with supporting visuals.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Pair a claim with evidence.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Pair a claim with evidence. Place
+daily supply and demand beside the recommendation.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Pair a claim with evidence. Place
+daily supply and demand beside the recommendation. Supply slide text and
+speaker notes. Recalculate both daily margins before and after the move and
+state assumptions. Explain one decision about Assertion–evidence and the
+evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　Proximity reduces cross-checking effort.
+
+<a id="en-x04"></a>
+
+### Extension 04　Small multiples · 小多图
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Repeat comparable charts on a common scale.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Sketch two adjacent charts.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Sketch two adjacent charts. Use
+the same zero-based scale and legend for both days.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Sketch two adjacent charts. Use
+the same zero-based scale and legend for both days. Supply slide text and
+speaker notes. Recalculate both daily margins before and after the move and
+state assumptions. Explain one decision about Small multiples and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　Unequal scales can amplify small differences.
+
+<a id="en-x05"></a>
+
+### Extension 05　Sensitivity analysis · 敏感性分析
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Test whether changed assumptions alter the decision.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Vary demand.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Vary demand. Move eight seats and
+recalculate Tuesday at 22 and 23.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Vary demand. Move eight seats and
+recalculate Tuesday at 22 and 23. Supply slide text and speaker notes.
+Recalculate both daily margins before and after the move and state
+assumptions. Explain one decision about Sensitivity analysis and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　Boundary cases reveal when a plan breaks.
+
+<a id="en-x06"></a>
+
+### Extension 06　Speaker notes · 讲者备注
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Private presentation cues for content and timing.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write speaker notes.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write speaker notes. Explain
+moving fewer than ten aloud and keep key numbers on screen.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Write speaker notes. Explain
+moving fewer than ten aloud and keep key numbers on screen. Supply slide text
+and speaker notes. Recalculate both daily margins before and after the move
+and state assumptions. Explain one decision about Speaker notes and the
+evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　Complementary notes reduce redundant reading.
+
+<a id="en-x07"></a>
+
+### Extension 07　Appendix · 附录
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Detailed material for verification outside the main talk.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Outline backup material.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Outline backup material. Move full
+arithmetic to backup and keep the claim in view.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Outline backup material. Move full
+arithmetic to backup and keep the claim in view. Supply slide text and speaker
+notes. Recalculate both daily margins before and after the move and state
+assumptions. Explain one decision about Appendix and the evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　Auditable detail can sit outside the main argument.
+
+<a id="en-x08"></a>
+
+### Extension 08　Waterfall chart · 瀑布图
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A chart bridging an initial value to a final value through changes.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Break down Monday capacity.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Break down Monday capacity. Start
+at 32, add transfers and mark total and target.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Break down Monday capacity. Start
+at 32, add transfers and mark total and target. Supply slide text and speaker
+notes. Recalculate both daily margins before and after the move and state
+assumptions. Explain one decision about Waterfall chart and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　Separating levels from changes prevents double counting.
+
+<a id="en-x09"></a>
+
+### Extension 09　Dumbbell plot · 哑铃图
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A line joining two values for each item.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Connect before and after
+capacities.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Connect before and after
+capacities. Use one row per day and label endpoints and units.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Connect before and after
+capacities. Use one row per day and label endpoints and units. Supply slide
+text and speaker notes. Recalculate both daily margins before and after the
+move and state assumptions. Explain one decision about Dumbbell plot and the
+evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　Opposing changes are easier to compare on one axis.
+
+<a id="en-x10"></a>
+
+### Extension 10　Direct labeling · 直接标注
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Placing labels beside the marks they describe.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Label values in place.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Label values in place. Name supply
+and demand on the marks without relying on color.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Label values in place. Name supply
+and demand on the marks without relying on color. Supply slide text and
+speaker notes. Recalculate both daily margins before and after the move and
+state assumptions. Explain one decision about Direct labeling and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　Projection can wash out color differences.
+
+<a id="en-x11"></a>
+
+### Extension 11　Progressive disclosure · 渐进呈现
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Revealing information in stages.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Reveal in two stages.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Reveal in two stages. Show gaps
+then overlay transfers while retaining the baseline.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Reveal in two stages. Show gaps
+then overlay transfers while retaining the baseline. Supply slide text and
+speaker notes. Recalculate both daily margins before and after the move and
+state assumptions. Explain one decision about Progressive disclosure and the
+evidence behind it.
+```
+
+**Professional reasoning · Presentation designer**　Stable references help audiences track changes.
+
+<a id="en-x12"></a>
+
+### Extension 12　Unaided recall test · 无提示回忆测试
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Asking for recall after a slide disappears.
+
+**Beginner**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Design a recall test.
+```
+
+**Intermediate**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Design a recall test. Ask for
+number and direction with an answer key.
+```
+
+**Advanced**
+
+```text
+Make a staffing slide. Monday needs 40 seats and has 32. Tuesday needs 20 and
+has 30. Up to 10 seats can shift to Monday. Design a recall test. Ask for
+number and direction with an answer key. Supply slide text and speaker notes.
+Recalculate both daily margins before and after the move and state
+assumptions. Explain one decision about Unaided recall test and the evidence
+behind it.
+```
+
+**Professional reasoning · Presentation designer**　Remembering a number without direction can reverse the move.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../08-汇报PPT.md#english)
