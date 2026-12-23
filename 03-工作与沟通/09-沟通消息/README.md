@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../09-沟通消息.md)
 
-# 沟通消息 · 20 项分级菜单
+# 沟通消息 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t09)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t09)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 言语行为 | Speech act | 通过一句话完成请求、拒绝或承诺。 | [对话目标](01-对话目标.md#zh) |
-| 称谓 | Form of address | 用于称呼对方并表明关系的用语。 | [关系与称呼](02-关系与称呼.md#zh) |
-| 信息边界 | Privacy boundary | 哪些内容允许向哪些对象透露。 | [隐私与理由](03-隐私与理由.md#zh) |
-| 承诺强度 | Degree of commitment | 区分愿望、意向和确定执行的措辞。 | [承诺范围](04-承诺范围.md#zh) |
-| 备选方案 | Alternative proposal | 无法接受原请求时提供的另一做法。 | [替代方案](05-替代方案.md#zh) |
-| 复述确认 | Check-back | 复述要点并请对方核对理解。 | [追问回应](06-追问回应.md#zh) |
-| 歧义 | Ambiguity | 措辞允许多种合理理解。 | [发送前检查](07-发送前检查.md#zh) |
+| [言语行为](#zh-x01) | Speech act | 通过一句话完成请求、拒绝或承诺。 | [对话目标](01-对话目标.md#zh) |
+| [称谓](#zh-x02) | Form of address | 用于称呼对方并表明关系的用语。 | [关系与称呼](02-关系与称呼.md#zh) |
+| [信息边界](#zh-x03) | Privacy boundary | 哪些内容允许向哪些对象透露。 | [隐私与理由](03-隐私与理由.md#zh) |
+| [承诺强度](#zh-x04) | Degree of commitment | 区分愿望、意向和确定执行的措辞。 | [承诺范围](04-承诺范围.md#zh) |
+| [备选方案](#zh-x05) | Alternative proposal | 无法接受原请求时提供的另一做法。 | [替代方案](05-替代方案.md#zh) |
+| [复述确认](#zh-x06) | Check-back | 复述要点并请对方核对理解。 | [追问回应](06-追问回应.md#zh) |
+| [歧义](#zh-x07) | Ambiguity | 措辞允许多种合理理解。 | [发送前检查](07-发送前检查.md#zh) |
+| [缓和语](#zh-x08) | Mitigator | 减轻拒绝生硬程度的表达。 | [本页示例](#zh-x08) |
+| [封闭式提问](#zh-x09) | Closed question | 用有限答案确认一件事。 | [本页示例](#zh-x09) |
+| [共同基础](#zh-x10) | Common ground | 双方都已了解并接受的事实。 | [本页示例](#zh-x10) |
+| [回执确认](#zh-x11) | Acknowledgment | 说明已收到消息的简短回复。 | [本页示例](#zh-x11) |
+| [异步沟通](#zh-x12) | Asynchronous communication | 不要求双方同时在线的交流。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t09)
 
@@ -907,6 +912,386 @@
 
 > **示例或检查点**　已归还，感谢关注。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　言语行为 · Speech act
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　通过一句话完成请求、拒绝或承诺。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。分开拒绝与提议。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。分开拒绝与提议。
+先明确无法全做，再给两页选项。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。分开拒绝与提议。
+先明确无法全做，再给两页选项。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「言语行为」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　意图混杂时提议容易被当成全盘答应。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　称谓 · Form of address
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用于称呼对方并表明关系的用语。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。用同事间的称呼。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。用同事间的称呼。
+写熟悉和初次合作两个开头，不编姓名。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。用同事间的称呼。
+写熟悉和初次合作两个开头，不编姓名。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「称谓」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　关系不同影响直接程度。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　信息边界 · Privacy boundary
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　哪些内容允许向哪些对象透露。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。只说可交范围。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。只说可交范围。
+删去私人原因，保留工作安排。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。只说可交范围。
+删去私人原因，保留工作安排。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「信息边界」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　对方安排工作只需知道可用容量。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　承诺强度 · Degree of commitment
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　区分愿望、意向和确定执行的措辞。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。区分确定和待定。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。区分确定和待定。
+分别用可以完成与尚不能确定写两句。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。区分确定和待定。
+分别用可以完成与尚不能确定写两句。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「承诺强度」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　模糊语气可能被排进正式计划。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　备选方案 · Alternative proposal
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　无法接受原请求时提供的另一做法。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。给两个选择。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。给两个选择。
+在优先改两页和另找人整批处理之间选择。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。给两个选择。
+在优先改两页和另找人整批处理之间选择。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「备选方案」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　明确代价便于对方按时限取舍。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　复述确认 · Check-back
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　复述要点并请对方核对理解。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。复述已知需求。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。复述已知需求。
+重述十页截止时间，再请确认先改哪两页。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。复述已知需求。
+重述十页截止时间，再请确认先改哪两页。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「复述确认」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　复述需求并不代表接受全部范围。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　歧义 · Ambiguity
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　措辞允许多种合理理解。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+找出容易误解的说法。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+找出容易误解的说法。把周三先看看改成具体可交数量。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+找出容易误解的说法。把周三先看看改成具体可交数量。
+给可发私信及对方催促时的一句回复，核查有没有无意承诺其余八页。
+以「歧义」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　看看可能指阅读也可能指交稿。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　缓和语 · Mitigator
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　减轻拒绝生硬程度的表达。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。让拒绝更温和。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。让拒绝更温和。
+加一句理解时限的话，保留数量上限。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。让拒绝更温和。
+加一句理解时限的话，保留数量上限。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「缓和语」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　承认压力有助对话，软化上限却会造成误会。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　封闭式提问 · Closed question
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用有限答案确认一件事。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。问对方是否接受。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。问对方是否接受。
+先问是否接受两页，接受后再问页码。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。问对方是否接受。
+先问是否接受两页，接受后再问页码。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「封闭式提问」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　分两步能避免默认对方已同意。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　共同基础 · Common ground
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　双方都已了解并接受的事实。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+列出双方已知事项。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+列出双方已知事项。把原请求和未获确认的新方案分栏。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+列出双方已知事项。把原请求和未获确认的新方案分栏。
+给可发私信及对方催促时的一句回复，核查有没有无意承诺其余八页。
+以「共同基础」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　已提出与已商定的差别影响交接。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　回执确认 · Acknowledgment
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　说明已收到消息的简短回复。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。写一句收到通知。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。写一句收到通知。
+把收到和能做多少放在相邻两句。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。写一句收到通知。
+把收到和能做多少放在相邻两句。给可发私信及对方催促时的一句回复，
+核查有没有无意承诺其余八页。以「回执确认」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　单独回复收到常被误读成答应。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　异步沟通 · Asynchronous communication
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　不要求双方同时在线的交流。
+
+**初阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+写离线可读的消息。
+```
+
+**中阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+写离线可读的消息。补上背景、待选页码和无回复时的处理建议。
+```
+
+**高阶**
+
+```text
+同事请我周三前改完十页，我只能周三先改两页，其余时间待确认。
+写离线可读的消息。补上背景、待选页码和无回复时的处理建议。
+给可发私信及对方催促时的一句回复，核查有没有无意承诺其余八页。
+以「异步沟通」为重点，解释一处判断及其依据。
+```
+
+**沟通负责人为什么这样做**　信息完整可少等一次来回。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../09-沟通消息.md)
 
 ---
@@ -917,9 +1302,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../09-沟通消息.md#english)
 
-# Difficult messages · 20 choices at three levels
+# Difficult messages · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t09)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t09)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -962,17 +1347,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Speech act | 言语行为 | An utterance performing a request, refusal or promise. | [Desired outcome](01-对话目标.md#english) |
-| Form of address | 称谓 | Wording that addresses someone and signals relationship. | [Familiarity and tone](02-关系与称呼.md#english) |
-| Privacy boundary | 信息边界 | What may be shared with which people. | [Privacy](03-隐私与理由.md#english) |
-| Degree of commitment | 承诺强度 | Wording distinguishing wishes, intentions and firm commitments. | [Scope of a promise](04-承诺范围.md#english) |
-| Alternative proposal | 备选方案 | Another plan when the original request cannot be met. | [Alternatives](05-替代方案.md#english) |
-| Check-back | 复述确认 | Repeat essentials and ask for verification. | [Follow-up replies](06-追问回应.md#english) |
-| Ambiguity | 歧义 | Wording permits multiple plausible interpretations. | [Final edit](07-发送前检查.md#english) |
+| [Speech act](#en-x01) | 言语行为 | An utterance performing a request, refusal or promise. | [Desired outcome](01-对话目标.md#english) |
+| [Form of address](#en-x02) | 称谓 | Wording that addresses someone and signals relationship. | [Familiarity and tone](02-关系与称呼.md#english) |
+| [Privacy boundary](#en-x03) | 信息边界 | What may be shared with which people. | [Privacy](03-隐私与理由.md#english) |
+| [Degree of commitment](#en-x04) | 承诺强度 | Wording distinguishing wishes, intentions and firm commitments. | [Scope of a promise](04-承诺范围.md#english) |
+| [Alternative proposal](#en-x05) | 备选方案 | Another plan when the original request cannot be met. | [Alternatives](05-替代方案.md#english) |
+| [Check-back](#en-x06) | 复述确认 | Repeat essentials and ask for verification. | [Follow-up replies](06-追问回应.md#english) |
+| [Ambiguity](#en-x07) | 歧义 | Wording permits multiple plausible interpretations. | [Final edit](07-发送前检查.md#english) |
+| [Mitigator](#en-x08) | 缓和语 | Wording that softens a refusal. | [Worked example](#en-x08) |
+| [Closed question](#en-x09) | 封闭式提问 | A question with a narrow set of possible answers. | [Worked example](#en-x09) |
+| [Common ground](#en-x10) | 共同基础 | Facts both parties understand and accept. | [Worked example](#en-x10) |
+| [Acknowledgment](#en-x11) | 回执确认 | A brief signal of receipt. | [Worked example](#en-x11) |
+| [Asynchronous communication](#en-x12) | 异步沟通 | Communication without simultaneous presence. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t09)
 
@@ -1920,5 +2310,429 @@ Reply to a bare ownership claim without revealing the verification detail.
 **Professional reasoning · Communication coach**　Closure stops unnecessary forwarding. Publishing all details defeats the check.
 
 > **Example or check**　Returned, thank you.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Speech act · 言语行为
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An utterance performing a request, refusal or promise.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate refusal and offer.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate refusal and offer. Decline the full
+scope before offering two pages.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate refusal and offer. Decline the full
+scope before offering two pages. Write a private message and a follow-up under
+pressure. Check for accidental promises on the other eight pages. Explain one
+decision about Speech act and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Mixed intentions can sound like full acceptance.
+
+<a id="en-x02"></a>
+
+### Extension 02　Form of address · 称谓
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Wording that addresses someone and signals relationship.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Use a peer greeting.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Use a peer greeting. Give familiar and
+first-contact openings without invented names.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Use a peer greeting. Give familiar and
+first-contact openings without invented names. Write a private message and a
+follow-up under pressure. Check for accidental promises on the other eight
+pages. Explain one decision about Form of address and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Familiarity changes the appropriate directness.
+
+<a id="en-x03"></a>
+
+### Extension 03　Privacy boundary · 信息边界
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　What may be shared with which people.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. State available scope.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. State available scope. Remove personal reasons
+and retain scheduling facts.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. State available scope. Remove personal reasons
+and retain scheduling facts. Write a private message and a follow-up under
+pressure. Check for accidental promises on the other eight pages. Explain one
+decision about Privacy boundary and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Scheduling requires capacity information.
+
+<a id="en-x04"></a>
+
+### Extension 04　Degree of commitment · 承诺强度
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Wording distinguishing wishes, intentions and firm commitments.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate firm and tentative.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate firm and tentative. Write separate
+can-do and unconfirmed statements.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Separate firm and tentative. Write separate
+can-do and unconfirmed statements. Write a private message and a follow-up
+under pressure. Check for accidental promises on the other eight pages.
+Explain one decision about Degree of commitment and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Tentative wording can be mistaken for a commitment.
+
+<a id="en-x05"></a>
+
+### Extension 05　Alternative proposal · 备选方案
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Another plan when the original request cannot be met.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Offer two options.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Offer two options. Offer two priority pages or
+suggest another full-batch arrangement.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Offer two options. Offer two priority pages or
+suggest another full-batch arrangement. Write a private message and a
+follow-up under pressure. Check for accidental promises on the other eight
+pages. Explain one decision about Alternative proposal and the evidence behind
+it.
+```
+
+**Professional reasoning · Communications lead**　Explicit trade-offs support deadline decisions.
+
+<a id="en-x06"></a>
+
+### Extension 06　Check-back · 复述确认
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Repeat essentials and ask for verification.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Restate the request.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Restate the request. Repeat the ten-page
+deadline and ask which two take priority.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Restate the request. Repeat the ten-page
+deadline and ask which two take priority. Write a private message and a
+follow-up under pressure. Check for accidental promises on the other eight
+pages. Explain one decision about Check-back and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Restating a request need not imply consent.
+
+<a id="en-x07"></a>
+
+### Extension 07　Ambiguity · 歧义
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Wording permits multiple plausible interpretations.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Spot ambiguous wording.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Spot ambiguous wording. Replace a vague
+Wednesday look with an explicit quantity.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Spot ambiguous wording. Replace a vague
+Wednesday look with an explicit quantity. Write a private message and a
+follow-up under pressure. Check for accidental promises on the other eight
+pages. Explain one decision about Ambiguity and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　A look could mean review or delivery.
+
+<a id="en-x08"></a>
+
+### Extension 08　Mitigator · 缓和语
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Wording that softens a refusal.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Soften the refusal.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Soften the refusal. Acknowledge urgency while
+keeping the cap.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Soften the refusal. Acknowledge urgency while
+keeping the cap. Write a private message and a follow-up under pressure. Check
+for accidental promises on the other eight pages. Explain one decision about
+Mitigator and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Empathy supports dialogue while a fuzzy cap invites confusion.
+
+<a id="en-x09"></a>
+
+### Extension 09　Closed question · 封闭式提问
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A question with a narrow set of possible answers.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Ask for acceptance.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Ask for acceptance. Check acceptance before
+asking for page numbers.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Ask for acceptance. Check acceptance before
+asking for page numbers. Write a private message and a follow-up under
+pressure. Check for accidental promises on the other eight pages. Explain one
+decision about Closed question and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Two steps avoid presuming agreement.
+
+<a id="en-x10"></a>
+
+### Extension 10　Common ground · 共同基础
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Facts both parties understand and accept.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. List shared facts.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. List shared facts. Separate the request from
+the unconfirmed proposal.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. List shared facts. Separate the request from
+the unconfirmed proposal. Write a private message and a follow-up under
+pressure. Check for accidental promises on the other eight pages. Explain one
+decision about Common ground and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　A proposal and an agreement imply different handoffs.
+
+<a id="en-x11"></a>
+
+### Extension 11　Acknowledgment · 回执确认
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A brief signal of receipt.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Acknowledge receipt.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Acknowledge receipt. Put receipt and capacity
+in separate adjacent sentences.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Acknowledge receipt. Put receipt and capacity
+in separate adjacent sentences. Write a private message and a follow-up under
+pressure. Check for accidental promises on the other eight pages. Explain one
+decision about Acknowledgment and the evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Receipt alone can be mistaken for agreement.
+
+<a id="en-x12"></a>
+
+### Extension 12　Asynchronous communication · 异步沟通
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Communication without simultaneous presence.
+
+**Beginner**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Draft a self-contained message.
+```
+
+**Intermediate**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Draft a self-contained message. Include
+context, page selection and a proposed no-reply plan.
+```
+
+**Advanced**
+
+```text
+A colleague wants ten pages revised by Wednesday. I can revise two by then.
+Timing for the rest is unknown. Draft a self-contained message. Include
+context, page selection and a proposed no-reply plan. Write a private message
+and a follow-up under pressure. Check for accidental promises on the other
+eight pages. Explain one decision about Asynchronous communication and the
+evidence behind it.
+```
+
+**Professional reasoning · Communications lead**　Self-contained context saves a round trip.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../09-沟通消息.md#english)
