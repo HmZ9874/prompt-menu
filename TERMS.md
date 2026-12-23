@@ -10,9 +10,9 @@
 
 用浏览器的页面查找搜索中文名、英文名或缩写。点词看解释和三档写法。每组末尾的扩展术语也能直接点开。
 
-覆盖 20 个绘画模块、20 个其他场景。绘画 437 项，其他场景 1,367 项，另有机位与运镜 60 例，共 1,864 个分级条目，逐词配图。不同领域的同名词可能重复。个别词是工作中的描述性说法，译名也会随行业变化。
+覆盖 20 个绘画模块、20 个其他场景。绘画 437 项，其他场景 1,434 项，另有机位与运镜 60 例，共 1,931 个分级条目，逐词配图。不同领域的同名词可能重复。个别词是工作中的描述性说法，译名也会随行业变化。
 
-> [**图解目录 · 20 个场景，1,367 张图**](GUIDE.md)
+> [**图解目录 · 20 个场景，1,434 张图**](GUIDE.md)
 
 > [**先看摄影机位与运镜**](01-画图与设计/01-AI绘画/atlas/camera.md#zh)
 >
@@ -264,11 +264,31 @@
 
 ### 标志设计
 
+[定位与方向](01-画图与设计/03-标志设计/studio.md#g1)　[设计简报](01-画图与设计/03-标志设计/studio.md#zh-64) · [品牌定位](01-画图与设计/03-标志设计/studio.md#zh-65) · [竞品视觉审计](01-画图与设计/03-标志设计/studio.md#zh-66) · [语义差异量表](01-画图与设计/03-标志设计/studio.md#zh-67) · [标志描述性](01-画图与设计/03-标志设计/studio.md#zh-68) · [情绪板](01-画图与设计/03-标志设计/studio.md#zh-69) · [缩略草图](01-画图与设计/03-标志设计/studio.md#zh-70)
+
+[构思与视觉组织](01-画图与设计/03-标志设计/studio.md#g2)　[视觉隐喻](01-画图与设计/03-标志设计/studio.md#zh-71) · [图形双关](01-画图与设计/03-标志设计/studio.md#zh-72) · [接近律](01-画图与设计/03-标志设计/studio.md#zh-73) · [相似律](01-画图与设计/03-标志设计/studio.md#zh-74) · [良好连续](01-画图与设计/03-标志设计/studio.md#zh-75) · [轴对称](01-画图与设计/03-标志设计/studio.md#zh-76) · [旋转对称](01-画图与设计/03-标志设计/studio.md#zh-77) · [密铺](01-画图与设计/03-标志设计/studio.md#zh-78)
+
+[造型风格](01-画图与设计/03-标志设计/studio.md#g3)　[几何构成](01-画图与设计/03-标志设计/studio.md#zh-79) · [有机形态](01-画图与设计/03-标志设计/studio.md#zh-80) · [等线标志](01-画图与设计/03-标志设计/studio.md#zh-81) · [模板字](01-画图与设计/03-标志设计/studio.md#zh-82) · [木刻风格](01-画图与设计/03-标志设计/studio.md#zh-83) · [笔势](01-画图与设计/03-标志设计/studio.md#zh-84) · [朱文与白文](01-画图与设计/03-标志设计/studio.md#zh-85) · [等距投影](01-画图与设计/03-标志设计/studio.md#zh-86)
+
+[网格与曲线精修](01-画图与设计/03-标志设计/studio.md#g4)　[模数](01-画图与设计/03-标志设计/studio.md#zh-87) · [标志制图网格](01-画图与设计/03-标志设计/studio.md#zh-88) · [圆角半径](01-画图与设计/03-标志设计/studio.md#zh-89) · [相切](01-画图与设计/03-标志设计/studio.md#zh-90) · [极值点](01-画图与设计/03-标志设计/studio.md#zh-91) · [填充规则](01-画图与设计/03-标志设计/studio.md#zh-92)
+
+[中文字标](01-画图与设计/03-标志设计/studio.md#g5)　[字形骨架](01-画图与设计/03-标志设计/studio.md#zh-93) · [中宫](01-画图与设计/03-标志设计/studio.md#zh-94) · [布白](01-画图与设计/03-标志设计/studio.md#zh-95) · [部件避让](01-画图与设计/03-标志设计/studio.md#zh-96) · [字面率](01-画图与设计/03-标志设计/studio.md#zh-97) · [宋体与黑体](01-画图与设计/03-标志设计/studio.md#zh-98)
+
+[拉丁字标](01-画图与设计/03-标志设计/studio.md#g6)　[基线](01-画图与设计/03-标志设计/studio.md#zh-99) · [小写高度](01-画图与设计/03-标志设计/studio.md#zh-100) · [视觉越线](01-画图与设计/03-标志设计/studio.md#zh-101) · [字侧空白](01-画图与设计/03-标志设计/studio.md#zh-102) · [整体字距](01-画图与设计/03-标志设计/studio.md#zh-103) · [连字](01-画图与设计/03-标志设计/studio.md#zh-104) · [墨陷](01-画图与设计/03-标志设计/studio.md#zh-105)
+
+[品牌家族与组合](01-画图与设计/03-标志设计/studio.md#g7)　[双语组合](01-画图与设计/03-标志设计/studio.md#zh-106) · [业务说明行](01-画图与设计/03-标志设计/studio.md#zh-107) · [子品牌](01-画图与设计/03-标志设计/studio.md#zh-108) · [背书品牌](01-画图与设计/03-标志设计/studio.md#zh-109) · [联合署名](01-画图与设计/03-标志设计/studio.md#zh-110) · [标志禁用示例](01-画图与设计/03-标志设计/studio.md#zh-111)
+
+[色彩与印前](01-画图与设计/03-标志设计/studio.md#g8)　[专色](01-画图与设计/03-标志设计/studio.md#zh-112) · [四色印刷](01-画图与设计/03-标志设计/studio.md#zh-113) · [挖空](01-画图与设计/03-标志设计/studio.md#zh-114) · [叠印](01-画图与设计/03-标志设计/studio.md#zh-115) · [陷印](01-画图与设计/03-标志设计/studio.md#zh-116) · [承印物](01-画图与设计/03-标志设计/studio.md#zh-117)
+
+[数字端与交付](01-画图与设计/03-标志设计/studio.md#g9)　[SVG 视区框](01-画图与设计/03-标志设计/studio.md#zh-118) · [网站图标](01-画图与设计/03-标志设计/studio.md#zh-119) · [可遮罩图标安全区](01-画图与设计/03-标志设计/studio.md#zh-120) · [深色模式适配](01-画图与设计/03-标志设计/studio.md#zh-121) · [动态标志终帧](01-画图与设计/03-标志设计/studio.md#zh-122) · [文字转轮廓](01-画图与设计/03-标志设计/studio.md#zh-123)
+
+[验证、检索与改版](01-画图与设计/03-标志设计/studio.md#g10)　[无提示回忆](01-画图与设计/03-标志设计/studio.md#zh-124) · [干扰项](01-画图与设计/03-标志设计/studio.md#zh-125) · [混淆矩阵](01-画图与设计/03-标志设计/studio.md#zh-126) · [曝光频次](01-画图与设计/03-标志设计/studio.md#zh-127) · [图形近似检索](01-画图与设计/03-标志设计/studio.md#zh-128) · [字体许可范围](01-画图与设计/03-标志设计/studio.md#zh-129) · [识别资产保留](01-画图与设计/03-标志设计/studio.md#zh-130)
+
 [中英释义对照](01-画图与设计/03-标志设计/README.md#zh-terms) · [English](#en-t03) · [本页目录](#zh)
 
 [远距识别](01-画图与设计/03-标志设计/README.md#zh-01) · [小尺寸可辨性](01-画图与设计/03-标志设计/README.md#zh-02) · [标志保护区](01-画图与设计/03-标志设计/README.md#zh-03) · [品牌联想](01-画图与设计/03-标志设计/README.md#zh-04) · [共用轮廓](01-画图与设计/03-标志设计/README.md#zh-05) · [负形](01-画图与设计/03-标志设计/README.md#zh-06) · [视觉居中](01-画图与设计/03-标志设计/README.md#zh-07) · [响应式标志](01-画图与设计/03-标志设计/README.md#zh-08) · [反白标志](01-画图与设计/03-标志设计/README.md#zh-09) · [视觉识别规范](01-画图与设计/03-标志设计/README.md#zh-10) · [轮廓简化](01-画图与设计/03-标志设计/README.md#zh-11) · [品类线索](01-画图与设计/03-标志设计/README.md#zh-12) · [图底关系](01-画图与设计/03-标志设计/README.md#zh-13) · [字标](01-画图与设计/03-标志设计/README.md#zh-14) · [遮罩](01-画图与设计/03-标志设计/README.md#zh-15) · [油墨扩散](01-画图与设计/03-标志设计/README.md#zh-16) · [样机展示](01-画图与设计/03-标志设计/README.md#zh-17) · [无提示识别](01-画图与设计/03-标志设计/README.md#zh-18) · [单变量对照](01-画图与设计/03-标志设计/README.md#zh-19) · [版本冻结](01-画图与设计/03-标志设计/README.md#zh-20)
 
-[扩展术语 · 12 项](01-画图与设计/03-标志设计/README.md#zh-more)　[图形标](01-画图与设计/03-标志设计/README.md#zh-x01) · [组合标](01-画图与设计/03-标志设计/README.md#zh-x02) · [封闭性](01-画图与设计/03-标志设计/README.md#zh-x03) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [最小使用尺寸](01-画图与设计/03-标志设计/README.md#zh-x05) · [单色稿](01-画图与设计/03-标志设计/README.md#zh-x06) · [矢量源文件](01-画图与设计/03-标志设计/README.md#zh-x07) · [视觉补偿](01-画图与设计/03-标志设计/README.md#zh-x08) · [内白](01-画图与设计/03-标志设计/README.md#zh-x09) · [布尔运算](01-画图与设计/03-标志设计/README.md#zh-x10) · [贝塞尔曲线](01-画图与设计/03-标志设计/README.md#zh-x11) · [像素对齐](01-画图与设计/03-标志设计/README.md#zh-x12)
+[扩展术语 · 12 项](01-画图与设计/03-标志设计/README.md#zh-more)　[独立图形标](01-画图与设计/03-标志设计/README.md#zh-x01) · [组合标](01-画图与设计/03-标志设计/README.md#zh-x02) · [封闭性](01-画图与设计/03-标志设计/README.md#zh-x03) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [最小使用尺寸](01-画图与设计/03-标志设计/README.md#zh-x05) · [单色稿](01-画图与设计/03-标志设计/README.md#zh-x06) · [矢量源文件](01-画图与设计/03-标志设计/README.md#zh-x07) · [视觉补偿](01-画图与设计/03-标志设计/README.md#zh-x08) · [内白](01-画图与设计/03-标志设计/README.md#zh-x09) · [布尔运算](01-画图与设计/03-标志设计/README.md#zh-x10) · [贝塞尔曲线](01-画图与设计/03-标志设计/README.md#zh-x11) · [像素对齐](01-画图与设计/03-标志设计/README.md#zh-x12)
 
 [标志类型](01-画图与设计/03-标志设计/field.md#zh-g1)　[首字母标](01-画图与设计/03-标志设计/field.md#zh-p01) · [花押字](01-画图与设计/03-标志设计/field.md#zh-p02) · [象形标](01-画图与设计/03-标志设计/field.md#zh-p03) · [抽象标](01-画图与设计/03-标志设计/field.md#zh-p04) · [徽章标](01-画图与设计/03-标志设计/field.md#zh-p05) · [吉祥物标](01-画图与设计/03-标志设计/field.md#zh-p06) · [动态标志](01-画图与设计/03-标志设计/field.md#zh-p07) · [辅助图形](01-画图与设计/03-标志设计/field.md#zh-p08)
 
@@ -582,9 +602,9 @@
 
 Use Find in Page for names or abbreviations. Select a term for its meaning and three prompt levels. Additional terms also link directly to their worked examples.
 
-Browse 20 illustration chapters and 20 other tasks. There are 1,864 entries with three prompt levels each, including 437 illustration choices, 1,367 task choices and 60 camera examples. Names recur across fields. Practical descriptions and translations may vary by community.
+Browse 20 illustration chapters and 20 other tasks. There are 1,931 entries with three prompt levels each, including 437 illustration choices, 1,434 task choices and 60 camera examples. Names recur across fields. Practical descriptions and translations may vary by community.
 
-> [**Visual guide · 1,367 images across 20 tasks**](GUIDE.md)
+> [**Visual guide · 1,434 images across 20 tasks**](GUIDE.md)
 
 > [**Explore camera placement and movement**](01-画图与设计/01-AI绘画/atlas/camera.md#english)
 >
@@ -836,11 +856,31 @@ Browse 20 illustration chapters and 20 other tasks. There are 1,864 entries with
 
 ### Logo design
 
+[Strategy and direction](01-画图与设计/03-标志设计/studio.md#g1)　[Design brief](01-画图与设计/03-标志设计/studio.md#en-64) · [Brand positioning](01-画图与设计/03-标志设计/studio.md#en-65) · [Competitive visual audit](01-画图与设计/03-标志设计/studio.md#en-66) · [Semantic differential scale](01-画图与设计/03-标志设计/studio.md#en-67) · [Logo descriptiveness](01-画图与设计/03-标志设计/studio.md#en-68) · [Mood board](01-画图与设计/03-标志设计/studio.md#en-69) · [Thumbnail sketches](01-画图与设计/03-标志设计/studio.md#en-70)
+
+[Concepts and visual grouping](01-画图与设计/03-标志设计/studio.md#g2)　[Visual metaphor](01-画图与设计/03-标志设计/studio.md#en-71) · [Visual pun](01-画图与设计/03-标志设计/studio.md#en-72) · [Proximity](01-画图与设计/03-标志设计/studio.md#en-73) · [Similarity](01-画图与设计/03-标志设计/studio.md#en-74) · [Good continuation](01-画图与设计/03-标志设计/studio.md#en-75) · [Reflection symmetry](01-画图与设计/03-标志设计/studio.md#en-76) · [Rotational symmetry](01-画图与设计/03-标志设计/studio.md#en-77) · [Tessellation](01-画图与设计/03-标志设计/studio.md#en-78)
+
+[Visual styles](01-画图与设计/03-标志设计/studio.md#g3)　[Geometric construction](01-画图与设计/03-标志设计/studio.md#en-79) · [Organic form](01-画图与设计/03-标志设计/studio.md#en-80) · [Monoline logo](01-画图与设计/03-标志设计/studio.md#en-81) · [Stencil lettering](01-画图与设计/03-标志设计/studio.md#en-82) · [Woodcut style](01-画图与设计/03-标志设计/studio.md#en-83) · [Brush gesture](01-画图与设计/03-标志设计/studio.md#en-84) · [Relief and intaglio seals](01-画图与设计/03-标志设计/studio.md#en-85) · [Isometric projection](01-画图与设计/03-标志设计/studio.md#en-86)
+
+[Grids and curve refinement](01-画图与设计/03-标志设计/studio.md#g4)　[Base unit](01-画图与设计/03-标志设计/studio.md#en-87) · [Logo construction grid](01-画图与设计/03-标志设计/studio.md#en-88) · [Corner radius](01-画图与设计/03-标志设计/studio.md#en-89) · [Tangency](01-画图与设计/03-标志设计/studio.md#en-90) · [Extrema](01-画图与设计/03-标志设计/studio.md#en-91) · [Fill rule](01-画图与设计/03-标志设计/studio.md#en-92)
+
+[Chinese lettering](01-画图与设计/03-标志设计/studio.md#g5)　[Letter skeleton](01-画图与设计/03-标志设计/studio.md#en-93) · [Inner structure](01-画图与设计/03-标志设计/studio.md#en-94) · [Distribution of white space](01-画图与设计/03-标志设计/studio.md#en-95) · [Component fitting](01-画图与设计/03-标志设计/studio.md#en-96) · [Glyph face ratio](01-画图与设计/03-标志设计/studio.md#en-97) · [Song and Hei styles](01-画图与设计/03-标志设计/studio.md#en-98)
+
+[Latin lettering](01-画图与设计/03-标志设计/studio.md#g6)　[Baseline](01-画图与设计/03-标志设计/studio.md#en-99) · [x-height](01-画图与设计/03-标志设计/studio.md#en-100) · [Overshoot](01-画图与设计/03-标志设计/studio.md#en-101) · [Sidebearings](01-画图与设计/03-标志设计/studio.md#en-102) · [Tracking](01-画图与设计/03-标志设计/studio.md#en-103) · [Ligature](01-画图与设计/03-标志设计/studio.md#en-104) · [Ink trap](01-画图与设计/03-标志设计/studio.md#en-105)
+
+[Brand families and lockups](01-画图与设计/03-标志设计/studio.md#g7)　[Bilingual lockup](01-画图与设计/03-标志设计/studio.md#en-106) · [Descriptor line](01-画图与设计/03-标志设计/studio.md#en-107) · [Sub-brand](01-画图与设计/03-标志设计/studio.md#en-108) · [Endorsed brand](01-画图与设计/03-标志设计/studio.md#en-109) · [Co-brand lockup](01-画图与设计/03-标志设计/studio.md#en-110) · [Logo misuse examples](01-画图与设计/03-标志设计/studio.md#en-111)
+
+[Color and prepress](01-画图与设计/03-标志设计/studio.md#g8)　[Spot color](01-画图与设计/03-标志设计/studio.md#en-112) · [Process color](01-画图与设计/03-标志设计/studio.md#en-113) · [Knockout](01-画图与设计/03-标志设计/studio.md#en-114) · [Overprint](01-画图与设计/03-标志设计/studio.md#en-115) · [Trapping](01-画图与设计/03-标志设计/studio.md#en-116) · [Substrate](01-画图与设计/03-标志设计/studio.md#en-117)
+
+[Digital assets and handoff](01-画图与设计/03-标志设计/studio.md#g9)　[SVG viewBox](01-画图与设计/03-标志设计/studio.md#en-118) · [Favicon](01-画图与设计/03-标志设计/studio.md#en-119) · [Maskable icon safe zone](01-画图与设计/03-标志设计/studio.md#en-120) · [Dark mode variant](01-画图与设计/03-标志设计/studio.md#en-121) · [Motion logo end frame](01-画图与设计/03-标志设计/studio.md#en-122) · [Type to outlines](01-画图与设计/03-标志设计/studio.md#en-123)
+
+[Testing, search and redesign](01-画图与设计/03-标志设计/studio.md#g10)　[Unaided recall](01-画图与设计/03-标志设计/studio.md#en-124) · [Distractor](01-画图与设计/03-标志设计/studio.md#en-125) · [Confusion matrix](01-画图与设计/03-标志设计/studio.md#en-126) · [Exposure frequency](01-画图与设计/03-标志设计/studio.md#en-127) · [Figurative mark search](01-画图与设计/03-标志设计/studio.md#en-128) · [Font license scope](01-画图与设计/03-标志设计/studio.md#en-129) · [Identity asset retention](01-画图与设计/03-标志设计/studio.md#en-130)
+
 [Glossary](01-画图与设计/03-标志设计/README.md#en-terms) · [简体中文](#zh-t03) · [Contents](#english)
 
-[Distance recognition](01-画图与设计/03-标志设计/README.md#en-01) · [Small-size legibility](01-画图与设计/03-标志设计/README.md#en-02) · [Clear space](01-画图与设计/03-标志设计/README.md#en-03) · [Brand association](01-画图与设计/03-标志设计/README.md#en-04) · [Shared contour](01-画图与设计/03-标志设计/README.md#en-05) · [Negative space](01-画图与设计/03-标志设计/README.md#en-06) · [Optical centering](01-画图与设计/03-标志设计/README.md#en-07) · [Responsive logo](01-画图与设计/03-标志设计/README.md#en-08) · [Reversed logo](01-画图与设计/03-标志设计/README.md#en-09) · [Visual identity guidelines](01-画图与设计/03-标志设计/README.md#en-10) · [Silhouette simplification](01-画图与设计/03-标志设计/README.md#en-11) · [Category cue](01-画图与设计/03-标志设计/README.md#en-12) · [Figure–ground relationship](01-画图与设计/03-标志设计/README.md#en-13) · [Wordmark](01-画图与设计/03-标志设计/README.md#en-14) · [Mask](01-画图与设计/03-标志设计/README.md#en-15) · [Ink spread](01-画图与设计/03-标志设计/README.md#en-16) · [Mockup](01-画图与设计/03-标志设计/README.md#en-17) · [Unaided recognition](01-画图与设计/03-标志设计/README.md#en-18) · [Single-variable comparison](01-画图与设计/03-标志设计/README.md#en-19) · [Design freeze](01-画图与设计/03-标志设计/README.md#en-20)
+[Distance recognition](01-画图与设计/03-标志设计/README.md#en-01) · [Small-size legibility](01-画图与设计/03-标志设计/README.md#en-02) · [Clear space](01-画图与设计/03-标志设计/README.md#en-03) · [Brand association](01-画图与设计/03-标志设计/README.md#en-04) · [Shared contour](01-画图与设计/03-标志设计/README.md#en-05) · [Negative space](01-画图与设计/03-标志设计/README.md#en-06) · [Optical centering](01-画图与设计/03-标志设计/README.md#en-07) · [Responsive logo](01-画图与设计/03-标志设计/README.md#en-08) · [Reversed logo](01-画图与设计/03-标志设计/README.md#en-09) · [Visual identity guidelines](01-画图与设计/03-标志设计/README.md#en-10) · [Silhouette simplification](01-画图与设计/03-标志设计/README.md#en-11) · [Category cue](01-画图与设计/03-标志设计/README.md#en-12) · [Figure–ground relationship](01-画图与设计/03-标志设计/README.md#en-13) · [Wordmark](01-画图与设计/03-标志设计/README.md#en-14) · [Mask](01-画图与设计/03-标志设计/README.md#en-15) · [Ink spread](01-画图与设计/03-标志设计/README.md#en-16) · [Mockup](01-画图与设计/03-标志设计/README.md#en-17) · [Open-ended identification](01-画图与设计/03-标志设计/README.md#en-18) · [Single-variable comparison](01-画图与设计/03-标志设计/README.md#en-19) · [Design freeze](01-画图与设计/03-标志设计/README.md#en-20)
 
-[12 additional terms](01-画图与设计/03-标志设计/README.md#en-more)　[Pictorial mark](01-画图与设计/03-标志设计/README.md#en-x01) · [Combination mark](01-画图与设计/03-标志设计/README.md#en-x02) · [Closure](01-画图与设计/03-标志设计/README.md#en-x03) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Minimum size](01-画图与设计/03-标志设计/README.md#en-x05) · [One-color artwork](01-画图与设计/03-标志设计/README.md#en-x06) · [Vector master](01-画图与设计/03-标志设计/README.md#en-x07) · [Optical correction](01-画图与设计/03-标志设计/README.md#en-x08) · [Counter](01-画图与设计/03-标志设计/README.md#en-x09) · [Boolean operations](01-画图与设计/03-标志设计/README.md#en-x10) · [Bézier curve](01-画图与设计/03-标志设计/README.md#en-x11) · [Pixel alignment](01-画图与设计/03-标志设计/README.md#en-x12)
+[12 additional terms](01-画图与设计/03-标志设计/README.md#en-more)　[Standalone symbol](01-画图与设计/03-标志设计/README.md#en-x01) · [Combination mark](01-画图与设计/03-标志设计/README.md#en-x02) · [Closure](01-画图与设计/03-标志设计/README.md#en-x03) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Minimum size](01-画图与设计/03-标志设计/README.md#en-x05) · [One-color artwork](01-画图与设计/03-标志设计/README.md#en-x06) · [Vector master](01-画图与设计/03-标志设计/README.md#en-x07) · [Optical correction](01-画图与设计/03-标志设计/README.md#en-x08) · [Counter](01-画图与设计/03-标志设计/README.md#en-x09) · [Boolean operations](01-画图与设计/03-标志设计/README.md#en-x10) · [Bézier curve](01-画图与设计/03-标志设计/README.md#en-x11) · [Pixel alignment](01-画图与设计/03-标志设计/README.md#en-x12)
 
 [Mark families](01-画图与设计/03-标志设计/field.md#en-g1)　[Lettermark](01-画图与设计/03-标志设计/field.md#en-p01) · [Monogram](01-画图与设计/03-标志设计/field.md#en-p02) · [Pictorial mark](01-画图与设计/03-标志设计/field.md#en-p03) · [Abstract mark](01-画图与设计/03-标志设计/field.md#en-p04) · [Emblem](01-画图与设计/03-标志设计/field.md#en-p05) · [Mascot logo](01-画图与设计/03-标志设计/field.md#en-p06) · [Dynamic identity](01-画图与设计/03-标志设计/field.md#en-p07) · [Secondary graphic](01-画图与设计/03-标志设计/field.md#en-p08)
 

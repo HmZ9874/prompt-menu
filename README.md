@@ -10,6 +10,8 @@
 
 从 **60 个大分区、862 个小分区** 中选一件想做的事。每个词都有白话解释、分级提示词和专业人士的判断依据。
 
+[**标志设计 · 130 项图解**](01-画图与设计/03-标志设计/README.md)　[从一份书店委托开始](01-画图与设计/03-标志设计/studio.md#start) · [按 10 组专业细节选词](01-画图与设计/03-标志设计/studio.md#menu) · [离线组合提示词](workbook/reader.html)（下载并解压仓库后打开，点“标志设计”）
+
 ### [从论文到高阶提示词 · 60 道推演](workbook/EVIDENCE.md#cases)
 
 从 [AI 绘画的手指与遮挡](workbook/CLASSICS.md#task-01) 开始，或试试 [SQL 为什么多算一笔钱](workbook/06.md#zh-06-09)、[怎样查出分流异常](workbook/38.md#zh-38-09)。841 个任务增加了检查步骤，另有 [原有 21 个场景的加练](workbook/CLASSICS.md) 和 [39 篇文献的研究结论与适用边界](workbook/EVIDENCE.md#papers)。
@@ -34,17 +36,17 @@
 >
 > 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
 
-[**看图选术语 · 其余 20 个场景的 1,367 张图**](GUIDE.md) · [推杯分镜](02-写作与视频/06-短视频脚本/field.md#zh-board) · [Excel 函数](06-编程与数据/18-表格分析/field.md#zh-g1)
+[**看图选术语 · 其余 20 个场景的 1,434 张图**](GUIDE.md) · [推杯分镜](02-写作与视频/06-短视频脚本/field.md#zh-board) · [Excel 函数](06-编程与数据/18-表格分析/field.md#zh-g1)
 
 试读　[立体主义](01-画图与设计/01-AI绘画/atlas/01-art.md#zh-x01) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [辛普森悖论](06-编程与数据/18-表格分析/README.md#zh-x07)
 
 ## 原有 21 项完整案例
 
-**1,864 个分级条目，逐词配图**　绘画有 437 项，其余 20 个场景共 1,367 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
+**1,931 个分级条目，逐词配图**　绘画有 437 项，其余 20 个场景共 1,434 项，另附 60 个机位与运镜示例。点场景名看完整示例，点旁边的数字直接挑细节。每项都能切换中英文，初阶、中阶、高阶可单独复制。
 
 | 大分区 | 小分区 |
 | --- | --- |
-| [画图与设计](01-画图与设计/README.md) | [AI 绘画](01-画图与设计/01-AI绘画/README.md) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md)　·　[活动海报](01-画图与设计/02-活动海报.md) [〔66〕](01-画图与设计/02-活动海报/README.md)　·　[标志设计](01-画图与设计/03-标志设计.md) [〔63〕](01-画图与设计/03-标志设计/README.md) |
+| [画图与设计](01-画图与设计/README.md) | [AI 绘画](01-画图与设计/01-AI绘画/README.md) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md)　·　[活动海报](01-画图与设计/02-活动海报.md) [〔66〕](01-画图与设计/02-活动海报/README.md)　·　[标志设计](01-画图与设计/03-标志设计.md) [〔130〕](01-画图与设计/03-标志设计/README.md) |
 | [写作与视频](02-写作与视频/README.md) | [文章写作](02-写作与视频/04-文章写作.md) [〔67〕](02-写作与视频/04-文章写作/README.md)　·　[小红书笔记](02-写作与视频/05-小红书笔记.md) [〔60〕](02-写作与视频/05-小红书笔记/README.md)　·　[短视频脚本](02-写作与视频/06-短视频脚本.md) [〔68〕](02-写作与视频/06-短视频脚本/README.md) |
 | [工作与沟通](03-工作与沟通/README.md) | [工作周报](03-工作与沟通/07-工作周报.md) [〔63〕](03-工作与沟通/07-工作周报/README.md)　·　[汇报 PPT](03-工作与沟通/08-汇报PPT.md) [〔63〕](03-工作与沟通/08-汇报PPT/README.md)　·　[沟通消息](03-工作与沟通/09-沟通消息.md) [〔60〕](03-工作与沟通/09-沟通消息/README.md) |
 | [学习与研究](04-学习与研究/README.md) | [概念理解](04-学习与研究/10-概念理解.md) [〔67〕](04-学习与研究/10-概念理解/README.md)　·　[技能学习](04-学习与研究/11-技能学习.md) [〔62〕](04-学习与研究/11-技能学习/README.md)　·　[论文阅读](04-学习与研究/12-论文阅读.md) [〔71〕](04-学习与研究/12-论文阅读/README.md) |
@@ -121,6 +123,8 @@
 
 Choose among **60 fields and 862 tasks**. Find a plain explanation, an illustration, three prompts and the reasoning behind the choice.
 
+[**Logo design · 130 illustrated choices**](01-画图与设计/03-标志设计/README.md#english)　[Sample brief](01-画图与设计/03-标志设计/studio.md#start) · [10 groups of design decisions](01-画图与设计/03-标志设计/studio.md#menu) · [Offline brief builder](workbook/reader.html) (extract the repository, open the reader and choose Logo design)
+
 ### [From research to advanced prompts · 60 worked examples](workbook/EVIDENCE.md#cases)
 
 Start with [fingers and occlusion in AI art](workbook/CLASSICS.md#task-01), [double counting in SQL](workbook/06.md#en-06-09) or [sample ratio mismatches](workbook/38.md#en-38-09). Find checks for all 841 tasks, [extensions for the original 21](workbook/CLASSICS.md) and [findings and limits of 39 sources](workbook/EVIDENCE.md#papers).
@@ -143,17 +147,17 @@ The original 21 walkthroughs across seven fields and 147 lessons remain availabl
 >
 > Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
-[**Visual guide · 1,367 images across 20 tasks**](GUIDE.md) · [Storyboard](02-写作与视频/06-短视频脚本/field.md#en-board) · [Excel functions](06-编程与数据/18-表格分析/field.md#en-g1)
+[**Visual guide · 1,434 images across 20 tasks**](GUIDE.md) · [Storyboard](02-写作与视频/06-短视频脚本/field.md#en-board) · [Excel functions](06-编程与数据/18-表格分析/field.md#en-g1)
 
 Try an example　[Cubism](01-画图与设计/01-AI绘画/atlas/01-art.md#en-x01) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Simpson’s paradox](06-编程与数据/18-表格分析/README.md#en-x07)
 
 ## Original walkthroughs
 
-**1,864 illustrated entries at three levels**　Explore 437 illustration choices, 1,367 choices across 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
+**1,931 illustrated entries at three levels**　Explore 437 illustration choices, 1,434 choices across 20 other tasks and 60 camera examples. Select a task for the walkthrough or the number beside it for individual choices. Switch languages within any choice and copy the level you need.
 
 | Area | Pick a task |
 | --- | --- |
-| [Art & design](01-画图与设计/README.md#english) | [AI illustration](01-画图与设计/01-AI绘画/README.md#english) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Event posters](01-画图与设计/02-活动海报.md#english) [〔66〕](01-画图与设计/02-活动海报/README.md#english) · [Logo design](01-画图与设计/03-标志设计.md#english) [〔63〕](01-画图与设计/03-标志设计/README.md#english) |
+| [Art & design](01-画图与设计/README.md#english) | [AI illustration](01-画图与设计/01-AI绘画/README.md#english) [〔437〕](01-画图与设计/01-AI绘画/atlas/README.md#english) · [Event posters](01-画图与设计/02-活动海报.md#english) [〔66〕](01-画图与设计/02-活动海报/README.md#english) · [Logo design](01-画图与设计/03-标志设计.md#english) [〔130〕](01-画图与设计/03-标志设计/README.md#english) |
 | [Writing & video](02-写作与视频/README.md#english) | [Article writing](02-写作与视频/04-文章写作.md#english) [〔67〕](02-写作与视频/04-文章写作/README.md#english) · [Xiaohongshu posts](02-写作与视频/05-小红书笔记.md#english) [〔60〕](02-写作与视频/05-小红书笔记/README.md#english) · [Short video scripts](02-写作与视频/06-短视频脚本.md#english) [〔68〕](02-写作与视频/06-短视频脚本/README.md#english) |
 | [Work & communication](03-工作与沟通/README.md#english) | [Weekly updates](03-工作与沟通/07-工作周报.md#english) [〔63〕](03-工作与沟通/07-工作周报/README.md#english) · [Presentation planning](03-工作与沟通/08-汇报PPT.md#english) [〔63〕](03-工作与沟通/08-汇报PPT/README.md#english) · [Difficult messages](03-工作与沟通/09-沟通消息.md#english) [〔60〕](03-工作与沟通/09-沟通消息/README.md#english) |
 | [Learning & research](04-学习与研究/README.md#english) | [Understanding concepts](04-学习与研究/10-概念理解.md#english) [〔67〕](04-学习与研究/10-概念理解/README.md#english) · [Learning a skill](04-学习与研究/11-技能学习.md#english) [〔62〕](04-学习与研究/11-技能学习/README.md#english) · [Reading papers](04-学习与研究/12-论文阅读.md#english) [〔71〕](04-学习与研究/12-论文阅读/README.md#english) |

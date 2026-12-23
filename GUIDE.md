@@ -8,13 +8,13 @@
 
 [提示词菜单 · Home](README.md) · [中英术语索引 · All terms](TERMS.md)
 
-**20 个场景，1,367 张逐词图解。** 每个场景先看总览，再从下方进入具体词条。中文和英文共用同一张示意图，图中的数字和情境供练习。
+**20 个场景，1,434 张逐词图解。** 每个场景先看总览，再从下方进入具体词条。中文和英文共用同一张示意图，图中的数字和情境供练习。
 
-[AI 绘画另有 497 张图解](01-画图与设计/01-AI绘画/atlas/figures/README.md#zh) · [全部 1,864 个词条](TERMS.md#zh) · [实物图制作记录](FOOD-PLATES.md)
+[AI 绘画另有 497 张图解](01-画图与设计/01-AI绘画/atlas/figures/README.md#zh) · [全部 1,931 个词条](TERMS.md#zh) · [实物图制作记录](FOOD-PLATES.md)
 
-**20 tasks, 1,367 individual illustrations.** Choose a task, then follow a link to a term. The Chinese and English lessons share its illustration. Examples and figures are for practice.
+**20 tasks, 1,434 individual illustrations.** Choose a task, then follow a link to a term. The Chinese and English lessons share its illustration. Examples and figures are for practice.
 
-[497 more images for AI illustration](01-画图与设计/01-AI绘画/atlas/figures/README.md#english) · [All 1,864 entries](TERMS.md#english) · [Culinary image notes](FOOD-PLATES.md)
+[497 more images for AI illustration](01-画图与设计/01-AI绘画/atlas/figures/README.md#english) · [All 1,931 entries](TERMS.md#english) · [Culinary image notes](FOOD-PLATES.md)
 
 [活动海报 · Event posters](#f02) · [标志设计 · Logo design](#f03) · [文章写作 · Article writing](#f04) · [小红书笔记 · Xiaohongshu posts](#f05)
 
@@ -46,6 +46,8 @@ Same fair, different scan order. The right side leads with the title before time
 
 ## 03　标志设计 · Logo design
 
+[新增 67 组对照图 · 67 new visual exercises](01-画图与设计/03-标志设计/studio.md#menu)　/　[山页 · Ridge Books](01-画图与设计/03-标志设计/studio.md#start)
+
 **63 张图 · Illustrated terms**　[中文索引](TERMS.md#zh-t03) · [English index](TERMS.md#en-t03)
 
 [负形](01-画图与设计/03-标志设计/README.md#zh-06) · [字偶距](01-画图与设计/03-标志设计/README.md#zh-x04) · [端帽](01-画图与设计/03-标志设计/field.md#zh-p17)　/　[Negative space](01-画图与设计/03-标志设计/README.md#en-06) · [Kerning](01-画图与设计/03-标志设计/README.md#en-x04) · [Line cap](01-画图与设计/03-标志设计/field.md#en-p17)
@@ -56,7 +58,7 @@ Same fair, different scan order. The right side leads with the title before time
 
 All three paths have identical length. Compare butt, round and square caps against the guides.
 
-[端帽](01-画图与设计/03-标志设计/field.md#zh-p17) · [Line cap](01-画图与设计/03-标志设计/field.md#en-p17) · [全部 63 项 · All 63](01-画图与设计/03-标志设计/README.md) · [↑](#top)
+[端帽](01-画图与设计/03-标志设计/field.md#zh-p17) · [Line cap](01-画图与设计/03-标志设计/field.md#en-p17) · [全部 130 项 · All 130](01-画图与设计/03-标志设计/README.md) · [↑](#top)
 
 <a id="f04"></a>
 
