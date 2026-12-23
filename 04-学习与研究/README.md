@@ -6,7 +6,7 @@
 
 # 学习与研究
 
-> **按细节选提示词**　[概念理解 · 20 项](10-概念理解/README.md) · [技能学习 · 20 项](11-技能学习/README.md) · [论文阅读 · 20 项](12-论文阅读/README.md)
+> **按细节选提示词**　[概念理解 · 32 项](10-概念理解/README.md) · [技能学习 · 32 项](11-技能学习/README.md) · [论文阅读 · 32 项](12-论文阅读/README.md)
 
 | 小分区 | 想解决的问题 | 从这里开始选 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 
 # Learning & research
 
-> **Browse individual choices**　[Understanding concepts · 20](10-概念理解/README.md#english) · [Learning a skill · 20](11-技能学习/README.md#english) · [Reading papers · 20](12-论文阅读/README.md#english)
+> **Browse individual choices**　[Understanding concepts · 32](10-概念理解/README.md#english) · [Learning a skill · 32](11-技能学习/README.md#english) · [Reading papers · 32](12-论文阅读/README.md#english)
 
 Choose a task for a complete prompt, or open a specific lesson. Each lesson has beginner, intermediate and advanced versions.
 
