@@ -6,6 +6,10 @@
 
 # AI 绘画
 
+> [**中英专业术语索引**](../../TERMS.md#zh) · [**摄影机位与运镜 · 60 例**](atlas/camera.md#zh)
+>
+> 按术语查，也能从任务进入。点词看白话解释、三档提示词和专业判断。
+
 > [**248 项双语绘画菜单**](atlas/README.md) · [看三组对照图](atlas/gallery.md)
 >
 > 20 个模块，32 组案例。点开一个选项，直接复制初阶、中阶或高阶提示词，比较替代方案。
@@ -88,6 +92,10 @@
 [Prompt Menu](../../README.md#english) · [Art & design](../README.md#english) · AI illustration
 
 # AI illustration
+
+> [**Bilingual terminology index**](../../TERMS.md#english) · [**60 camera terms and examples**](atlas/camera.md#english)
+>
+> Browse by term or by task. Follow a term to its meaning, three prompt levels and professional reasoning.
 
 > [**248 bilingual illustration choices**](atlas/README.md#english) · [Three visual comparisons](atlas/gallery.md#english)
 >
