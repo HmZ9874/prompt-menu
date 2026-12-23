@@ -99,6 +99,8 @@ Use identical poster copy and change only date placement. Show each at actual ph
 
 ## 03　标志设计 · Logo design
 
+[标志设计工作室 · Logo studio](../01-画图与设计/03-标志设计/studio.md#menu)　/　[从简报开始 · Start from a brief](../01-画图与设计/03-标志设计/studio.md#start)
+
 [原课程](../01-画图与设计/03-标志设计/README.md)　·　[Original lesson](../01-画图与设计/03-标志设计/README.md#english)　·　[目录 · Contents](#top)
 
 **高阶加练**
