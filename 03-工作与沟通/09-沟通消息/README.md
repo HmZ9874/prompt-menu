@@ -1,0 +1,1750 @@
+<a id="zh"></a>
+
+**简体中文** · [English ↓](#english)
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../09-沟通消息.md)
+
+# 沟通消息 · 20 项分级菜单
+
+**选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
+
+**从用途开始**　[拒绝请求](#zh-01) · [催答复](#zh-02) · [修复误会](#zh-03)
+
+**拆开做一遍**　[确认需求](#zh-04) · [关系语气](#zh-05) · [理由边界](#zh-06) · [版本定义](#zh-07) · [协商选项](#zh-08) · [追问预演](#zh-09) · [歧义审校](#zh-10)
+
+**换条件再试**　[尚未确定](#zh-11) · [经理收件](#zh-12) · [仅确认时段](#zh-13) · [额外询问一人](#zh-14) · [不公开求助](#zh-15) · [改问周日](#zh-16) · [省掉问句](#zh-17)
+
+**交付前检查**　[公开通知](#zh-18) · [私下核对](#zh-19) · [结案更新](#zh-20)
+
+## 先看一处修改
+
+| 容易误解的写法 | 修改示例 | 专业判断 |
+| --- | --- | --- |
+| 我尽量解决。 | 周六我不能代班。你同意的话，我可以在群里问一次。 | 说明意愿、次数和许可，避免误以为已经找到人。 |
+
+## 按专题选练习
+
+| 专题课 | 另一种场景 | 改变一个条件 |
+| --- | --- | --- |
+| [对话目标](01-对话目标.md) | [确认需求](#zh-04) | [尚未确定](#zh-11) |
+| [关系与称呼](02-关系与称呼.md) | [关系语气](#zh-05) | [经理收件](#zh-12) |
+| [隐私与理由](03-隐私与理由.md) | [理由边界](#zh-06) | [仅确认时段](#zh-13) |
+| [承诺范围](04-承诺范围.md) | [版本定义](#zh-07) | [额外询问一人](#zh-14) |
+| [替代方案](05-替代方案.md) | [协商选项](#zh-08) | [不公开求助](#zh-15) |
+| [追问回应](06-追问回应.md) | [追问预演](#zh-09) | [改问周日](#zh-16) |
+| [发送前检查](07-发送前检查.md) | [歧义审校](#zh-10) | [省掉问句](#zh-17) |
+
+## 从用途开始
+
+> **社团临时拍摄沟通**　周日无法到场，周六可借三脚架，周五晚前要确认交接。
+
+<a id="zh-01"></a>
+
+### 01　拒绝请求
+
+[English](#en-01) · [本页目录](#zh) · [催答复](#zh-02)
+
+**适合**　写一句不能到场的回复。
+
+**初阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+写一句不能到场的回复。
+```
+
+**中阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+写一句不能到场的回复。先说明缺席再给借物选项，不交代私事。
+```
+
+**高阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+写一句不能到场的回复。先说明缺席再给借物选项，不交代私事。
+只写可由自己兑现的承诺，给对方退出空间。
+删除可能被听成周日会来的一句，保留对方确认借用的期限。
+```
+
+**沟通教练为什么这样做**　先说替代会被误解为接受。设备和人员是两项独立承诺。
+
+> **示例或检查点**　周日我到不了，周六能借你脚架。
+
+<a id="zh-02"></a>
+
+### 02　催答复
+
+[English](#en-02) · [本页目录](#zh) · [修复误会](#zh-03)
+
+**适合**　问是否还要借。
+
+**初阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+问是否还要借。
+```
+
+**中阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+问是否还要借。写明周五晚的原因和无回应时的处理。
+```
+
+**高阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+问是否还要借。写明周五晚的原因和无回应时的处理。
+只写可由自己兑现的承诺，给对方退出空间。
+删除可能被听成周日会来的一句，保留对方确认借用的期限。
+```
+
+**沟通教练为什么这样做**　下一步清楚才能减少来回。设备和人员是两项独立承诺。
+
+> **示例或检查点**　未确认我先不安排交接。
+
+<a id="zh-03"></a>
+
+### 03　修复误会
+
+[English](#en-03) · [本页目录](#zh) · [拒绝请求](#zh-01)
+
+**适合**　澄清借设备不等于到场。
+
+**初阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+澄清借设备不等于到场。
+```
+
+**中阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+澄清借设备不等于到场。承担原话含糊之处，再复述时间边界。
+```
+
+**高阶**
+
+```text
+社团临时拍摄沟通。周日无法到场，周六可借三脚架，周五晚前要确认交接。
+澄清借设备不等于到场。承担原话含糊之处，再复述时间边界。
+只写可由自己兑现的承诺，给对方退出空间。
+删除可能被听成周日会来的一句，保留对方确认借用的期限。
+```
+
+**沟通教练为什么这样做**　先解释表述可避免指责对方。设备和人员是两项独立承诺。
+
+> **示例或检查点**　之前我没说清，能借的是脚架。
+
+## 拆开做一遍
+
+> **客户改稿沟通**　客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+
+<a id="zh-04"></a>
+
+### 04　确认需求
+
+[English](#en-04) · [本页目录](#zh) · [对话目标](01-对话目标.md) · [尚未确定](#zh-11)
+
+**适合**　问最优先修改的部分。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+问最优先修改的部分。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+问最优先修改的部分。给标题和正文两个明确选项，允许另提。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+问最优先修改的部分。给标题和正文两个明确选项，允许另提。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　限定选择能减少笼统反馈。内部推测容易被客户当作排期。
+
+> **示例或检查点**　今天先改标题还是正文？
+
+<a id="zh-05"></a>
+
+### 05　关系语气
+
+[English](#en-05) · [本页目录](#zh) · [关系与称呼](02-关系与称呼.md) · [经理收件](#zh-12)
+
+**适合**　给熟客和新客各一版。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给熟客和新客各一版。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给熟客和新客各一版。只改变称呼与礼貌程度，保持范围。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给熟客和新客各一版。只改变称呼与礼貌程度，保持范围。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　礼貌不应扩大承诺。内部推测容易被客户当作排期。
+
+> **示例或检查点**　避免随时都可以。
+
+<a id="zh-06"></a>
+
+### 06　理由边界
+
+[English](#en-06) · [本页目录](#zh) · [隐私与理由](03-隐私与理由.md) · [仅确认时段](#zh-13)
+
+**适合**　解释只能交一版。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+解释只能交一版。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+解释只能交一版。给外部影响，不透露其他客户信息。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+解释只能交一版。给外部影响，不透露其他客户信息。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　对方需要时间预期而非人员细节。内部推测容易被客户当作排期。
+
+> **示例或检查点**　今天可完成一版文字。
+
+<a id="zh-07"></a>
+
+### 07　版本定义
+
+[English](#en-07) · [本页目录](#zh) · [承诺范围](04-承诺范围.md) · [额外询问一人](#zh-14)
+
+**适合**　界定改一版指什么？
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+界定改一版指什么？
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+界定改一版指什么？分别说文字、排版与确认轮次。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+界定改一版指什么？分别说文字、排版与确认轮次。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　版本单位不清会造成返工。内部推测容易被客户当作排期。
+
+> **示例或检查点**　文字修改不含重排。
+
+<a id="zh-08"></a>
+
+### 08　协商选项
+
+[English](#en-08) · [本页目录](#zh) · [替代方案](05-替代方案.md) · [不公开求助](#zh-15)
+
+**适合**　给两个可行安排。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给两个可行安排。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给两个可行安排。比较先交一版和等待排期，标清代价。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+给两个可行安排。比较先交一版和等待排期，标清代价。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　时间与选择数量相互制约。内部推测容易被客户当作排期。
+
+> **示例或检查点**　若要并排比较需等排期。
+
+<a id="zh-09"></a>
+
+### 09　追问预演
+
+[English](#en-09) · [本页目录](#zh) · [追问回应](06-追问回应.md) · [改问周日](#zh-16)
+
+**适合**　回应加急是否能做两版。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+回应加急是否能做两版。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+回应加急是否能做两版。不把加急费用当成已确认产能。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+回应加急是否能做两版。不把加急费用当成已确认产能。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　客户愿加价不代表资源到位。内部推测容易被客户当作排期。
+
+> **示例或检查点**　我先查可用时间再回复。
+
+<a id="zh-10"></a>
+
+### 10　歧义审校
+
+[English](#en-10) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [省掉问句](#zh-17)
+
+**适合**　检查尽快给你这句话。
+
+**初阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+检查尽快给你这句话。
+```
+
+**中阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+检查尽快给你这句话。把回复时间和交稿时间分别改写。
+```
+
+**高阶**
+
+```text
+客户改稿沟通。客户希望明早交两版，今天只能修一版文字，第二版排期未定。
+检查尽快给你这句话。把回复时间和交稿时间分别改写。
+写可复制消息，另列不能向外承诺的事。
+用客户复述的方式核验交什么、交几版、什么时间尚未确认。
+```
+
+**沟通教练为什么这样做**　承诺回复不能被听成交稿。内部推测容易被客户当作排期。
+
+> **示例或检查点**　第二版时间待确认。
+
+## 换条件再试
+
+沿用专题课情境。每题给出原例和一项变化，新条件优先。想先自己试一遍，可以写完再展开参考答案。
+
+<a id="zh-11"></a>
+
+### 11　尚未确定
+
+[English](#en-11) · [本页目录](#zh) · [对话目标](01-对话目标.md) · [确认需求](#zh-04)
+
+**变化**　若我只是暂时不确定，需补一个什么时间点？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班，你先联系其他同事吧”。
+按以下新条件处理　若我只是暂时不确定，需补一个什么时间点？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班，你先联系其他同事吧”。
+按以下新条件处理　若我只是暂时不确定，需补一个什么时间点？
+把最终答复和下次更新时间分开，未知时间留待填。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班，你先联系其他同事吧”。
+按以下新条件处理　若我只是暂时不确定，需补一个什么时间点？
+把最终答复和下次更新时间分开，未知时间留待填。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　未定答复会让同事不知道是否继续找人。承诺何时回复，让对方能安排候补。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+给出自己能兑现的回复时点，例如“我今晚八点前确认能否代班”。别把确认时间误写成到场承诺。
+
+</details>
+
+<a id="zh-12"></a>
+
+### 12　经理收件
+
+[English](#en-12) · [本页目录](#zh) · [关系与称呼](02-关系与称呼.md) · [关系语气](#zh-05)
+
+**变化**　换成发给排班经理，哪句可以更直接？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我知道你赶着找人”比猜测“你一定遇到麻烦了”更稳妥。
+按以下新条件处理　换成发给排班经理，哪句可以更直接？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我知道你赶着找人”比猜测“你一定遇到麻烦了”更稳妥。
+按以下新条件处理　换成发给排班经理，哪句可以更直接？
+把明确可用性放首句，保留可提供的有限帮助。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我知道你赶着找人”比猜测“你一定遇到麻烦了”更稳妥。
+按以下新条件处理　换成发给排班经理，哪句可以更直接？
+把明确可用性放首句，保留可提供的有限帮助。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　排班经理需要先更新可用人手。把能否到场和愿提供的协助分句，避免误记为有人值班。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+经理要做排班决定，可先说“周六我无法到场，请另行安排”，再单独写愿意提供的帮助。
+
+</details>
+
+<a id="zh-13"></a>
+
+### 13　仅确认时段
+
+[English](#en-13) · [本页目录](#zh) · [隐私与理由](03-隐私与理由.md) · [理由边界](#zh-06)
+
+**变化**　如果对方只需确认时间范围，哪些细节仍可省略？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“那天已有安排，具体就不展开了，周六确实来不了”。
+按以下新条件处理　如果对方只需确认时间范围，哪些细节仍可省略？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“那天已有安排，具体就不展开了，周六确实来不了”。
+按以下新条件处理　如果对方只需确认时间范围，哪些细节仍可省略？
+把答复压到不含私人日程仍可排班的最短长度。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“那天已有安排，具体就不展开了，周六确实来不了”。
+按以下新条件处理　如果对方只需确认时间范围，哪些细节仍可省略？
+把答复压到不含私人日程仍可排班的最短长度。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　决定排班只需可用时段。多写私事会扩大消息被转发时的披露范围。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+只说无法到场的日期或时段。地点、同行人、私人事项和理由都可以省略。
+
+</details>
+
+<a id="zh-14"></a>
+
+### 14　额外询问一人
+
+[English](#en-14) · [本页目录](#zh) · [承诺范围](04-承诺范围.md) · [版本定义](#zh-07)
+
+**变化**　若我愿意多问一位同事，如何限定新增动作？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我帮你找人”改成“我可以把需求在群里问一次”。
+按以下新条件处理　若我愿意多问一位同事，如何限定新增动作？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我帮你找人”改成“我可以把需求在群里问一次”。
+按以下新条件处理　若我愿意多问一位同事，如何限定新增动作？
+列新增动作上限与对方仍需承担的安排。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“我帮你找人”改成“我可以把需求在群里问一次”。
+按以下新条件处理　若我愿意多问一位同事，如何限定新增动作？
+列新增动作上限与对方仍需承担的安排。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　代问可由自己控制，接班取决于第三人。把次数和最终确认人写清可避免责任悬空。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+改成“我可以在群里问一次，再单独问一位同事。最后的人选需要你来确认”。
+
+</details>
+
+<a id="zh-15"></a>
+
+### 15　不公开求助
+
+[English](#en-15) · [本页目录](#zh) · [替代方案](05-替代方案.md) · [协商选项](#zh-08)
+
+**变化**　若对方不想公开求助，应撤回哪一项建议？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“方便我只发班次，让有空的同事直接找你吗？”。
+按以下新条件处理　若对方不想公开求助，应撤回哪一项建议？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“方便我只发班次，让有空的同事直接找你吗？”。
+按以下新条件处理　若对方不想公开求助，应撤回哪一项建议？
+逐句撤掉公开转发暗示，写需另行同意的私人选项。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“方便我只发班次，让有空的同事直接找你吗？”。
+按以下新条件处理　若对方不想公开求助，应撤回哪一项建议？
+逐句撤掉公开转发暗示，写需另行同意的私人选项。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　求助对象从私聊变成群聊会改变可见范围。撤回公开路径后，让对方决定是否继续私下联系。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+撤掉群发建议。对方没同意公开就不发，私下代问也要先确认对方是否接受。
+
+</details>
+
+<a id="zh-16"></a>
+
+### 16　改问周日
+
+[English](#en-16) · [本页目录](#zh) · [追问回应](06-追问回应.md) · [追问预演](#zh-09)
+
+**变化**　换成对方询问周日，原先的答复能否直接沿用？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“两小时我也到不了”“我能问一次，确认人选还得你来”。
+按以下新条件处理　换成对方询问周日，原先的答复能否直接沿用？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“两小时我也到不了”“我能问一次，确认人选还得你来”。
+按以下新条件处理　换成对方询问周日，原先的答复能否直接沿用？
+区分已知的周六限制和未确认的周日情况。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“两小时我也到不了”“我能问一次，确认人选还得你来”。
+按以下新条件处理　换成对方询问周日，原先的答复能否直接沿用？
+区分已知的周六限制和未确认的周日情况。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　周日有独立的时间安排。单独答复新日期，能防止原来的拒绝被当作已经撤回。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+周日是新请求。先核实自己的安排，再回复周日是否可行，周六的答复仍然有效。
+
+</details>
+
+<a id="zh-17"></a>
+
+### 17　省掉问句
+
+[English](#en-17) · [本页目录](#zh) · [发送前检查](07-发送前检查.md) · [歧义审校](#zh-10)
+
+**变化**　去掉最后的问句，还需要对方批准转发吗？
+
+**初阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班。你继续联系，我可以帮你在群里问一次，可以吗？”。
+按以下新条件处理　去掉最后的问句，还需要对方批准转发吗？
+```
+
+**中阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班。你继续联系，我可以帮你在群里问一次，可以吗？”。
+按以下新条件处理　去掉最后的问句，还需要对方批准转发吗？
+指出删掉问句后收件人可能如何理解，补一句征求许可。
+```
+
+**高阶**
+
+```text
+原任务　同事请我周六代班。我当天不能到场，只能帮忙在群里问一次，不希望透露私人安排。
+参考片段　“周六我不能代班。你继续联系，我可以帮你在群里问一次，可以吗？”。
+按以下新条件处理　去掉最后的问句，还需要对方批准转发吗？
+指出删掉问句后收件人可能如何理解，补一句征求许可。
+以新条件为准，列出一项沿用的判断和一项需要重查的判断，分别说明依据。
+模拟收件人最可能的误读，给一句澄清，审阅意见放消息外。
+```
+
+**沟通教练的判断依据**　问号只改变语气，公开许可取决于对方的明确选择。未获许可就停在草稿。
+
+<details>
+<summary>展开看调整方法与参考答案</summary>
+
+涉及代发时仍应确认对方愿意公开哪些信息。删掉问号并不代表对方同意。
+
+</details>
+
+## 交付前检查
+
+> **邻里失物沟通**　门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+
+<a id="zh-18"></a>
+
+### 18　公开通知
+
+[English](#en-18) · [本页目录](#zh) · [私下核对](#zh-19)
+
+**适合**　写失物群公告。
+
+**初阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写失物群公告。
+```
+
+**中阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写失物群公告。只写物品类别和联系渠道。
+```
+
+**高阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写失物群公告。只写物品类别和联系渠道。
+区分群内文字和私聊内容。
+模拟有人只说钥匙是自己的，写一句不泄露核对特征的回复。
+```
+
+**沟通教练为什么这样做**　信息越少越能保留核验线索。公开全部特征会破坏核对依据。
+
+> **示例或检查点**　门厅捡到钥匙，请私信描述。
+
+<a id="zh-19"></a>
+
+### 19　私下核对
+
+[English](#en-19) · [本页目录](#zh) · [结案更新](#zh-20)
+
+**适合**　写一句核对问题。
+
+**初阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写一句核对问题。
+```
+
+**中阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写一句核对问题。让对方自行描述，避免是非题和身份证件。
+```
+
+**高阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+写一句核对问题。让对方自行描述，避免是非题和身份证件。
+区分群内文字和私聊内容。
+模拟有人只说钥匙是自己的，写一句不泄露核对特征的回复。
+```
+
+**沟通教练为什么这样做**　猜中选项比自行描述容易。公开全部特征会破坏核对依据。
+
+> **示例或检查点**　请描述一处钥匙上的特征。
+
+<a id="zh-20"></a>
+
+### 20　结案更新
+
+[English](#en-20) · [本页目录](#zh) · [公开通知](#zh-18)
+
+**适合**　拟归还后的群消息。
+
+**初阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+拟归还后的群消息。
+```
+
+**中阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+拟归还后的群消息。以已实际交还为前提，不披露认领人。
+```
+
+**高阶**
+
+```text
+邻里失物沟通。门厅拾到钥匙，保留一处外观特征供核对，不公开门牌。
+拟归还后的群消息。以已实际交还为前提，不披露认领人。
+区分群内文字和私聊内容。
+模拟有人只说钥匙是自己的，写一句不泄露核对特征的回复。
+```
+
+**沟通教练为什么这样做**　更新状态可停止无效转发。公开全部特征会破坏核对依据。
+
+> **示例或检查点**　已归还，感谢关注。
+
+[首页](../../README.md) · [分区](../README.md) · [场景总览](../09-沟通消息.md)
+
+---
+
+<a id="english"></a>
+
+[简体中文 ↑](#zh) · **English**
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../09-沟通消息.md#english)
+
+# Difficult messages · 20 choices at three levels
+
+**Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
+
+**Start with your goal**　[Decline](#en-01) · [Follow up](#en-02) · [Clarify](#en-03)
+
+**Work through one case**　[Clarify scope](#en-04) · [Register](#en-05) · [Private context](#en-06) · [Version scope](#en-07) · [Negotiate](#en-08) · [Pushback](#en-09) · [Ambiguity audit](#en-10)
+
+**Change a constraint**　[Availability pending](#en-11) · [Manager audience](#en-12) · [Time window only](#en-13) · [One more inquiry](#en-14) · [Private handling](#en-15) · [Sunday instead](#en-16) · [Missing permission](#en-17)
+
+**Check before delivery**　[Public notice](#en-18) · [Private check](#en-19) · [Closure](#en-20)
+
+## One edit that matters
+
+| Weak draft | Revision | Why it helps |
+| --- | --- | --- |
+| I will try to handle it. | I cannot cover Saturday. With your permission I can ask the group once. | Permission and limits prevent a false impression of coverage. |
+
+## Find a practice case by lesson
+
+| Lesson | Applied example | New constraint |
+| --- | --- | --- |
+| [Desired outcome](01-对话目标.md#english) | [Clarify scope](#en-04) | [Availability pending](#en-11) |
+| [Familiarity and tone](02-关系与称呼.md#english) | [Register](#en-05) | [Manager audience](#en-12) |
+| [Privacy](03-隐私与理由.md#english) | [Private context](#en-06) | [Time window only](#en-13) |
+| [Scope of a promise](04-承诺范围.md#english) | [Version scope](#en-07) | [One more inquiry](#en-14) |
+| [Alternatives](05-替代方案.md#english) | [Negotiate](#en-08) | [Private handling](#en-15) |
+| [Follow-up replies](06-追问回应.md#english) | [Pushback](#en-09) | [Sunday instead](#en-16) |
+| [Final edit](07-发送前检查.md#english) | [Ambiguity audit](#en-10) | [Missing permission](#en-17) |
+
+## Start with your goal
+
+> **Volunteer shoot request**　Unavailable Sunday. Tripod available Saturday. Confirm transfer by Friday evening.
+
+<a id="en-01"></a>
+
+### 01　Decline
+
+[简体中文](#zh-01) · [Contents](#english) · [Follow up](#en-02)
+
+**Use for**　Decline attendance in one line.
+
+**Beginner**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Decline attendance in one line.
+```
+
+**Intermediate**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Decline attendance in one line. Lead with absence then offer equipment without
+private details.
+```
+
+**Advanced**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Decline attendance in one line. Lead with absence then offer equipment without
+private details.
+Promise only what I control and allow an exit.
+Remove any suggestion of Sunday attendance while retaining the loan confirmation
+deadline.
+```
+
+**Professional reasoning · Communication coach**　Leading with help can imply acceptance. Equipment and attendance are separate commitments.
+
+> **Example or check**　I cannot come Sunday but can lend a tripod Saturday.
+
+<a id="en-02"></a>
+
+### 02　Follow up
+
+[简体中文](#zh-02) · [Contents](#english) · [Clarify](#en-03)
+
+**Use for**　Ask if the loan is needed.
+
+**Beginner**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Ask if the loan is needed.
+```
+
+**Intermediate**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Ask if the loan is needed. Explain the deadline and default if unanswered.
+```
+
+**Advanced**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Ask if the loan is needed. Explain the deadline and default if unanswered.
+Promise only what I control and allow an exit.
+Remove any suggestion of Sunday attendance while retaining the loan confirmation
+deadline.
+```
+
+**Professional reasoning · Communication coach**　A default reduces back-and-forth. Equipment and attendance are separate commitments.
+
+> **Example or check**　I will wait for confirmation before arranging pickup.
+
+<a id="en-03"></a>
+
+### 03　Clarify
+
+[简体中文](#zh-03) · [Contents](#english) · [Decline](#en-01)
+
+**Use for**　Clarify loan versus attendance.
+
+**Beginner**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Clarify loan versus attendance.
+```
+
+**Intermediate**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Clarify loan versus attendance. Own the ambiguity and restate availability.
+```
+
+**Advanced**
+
+```text
+Volunteer shoot request. Unavailable Sunday. Tripod available Saturday. Confirm
+transfer by Friday evening.
+Clarify loan versus attendance. Own the ambiguity and restate availability.
+Promise only what I control and allow an exit.
+Remove any suggestion of Sunday attendance while retaining the loan confirmation
+deadline.
+```
+
+**Professional reasoning · Communication coach**　Owning wording avoids blame. Equipment and attendance are separate commitments.
+
+> **Example or check**　I was unclear. I can lend equipment only.
+
+## Work through one case
+
+> **Client revision note**　Client requests two versions tomorrow morning. Only one text revision possible today, second unscheduled.
+
+<a id="en-04"></a>
+
+### 04　Clarify scope
+
+[简体中文](#zh-04) · [Contents](#english) · [Desired outcome](01-对话目标.md#english) · [Availability pending](#en-11)
+
+**Use for**　Ask what matters first.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Ask what matters first.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Ask what matters first. Offer headline or body and invite alternatives.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Ask what matters first. Offer headline or body and invite alternatives.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Specific choices reduce vague feedback. Clients may treat estimates as commitments.
+
+> **Example or check**　Headline or body first today.
+
+<a id="en-05"></a>
+
+### 05　Register
+
+[简体中文](#zh-05) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Manager audience](#en-12)
+
+**Use for**　Write for repeat and new clients.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Write for repeat and new clients.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Write for repeat and new clients. Vary greeting and formality without changing
+scope.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Write for repeat and new clients. Vary greeting and formality without changing
+scope.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Courtesy must not expand scope. Clients may treat estimates as commitments.
+
+> **Example or check**　Avoid anytime works.
+
+<a id="en-06"></a>
+
+### 06　Private context
+
+[简体中文](#zh-06) · [Contents](#english) · [Privacy](03-隐私与理由.md#english) · [Time window only](#en-13)
+
+**Use for**　Explain the one-version limit.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Explain the one-version limit.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Explain the one-version limit. State impact without exposing other clients.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Explain the one-version limit. State impact without exposing other clients.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Clients need timing, not private workloads. Clients may treat estimates as commitments.
+
+> **Example or check**　One text revision is possible today.
+
+<a id="en-07"></a>
+
+### 07　Version scope
+
+[简体中文](#zh-07) · [Contents](#english) · [Scope of a promise](04-承诺范围.md#english) · [One more inquiry](#en-14)
+
+**Use for**　Define one revision.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Define one revision.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Define one revision. Separate copy, layout and review rounds.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Define one revision. Separate copy, layout and review rounds.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Undefined units cause rework. Clients may treat estimates as commitments.
+
+> **Example or check**　Copy changes exclude layout.
+
+<a id="en-08"></a>
+
+### 08　Negotiate
+
+[简体中文](#zh-08) · [Contents](#english) · [Alternatives](05-替代方案.md#english) · [Private handling](#en-15)
+
+**Use for**　Offer two workable paths.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Offer two workable paths.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Offer two workable paths. Compare one now with waiting for scheduling and name the
+cost.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Offer two workable paths. Compare one now with waiting for scheduling and name the
+cost.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Speed limits choice. Clients may treat estimates as commitments.
+
+> **Example or check**　Side-by-side review must wait for scheduling.
+
+<a id="en-09"></a>
+
+### 09　Pushback
+
+[简体中文](#zh-09) · [Contents](#english) · [Follow-up replies](06-追问回应.md#english) · [Sunday instead](#en-16)
+
+**Use for**　Answer a rush request.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Answer a rush request.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Answer a rush request. Do not equate a rush fee with capacity.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Answer a rush request. Do not equate a rush fee with capacity.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　Willingness to pay does not secure resources. Clients may treat estimates as commitments.
+
+> **Example or check**　I will check capacity before confirming.
+
+<a id="en-10"></a>
+
+### 10　Ambiguity audit
+
+[简体中文](#zh-10) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Missing permission](#en-17)
+
+**Use for**　Review as soon as possible.
+
+**Beginner**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Review as soon as possible.
+```
+
+**Intermediate**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Review as soon as possible. Separate next update from delivery.
+```
+
+**Advanced**
+
+```text
+Client revision note. Client requests two versions tomorrow morning. Only one text
+revision possible today, second unscheduled.
+Review as soon as possible. Separate next update from delivery.
+Draft sendable text and keep internal limits separate.
+Have the client paraphrase the deliverable, number of versions and timing still
+open.
+```
+
+**Professional reasoning · Communication coach**　An update is not a delivery. Clients may treat estimates as commitments.
+
+> **Example or check**　Second delivery date pending.
+
+## Change a constraint
+
+Each variation includes the original brief and a new condition. Let the new condition take priority. Try the task before revealing the suggested answer.
+
+<a id="en-11"></a>
+
+### 11　Availability pending
+
+[简体中文](#zh-11) · [Contents](#english) · [Desired outcome](01-对话目标.md#english) · [Clarify scope](#en-04)
+
+**Change**　What if you're genuinely unsure?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep checking with the others.”
+Apply this change — What if you're genuinely unsure?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep checking with the others.”
+Apply this change — What if you're genuinely unsure?
+Separate final answer from next update and leave unknown time open.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep checking with the others.”
+Apply this change — What if you're genuinely unsure?
+Separate final answer from next update and leave unknown time open.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　Uncertainty stalls the search for cover. A reply deadline helps the colleague decide when to seek backup.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Commit to a reply time, such as Friday at 8 pm, without promising attendance.
+
+</details>
+
+<a id="en-12"></a>
+
+### 12　Manager audience
+
+[简体中文](#zh-12) · [Contents](#english) · [Familiarity and tone](02-关系与称呼.md#english) · [Register](#en-05)
+
+**Change**　What can be more direct with a scheduling manager?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I know you're trying to find cover” avoids guessing at a personal
+crisis.
+Apply this change — What can be more direct with a scheduling manager?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I know you're trying to find cover” avoids guessing at a personal
+crisis.
+Apply this change — What can be more direct with a scheduling manager?
+Lead with availability and preserve the limited offer.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I know you're trying to find cover” avoids guessing at a personal
+crisis.
+Apply this change — What can be more direct with a scheduling manager?
+Lead with availability and preserve the limited offer.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　A manager updates availability first. Separate attendance from offered help to avoid an erroneous assignment.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Start with “I'm unavailable Saturday. Please arrange other cover.” Offer help separately.
+
+</details>
+
+<a id="en-13"></a>
+
+### 13　Time window only
+
+[简体中文](#zh-13) · [Contents](#english) · [Privacy](03-隐私与理由.md#english) · [Private context](#en-06)
+
+**Change**　What if they only need the time range?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I have plans I'd rather keep private. I can't make Saturday.”
+Apply this change — What if they only need the time range?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I have plans I'd rather keep private. I can't make Saturday.”
+Apply this change — What if they only need the time range?
+Make the shortest schedulable reply without private calendar details.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I have plans I'd rather keep private. I can't make Saturday.”
+Apply this change — What if they only need the time range?
+Make the shortest schedulable reply without private calendar details.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　Scheduling requires an availability window. Additional personal details travel with every forward.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Give the unavailable hours. Omit location, companions and reasons.
+
+</details>
+
+<a id="en-14"></a>
+
+### 14　One more inquiry
+
+[简体中文](#zh-14) · [Contents](#english) · [Scope of a promise](04-承诺范围.md#english) · [Version scope](#en-07)
+
+**Change**　What if you can ask one more person?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — Replace “I'll find cover” with “I can ask once in the group.”
+Apply this change — What if you can ask one more person?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — Replace “I'll find cover” with “I can ask once in the group.”
+Apply this change — What if you can ask one more person?
+State the cap on new help and what remains with the requester.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — Replace “I'll find cover” with “I can ask once in the group.”
+Apply this change — What if you can ask one more person?
+State the cap on new help and what remains with the requester.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　You control an inquiry. Another person controls acceptance. Name the limit and who confirms coverage.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Name the extra action and leave final confirmation with the requester.
+
+</details>
+
+<a id="en-15"></a>
+
+### 15　Private handling
+
+[简体中文](#zh-15) · [Contents](#english) · [Alternatives](05-替代方案.md#english) · [Negotiate](#en-08)
+
+**Change**　What if they want privacy?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “May I post just the shift hours and ask volunteers to contact you?”
+Apply this change — What if they want privacy?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “May I post just the shift hours and ask volunteers to contact you?”
+Apply this change — What if they want privacy?
+Remove implied public sharing and offer a consent-based private route.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “May I post just the shift hours and ask volunteers to contact you?”
+Apply this change — What if they want privacy?
+Remove implied public sharing and offer a consent-based private route.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　A group request changes the audience. After withdrawing it, let the colleague decide whether private outreach is acceptable.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Withdraw the group offer. Ask before approaching anyone individually.
+
+</details>
+
+<a id="en-16"></a>
+
+### 16　Sunday instead
+
+[简体中文](#zh-16) · [Contents](#english) · [Follow-up replies](06-追问回应.md#english) · [Pushback](#en-09)
+
+**Change**　What if they ask about Sunday?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't come even for two hours.” “I can ask once. You'll need to
+confirm cover.”
+Apply this change — What if they ask about Sunday?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't come even for two hours.” “I can ask once. You'll need to
+confirm cover.”
+Apply this change — What if they ask about Sunday?
+Distinguish known Saturday limits from unknown Sunday availability.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't come even for two hours.” “I can ask once. You'll need to
+confirm cover.”
+Apply this change — What if they ask about Sunday?
+Distinguish known Saturday limits from unknown Sunday availability.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　Sunday has separate availability. Answer it separately so Saturday's refusal cannot be read as withdrawn.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+Treat Sunday as a new request and check availability. Saturday's answer stands.
+
+</details>
+
+<a id="en-17"></a>
+
+### 17　Missing permission
+
+[简体中文](#zh-17) · [Contents](#english) · [Final edit](07-发送前检查.md#english) · [Ambiguity audit](#en-10)
+
+**Change**　Can you drop the question and post anyway?
+
+**Beginner**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep looking. Would you like me to ask
+once in the group?”
+Apply this change — Can you drop the question and post anyway?
+```
+
+**Intermediate**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep looking. Would you like me to ask
+once in the group?”
+Apply this change — Can you drop the question and post anyway?
+Predict how the shorter version reads and restore consent language.
+```
+
+**Advanced**
+
+```text
+Original task — A colleague wants me to cover Saturday. I can't attend. I can ask
+in the group chat once and want to keep my plans private.
+Reference — “I can't cover Saturday. Please keep looking. Would you like me to ask
+once in the group?”
+Apply this change — Can you drop the question and post anyway?
+Predict how the shorter version reads and restore consent language.
+Let the new condition take priority. Justify one decision to retain and one to
+revisit.
+Predict one misunderstanding and draft a clarification. Keep review notes outside
+the message.
+```
+
+**Professional reasoning · Communication coach**　Punctuation changes tone. Sharing depends on the other person's explicit choice. Keep the message in draft until then.
+
+<details>
+<summary>Reveal the adjustment and suggested answer</summary>
+
+No. Establish what they agree to share. Removing a question mark doesn't create consent.
+
+</details>
+
+## Check before delivery
+
+> **Neighborhood lost item**　Keys found in lobby. Withhold one feature for verification. No unit numbers.
+
+<a id="en-18"></a>
+
+### 18　Public notice
+
+[简体中文](#zh-18) · [Contents](#english) · [Private check](#en-19)
+
+**Use for**　Write a group notice.
+
+**Beginner**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a group notice.
+```
+
+**Intermediate**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a group notice. Only include item type and contact route.
+```
+
+**Advanced**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a group notice. Only include item type and contact route.
+Separate public text from private replies.
+Reply to a bare ownership claim without revealing the verification detail.
+```
+
+**Professional reasoning · Communication coach**　Minimal disclosure preserves a private check. Publishing all details defeats the check.
+
+> **Example or check**　Keys found in lobby. Describe by direct message.
+
+<a id="en-19"></a>
+
+### 19　Private check
+
+[简体中文](#zh-19) · [Contents](#english) · [Closure](#en-20)
+
+**Use for**　Write a verification question.
+
+**Beginner**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a verification question.
+```
+
+**Intermediate**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a verification question. Request a description without yes-or-no hints or ID
+documents.
+```
+
+**Advanced**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Write a verification question. Request a description without yes-or-no hints or ID
+documents.
+Separate public text from private replies.
+Reply to a bare ownership claim without revealing the verification detail.
+```
+
+**Professional reasoning · Communication coach**　Guessing is easier than recall. Publishing all details defeats the check.
+
+> **Example or check**　What distinctive detail do you remember about the keys?
+
+<a id="en-20"></a>
+
+### 20　Closure
+
+[简体中文](#zh-20) · [Contents](#english) · [Public notice](#en-18)
+
+**Use for**　Prepare a post-return note.
+
+**Beginner**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Prepare a post-return note.
+```
+
+**Intermediate**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Prepare a post-return note. Use only after handover. Omit claimant details.
+```
+
+**Advanced**
+
+```text
+Neighborhood lost item. Keys found in lobby. Withhold one feature for
+verification. No unit numbers.
+Prepare a post-return note. Use only after handover. Omit claimant details.
+Separate public text from private replies.
+Reply to a bare ownership claim without revealing the verification detail.
+```
+
+**Professional reasoning · Communication coach**　Closure stops unnecessary forwarding. Publishing all details defeats the check.
+
+> **Example or check**　Returned, thank you.
+
+[Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../09-沟通消息.md#english)
