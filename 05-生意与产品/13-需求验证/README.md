@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../13-需求验证.md)
 
-# 需求验证 · 32 项分级菜单
+# 需求验证 · 60 项分级菜单
+
+> [**图解与专业术语 · 28 项**](field.md#zh)　[问题与人群](field.md#zh-g1) · [低成本试验](field.md#zh-g2) · [漏斗与留存](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t13)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[读书群抽样](#zh-11) · [只送不取](#zh-12) · [匹配充足](#zh-13) · [志愿者一小时](#zh-14) · [按对统计](#zh-15) · [全是新面孔](#zh-16) · [已读未回](#zh-17)
 
 **交付前检查**　[分母选择](#zh-18) · [样本偏差](#zh-19) · [投入边界](#zh-20)
+
+![从看见到再用](guide.svg)
+
+80户看到入口，24户预约，18户到场，15户完成，6户次周再用。复用率的分母是15。　[复用率](field.md#zh-p24)
 
 <a id="zh-terms"></a>
 
@@ -1345,7 +1351,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../13-需求验证.md#english)
 
-# Testing demand · 32 choices at three levels
+# Testing demand · 60 choices at three levels
+
+> [**Illustrated terms · 28**](field.md#english)　[Problem discovery](field.md#en-g1) · [Low-cost tests](field.md#en-g2) · [Funnel and retention](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t13)
 
@@ -1358,6 +1366,10 @@
 **Change a constraint**　[Reading group sample](#en-11) · [Giveaway](#en-12) · [Abundant matches](#en-13) · [One-hour capacity](#en-14) · [Pair unit](#en-15) · [All newcomers](#en-16) · [Delivered, no reply](#en-17)
 
 **Check before delivery**　[Denominator](#en-18) · [Sample bias](#en-19) · [Investment limit](#en-20)
+
+![From exposure to repeat use](guide.svg)
+
+Of 80 households, 24 booked, 18 came and 15 finished. Six returned the next week. Divide by 15 for reuse.　[Repeat usage rate](field.md#en-p24)
 
 <a id="en-terms"></a>
 
