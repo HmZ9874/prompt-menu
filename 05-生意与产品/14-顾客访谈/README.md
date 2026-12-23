@@ -4,7 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../14-顾客访谈.md)
 
-# 顾客访谈 · 32 项分级菜单
+# 顾客访谈 · 60 项分级菜单
+
+> [**图解与专业术语 · 28 项**](field.md#zh)　[抽样与访谈形式](field.md#zh-g1) · [提问技术](field.md#zh-g2) · [证据整理](field.md#zh-g3)
 
 > [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t14)
 
@@ -17,6 +19,10 @@
 **换条件再试**　[只有成功者](#zh-11) · [拒绝记录](#zh-12) · [记忆空白](#zh-13) · [体验顺利](#zh-14) · [临时有事](#zh-15) · [录音不全](#zh-16) · [看法相反](#zh-17)
 
 **交付前检查**　[归类](#zh-18) · [行动建议](#zh-19) · [研究摘要](#zh-20)
+
+![三人，三条线索](guide.svg)
+
+三个人各提到一个障碍。空格代表没提到，不能补成同一个人的连续经历。　[用户旅程图](field.md#zh-p28)
 
 <a id="zh-terms"></a>
 
@@ -1348,7 +1354,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../14-顾客访谈.md#english)
 
-# Customer interviews · 32 choices at three levels
+# Customer interviews · 60 choices at three levels
+
+> [**Illustrated terms · 28**](field.md#english)　[Sampling and formats](field.md#en-g1) · [Question techniques](field.md#en-g2) · [Qualitative synthesis](field.md#en-g3)
 
 > [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t14)
 
@@ -1361,6 +1369,10 @@
 **Change a constraint**　[Successful users only](#en-11) · [Declining notes](#en-12) · [Recall gap](#en-13) · [Smooth experience](#en-14) · [Interruption](#en-15) · [Partial audio](#en-16) · [Dissenting view](#en-17)
 
 **Check before delivery**　[Cluster](#en-18) · [Recommendation](#en-19) · [Readout](#en-20)
+
+![Three separate accounts](guide.svg)
+
+Each person reported one barrier. Blank cells are unknown. Never merge the rows into one person’s story.　[Journey map](field.md#en-p28)
 
 <a id="en-terms"></a>
 
