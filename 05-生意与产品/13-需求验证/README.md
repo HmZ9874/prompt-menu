@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../13-需求验证.md)
 
-# 需求验证 · 20 项分级菜单
+# 需求验证 · 32 项分级菜单
 
-> [本页术语表](#zh-terms) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t13)
+> [本页术语表](#zh-terms) · [扩展术语 · 12 项](#zh-more) · [直接看提示词](#zh-01) · [全库术语索引](../../TERMS.md#zh-t13)
 
 **选一项，复制任意一档。** 初阶先试做，中阶说清交付细节，高阶加入专业检查。每题下方都解释了判断依据。示例情境与数字供练习，使用时换成自己的材料。
 
@@ -49,17 +49,22 @@
 
 <a id="zh-more"></a>
 
-**相关术语**　用于补充条件或分辨近义概念。
+**扩展术语 · 12 项**　点第一列的术语，查看中英文解释、三档独立提示词和专业判断。
 
-| 补充概念 | English | 白话解释 | 专题课 |
+| 扩展术语 | English | 白话解释 | 延伸阅读 |
 | --- | --- | --- | --- |
-| 早期采用者 | Early adopter | 较早尝试新方案的人。 | [目标人群](01-目标人群.md#zh) |
-| 现有替代方案 | Status quo | 用户尚未采用新方案时的当前做法。 | [现有替代](02-现有替代.md#zh) |
-| 可证伪性 | Falsifiability | 存在可推翻某个判断的观察。 | [关键假设](03-关键假设.md#zh) |
-| 人工服务原型 | Concierge prototype | 先由人手动提供核心服务来学习需求。 | [最小实验](04-最小实验.md#zh) |
-| 行为指标 | Behavioral metric | 记录实际行动的数量、比例或时长。 | [行为指标](05-行为指标.md#zh) |
-| 停止规则 | Stopping rule | 预先规定什么时候结束试验。 | [判断规则](06-判断规则.md#zh) |
-| 根因分析 | Root cause analysis | 用证据逐层追查导致问题的因素。 | [失败复盘](07-失败复盘.md#zh) |
+| [早期采用者](#zh-x01) | Early adopter | 较早尝试新方案的人。 | [目标人群](01-目标人群.md#zh) |
+| [现有替代方案](#zh-x02) | Status quo | 用户尚未采用新方案时的当前做法。 | [现有替代](02-现有替代.md#zh) |
+| [可证伪性](#zh-x03) | Falsifiability | 存在可推翻某个判断的观察。 | [关键假设](03-关键假设.md#zh) |
+| [人工服务原型](#zh-x04) | Concierge prototype | 先由人手动提供核心服务来学习需求。 | [最小实验](04-最小实验.md#zh) |
+| [行为指标](#zh-x05) | Behavioral metric | 记录实际行动的数量、比例或时长。 | [行为指标](05-行为指标.md#zh) |
+| [停止规则](#zh-x06) | Stopping rule | 预先规定什么时候结束试验。 | [判断规则](06-判断规则.md#zh) |
+| [根因分析](#zh-x07) | Root cause analysis | 用证据逐层追查导致问题的因素。 | [失败复盘](07-失败复盘.md#zh) |
+| [烟雾测试](#zh-x08) | Smoke test | 用明确标为试办的入口观察真实兴趣。 | [本页示例](#zh-x08) |
+| [激活事件](#zh-x09) | Activation event | 首次实际获得核心价值的可观察动作。 | [本页示例](#zh-x09) |
+| [同期群](#zh-x10) | Cohort | 按相同起点归在一起的一组对象。 | [本页示例](#zh-x10) |
+| [护栏指标](#zh-x11) | Guardrail metric | 主指标提高时仍需守住的其他表现。 | [本页示例](#zh-x11) |
+| [单位服务成本](#zh-x12) | Cost per service | 约定成本总额除以服务次数。 | [本页示例](#zh-x12) |
 
 [回到本页目录](#zh) · [切换到英文术语表](#en-terms) · [全库术语索引](../../TERMS.md#zh-t13)
 
@@ -931,6 +936,405 @@
 
 > **示例或检查点**　先复测实际重复意向。
 
+## 扩展术语分级练习
+
+<a id="zh-x01"></a>
+
+### 扩展 01　早期采用者 · Early adopter
+
+[English](#en-x01) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　较早尝试新方案的人。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。找优先回访对象。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。找优先回访对象。先问取走工具的三户，再对照未取两户。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。找优先回访对象。先问取走工具的三户，再对照未取两户。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「早期采用者」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　实际行动提供具体情境，对照组能揭示阻力。
+
+<a id="zh-x02"></a>
+
+### 扩展 02　现有替代方案 · Status quo
+
+[English](#en-x02) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用户尚未采用新方案时的当前做法。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。问以往怎样解决。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。问以往怎样解决。追问上次借邻居还是购买，先开放再提示。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。问以往怎样解决。追问上次借邻居还是购买，先开放再提示。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「现有替代方案」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　先给选项会漏掉意料外的办法。
+
+<a id="zh-x03"></a>
+
+### 扩展 03　可证伪性 · Falsifiability
+
+[English](#en-x03) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　存在可推翻某个判断的观察。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写可能被推翻的假设。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写可能被推翻的假设。把大家都需要改成有期限和取用数的预测。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写可能被推翻的假设。把大家都需要改成有期限和取用数的预测。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「可证伪性」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　无失败条件就很难从低响应学到东西。
+
+<a id="zh-x04"></a>
+
+### 扩展 04　人工服务原型 · Concierge prototype
+
+[English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　先由人手动提供核心服务来学习需求。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。用人工登记试跑。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。用人工登记试跑。写借出和归还步骤，记录每单用时。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。用人工登记试跑。写借出和归还步骤，记录每单用时。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「人工服务原型」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　手工流程能先暴露排队和异常成本。
+
+<a id="zh-x05"></a>
+
+### 扩展 05　行为指标 · Behavioral metric
+
+[English](#en-x05) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　记录实际行动的数量、比例或时长。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。选能观察的需求信号。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。选能观察的需求信号。用实际取走户数除以受邀户数，写出结果。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。选能观察的需求信号。用实际取走户数除以受邀户数，写出结果。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「行为指标」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　登记比到场付出的成本低。
+
+<a id="zh-x06"></a>
+
+### 扩展 06　停止规则 · Stopping rule
+
+[English](#en-x06) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　预先规定什么时候结束试验。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写暂停条件。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写暂停条件。事前规定下一周人数门槛和场地关闭例外。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写暂停条件。事前规定下一周人数门槛和场地关闭例外。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「停止规则」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　事后更改标准容易迎合结果。
+
+<a id="zh-x07"></a>
+
+### 扩展 07　根因分析 · Root cause analysis
+
+[English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用证据逐层追查导致问题的因素。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。分析预约后没取的可能原因。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。分析预约后没取的可能原因。把时间不合和需求消失列成待验证解释，
+各配问题。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。分析预约后没取的可能原因。把时间不合和需求消失列成待验证解释，
+各配问题。交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「根因分析」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　同一流失数字可能对应相反的改进方向。
+
+<a id="zh-x08"></a>
+
+### 扩展 08　烟雾测试 · Smoke test
+
+[English](#en-x08) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　用明确标为试办的入口观察真实兴趣。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写试办登记入口。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写试办登记入口。说明登记不保证库存，记录点击到提交。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。写试办登记入口。说明登记不保证库存，记录点击到提交。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「烟雾测试」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　真实预期能减少误解引起的虚假登记。
+
+<a id="zh-x09"></a>
+
+### 扩展 09　激活事件 · Activation event
+
+[English](#en-x09) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　首次实际获得核心价值的可观察动作。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。定义首次使用信号。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。定义首次使用信号。区分取走与完成修理，补一句确认问题。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。定义首次使用信号。区分取走与完成修理，补一句确认问题。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「激活事件」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　拿到工具仍可能没解决问题。
+
+<a id="zh-x10"></a>
+
+### 扩展 10　同期群 · Cohort
+
+[English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　按相同起点归在一起的一组对象。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。建立首周登记组。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。建立首周登记组。固定12户，设计下一周回访表。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。建立首周登记组。固定12户，设计下一周回访表。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「同期群」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　混入新户会掩盖原组流失。
+
+<a id="zh-x11"></a>
+
+### 扩展 11　护栏指标 · Guardrail metric
+
+[English](#en-x11) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　主指标提高时仍需守住的其他表现。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。为取用量设保护指标。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。为取用量设保护指标。同时记录逾期未还数和可借库存。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。为取用量设保护指标。同时记录逾期未还数和可借库存。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「护栏指标」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　取用增加也可能挤压后来者机会。
+
+<a id="zh-x12"></a>
+
+### 扩展 12　单位服务成本 · Cost per service
+
+[English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
+
+**通俗解释**　约定成本总额除以服务次数。
+
+**初阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。估算单次成本。
+```
+
+**中阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。估算单次成本。假设本周人工共90元，明确以三次取用分摊。
+```
+
+**高阶**
+
+```text
+模拟一周社区借工具试点。邀请30户，12户登记，5户预约，3户取走，
+每户只计一次。估算单次成本。假设本周人工共90元，明确以三次取用分摊。
+交付下一轮小测试，列成功信号和会推翻判断的观察，别把取用当付费。
+以「单位服务成本」为重点，解释一处判断及其依据。
+```
+
+**产品经理为什么这样做**　按登记数分摊会低估交付成本。
+
 [首页](../../README.md) · [分区](../README.md) · [场景总览](../13-需求验证.md)
 
 ---
@@ -941,9 +1345,9 @@
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../13-需求验证.md#english)
 
-# Testing demand · 20 choices at three levels
+# Testing demand · 32 choices at three levels
 
-> [Glossary](#en-terms) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t13)
+> [Glossary](#en-terms) · [12 additional terms](#en-more) · [Jump to prompts](#en-01) · [All terms](../../TERMS.md#en-t13)
 
 **Pick a task and copy any level.** Start with a simple request, specify the deliverable, or add a professional check. Each entry explains the choice. Replace the practice scenarios and numbers with your own facts.
 
@@ -986,17 +1390,22 @@ Select a term for its exercise. The last column shows one application of the con
 
 <a id="en-more"></a>
 
-**Related terms**　Use these to refine a prompt or distinguish nearby concepts.
+**12 additional terms**　Select a term in the first column for bilingual definitions, three standalone prompts and professional reasoning.
 
-| Related concept | 中文 | Plain meaning | Lesson |
+| Additional term | 中文 | Plain meaning | Further reading |
 | --- | --- | --- | --- |
-| Early adopter | 早期采用者 | Someone who tries a new solution early. | [Target audience](01-目标人群.md#english) |
-| Status quo | 现有替代方案 | What people currently do without the new solution. | [Existing alternatives](02-现有替代.md#english) |
-| Falsifiability | 可证伪性 | Some possible observation could refute a claim. | [Critical assumptions](03-关键假设.md#english) |
-| Concierge prototype | 人工服务原型 | Deliver the core service manually to study demand. | [Smallest useful test](04-最小实验.md#english) |
-| Behavioral metric | 行为指标 | Count, share or duration of observable behavior. | [Behavioral measures](05-行为指标.md#english) |
-| Stopping rule | 停止规则 | Predefined condition for ending a test. | [Decision rules](06-判断规则.md#english) |
-| Root cause analysis | 根因分析 | Trace contributing factors through evidence. | [Diagnosing failure](07-失败复盘.md#english) |
+| [Early adopter](#en-x01) | 早期采用者 | Someone who tries a new solution early. | [Target audience](01-目标人群.md#english) |
+| [Status quo](#en-x02) | 现有替代方案 | What people currently do without the new solution. | [Existing alternatives](02-现有替代.md#english) |
+| [Falsifiability](#en-x03) | 可证伪性 | Some possible observation could refute a claim. | [Critical assumptions](03-关键假设.md#english) |
+| [Concierge prototype](#en-x04) | 人工服务原型 | Deliver the core service manually to study demand. | [Smallest useful test](04-最小实验.md#english) |
+| [Behavioral metric](#en-x05) | 行为指标 | Count, share or duration of observable behavior. | [Behavioral measures](05-行为指标.md#english) |
+| [Stopping rule](#en-x06) | 停止规则 | Predefined condition for ending a test. | [Decision rules](06-判断规则.md#english) |
+| [Root cause analysis](#en-x07) | 根因分析 | Trace contributing factors through evidence. | [Diagnosing failure](07-失败复盘.md#english) |
+| [Smoke test](#en-x08) | 烟雾测试 | An early sign-up test for a clearly labeled proposed offer. | [Worked example](#en-x08) |
+| [Activation event](#en-x09) | 激活事件 | An observable first experience of core value. | [Worked example](#en-x09) |
+| [Cohort](#en-x10) | 同期群 | A group sharing a starting event or period. | [Worked example](#en-x10) |
+| [Guardrail metric](#en-x11) | 护栏指标 | A measure monitored for harm while optimizing a target. | [Worked example](#en-x11) |
+| [Cost per service](#en-x12) | 单位服务成本 | Defined costs divided by completed services. | [Worked example](#en-x12) |
 
 [Contents](#english) · [Chinese glossary](#zh-terms) · [All terms](../../TERMS.md#en-t13)
 
@@ -1944,5 +2353,433 @@ explanations.
 **Professional reasoning · Product manager**　Three picks cannot prove repeat use. Simulation can be mistaken for sales.
 
 > **Example or check**　Check repeated interest first.
+
+## Additional terms in practice
+
+<a id="en-x01"></a>
+
+### Extension 01　Early adopter · 早期采用者
+
+[简体中文](#zh-x01) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Someone who tries a new solution early.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose early users to contact.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose early users to contact.
+Start with collectors then compare the two no-shows.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose early users to contact.
+Start with collectors then compare the two no-shows. Plan a follow-up test
+with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Early adopter and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Actions supply context and comparison reveals friction.
+
+<a id="en-x02"></a>
+
+### Extension 02　Status quo · 现有替代方案
+
+[简体中文](#zh-x02) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　What people currently do without the new solution.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Ask how the need was met before.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Ask how the need was met before.
+Start open and then probe borrowing or buying.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Ask how the need was met before.
+Start open and then probe borrowing or buying. Plan a follow-up test with
+success and disconfirmation signals. Keep collection distinct from payment.
+Explain one decision about Status quo and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Premature options hide unexpected alternatives.
+
+<a id="en-x03"></a>
+
+### Extension 03　Falsifiability · 可证伪性
+
+[简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Some possible observation could refute a claim.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Write a refutable hypothesis.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Write a refutable hypothesis.
+Replace broad enthusiasm with a timed collection prediction.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Write a refutable hypothesis.
+Replace broad enthusiasm with a timed collection prediction. Plan a follow-up
+test with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Falsifiability and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　A claim without failure conditions teaches little from weak response.
+
+<a id="en-x04"></a>
+
+### Extension 04　Concierge prototype · 人工服务原型
+
+[简体中文](#zh-x04) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Deliver the core service manually to study demand.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Run a manual booking trial.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Run a manual booking trial. Log
+checkout, return and minutes per case.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Run a manual booking trial. Log
+checkout, return and minutes per case. Plan a follow-up test with success and
+disconfirmation signals. Keep collection distinct from payment. Explain one
+decision about Concierge prototype and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Manual work reveals queues and exception costs early.
+
+<a id="en-x05"></a>
+
+### Extension 05　Behavioral metric · 行为指标
+
+[简体中文](#zh-x05) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Count, share or duration of observable behavior.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose an observable demand
+signal.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose an observable demand
+signal. Compute collections per invited household.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Choose an observable demand
+signal. Compute collections per invited household. Plan a follow-up test with
+success and disconfirmation signals. Keep collection distinct from payment.
+Explain one decision about Behavioral metric and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Signing up demands less effort than showing up.
+
+<a id="en-x06"></a>
+
+### Extension 06　Stopping rule · 停止规则
+
+[简体中文](#zh-x06) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Predefined condition for ending a test.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Set a stop condition.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Set a stop condition. Define next
+week’s threshold and a closure exception in advance.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Set a stop condition. Define next
+week’s threshold and a closure exception in advance. Plan a follow-up test
+with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Stopping rule and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Moving thresholds after results encourages rationalization.
+
+<a id="en-x07"></a>
+
+### Extension 07　Root cause analysis · 根因分析
+
+[简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Trace contributing factors through evidence.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Explore booking no-shows.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Explore booking no-shows. Test
+timing conflict and lost need with separate questions.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Explore booking no-shows. Test
+timing conflict and lost need with separate questions. Plan a follow-up test
+with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Root cause analysis and the evidence
+behind it.
+```
+
+**Professional reasoning · Product manager**　One drop-off can suggest very different fixes.
+
+<a id="en-x08"></a>
+
+### Extension 08　Smoke test · 烟雾测试
+
+[简体中文](#zh-x08) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An early sign-up test for a clearly labeled proposed offer.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Draft a pilot sign-up.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Draft a pilot sign-up. Disclose
+uncertain supply and count clicks through submission.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Draft a pilot sign-up. Disclose
+uncertain supply and count clicks through submission. Plan a follow-up test
+with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Smoke test and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Accurate expectations reduce misleading sign-ups.
+
+<a id="en-x09"></a>
+
+### Extension 09　Activation event · 激活事件
+
+[简体中文](#zh-x09) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　An observable first experience of core value.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Define first use.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Define first use. Distinguish
+pickup from a completed repair with a follow-up.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Define first use. Distinguish
+pickup from a completed repair with a follow-up. Plan a follow-up test with
+success and disconfirmation signals. Keep collection distinct from payment.
+Explain one decision about Activation event and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　Possession may leave the need unmet.
+
+<a id="en-x10"></a>
+
+### Extension 10　Cohort · 同期群
+
+[简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A group sharing a starting event or period.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Create a first-week registration
+cohort.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Create a first-week registration
+cohort. Fix the twelve registrants and design next week’s check.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Create a first-week registration
+cohort. Fix the twelve registrants and design next week’s check. Plan a
+follow-up test with success and disconfirmation signals. Keep collection
+distinct from payment. Explain one decision about Cohort and the evidence
+behind it.
+```
+
+**Professional reasoning · Product manager**　New arrivals can hide attrition in the original group.
+
+<a id="en-x11"></a>
+
+### Extension 11　Guardrail metric · 护栏指标
+
+[简体中文](#zh-x11) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　A measure monitored for harm while optimizing a target.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Protect against a pickup
+trade-off.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Protect against a pickup
+trade-off. Track overdue loans and available stock.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Protect against a pickup
+trade-off. Track overdue loans and available stock. Plan a follow-up test with
+success and disconfirmation signals. Keep collection distinct from payment.
+Explain one decision about Guardrail metric and the evidence behind it.
+```
+
+**Professional reasoning · Product manager**　More pickups may reduce access for later users.
+
+<a id="en-x12"></a>
+
+### Extension 12　Cost per service · 单位服务成本
+
+[简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
+
+**Plain meaning**　Defined costs divided by completed services.
+
+**Beginner**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Estimate cost per pickup.
+```
+
+**Intermediate**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Estimate cost per pickup. Allocate
+a hypothetical 90 yuan in labor across three pickups.
+```
+
+**Advanced**
+
+```text
+One-week tool lending pilot. Of 30 households invited, 12 registered, 5 booked
+and 3 collected. Count each household once. Estimate cost per pickup. Allocate
+a hypothetical 90 yuan in labor across three pickups. Plan a follow-up test
+with success and disconfirmation signals. Keep collection distinct from
+payment. Explain one decision about Cost per service and the evidence behind
+it.
+```
+
+**Professional reasoning · Product manager**　Dividing by registrations understates fulfilled service cost.
 
 [Home](../../README.md#english) · [Category](../README.md#english) · [Task overview](../13-需求验证.md#english)
