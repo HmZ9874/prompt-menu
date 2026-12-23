@@ -106,6 +106,8 @@
 
 **行为回溯 · Retrospective probing**　请受访者按顺序还原上一次实际行为。　[术语表](#zh-terms)
 
+![行为回溯示意图，请受访者按顺序还原上一次实际行为](figures/14-01.png)
+
 **适合**　询问浏览后的下一步。
 
 **初阶**
@@ -143,6 +145,8 @@
 
 **价格感知 · Price perception**　受访者如何理解价格以及用什么作比较。　[术语表](#zh-terms)
 
+![价格感知示意图，受访者如何理解价格以及用什么作比较](figures/14-02.png)
+
 **适合**　了解收到报价后的选择。
 
 **初阶**
@@ -179,6 +183,8 @@
 [English](#en-03) · [本页目录](#zh) · [看了就走](#zh-01)
 
 **流失访谈 · Churn interview**　了解使用后没有继续的具体经过。　[术语表](#zh-terms)
+
+![流失访谈示意图，了解使用后没有继续的具体经过](figures/14-03.png)
 
 **适合**　回放第一次试用。
 
@@ -221,6 +227,8 @@
 
 **筛选题 · Screener question**　确认受访者是否具有目标经历。　[术语表](#zh-terms)
 
+![筛选题示意图，确认受访者是否具有目标经历](figures/14-04.png)
+
 **适合**　写招募筛选题。
 
 **初阶**
@@ -257,6 +265,8 @@
 [English](#en-05) · [本页目录](#zh) · [访谈邀请](02-访谈邀请.md) · [拒绝记录](#zh-12)
 
 **知情同意 · Informed consent**　在了解目的和记录方式后自愿选择参加。　[术语表](#zh-terms)
+
+![知情同意示意图，在了解目的和记录方式后自愿选择参加](figures/14-05.png)
 
 **适合**　写邀请消息。
 
@@ -295,6 +305,8 @@
 
 **记忆线索 · Recall cue**　借助当时的场景帮助回忆。　[术语表](#zh-terms)
 
+![记忆线索示意图，借助当时的场景帮助回忆](figures/14-06.png)
+
 **适合**　还原最后一次查看通知。
 
 **初阶**
@@ -331,6 +343,8 @@
 [English](#en-07) · [本页目录](#zh) · [中性提问](04-中性提问.md) · [体验顺利](#zh-14)
 
 **诱导性问题 · Leading question**　问题措辞暗示了某个期待答案。　[术语表](#zh-terms)
+
+![诱导性问题示意图，问题措辞暗示了某个期待答案](figures/14-07.png)
 
 **适合**　改写是不是提醒太晚。
 
@@ -369,6 +383,8 @@
 
 **跳题逻辑 · Skip logic**　根据已有回答决定下一题是否适用。　[术语表](#zh-terms)
 
+![跳题逻辑示意图，根据已有回答决定下一题是否适用](figures/14-08.png)
+
 **适合**　做两条追问路径。
 
 **初阶**
@@ -406,6 +422,8 @@
 
 **定性编码 · Qualitative coding**　给材料片段加标签并保留出处。　[术语表](#zh-terms)
 
+![定性编码示意图，给材料片段加标签并保留出处](figures/14-09.png)
+
 **适合**　编码一句我好像忘了。
 
 **初阶**
@@ -442,6 +460,8 @@
 [English](#en-10) · [本页目录](#zh) · [综合发现](07-综合发现.md) · [看法相反](#zh-17)
 
 **反例分析 · Negative case analysis**　检查不符合初步解释的个案。　[术语表](#zh-terms)
+
+![反例分析示意图，检查不符合初步解释的个案](figures/14-10.png)
 
 **适合**　处理一个按时取书的对照访谈。
 
@@ -483,6 +503,8 @@
 [English](#en-11) · [本页目录](#zh) · [筛选对象](01-筛选对象.md) · [样本条件](#zh-04)
 
 **幸存者偏差 · Survivorship bias**　只观察留下或成功的人而漏掉退出者。　[术语表](#zh-terms)
+
+![幸存者偏差示意图，只观察留下或成功的人而漏掉退出者](figures/14-11.png)
 
 **变化**　若只找到成功报名者，哪些结论不能推到未报名者？
 
@@ -534,6 +556,8 @@
 
 **退出权 · Right to withdraw**　参与者可以决定停止参与。　[术语表](#zh-terms)
 
+![退出权示意图，参与者可以决定停止参与](figures/14-12.png)
+
 **变化**　如果对方连笔记也不愿意留，怎样礼貌结束？不再继续提问。
 
 **初阶**
@@ -583,6 +607,8 @@
 [English](#en-13) · [本页目录](#zh) · [回放经过](03-回放经过.md) · [时间锚点](#zh-06)
 
 **回忆偏差 · Recall bias**　回忆可能系统性偏离实际经历。　[术语表](#zh-terms)
+
+![回忆偏差示意图，回忆可能系统性偏离实际经历](figures/14-13.png)
 
 **变化**　如果对方只说忘了，怎样允许记忆留白？
 
@@ -634,6 +660,8 @@
 
 **中性追问 · Neutral probe**　邀请补充细节而不替受访者下判断。　[术语表](#zh-terms)
 
+![中性追问示意图，邀请补充细节而不替受访者下判断](figures/14-14.png)
+
 **变化**　若对方说过程很顺，怎么继续了解没报名的经过？
 
 **初阶**
@@ -683,6 +711,8 @@
 [English](#en-15) · [本页目录](#zh) · [分支追问](05-分支追问.md) · [分支追问](#zh-08)
 
 **复合问题 · Double-barreled question**　把两个可以分别回答的问题混成一道。　[术语表](#zh-terms)
+
+![复合问题示意图，把两个可以分别回答的问题混成一道](figures/14-15.png)
 
 **变化**　对方说临时有事，如何核实是否还遇到页面问题？
 
@@ -734,6 +764,8 @@
 
 **转录缺口 · Transcript gap**　缺失或听不清、无法可靠转写的片段。　[术语表](#zh-terms)
 
+![转录缺口示意图，缺失或听不清、无法可靠转写的片段](figures/14-16.png)
+
 **变化**　若录音只留下片段，缺失的上下文如何标注？
 
 **初阶**
@@ -783,6 +815,8 @@
 [English](#en-17) · [本页目录](#zh) · [综合发现](07-综合发现.md) · [反例分析](#zh-10)
 
 **异议案例 · Deviant case**　与当前概括不一致的观察。　[术语表](#zh-terms)
+
+![异议案例示意图，与当前概括不一致的观察](figures/14-17.png)
 
 **变化**　若另有人认为规则很清楚，哪条结论需要缩小范围？
 
@@ -838,6 +872,8 @@
 
 **亲和图 · Affinity diagram**　按意义接近程度归并访谈材料。　[术语表](#zh-terms)
 
+![亲和图示意图，按意义接近程度归并访谈材料](figures/14-18.png)
+
 **适合**　按流程分组。
 
 **初阶**
@@ -875,6 +911,8 @@
 
 **可执行建议 · Actionable recommendation**　指明要改变的环节和复核方法。　[术语表](#zh-terms)
 
+![可执行建议示意图，指明要改变的环节和复核方法](figures/14-19.png)
+
 **适合**　提一项低成本改动。
 
 **初阶**
@@ -911,6 +949,8 @@
 [English](#en-20) · [本页目录](#zh) · [归类](#zh-18)
 
 **研究发现 · Research finding**　由具体观察支持且限定范围的判断。　[术语表](#zh-terms)
+
+![研究发现示意图，由具体观察支持且限定范围的判断](figures/14-20.png)
 
 **适合**　写三句话摘要。
 
@@ -951,6 +991,8 @@
 
 **通俗解释**　按研究问题有意选择相关经历者。
 
+![目的抽样示意图，按研究问题有意选择相关经历者](figures/14-21.png)
+
 **初阶**
 
 ```text
@@ -985,6 +1027,8 @@
 
 **通俗解释**　交代访谈目的、参与方式和退出选择。
 
+![参与者说明示意图，交代访谈目的、参与方式和退出选择](figures/14-22.png)
+
 **初阶**
 
 ```text
@@ -1018,6 +1062,8 @@
 
 **通俗解释**　围绕影响结果的具体事件还原经过。
 
+![关键事件法示意图，围绕影响结果的具体事件还原经过](figures/14-23.png)
+
 **初阶**
 
 ```text
@@ -1050,6 +1096,8 @@
 [English](#en-x04) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　人们可能倾向给出显得得体的答案。
+
+![社会赞许偏差示意图，人们可能倾向给出显得得体的答案](figures/14-24.png)
 
 **初阶**
 
@@ -1085,6 +1133,8 @@
 
 **通俗解释**　根据前一个回答继续查明细节。
 
+![追问示意图，根据前一个回答继续查明细节](figures/14-25.png)
+
 **初阶**
 
 ```text
@@ -1118,6 +1168,8 @@
 
 **通俗解释**　按实际说出的内容记录访谈。
 
+![逐字稿示意图，按实际说出的内容记录访谈](figures/14-26.png)
+
 **初阶**
 
 ```text
@@ -1150,6 +1202,8 @@
 [English](#en-x07) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　从多份材料中识别反复出现的意义模式。
+
+![主题分析示意图，从多份材料中识别反复出现的意义模式](figures/14-27.png)
 
 **初阶**
 
@@ -1185,6 +1239,8 @@
 
 **通俗解释**　按主题安排的问题和可选追问。
 
+![访谈提纲示意图，按主题安排的问题和可选追问](figures/14-28.png)
+
 **初阶**
 
 ```text
@@ -1218,6 +1274,8 @@
 
 **通俗解释**　请参与者核实研究者对其经历的理解。
 
+![受访者核对示意图，请参与者核实研究者对其经历的理解](figures/14-29.png)
+
 **初阶**
 
 ```text
@@ -1250,6 +1308,8 @@
 [English](#en-x10) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　规定分析标签何时使用的手册。
+
+![编码本示意图，规定分析标签何时使用的手册](figures/14-30.png)
 
 **初阶**
 
@@ -1285,6 +1345,8 @@
 
 **通俗解释**　记录研究者自身立场可能怎样影响分析。
 
+![反思备忘录示意图，记录研究者自身立场可能怎样影响分析](figures/14-31.png)
+
 **初阶**
 
 ```text
@@ -1317,6 +1379,8 @@
 [English](#en-x12) · [扩展术语表](#zh-more) · [本页目录](#zh)
 
 **通俗解释**　用不同来源对照同一判断。
+
+![资料三角验证示意图，用不同来源对照同一判断](figures/14-32.png)
 
 **初阶**
 
@@ -1456,6 +1520,8 @@ Select a term for its exercise. The last column shows one application of the con
 
 **Retrospective probing · 行为回溯**　Ask someone to reconstruct their most recent actions.　[Glossary](#en-terms)
 
+![Retrospective probing — Ask someone to reconstruct their most recent actions](figures/14-01.png)
+
 **Use for**　Ask what followed a page view.
 
 **Beginner**
@@ -1498,6 +1564,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 
 **Price perception · 价格感知**　How someone interprets a price against references.　[Glossary](#en-terms)
 
+![Price perception — How someone interprets a price against references](figures/14-02.png)
+
 **Use for**　Explore actions after a quote.
 
 **Beginner**
@@ -1537,6 +1605,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 [简体中文](#zh-03) · [Contents](#english) · [Viewed only](#en-01)
 
 **Churn interview · 流失访谈**　Explore the circumstances of discontinued use.　[Glossary](#en-terms)
+
+![Churn interview — Explore the circumstances of discontinued use](figures/14-03.png)
 
 **Use for**　Reconstruct first use.
 
@@ -1582,6 +1652,8 @@ Write a closing line for someone who wants to stop without asking for a reason.
 
 **Screener question · 筛选题**　Check whether a participant has the target experience.　[Glossary](#en-terms)
 
+![Screener question — Check whether a participant has the target experience](figures/14-04.png)
+
 **Use for**　Write a screening question.
 
 **Beginner**
@@ -1622,6 +1694,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 **Informed consent · 知情同意**　Choose freely after understanding purpose and recording plans.　[Glossary](#en-terms)
 
+![Informed consent — Choose freely after understanding purpose and recording plans](figures/14-05.png)
+
 **Use for**　Draft the invitation.
 
 **Beginner**
@@ -1661,6 +1735,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 [简体中文](#zh-06) · [Contents](#english) · [Reconstructing events](03-回放经过.md#english) · [Recall gap](#en-13)
 
 **Recall cue · 记忆线索**　Use context to support recollection.　[Glossary](#en-terms)
+
+![Recall cue — Use context to support recollection](figures/14-06.png)
 
 **Use for**　Rebuild the last notification check.
 
@@ -1704,6 +1780,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 **Leading question · 诱导性问题**　Wording that suggests a preferred answer.　[Glossary](#en-terms)
 
+![Leading question — Wording that suggests a preferred answer](figures/14-07.png)
+
 **Use for**　Rewrite Was the reminder too late.
 
 **Beginner**
@@ -1743,6 +1821,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 [简体中文](#zh-08) · [Contents](#english) · [Branching follow-ups](05-分支追问.md#english) · [Interruption](#en-15)
 
 **Skip logic · 跳题逻辑**　Use earlier answers to select relevant questions.　[Glossary](#en-terms)
+
+![Skip logic — Use earlier answers to select relevant questions](figures/14-08.png)
 
 **Use for**　Create two probe paths.
 
@@ -1786,6 +1866,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 
 **Qualitative coding · 定性编码**　Label excerpts while keeping their source.　[Glossary](#en-terms)
 
+![Qualitative coding — Label excerpts while keeping their source](figures/14-09.png)
+
 **Use for**　Code I think I forgot.
 
 **Beginner**
@@ -1825,6 +1907,8 @@ Check for assumed notification receipt and add a path for uncertain recall.
 [简体中文](#zh-10) · [Contents](#english) · [Synthesis](07-综合发现.md#english) · [Dissenting view](#en-17)
 
 **Negative case analysis · 反例分析**　Examine cases that contradict an emerging explanation.　[Glossary](#en-terms)
+
+![Negative case analysis — Examine cases that contradict an emerging explanation](figures/14-10.png)
 
 **Use for**　Use an on-time comparison interview.
 
@@ -1871,6 +1955,8 @@ Each variation includes the original brief and a new condition. Let the new cond
 [简体中文](#zh-11) · [Contents](#english) · [Participant screening](01-筛选对象.md#english) · [Eligibility](#en-04)
 
 **Survivorship bias · 幸存者偏差**　Observing successes while missing those who left.　[Glossary](#en-terms)
+
+![Survivorship bias — Observing successes while missing those who left](figures/14-11.png)
 
 **Change**　What can you infer from successful applicants alone?
 
@@ -1926,6 +2012,8 @@ Describe their experience. You can't assume nonparticipants understood the rules
 [简体中文](#zh-12) · [Contents](#english) · [Invitation](02-访谈邀请.md#english) · [Consent](#en-05)
 
 **Right to withdraw · 退出权**　Participants may choose to stop taking part.　[Glossary](#en-terms)
+
+![Right to withdraw — Participants may choose to stop taking part](figures/14-12.png)
 
 **Change**　If the participant declines even notes, how do I end politely? Do not ask further questions.
 
@@ -1986,6 +2074,8 @@ Thank them and end politely. Respect their preference and don't use the exchange
 
 **Recall bias · 回忆偏差**　Recollection may differ systematically from actual events.　[Glossary](#en-terms)
 
+![Recall bias — Recollection may differ systematically from actual events](figures/14-13.png)
+
 **Change**　What if they can't remember?
 
 **Beginner**
@@ -2044,6 +2134,8 @@ Invite them to start wherever they recall something or skip the question. Leave 
 
 **Neutral probe · 中性追问**　Invite detail without imposing an interpretation.　[Glossary](#en-terms)
 
+![Neutral probe — Invite detail without imposing an interpretation](figures/14-14.png)
+
 **Change**　What if everything went smoothly?
 
 **Beginner**
@@ -2098,6 +2190,8 @@ Ask what happened after reading the description. A smooth process can still end 
 [简体中文](#zh-15) · [Contents](#english) · [Branching follow-ups](05-分支追问.md#english) · [Branching](#en-08)
 
 **Double-barreled question · 复合问题**　Two independently answerable questions combined into one.　[Glossary](#en-terms)
+
+![Double-barreled question — Two independently answerable questions combined into one](figures/14-15.png)
 
 **Change**　They mention an interruption. How can you check for other obstacles?
 
@@ -2160,6 +2254,8 @@ Ask how far they had got before it happened. Avoid implying a technical problem.
 
 **Transcript gap · 转录缺口**　Missing or inaudible material that cannot be transcribed reliably.　[Glossary](#en-terms)
 
+![Transcript gap — Missing or inaudible material that cannot be transcribed reliably](figures/14-16.png)
+
 **Change**　How do you handle a partial recording?
 
 **Beginner**
@@ -2214,6 +2310,8 @@ Mark missing context. Quote only the available portion and flag unclear referenc
 [简体中文](#zh-17) · [Contents](#english) · [Synthesis](07-综合发现.md#english) · [Negative cases](#en-10)
 
 **Deviant case · 异议案例**　An observation inconsistent with the current generalization.　[Glossary](#en-terms)
+
+![Deviant case — An observation inconsistent with the current generalization](figures/14-17.png)
 
 **Change**　Someone else found the rules clear. What changes?
 
@@ -2277,6 +2375,8 @@ Narrow the claim to specific participants and check whether they saw the same ve
 
 **Affinity diagram · 亲和图**　Cluster interview notes by shared meaning.　[Glossary](#en-terms)
 
+![Affinity diagram — Cluster interview notes by shared meaning](figures/14-18.png)
+
 **Use for**　Group by stage.
 
 **Beginner**
@@ -2318,6 +2418,8 @@ next.
 
 **Actionable recommendation · 可执行建议**　Specify what to change and how to check it.　[Glossary](#en-terms)
 
+![Actionable recommendation — Specify what to change and how to check it](figures/14-19.png)
+
 **Use for**　Propose one small change.
 
 **Beginner**
@@ -2358,6 +2460,8 @@ next.
 [简体中文](#zh-20) · [Contents](#english) · [Cluster](#en-18)
 
 **Research finding · 研究发现**　A bounded claim supported by observations.　[Glossary](#en-terms)
+
+![Research finding — A bounded claim supported by observations](figures/14-20.png)
 
 **Use for**　Summarize in three sentences.
 
@@ -2402,6 +2506,8 @@ next.
 
 **Plain meaning**　Deliberately select people with relevant experience.
 
+![Purposive sampling — Deliberately select people with relevant experience](figures/14-21.png)
+
 **Beginner**
 
 ```text
@@ -2438,6 +2544,8 @@ it.
 
 **Plain meaning**　Explain purpose, participation and withdrawal.
 
+![Participant information — Explain purpose, participation and withdrawal](figures/14-22.png)
+
 **Beginner**
 
 ```text
@@ -2473,6 +2581,8 @@ evidence behind it.
 [简体中文](#zh-x03) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Reconstruct a specific incident affecting an outcome.
+
+![Critical incident technique — Reconstruct a specific incident affecting an outcome](figures/14-23.png)
 
 **Beginner**
 
@@ -2511,6 +2621,8 @@ the evidence behind it.
 
 **Plain meaning**　Respondents may favor socially acceptable answers.
 
+![Social desirability bias — Respondents may favor socially acceptable answers](figures/14-24.png)
+
 **Beginner**
 
 ```text
@@ -2547,6 +2659,8 @@ behind it.
 
 **Plain meaning**　Follow up on a previous answer for detail.
 
+![Probe — Follow up on a previous answer for detail](figures/14-25.png)
+
 **Beginner**
 
 ```text
@@ -2582,6 +2696,8 @@ one decision about Probe and the evidence behind it.
 
 **Plain meaning**　Record an interview in the words actually spoken.
 
+![Verbatim transcript — Record an interview in the words actually spoken](figures/14-26.png)
+
 **Beginner**
 
 ```text
@@ -2616,6 +2732,8 @@ one decision about Verbatim transcript and the evidence behind it.
 [简体中文](#zh-x07) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Identify recurring patterns of meaning across accounts.
+
+![Thematic analysis — Identify recurring patterns of meaning across accounts](figures/14-27.png)
 
 **Beginner**
 
@@ -2653,6 +2771,8 @@ it.
 
 **Plain meaning**　A structured list of topics and optional probes.
 
+![Discussion guide — A structured list of topics and optional probes](figures/14-28.png)
+
 **Beginner**
 
 ```text
@@ -2688,6 +2808,8 @@ Explain one decision about Discussion guide and the evidence behind it.
 
 **Plain meaning**　Inviting participants to check interpretations of their experiences.
 
+![Member checking — Inviting participants to check interpretations of their experiences](figures/14-29.png)
+
 **Beginner**
 
 ```text
@@ -2722,6 +2844,8 @@ Explain one decision about Member checking and the evidence behind it.
 [简体中文](#zh-x10) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Rules for applying analytic labels.
+
+![Codebook — Rules for applying analytic labels](figures/14-30.png)
 
 **Beginner**
 
@@ -2759,6 +2883,8 @@ guesses. Explain one decision about Codebook and the evidence behind it.
 
 **Plain meaning**　A note on how the researcher’s position may shape analysis.
 
+![Reflexive memo — A note on how the researcher’s position may shape analysis](figures/14-31.png)
+
 **Beginner**
 
 ```text
@@ -2793,6 +2919,8 @@ Explain one decision about Reflexive memo and the evidence behind it.
 [简体中文](#zh-x12) · [Extended glossary](#en-more) · [Contents](#english)
 
 **Plain meaning**　Checking an interpretation across data sources.
+
+![Data triangulation — Checking an interpretation across data sources](figures/14-32.png)
 
 **Beginner**
 

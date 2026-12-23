@@ -89,6 +89,8 @@
 
 **通俗解释**　找容易接触的人。
 
+![便利抽样示意图，找容易接触的人](figures/14-33.png)
+
 **初阶**
 
 ```text
@@ -120,6 +122,8 @@
 [English](#en-p02) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　请参与者转介。
+
+![滚雪球抽样示意图，请参与者转介](figures/14-34.png)
 
 **初阶**
 
@@ -153,6 +157,8 @@
 
 **通俗解释**　按人群设招募数量。
 
+![配额抽样示意图，按人群设招募数量](figures/14-35.png)
+
 **初阶**
 
 ```text
@@ -184,6 +190,8 @@
 [English](#en-p04) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　刻意选择差异大的个案。
+
+![最大差异抽样示意图，刻意选择差异大的个案](figures/14-36.png)
 
 **初阶**
 
@@ -217,6 +225,8 @@
 
 **通俗解释**　偏离常态的经历。
 
+![极端个案示意图，偏离常态的经历](figures/14-37.png)
+
 **初阶**
 
 ```text
@@ -248,6 +258,8 @@
 [English](#en-p06) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　主问题固定追问灵活。
+
+![半结构访谈示意图，主问题固定追问灵活](figures/14-38.png)
 
 **初阶**
 
@@ -281,6 +293,8 @@
 
 **通俗解释**　边看实际操作边问。
 
+![情境访谈示意图，边看实际操作边问](figures/14-39.png)
+
 **初阶**
 
 ```text
@@ -312,6 +326,8 @@
 [English](#en-p08) · [本组速查](#zh-g1) · [图解目录](#zh)
 
 **通俗解释**　主持下的群体讨论。
+
+![焦点小组示意图，主持下的群体讨论](figures/14-40.png)
 
 **初阶**
 
@@ -345,6 +361,8 @@
 
 **通俗解释**　持续记录真实事件。
 
+![日记研究示意图，持续记录真实事件](figures/14-41.png)
+
 **初阶**
 
 ```text
@@ -377,6 +395,8 @@
 
 **通俗解释**　降低开场压力的易答题。
 
+![破冰题示意图，降低开场压力的易答题](figures/14-42.png)
+
 **初阶**
 
 ```text
@@ -407,6 +427,8 @@
 [English](#en-p11) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　从宽泛到具体。
+
+![漏斗式提问示意图，从宽泛到具体](figures/14-43.png)
 
 **初阶**
 
@@ -439,6 +461,8 @@
 
 **通俗解释**　重复对方关键词邀请补充。
 
+![镜像追问示意图，重复对方关键词邀请补充](figures/14-44.png)
+
 **初阶**
 
 ```text
@@ -469,6 +493,8 @@
 [English](#en-p13) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　从属性逐层追到价值。
+
+![阶梯追问示意图，从属性逐层追到价值](figures/14-45.png)
 
 **初阶**
 
@@ -501,6 +527,8 @@
 
 **通俗解释**　停顿让对方继续。
 
+![沉默探问示意图，停顿让对方继续](figures/14-46.png)
+
 **初阶**
 
 ```text
@@ -531,6 +559,8 @@
 [English](#en-p15) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　比较两次经历。
+
+![对比提问示意图，比较两次经历](figures/14-47.png)
 
 **初阶**
 
@@ -563,6 +593,8 @@
 
 **通俗解释**　询问模糊词具体所指。
 
+![澄清探问示意图，询问模糊词具体所指](figures/14-48.png)
+
 **初阶**
 
 ```text
@@ -593,6 +625,8 @@
 [English](#en-p17) · [本组速查](#zh-g2) · [图解目录](#zh)
 
 **通俗解释**　按时间还原事件。
+
+![关键时间线示意图，按时间还原事件](figures/14-49.png)
 
 **初阶**
 
@@ -625,6 +659,8 @@
 
 **通俗解释**　询问想象中会怎样。
 
+![假设性提问示意图，询问想象中会怎样](figures/14-50.png)
+
 **初阶**
 
 ```text
@@ -656,6 +692,8 @@
 
 **通俗解释**　同句出现两层否定。
 
+![双重否定示意图，同句出现两层否定](figures/14-51.png)
+
 **初阶**
 
 ```text
@@ -686,6 +724,8 @@
 [English](#en-p20) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　当场记录的观察。
+
+![现场笔记示意图，当场记录的观察](figures/14-52.png)
 
 **初阶**
 
@@ -719,6 +759,8 @@
 
 **通俗解释**　降低身份可识别性直至无法合理识别。
 
+![匿名化示意图，降低身份可识别性直至无法合理识别](figures/14-53.png)
+
 **初阶**
 
 ```text
@@ -750,6 +792,8 @@
 [English](#en-p22) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　用受访者原话作标签。
+
+![原词编码示意图，用受访者原话作标签](figures/14-54.png)
 
 **初阶**
 
@@ -783,6 +827,8 @@
 
 **通俗解释**　从材料中生出标签。
 
+![开放编码示意图，从材料中生出标签](figures/14-55.png)
+
 **初阶**
 
 ```text
@@ -814,6 +860,8 @@
 [English](#en-p24) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　按既有框架归类。
+
+![演绎编码示意图，按既有框架归类](figures/14-56.png)
 
 **初阶**
 
@@ -847,6 +895,8 @@
 
 **通俗解释**　用新材料反查已有分类。
 
+![持续比较法示意图，用新材料反查已有分类](figures/14-57.png)
+
 **初阶**
 
 ```text
@@ -878,6 +928,8 @@
 [English](#en-p26) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　新增材料少见新信息。
+
+![资料饱和示意图，新增材料少见新信息](figures/14-58.png)
 
 **初阶**
 
@@ -912,6 +964,8 @@
 
 **通俗解释**　从结论回溯材料的记录。
 
+![分析轨迹示意图，从结论回溯材料的记录](figures/14-59.png)
+
 **初阶**
 
 ```text
@@ -943,6 +997,8 @@
 [English](#en-p28) · [本组速查](#zh-g3) · [图解目录](#zh)
 
 **通俗解释**　按阶段排列用户经历。
+
+![用户旅程图示意图，按阶段排列用户经历](figures/14-60.png)
 
 **初阶**
 
@@ -1063,6 +1119,8 @@ Further reading　[GOV.UK · Interviews](https://www.gov.uk/service-manual/user-
 
 **Plain meaning**　Recruiting accessible people.
 
+![Convenience sampling — Recruiting accessible people](figures/14-33.png)
+
 **Beginner**
 
 ```text
@@ -1096,6 +1154,8 @@ questions without claiming representativeness. Explain the choice of
 [中文](#zh-p02) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Participant referrals.
+
+![Snowball sampling — Participant referrals](figures/14-34.png)
 
 **Beginner**
 
@@ -1131,6 +1191,8 @@ questions without claiming representativeness. Explain the choice of
 
 **Plain meaning**　Recruiting to group targets.
 
+![Quota sampling — Recruiting to group targets](figures/14-35.png)
+
 **Beginner**
 
 ```text
@@ -1164,6 +1226,8 @@ of “Quota sampling” and show where this rule could fail.
 [中文](#zh-p04) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Seeking diverse cases.
+
+![Maximum variation sampling — Seeking diverse cases](figures/14-36.png)
 
 **Beginner**
 
@@ -1199,6 +1263,8 @@ of “Maximum variation sampling” and show where this rule could fail.
 
 **Plain meaning**　Unusual experience.
 
+![Extreme case — Unusual experience](figures/14-37.png)
+
 **Beginner**
 
 ```text
@@ -1231,6 +1297,8 @@ and show where this rule could fail.
 [中文](#zh-p06) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Core questions with flexible probes.
+
+![Semi-structured interview — Core questions with flexible probes](figures/14-38.png)
 
 **Beginner**
 
@@ -1266,6 +1334,8 @@ questions without claiming representativeness. Explain the choice of
 
 **Plain meaning**　Inquiry during real activity.
 
+![Contextual inquiry — Inquiry during real activity](figures/14-39.png)
+
 **Beginner**
 
 ```text
@@ -1299,6 +1369,8 @@ questions without claiming representativeness. Explain the choice of
 [中文](#zh-p08) · [Group index](#en-g1) · [Visual guide](#english)
 
 **Plain meaning**　Moderated group discussion.
+
+![Focus group — Moderated group discussion](figures/14-40.png)
 
 **Beginner**
 
@@ -1334,6 +1406,8 @@ group” and show where this rule could fail.
 
 **Plain meaning**　Participant event logs over time.
 
+![Diary study — Participant event logs over time](figures/14-41.png)
+
 **Beginner**
 
 ```text
@@ -1368,6 +1442,8 @@ study” and show where this rule could fail.
 
 **Plain meaning**　Low-pressure opening.
 
+![Warm-up question — Low-pressure opening](figures/14-42.png)
+
 **Beginner**
 
 ```text
@@ -1400,6 +1476,8 @@ fail.
 [中文](#zh-p11) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Moving from broad to narrow.
+
+![Funneling — Moving from broad to narrow](figures/14-43.png)
 
 **Beginner**
 
@@ -1434,6 +1512,8 @@ fail.
 
 **Plain meaning**　Reflecting key words to invite detail.
 
+![Mirroring — Reflecting key words to invite detail](figures/14-44.png)
+
 **Beginner**
 
 ```text
@@ -1465,6 +1545,8 @@ the choice of “Mirroring” and show where this rule could fail.
 [中文](#zh-p13) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Probing from attributes to values.
+
+![Laddering — Probing from attributes to values](figures/14-45.png)
 
 **Beginner**
 
@@ -1498,6 +1580,8 @@ Explain the choice of “Laddering” and show where this rule could fail.
 
 **Plain meaning**　Pause inviting elaboration.
 
+![Silent probe — Pause inviting elaboration](figures/14-46.png)
+
 **Beginner**
 
 ```text
@@ -1529,6 +1613,8 @@ Explain the choice of “Silent probe” and show where this rule could fail.
 [中文](#zh-p15) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Comparing two experiences.
+
+![Contrast question — Comparing two experiences](figures/14-47.png)
 
 **Beginner**
 
@@ -1563,6 +1649,8 @@ could fail.
 
 **Plain meaning**　Clarifying an ambiguous phrase.
 
+![Clarification probe — Clarifying an ambiguous phrase](figures/14-48.png)
+
 **Beginner**
 
 ```text
@@ -1595,6 +1683,8 @@ fail.
 [中文](#zh-p17) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Chronology of events.
+
+![Event timeline — Chronology of events](figures/14-49.png)
 
 **Beginner**
 
@@ -1629,6 +1719,8 @@ rule could fail.
 
 **Plain meaning**　Question about imagined behavior.
 
+![Hypothetical question — Question about imagined behavior](figures/14-50.png)
+
 **Beginner**
 
 ```text
@@ -1661,6 +1753,8 @@ fail.
 [中文](#zh-p19) · [Group index](#en-g2) · [Visual guide](#english)
 
 **Plain meaning**　Two negatives in a question.
+
+![Double negative — Two negatives in a question](figures/14-51.png)
 
 **Beginner**
 
@@ -1695,6 +1789,8 @@ could fail.
 
 **Plain meaning**　Notes taken during observation.
 
+![Field notes — Notes taken during observation](figures/14-52.png)
+
 **Beginner**
 
 ```text
@@ -1727,6 +1823,8 @@ could fail.
 [中文](#zh-p21) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Removing reasonable means of identification.
+
+![Anonymization — Removing reasonable means of identification](figures/14-53.png)
 
 **Beginner**
 
@@ -1762,6 +1860,8 @@ this rule could fail.
 
 **Plain meaning**　Coding in participants’ words.
 
+![In vivo coding — Coding in participants’ words](figures/14-54.png)
+
 **Beginner**
 
 ```text
@@ -1793,6 +1893,8 @@ Explain the choice of “In vivo coding” and show where this rule could fail.
 [中文](#zh-p23) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Deriving codes from material.
+
+![Open coding — Deriving codes from material](figures/14-55.png)
 
 **Beginner**
 
@@ -1827,6 +1929,8 @@ could fail.
 
 **Plain meaning**　Applying predefined categories.
 
+![Deductive coding — Applying predefined categories](figures/14-56.png)
+
 **Beginner**
 
 ```text
@@ -1859,6 +1963,8 @@ could fail.
 [中文](#zh-p25) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Checking each case against existing categories.
+
+![Constant comparison — Checking each case against existing categories](figures/14-57.png)
 
 **Beginner**
 
@@ -1894,6 +2000,8 @@ where this rule could fail.
 
 **Plain meaning**　Diminishing new information.
 
+![Data saturation — Diminishing new information](figures/14-58.png)
+
 **Beginner**
 
 ```text
@@ -1928,6 +2036,8 @@ this rule could fail.
 
 **Plain meaning**　Trace from interpretation to source.
 
+![Audit trail — Trace from interpretation to source](figures/14-59.png)
+
 **Beginner**
 
 ```text
@@ -1960,6 +2070,8 @@ could fail.
 [中文](#zh-p28) · [Group index](#en-g3) · [Visual guide](#english)
 
 **Plain meaning**　Experience organized by stage.
+
+![Journey map — Experience organized by stage](figures/14-60.png)
 
 **Beginner**
 
