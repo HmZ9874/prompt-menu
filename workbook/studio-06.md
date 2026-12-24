@@ -759,6 +759,12 @@ Check an end-to-end path. A passing example leaves interactions untested. Which 
 
 ## 06.11　代码审查与重构 · Code reviews and refactoring
 
+**[加练 M050　给旧代码改名还要保持行为 · Rename without behavior changes · Practice](fieldbook/practice-08.md#m050)**
+
+> 用[重构前后代码]列对外接口、边界输入和输出不变量，指出最小回归检查。
+
+> Compare [before and after code] for public interfaces, boundary inputs and output invariants. Give minimal regression checks.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](06.md#zh-06-11) · [Original EN](06.md#en-06-11)　/　[课程对读 · Courses](#courses)
 
 **圈复杂度 · Cyclomatic complexity**　分支路径数量的度量指标。 Metric counting independent branch paths.
@@ -810,6 +816,12 @@ Check an end-to-end path. A passing example leaves interactions untested. Which 
 
 ## 06.12　测试设计与回归用例 · Test planning and regression suites
 
+**[加练 M045　把失败例子缩到最小 · Minimize a failing input · Practice](fieldbook/practice-08.md#m045)**
+
+> 从[有问题的示例文档]每次去掉一部分，按同一失败判据复测。输出最小可复现样例和还没确认能否删除的片段。
+
+> Reduce [failing document] one part at a time under the same failure test. Return a minimal reproducer and any untested removals.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](06.md#zh-06-12) · [Original EN](06.md#en-06-12)　/　[课程对读 · Courses](#courses)
 
 **边界条件 · Edge case**　输入处于极值或空集时的行为。 Behavior when inputs hit extremes or empty sets.
@@ -860,6 +872,12 @@ Check an end-to-end path. A passing example leaves interactions untested. Which 
 <a id="t06-13"></a>
 
 ## 06.13　Git 协作与版本发布 · Git workflows and releases
+
+**[加练 M047　找出哪次改动第一次引入错误 · Locate the first failing revision · Practice](fieldbook/practice-08.md#m047)**
+
+> 给[一串版本与可重复检查]选下一次要测的中间版本。画出已知正常和异常边界，遇到无法运行的版本保留不确定范围。
+
+> Choose the next midpoint in [revisions with a repeatable check]. Track known-good and bad bounds and retain uncertainty for untestable revisions.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](06.md#zh-06-13) · [Original EN](06.md#en-06-13)　/　[课程对读 · Courses](#courses)
 

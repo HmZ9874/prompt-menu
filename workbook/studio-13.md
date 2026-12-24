@@ -245,6 +245,12 @@ Inspect both intended change and untouched context. Rank depends on task weighti
 
 ## 13.04　多镜头角色与场景一致性 · Continuity across generated shots
 
+**[加练 M056　同一段动作换机位如何接上 · Match action across angles · Practice](fieldbook/practice-10.md#m056)**
+
+> 按[两个角度的素材]把拿杯动作分成接近、接触、抬起。用相同动作阶段定位切点，检查手、杯把和视线有没有跳。
+
+> Segment [two views] into approach, contact and lift. Match action phase across cuts and check hand, handle and gaze continuity.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](13.md#zh-13-04) · [Original EN](13.md#en-13-04)　/　[课程对读 · Courses](#courses)
 
 **角色参考图 · Character reference sheet**　同一角色的多角度定妆照用于保持外观一致。 Multi-angle costume photos used to keep a character consistent.
@@ -805,6 +811,12 @@ Inspect both intended change and untouched context. Rank depends on task weighti
 <a id="t13-15"></a>
 
 ## 13.15　字幕校时与多语版本 · Caption timing and language versions
+
+**[加练 M059　双语字幕挤在一屏 · Fit bilingual subtitles · Practice](fieldbook/practice-10.md#m059)**
+
+> 把[对白与时间轴]按语义断行，核对两种语言的阅读时长与屏幕占位，给删短时必须保留的词。
+
+> Break [timed dialogue] by meaning. Compare reading time and space across languages, preserving essential words.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](13.md#zh-13-15) · [Original EN](13.md#en-13-15)　/　[课程对读 · Courses](#courses)
 

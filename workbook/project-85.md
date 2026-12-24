@@ -163,6 +163,12 @@ Use hysteresis to produce this evidence — threshold trace. Use edge case to fl
 
 ### 85.07　优先级与接管 · Overrides
 
+**[加练 M169　同一盏灯收到相反指令 · Arbitrate smart-home rules · Practice](fieldbook/practice-29.md#m169)**
+
+> 把[传感器、手动开关和定时规则]排成事件线。模拟人刚关灯又触发感应，写明手动优先持续多久、何时恢复自动。
+
+> Interleave [sensor, manual and scheduled commands]. After a manual switch-off, trigger motion. Define the override duration and when automation resumes.
+
 **作业 · Evidence**　手动优先表 · priority table
 
 用“手动覆盖”完成手动优先表，再用“优先级排序”指出一处需要复查的决定。

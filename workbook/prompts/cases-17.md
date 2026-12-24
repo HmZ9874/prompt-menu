@@ -361,6 +361,12 @@ A sample may differ from real use. For Leathercraft prototyping, the check in fo
 
 ## C757　纸艺、折纸与立体书 · Paper engineering
 
+**[加练 M079　立体折纸的层序与翻面 · Trace paper layers through folds · Practice](../fieldbook/practice-14.md#m079)**
+
+> 给[折纸步骤图]每一面和角编号。逐步记录可见层、翻面、山折、谷折和被包住的角，指出需要补视图的步骤。
+
+> Label faces and corners in [fold diagram]. Trace layer order, flips, folds and hidden corners. Request missing views.
+
 [49.02　纸艺折叠与贺卡 · Paper crafts and cards](../../workbook/studio-49.md#t49-02)
 
 **原课词卡 · Related vocabulary**　[折痕 · Crease](../atlas-19.md#k49-02)

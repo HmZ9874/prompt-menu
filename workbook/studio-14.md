@@ -364,6 +364,12 @@ Mark target and protected regions in an authorised source log. Seek listener fee
 
 ## 14.06　人声降噪与杂音修整 · Speech cleanup
 
+**[加练 M057　只修复听得见的录音缺陷 · Create a spoken-audio repair map · Practice](fieldbook/practice-10.md#m057)**
+
+> 按[口述录音]逐段标削波、爆破音、底噪和缺失。给每段写保留、轻修或需要补录的依据，不能听出的字留空。
+
+> Map clipping, plosives, noise and gaps in [speech]. Explain what to keep, repair or rerecord. Leave inaudible words blank.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](14.md#zh-14-06) · [Original EN](14.md#en-14-06)　/　[课程对读 · Courses](#courses)
 
 **噪声门阈值 · Noise gate threshold**　电平降低到一定程度时开始衰减声音的门槛。 A level below which a gate begins attenuating sound.

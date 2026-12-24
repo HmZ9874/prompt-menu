@@ -224,6 +224,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 150　系列包装与印刷落地 · Packaging and print production
 
+**[加练 M159　烫金、局部光油和白墨版 · Separate finishing plates · Practice](fieldbook/practice-27.md#m159)**
+
+> 从[原创包装稿与印厂要求]区分印刷色、白墨、烫印、光油和刀线。列叠印与挖空关系，指出需交印厂确认的过细位置。
+
+> Separate ink, white underprint, foil, varnish and dieline in [artwork and printer brief]. Map overlap and knockout and flag fine features to verify.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C644　包装结构与开箱体验 · Structural packaging](prompts/cases-09.md#c644)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c644)
@@ -329,6 +335,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l151"></a>
 
 ## 151　双语字体设计 · Bilingual type design
+
+**[加练 M161　缺字后换字体会带来什么 · Trace fallback font substitutions · Practice](fieldbook/practice-27.md#m161)**
+
+> 对[多文字样稿和字体覆盖表]逐段标所用字体与缺失字形。比较回退前后的基线、数字对齐与换页差异。
+
+> Use [multiscript sample and font coverage] to identify missing glyphs. Compare baselines, numerical alignment and pagination under fallback.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

@@ -799,6 +799,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 437　生物多样性与自然观察 · Biodiversity survey
 
+**[加练 M110　没观察到能算不存在吗 · Separate non-detection from absence · Practice](fieldbook/practice-19.md#m110)**
+
+> 按[匿名自然观察日志]区分访问、未观察、未发现和明确发现。用同一地点多次访问对照，解释为什么不能把空白当零。
+
+> Classify visits, no visits, non-detections and detections in [nature logs]. Compare repeated visits and explain why blanks are not zeros.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1012　公开渔业资源趋势分析 · Fishery indicators](prompts/cases-35.md#c1012)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1012)

@@ -239,6 +239,12 @@ Separate overbuying, storage and leftovers. A review cannot promise a fixed redu
 
 ## 44.04　多人宴客与出菜安排 · Hosting and serving schedules
 
+**[加练 M176　多道菜同时端上桌 · Coordinate a shared serving time · Practice](fieldbook/practice-30.md#m176)**
+
+> 用[菜谱时长、设备与上桌时间]倒排每道菜的准备和占用时段，找同一口锅被重复安排的冲突。
+
+> Back-schedule [dishes, equipment and serving time]. Mark overlapping claims on the same equipment.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-04) · [Original EN](44.md#en-44-04)　/　[课程对读 · Courses](#courses)
 
 **出菜顺序 · Course sequence**　宴席中各道菜上桌的先后次序。 Order in which dishes are served at a meal.
@@ -289,6 +295,12 @@ Separate overbuying, storage and leftovers. A review cannot promise a fixed redu
 <a id="t44-05"></a>
 
 ## 44.05　地方菜与跨文化食谱 · Regional and cross-cultural cooking
+
+**[加练 M175　地方菜名对应多种做法 · Document regional recipe variants · Practice](fieldbook/practice-30.md#m175)**
+
+> 把[家人提供的同名菜谱]按原料作用、先后次序、火候描述和当地称呼对齐。列共同部分与各家变体，不裁定谁才正宗。
+
+> Align [family recipes sharing a name] by ingredient role, sequence, heat language and local names. Record shared traits and variants without ranking authenticity.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-05) · [Original EN](44.md#en-44-05)　/　[课程对读 · Courses](#courses)
 
@@ -397,6 +409,12 @@ Separate overbuying, storage and leftovers. A review cannot promise a fixed redu
 <a id="t44-07"></a>
 
 ## 44.07　烘焙配方换算与试做复盘 · Baking formulas and trial notes
+
+**[加练 M015　烘焙百分比和换模具 · Scale a recipe across pan sizes · Practice](fieldbook/practice-03.md#m015)**
+
+> 按[原配方、模具内径和目标高度]区分以粉量为基准的百分比与整份占比，换算用量并说明哪些时间不能同步倍增。
+
+> Use [formula, pan dimensions and depth] to distinguish flour-based percentages from total shares. Scale amounts and flag timings that do not scale directly.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-07) · [Original EN](44.md#en-44-07)　/　[课程对读 · Courses](#courses)
 
@@ -551,6 +569,12 @@ Separate overbuying, storage and leftovers. A review cannot promise a fixed redu
 
 ## 44.10　餐饮成本与份量换算 · Recipe costing and scaling
 
+**[加练 M014　食材从毛重到熟重能分几份 · Track ingredient yields through a menu · Practice](fieldbook/practice-03.md#m014)**
+
+> 用[毛重、可食比例、熟制得率和份量]倒算采购量。逐餐记录投入与剩余，标出同一份余料被重复分配的地方。
+
+> Trace [gross weight, edible share, cooked yield and serving size] backward to purchases. Reconcile leftovers across meals and flag double use.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-10) · [Original EN](44.md#en-44-10)　/　[课程对读 · Courses](#courses)
 
 **单份成本 · Cost per serving**　一道菜分摊到每份的总花费。 Total dish cost divided by number of servings.
@@ -601,6 +625,12 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 <a id="t44-11"></a>
 
 ## 44.11　衣物洗护标签识读 · Garment care labels
+
+**[加练 M016　多件衣物能否放一锅洗 · Group laundry by compatible care labels · Practice](fieldbook/practice-03.md#m016)**
+
+> 逐件读[洗标照片]，按水洗、漂白限制、干燥和颜色分组。给出每组共有条件，模糊图标单列，不擅猜。
+
+> Read [care labels]. Group compatible wash, bleach, drying and color constraints. Give shared settings and set unclear symbols aside.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-11) · [Original EN](44.md#en-44-11)　/　[课程对读 · Courses](#courses)
 

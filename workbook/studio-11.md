@@ -339,6 +339,12 @@ Log tools, hints and completion criteria. Scores across different setups need qu
 
 ## 11.06　知识库问答与检索增强（RAG） · Retrieval-augmented Q&A
 
+**[加练 M151　答错是因为没搜到还是读错了 · Isolate retrieval and reading errors · Practice](fieldbook/practice-26.md#m151)**
+
+> 对[问题、实际返回片段与答案]先查关键材料是否出现，再把正确片段直接提供给模型重试。区分漏检、错排和有依据仍答错。
+
+> Inspect [query, retrieved passages and answer]. Retest with the correct passage supplied. Separate retrieval misses, ranking errors and misreading.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](11.md#zh-11-06) · [Original EN](11.md#en-11-06)　/　[课程对读 · Courses](#courses)
 
 **检索增强生成 · Retrieval-augmented generation (RAG)**　先查资料库再据此作答的技术。 A technique that retrieves documents before generating answers.
@@ -500,6 +506,12 @@ Use redacted postmortems to distinguish notification from service restoration. C
 
 ## 11.09　人工复核与授权边界 · Human review and approvals
 
+**[加练 M156　只让 AI 写草稿，不发送 · Draft without sending · Practice](fieldbook/practice-26.md#m156)**
+
+> 把[目标与允许动作]写成只读、可起草、必须确认三档。到需要外发或更改线上内容时停下来展示预览。
+
+> Separate reading, drafting and approval in [task]. Stop at a preview before sending or changing live content.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](11.md#zh-11-09) · [Original EN](11.md#en-11-09)　/　[课程对读 · Courses](#courses)
 
 **人工确认 · Human approval**　高风险动作执行前由人点头放行。 A person authorizing a high-risk action before it runs.
@@ -601,6 +613,12 @@ Log tools, hints and completion criteria. Scores across different setups need qu
 <a id="t11-11"></a>
 
 ## 11.11　异常重试与重复执行检查 · Retries and duplicate prevention
+
+**[加练 M048　重复点击会不会下两次单 · Check repeated submissions · Practice](fieldbook/practice-08.md#m048)**
+
+> 用[模拟订单]重放双击、超时后重试和晚到确认，列应出现的唯一结果和重复记录识别办法。
+
+> Replay a double click, timeout retry and late confirmation for [mock order]. Specify a single intended outcome and duplicate checks.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](11.md#zh-11-11) · [Original EN](11.md#en-11-11)　/　[课程对读 · Courses](#courses)
 

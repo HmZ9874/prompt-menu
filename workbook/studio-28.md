@@ -245,6 +245,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 28.04　概率与统计模拟 · Probability and statistics simulations
 
+**[加练 M101　随机抽取里哪些情况等可能 · Compare sample spaces in draws · Practice](fieldbook/practice-17.md#m101)**
+
+> 给[摸球题]列带编号的基本结果。分别改成有放回、无放回、计顺序和不计顺序，解释分母为什么变化。
+
+> Enumerate labeled outcomes for [draw]. Toggle replacement and order separately. Explain changing denominators and unequal probabilities.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-04) · [Original EN](28.md#en-28-04)　/　[课程对读 · Courses](#courses)
 
 **随机种子 · Random seed**　控制伪随机序列起始值的整数。 Integer that sets the pseudo-random sequence.
@@ -578,6 +584,12 @@ Interpret supplied classroom graphs and separate observation from mechanism. Mod
 <a id="t28-10"></a>
 
 ## 28.10　地质、地理与地形判读 · Geology and terrain
+
+**[加练 M108　海拔剖面为什么与地图不一样 · Explain terrain profiles · Practice](fieldbook/practice-19.md#m108)**
+
+> 沿[等高线图指定路线]逐点标里程和高程，画纵剖面。说明垂直放大倍数，找出看似陡峭但由比例造成的地方。
+
+> Sample distance and elevation along [contour route]. Draw a profile, state vertical exaggeration and identify misleading slopes.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-10) · [Original EN](28.md#en-28-10)　/　[课程对读 · Courses](#courses)
 

@@ -49,6 +49,12 @@ Missing dates or sources break the chain of evidence. For Museum acquisitions, t
 
 ## C737　非遗传承人口述与技艺记录 · Living heritage documentation
 
+**[加练 M168　传统技艺采访里的隐性判断 · Document tacit craft judgments · Practice](../fieldbook/practice-28.md#m168)**
+
+> 用[授权访谈]把“差不多了”追问成可观察的颜色、手感或声音变化，区分受访者原话和整理者解释。
+
+> Turn “about right” in [authorized interviews] into questions about color, feel and sound. Separate practitioner words from editorial interpretation.
+
 [238　文化遗产数字档案 · Heritage archive](../../workbook/labs-12.md#l238)
 
 **原课词卡 · Related vocabulary**　[来源链 · Provenance chain](../labs-12.md#l238)

@@ -245,6 +245,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 26.04　课堂导入与提问 · Lesson openings and questions
 
+**[加练 M084　从学生提问生成追问树 · Branch follow-ups from student answers · Practice](fieldbook/practice-15.md#m084)**
+
+> 给[课堂问题]写正确、部分正确、典型误解和沉默四条路径。每条只追问一句，并写清听到什么就进入下一层。
+
+> Branch [class question] for correct, partial, mistaken and silent responses. Give one follow-up per path and a trigger to advance.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-04) · [Original EN](26.md#en-26-04)　/　[课程对读 · Courses](#courses)
 
 **驱动问题 · Driving question**　能引发学生持续探究的核心开放性问题。 A central open-ended question that sustains student inquiry.
@@ -296,6 +302,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 26.05　例题、练习与答案解析 · Worked examples and practice sets
 
+**[加练 M085　同一道题怎样只改一个条件 · Vary one problem feature at a time · Practice](fieldbook/practice-15.md#m085)**
+
+> 对[例题]锁住解题原理，分别换数值、表示形式和多余信息。标出哪次变化已经换了考点，给一题反向例子。
+
+> Preserve the principle in [problem]. Change values, representation and distractors separately. Flag shifts in the skill tested and include an inverse case.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-05) · [Original EN](26.md#en-26-05)　/　[课程对读 · Courses](#courses)
 
 **错因归类 · Error taxonomy**　把学生典型错误按认知原因分类的清单。 A list categorizing common student errors by cognitive cause.
@@ -346,6 +358,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 <a id="t26-06"></a>
 
 ## 26.06　项目式学习与小组活动 · Project-based learning
+
+**[加练 M089　小组成果里如何区分个人掌握 · Separate group output and individual learning · Practice](fieldbook/practice-15.md#m089)**
+
+> 根据[共同成品与个人记录]分开评价协作贡献和知识掌握。每人出一道可独立回答的迁移题，不以发言次数代替学会。
+
+> Use [team work and individual logs] to separate contribution from mastery. Give each person a transfer check independent of speaking frequency.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-06) · [Original EN](26.md#en-26-06)　/　[课程对读 · Courses](#courses)
 
@@ -507,6 +525,12 @@ Keep the exact edits. Teacher revision alone cannot establish learning. Which pa
 <a id="t26-09"></a>
 
 ## 26.09　学情分析与补救教学 · Learning gaps and reteaching
+
+**[加练 M086　哪个知识点是真正的前置障碍 · Locate a prerequisite bottleneck · Practice](fieldbook/practice-15.md#m086)**
+
+> 把[目标技能与错题]画成先修关系图，找两条解释同一错误的路径。用最少探测题区分，先补最早断掉的环节。
+
+> Map prerequisites for [skill and errors]. Find competing paths, distinguish them with minimal probes and identify the earliest gap.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-09) · [Original EN](26.md#en-26-09)　/　[课程对读 · Courses](#courses)
 

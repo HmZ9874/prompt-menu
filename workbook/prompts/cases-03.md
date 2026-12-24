@@ -88,6 +88,12 @@ A device switch can lose context. For Tablet handwriting workspace, the check in
 
 ## C562　手机与电脑跨端接力 · Phone-to-desktop continuity
 
+**[加练 M173　手机改一半换电脑继续 · Resume work on a second device · Practice](../fieldbook/practice-29.md#m173)**
+
+> 按[两端记录]核对页面位置、已保存版本和草稿差异。给出继续、另存与请求确认三条分支。
+
+> Compare location, saved version and drafts in [two device logs]. Offer resume, save separately and ask-first branches.
+
 [146　实时协作编辑工具 · Collaborative editing](../../workbook/labs-04.md#l146)
 
 **原课词卡 · Related vocabulary**　[操作转换 · Operational transformation](../labs-04.md#l146)

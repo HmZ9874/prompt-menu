@@ -233,6 +233,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 320　题库与考试质量分析 · Assessment design
 
+**[加练 M087　干扰项有没有区分出不同错因 · Evaluate distractor performance · Practice](fieldbook/practice-15.md#m087)**
+
+> 对[匿名作答分布]按总分组比较每个错误选项。标出无人选择、强组反而更多选和可能有两解的选项，先查题干再改。
+
+> Compare [anonymous item responses] by score group. Flag unused distractors, reversals and possible second answers. Inspect the stem before revising.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C554　在线代码演练与作业评阅站 · Programming practice site](prompts/cases-02.md#c554)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c554)
@@ -525,6 +531,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l323"></a>
 
 ## 323　自学一门新技能 · Self-directed learning
+
+**[加练 M088　什么时候该复习，什么时候该换题 · Schedule spaced retrieval · Practice](fieldbook/practice-15.md#m088)**
+
+> 按[答题日期、提示级别和延迟回忆记录]给每项安排下次回忆时间。把独立答对和看提示答对分开，说明错一次如何调整。
+
+> Use [dates, cues and delayed recall] to schedule retrieval. Distinguish unaided and cued success and show how a miss changes the next review.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

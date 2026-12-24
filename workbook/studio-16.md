@@ -551,6 +551,12 @@ Check still frames and motion separately. Geometry alone cannot establish expres
 
 ## 16.10　动作关键帧与曲线 · Keyframes and motion curves
 
+**[加练 M055　无缝循环动画的接缝 · Diagnose a motion loop seam · Practice](fieldbook/practice-10.md#m055)**
+
+> 比对[循环片段]最后几帧和开头几帧的姿态、位移与速度方向，查首尾重复帧和跨缝停顿，给最小修改清单。
+
+> Compare pose, displacement and velocity around [loop boundary]. Find duplicated endpoints or pauses and propose minimal changes.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](16.md#zh-16-10) · [Original EN](16.md#en-16-10)　/　[课程对读 · Courses](#courses)
 
 **缓动曲线 · Easing curve**　控制速度随时间变化的轨迹。 The speed profile over time.

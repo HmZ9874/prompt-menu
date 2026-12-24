@@ -688,6 +688,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 249　陶艺器物系列 · Ceramic collection
 
+**[加练 M080　陶器收缩和成套尺寸 · Scale ceramics through shrinkage · Practice](fieldbook/practice-14.md#m080)**
+
+> 用[试片湿坯、干坯和烧后尺寸]分别算两段收缩。倒推杯盖与杯口尺寸，标明材料不同不能直接套用的比例。
+
+> Use [wet, dry and fired test dimensions] to separate shrinkage stages. Back-calculate lid and rim sizes. Flag ratios that do not transfer between materials.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C760　茶器系列与器型评测 · Teaware collection](prompts/cases-17.md#c760)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c760)

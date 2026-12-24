@@ -498,6 +498,12 @@ Group related variants in the same split. Rewording alone cannot ensure independ
 
 ## 38.09　A/B 测试设计与解读 · A/B tests
 
+**[加练 M094　同时比较几十项指标 · Control a family of comparisons · Practice](fieldbook/practice-16.md#m094)**
+
+> 把[指标和试验假设]分成主次与探索性，说明哪些比较算同一组。按给定校正规则列出调整前后变化，保留所有未通过项。
+
+> Group [metrics and hypotheses] as primary, secondary or exploratory. Define comparison families and apply the supplied adjustment. Retain all results.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](38.md#zh-38-09) · [Original EN](38.md#en-38-09)　/　[课程对读 · Courses](#courses)
 
 **样本量 · Sample size**　检测特定效应所需的最小观测数。 Minimum observations needed to detect a given effect.

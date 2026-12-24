@@ -234,6 +234,12 @@ Align functional units and boundaries before ranking quantities. Which part tran
 
 ## 57.04　建筑平立剖图识读 · Plans, elevations and sections
 
+**[加练 M134　从平面图定位剖切面 · Locate a section cut on a floor plan · Practice](fieldbook/practice-23.md#m134)**
+
+> 把[平面与剖面]按轴号、剖切箭头和标高对齐。区分被切到与向后看到的构件，标无法确认的深度关系。
+
+> Align [plan and section] by grid, viewing direction and level. Separate cut elements from objects visible beyond the plane and flag depth uncertainty.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](57.md#zh-57-04) · [Original EN](57.md#en-57-04)　/　[课程对读 · Courses](#courses)
 
 **轴网 · Grid**　平面图上定位墙体和柱子的基准线系统。 Reference lines used to locate walls and columns.
@@ -649,6 +655,12 @@ Observe paths by time. One setting cannot isolate shade, weather and other diffe
 <a id="t57-12"></a>
 
 ## 57.12　城市交通与步行可达性 · Urban mobility and walkability
+
+**[加练 M132　一条步行路线为什么看着近走着远 · Explain network detours · Practice](fieldbook/practice-23.md#m132)**
+
+> 从[街区地图]选同一起终点，对比直线距离、可通行路径和过街等待。标出绕行增量来自哪处断点，未知通行性需现场确认。
+
+> Compare straight-line distance, walkable paths and crossings on [street map]. Attribute detours to specific barriers and mark access requiring confirmation.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](57.md#zh-57-12) · [Original EN](57.md#en-57-12)　/　[课程对读 · Courses](#courses)
 

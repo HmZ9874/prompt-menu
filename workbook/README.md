@@ -2,6 +2,8 @@
 
 # 841 个任务 · 841 practical tasks
 
+**[674–789　116 个新分区 · 116 new lessons](fieldbook/README.md)**　/　[1,310 张图解卡 · Cards](fieldbook/TERMS.md)　/　[177 条加练 · Exercises](fieldbook/PRACTICE.md)
+
 [我不知道专业术语 · Start in plain language](guides/START.md)　/　[604–673　新课 · Next lessons](guides/README.md)　/　[674 张图解 · Cards](guides/TERMS.md)
 
 [532–603　双语提示词 · Prompt writing](prompts/README.md)　/　[术语图解 · Terms](prompts/TERMS.md)　/　[613 条加练 · Extra cases](prompts/CASES.md)

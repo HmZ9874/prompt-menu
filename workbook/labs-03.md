@@ -146,6 +146,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 121　后端 API 服务 · API service engineering
 
+**[加练 M046　分页时数据在变怎么办 · Trace pagination over changing data · Practice](fieldbook/practice-08.md#m046)**
+
+> 用[有同分项的列表]模拟翻页期间插入和删除。比较页码和游标两种返回序列，逐个标漏项、重项和排序冲突。
+
+> Insert and remove items between pages of [list with ties]. Compare offset and cursor results for missing, duplicate and unstable items.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C597　API 版本退役与客户迁移 · API deprecation program](prompts/cases-05.md#c597)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c597)

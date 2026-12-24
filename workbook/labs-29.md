@@ -853,6 +853,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 464　公共卫生数据传播 · Public health data communication
 
+**[加练 M147　同一组数据用比例和人数怎么说 · Test framing of the same statistic · Practice](fieldbook/practice-25.md#m147)**
+
+> 把[同一组人数]分别写成频数、绝对差和相对变化。用相同基数并排对读，指出哪些标题漏了起点或时间。
+
+> Express [counts] as frequencies, absolute gaps and relative changes. Align denominators and identify headlines missing baselines or dates.
+
 **交付 · Deliverable**　公开汇总数据、趋势图与局限说明 · Aggregated public data, trends and limitations
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f29)

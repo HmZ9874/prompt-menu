@@ -83,6 +83,12 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 10.01　扫描件识字与表格还原 · OCR and table reconstruction
 
+**[加练 M026　多层表头与空白格还原 · Reconstruct multi-level headers · Practice](fieldbook/practice-05.md#m026)**
+
+> 把[跨页合并表]展开成长表。每个数保留行列标题路径，区分空白继承、确实为空和不适用，按原页核回总数。
+
+> Flatten [merged table] with full header paths. Separate inherited blanks, unknowns and inapplicable cells. Reconcile totals by page.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](10.md#zh-10-01) · [Original EN](10.md#en-10-01)　/　[课程对读 · Courses](#courses)
 
 **版面分析 · Layout analysis**　识别文字块、表格线和阅读顺序。 Detecting text blocks, table lines and reading order.
@@ -456,6 +462,12 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 10.08　文档脱敏与共享版本 · Redacted sharing copies
 
+**[加练 M031　公开版文件有没有把信息遮干净 · Check a redacted copy · Practice](fieldbook/practice-05.md#m031)**
+
+> 按[脱敏标准]列出正文、批注、隐藏页和文件属性的检查项。逐项说明哪些实际看过，哪些需要我在原软件里核对。
+
+> Apply [redaction rules] to text, comments, hidden sheets and properties. Identify what was inspected and what requires the source application.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1223　本地文档隐私遮盖与导出复核 · Local document redaction tool](prompts/cases-52.md#c1223)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1223)
@@ -514,6 +526,12 @@ Use anonymous group records to audit training coverage. Aggregates cannot label 
 <a id="t10-09"></a>
 
 ## 10.09　文件命名、归档与去重 · File naming, filing and deduplication
+
+**[加练 M033　文件名排序与错号 · Sort versions across inconsistent filenames · Practice](fieldbook/practice-05.md#m033)**
+
+> 把[杂乱文件名]拆成项目、日期、版号和状态，先出新旧名称映射，标出重名和无法确定先后的文件。
+
+> Split [filenames] into project, date, version and state. Preview the mapping and flag collisions or ambiguous order.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](10.md#zh-10-09) · [Original EN](10.md#en-10-09)　/　[课程对读 · Courses](#courses)
 

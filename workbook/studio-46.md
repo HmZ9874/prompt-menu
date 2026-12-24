@@ -183,6 +183,12 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 
 ## 46.03　表达边界与拒绝 · Personal boundaries
 
+**[加练 M038　礼貌拒绝临时加活 · Decline additional work politely · Practice](fieldbook/practice-06.md#m038)**
+
+> 按[可用时间和现有任务]写明确拒绝、延期、交换优先级三版，不替我承诺未确认的空档。
+
+> Use [availability and workload] to draft refusal, deferral and reprioritization without inventing availability.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](46.md#zh-46-03) · [Original EN](46.md#en-46-03)　/　[课程对读 · Courses](#courses)
 
 **明确请求 · Clear request**　说出自己希望对方怎么做。 Stating what you want the other person to do.

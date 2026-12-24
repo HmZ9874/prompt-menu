@@ -548,6 +548,12 @@ Log tools, hints and completion criteria. Scores across different setups need qu
 
 ## 39.10　评估指标与错误分析 · Metrics and error analysis
 
+**[加练 M155　分类器什么时候应该多报少漏 · Set a classification threshold for a queue · Practice](fieldbook/practice-26.md#m155)**
+
+> 用[虚构工单分数、人工标签与每日复核容量]试三个阈值。列误报、漏报和排队量，找哪些阈值超过承接能力。
+
+> Try three cutoffs on [fictional tickets, human labels and review capacity]. Report false alarms, misses and queue load against capacity.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](39.md#zh-39-10) · [Original EN](39.md#en-39-10)　/　[课程对读 · Courses](#courses)
 
 **混淆矩阵 · Confusion matrix**　展示各类别预测与实际对应关系的表格。 A table showing predicted versus actual categories.

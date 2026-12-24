@@ -391,6 +391,12 @@ Trace each requirement. Benchmark records cannot establish live stock or returns
 
 ## 32.07　促销、满减与优惠核算 · Promotions and discount math
 
+**[加练 M006　叠券后只退一件，优惠如何重算 · Stack coupons and recalculate returns · Practice](fieldbook/practice-02.md#m006)**
+
+> 按[购物车与活动细则]列门槛按折前还是折后算、互斥券和跨店分摊。逐步算实付，模拟退一件后哪些优惠失效。
+
+> Use [cart and rules] to order thresholds, exclusions and shared discounts. Show checkout totals and which discounts reverse after one return.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](32.md#zh-32-07) · [Original EN](32.md#en-32-07)　/　[课程对读 · Courses](#courses)
 
 **满减门槛 · Spend threshold**　触发折扣所需的最低消费金额。 Minimum spend needed to unlock a discount.

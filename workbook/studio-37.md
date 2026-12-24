@@ -600,6 +600,12 @@ Test revision and undo as well. A text alternative cannot demonstrate full workf
 
 ## 37.11　深色主题与配色适配 · Dark themes and color modes
 
+**[加练 M041　主题切换时语义色怎么保留 · Maintain meaning across UI themes · Practice](fieldbook/practice-07.md#m041)**
+
+> 把[浅色页面]的警告、禁用、选中、链接状态改到深色和高对比主题。逐项写颜色之外需要保留的形状或文字。
+
+> Map warning, disabled, selected and link states in [screen] to dark and high-contrast themes. Specify non-color cues for each.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](37.md#zh-37-11) · [Original EN](37.md#en-37-11)　/　[课程对读 · Courses](#courses)
 
 **对比度阈值 · Contrast threshold**　文字与背景亮度差达到可辨识下限。 Text and background brightness difference meets the legibility floor.

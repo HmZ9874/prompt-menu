@@ -230,6 +230,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 362　物联网监测系统 · IoT monitoring
 
+**[加练 M171　传感器离线与数值没变 · Distinguish stale sensor readings · Practice](fieldbook/practice-29.md#m171)**
+
+> 把[模拟遥测记录]的采样时间、到达时间和最后心跳分开。判断哪些曲线平坦是有新读数，哪些只是重复旧值。
+
+> Separate measurement, arrival and heartbeat times in [mock telemetry]. Distinguish fresh constant values from repeated stale readings.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C921　低功耗传感网络规划 · Low-power sensor networks](prompts/cases-29.md#c921)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c921)

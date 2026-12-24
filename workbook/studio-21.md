@@ -236,6 +236,12 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 
 ## 21.04　关键路径与依赖排程 · Critical paths and dependency schedules
 
+**[加练 M127　项目先后关系里的关键链条 · Explain schedule slack · Practice](fieldbook/practice-22.md#m127)**
+
+> 把[任务、工期和前置关系]画成网络。算最早最晚起止，延后一个非关键任务，说明什么时候它会改变最终交期。
+
+> Map [durations and dependencies]. Compare early and late times, then delay one noncritical task and identify when completion changes.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](21.md#zh-21-04) · [Original EN](21.md#en-21-04)　/　[课程对读 · Courses](#courses)
 
 **总浮动时间 · Total float**　在既定计划中不推迟项目完工的可用延迟。 Time an activity may slip without delaying the scheduled finish.
@@ -345,6 +351,12 @@ Log omitted slots. A selection cannot establish unanimous agreement. Which part 
 <a id="t21-06"></a>
 
 ## 21.06　责任分工与协作约定 · Roles and team agreements
+
+**[加练 M036　多团队交接中的责任空窗 · Identify unowned handoff periods · Practice](fieldbook/practice-06.md#m036)**
+
+> 对[交接约定]区分发出、签收、接受责任和正式生效时间。模拟退回或无人签收，标出哪段没有明确负责人。
+
+> Separate dispatch, receipt, acceptance and effective times in [handoff]. Simulate rejection or nonreceipt and mark unowned intervals.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](21.md#zh-21-06) · [Original EN](21.md#en-21-06)　/　[课程对读 · Courses](#courses)
 

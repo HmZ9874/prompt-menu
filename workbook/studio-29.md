@@ -416,6 +416,12 @@ Check the same term in two periods. Coverage and semantic drift can affect frequ
 
 ## 29.07　美术史与作品赏析 · Art history and criticism
 
+**[加练 M074　图像属性与人物辨识 · Use attributes to compare iconographic readings · Practice](fieldbook/practice-13.md#m074)**
+
+> 按[图像和馆方说明]列姿态、服饰、持物与位置。给每个候选人物各列相符与不符处，缺典据时只作描述。
+
+> List pose, clothing, attributes and placement in [image and catalog]. Give supporting and conflicting details for each identification. Describe only when unsupported.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C906　艺术史图像谱系研究 · Art historical image atlas](prompts/cases-28.md#c906)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c906)
@@ -729,6 +735,12 @@ Specify who summarises, checks and can dissent. Separate stated willingness from
 <a id="t29-13"></a>
 
 ## 29.13　宗教、民俗与跨文化礼仪 · Beliefs, customs and etiquette
+
+**[加练 M166　不同地方的同一节俗怎么比较 · Compare regional rituals with provenance · Practice](fieldbook/practice-28.md#m166)**
+
+> 用[各地受访者同意公开的记录]按时点、参与者、物件和当地解释对照。保留不同说法，隐去不宜公开的部分，不合成统一传统。
+
+> Compare timing, participants, objects and local interpretations in [approved accounts]. Keep disagreements visible, omit restricted material and avoid inventing one tradition.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

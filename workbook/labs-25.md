@@ -862,6 +862,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 409　多代与无障碍旅行 · Accessible family travel
 
+**[加练 M024　旅行临时去掉一站 · Remove a stop mid-trip · Practice](fieldbook/practice-04.md#m024)**
+
+> 从[行程和预订]删去一站，重新核对受影响的住宿、接驳和已付款项目，保留未受影响部分。
+
+> Remove one stop from [bookings] and recheck affected stays, transfers and payments. Preserve the unaffected plan.
+
 **[加练 B17　旅行行李的多约束取舍 · Packing across itinerary constraints · Practice](guides/PRACTICE.md#b17)**
 
 > 按[天气、活动、洗衣日和行李限额]排每天物品。找出只用一次的大件，比较替换、复用和删掉后哪一天会缺东西。
@@ -1217,6 +1223,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l413"></a>
 
 ## 413　校园与园区接驳 · Shuttle service design
+
+**[加练 M025　校车临时调整站点 · Explain a temporary shuttle stop · Practice](fieldbook/practice-04.md#m025)**
+
+> 依据[原站和新站地图]写出变动日期、方向、临时地标和恢复条件，另列需要向运营方确认的空白。
+
+> Use [two maps] to describe dates, direction, temporary landmarks and resumption conditions. List missing operator information.
 
 **交付 · Deliverable**　站点需求、班次和候车复测 · Stops, timetable and waiting-time retest
 

@@ -190,6 +190,12 @@ Test revision and undo as well. A text alternative cannot demonstrate full workf
 
 ## 56.03　听障字幕与声响标注 · Captions and sound labels
 
+**[加练 M138　字幕和画面文字争抢空间 · Resolve caption and graphic collisions · Practice](fieldbook/practice-24.md#m138)**
+
+> 在[有字幕和图表的视频截图]标必须看见的区域。按时间给出移位、拆句和延后显示的优先顺序，检查说话人归属。
+
+> Mark essential areas in [captioned frames with graphics]. Prioritize moving, splitting or delaying cues and check speaker attribution.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](56.md#zh-56-03) · [Original EN](56.md#en-56-03)　/　[课程对读 · Courses](#courses)
 
 **声响标注 · Sound cue labeling**　在字幕里写出非语言声音。 Writing non-speech sounds into captions.

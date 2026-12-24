@@ -814,6 +814,12 @@ Pair the point of friction with its interpretation. A logging tool cannot establ
 
 ## 17.15　增强现实与虚拟现实体验 · AR and VR experiences
 
+**[加练 M170　虚拟标注怎样固定在真实物体上 · Trace spatial anchor drift · Practice](fieldbook/practice-29.md#m170)**
+
+> 拿[授权实景标注录屏]中三个稳定参照物，逐帧比较视角改变、暂时遮挡和重新进入后的锚点位移。区分目标移动与跟踪漂移。
+
+> Use three landmarks in [annotated footage]. Track anchors through camera motion, occlusion and return. Separate object motion from tracking drift.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](17.md#zh-17-15) · [Original EN](17.md#en-17-15)　/　[课程对读 · Courses](#courses)
 
 **空间锚点 · Spatial anchor**　增强现实中固定虚拟物体的参考点。 A reference point fixing virtual objects in augmented reality.

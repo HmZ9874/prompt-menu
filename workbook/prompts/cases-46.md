@@ -244,6 +244,12 @@ A visible control may still be unusable. For Gaze and switch interaction, the ch
 
 ## C1157　感官友好演出与安静空间 · Sensory-friendly performances
 
+**[加练 M140　活动前如何预告光线、声音和拥挤程度 · Write a sensory preview · Practice](../fieldbook/practice-24.md#m140)**
+
+> 按[活动流程和场地说明]逐段标光、声音、拥挤与可离开位置。给出可跳过的环节和返回点，不猜测参与者会有什么反应。
+
+> Map light, noise, crowding and exits through [event plan]. Offer skip and return points without predicting personal reactions.
+
 [487　无障碍会议与活动 · Accessible events](../../workbook/labs-31.md#l487)
 
 **原课词卡 · Related vocabulary**　[实时字幕延迟 · Live caption latency](../labs-31.md#l487)

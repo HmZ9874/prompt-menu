@@ -205,6 +205,12 @@ Inconsistent standards introduce irrelevant variation. For Mentor matching, the 
 
 ## C808　员工工作量与排班公平 · Workload equity
 
+**[加练 M128　排班里谁总在接坏班 · Check shift fairness · Practice](../fieldbook/practice-22.md#m128)**
+
+> 按[可出勤时段和历史班表]对照晚班、周末和连续工作，单列自愿换班，说明公平比较的分母。
+
+> Compare late, weekend and consecutive shifts against [availability]. Separate voluntary swaps and define the denominator for fairness.
+
 [21.05　人力排班与产能 · Staffing and capacity](../../workbook/studio-21.md#t21-05)
 
 **原课词卡 · Related vocabulary**　[资源冲突 · Resource conflict](../atlas-15.md#k21-05)

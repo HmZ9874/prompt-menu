@@ -49,6 +49,12 @@ Care plans depend on expressed preferences and permissions. For Child developmen
 
 ## C1083　分居家庭共同照顾日历 · Shared care calendar
 
+**[加练 M019　两个家庭交接孩子的物品 · Track belongings across homes · Practice](../fieldbook/practice-03.md#m019)**
+
+> 按[已约定的日历]给每次交接列随身、两边常备和需归还的物品，标出谁在何时确认。
+
+> Use [agreed dates] to sort carried, duplicated and returnable items and name who confirms each handoff.
+
 [45.02　家庭作息与接送表 · Family routines and school runs](../../workbook/studio-45.md#t45-02)
 
 **原课词卡 · Related vocabulary**　[接送接力 · Pickup handoff](../atlas-18.md#k45-02)

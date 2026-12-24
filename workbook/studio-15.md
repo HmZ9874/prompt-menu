@@ -288,6 +288,12 @@ Compare structure and diction separately. A writing chain differs from a solo no
 
 ## 15.05　情节因果与伏笔回收 · Plot logic and payoffs
 
+**[加练 M062　故事发生顺序与读者获知顺序 · Separate story time from telling order · Practice](fieldbook/practice-11.md#m062)**
+
+> 把[原故事]列成事件发生顺序和读者获知顺序，改为倒叙后找出需要提早埋入的线索，画出揭示前后差别。
+
+> Map event order and disclosure order in [story]. Recast it as a flashback and identify clues that must move earlier.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](15.md#zh-15-05) · [Original EN](15.md#en-15-05)　/　[课程对读 · Courses](#courses)
 
 **伏笔回收 · Foreshadow payoff**　前文埋下的细节在后文产生作用。 An earlier detail that pays off later in the narrative.
@@ -339,6 +345,12 @@ Compare structure and diction separately. A writing chain differs from a solo no
 
 ## 15.06　场景对白与潜台词 · Dialogue and subtext
 
+**[加练 M063　同一句台词的言外之意 · Rewrite subtext without explaining it · Practice](fieldbook/practice-11.md#m063)**
+
+> 给[争执片段]标表层目的、未说出口的需求和权力变化。写两种只动停顿和措辞的版本，保留潜台词不明说。
+
+> Annotate [argument] for surface goal, unstated need and power shifts. Vary only pauses and wording while keeping subtext implicit.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](15.md#zh-15-06) · [Original EN](15.md#en-15-06)　/　[课程对读 · Courses](#courses)
 
 **潜台词 · Subtext**　对白表面意思之下的真实意图。 The true intent beneath the literal words spoken.
@@ -389,6 +401,12 @@ Compare structure and diction separately. A writing chain differs from a solo no
 <a id="t15-07"></a>
 
 ## 15.07　悬疑线索与时间线检查 · Mystery clues and timelines
+
+**[加练 M061　不可靠叙述者与读者证据 · Audit an unreliable narrator · Practice](fieldbook/practice-11.md#m061)**
+
+> 把[故事]分成叙述者声称、旁人看到、实物证据和读者当时能推断的事。保留可解释的矛盾，指出无意穿帮。
+
+> Separate narrator claims, witness views, physical evidence and reader inferences in [story]. Preserve motivated contradictions and flag accidental ones.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](15.md#zh-15-07) · [Original EN](15.md#en-15-07)　/　[课程对读 · Courses](#courses)
 

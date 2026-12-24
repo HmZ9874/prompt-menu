@@ -617,6 +617,12 @@ Ask separately about operations, programme and experience. A destination event d
 
 ## 48.11　赛事策划与分组赛程 · Tournaments and fixtures
 
+**[加练 M114　淘汰赛的轮空、种子与回避 · Build a constrained knockout draw · Practice](fieldbook/practice-20.md#m114)**
+
+> 按[报名名单和抽签规则]分出种子区、轮空位与首轮回避。列出可能合法的签表及不能同时满足的两条限制。
+
+> Map seeds, byes and first-round exclusions from [draw rules]. Give valid brackets and identify conflicting constraints.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](48.md#zh-48-11) · [Original EN](48.md#en-48-11)　/　[课程对读 · Courses](#courses)
 
 **种子排位 · Seed ranking**　按既定排名规则给参赛者安排签位。 Assigning bracket positions according to stated ranking rules.

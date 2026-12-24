@@ -1145,6 +1145,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 398　历史建筑保护与再利用 · Adaptive reuse
 
+**[加练 M164　传统建筑的层级、方位和地域异名 · Map historic building terminology · Practice](fieldbook/practice-28.md#m164)**
+
+> 对照[测绘图与指定词表]按院落、单体、开间、构件标相对位置。对地域异名保留原词，不把一个地区的叫法推广到全部。
+
+> Map courtyard, building, bay and component terms onto [survey and supplied glossary]. Preserve regional variants and avoid universal labels.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1000　空置建筑临时再利用 · Temporary adaptive use](prompts/cases-34.md#c1000)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c1000)

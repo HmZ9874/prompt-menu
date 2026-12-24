@@ -293,6 +293,12 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 
 ## 36.05　需求预测与补货计划 · Demand and replenishment plans
 
+**[加练 M119　最小起订量与整箱补货 · Round replenishment to order constraints · Practice](fieldbook/practice-21.md#m119)**
+
+> 把[净需求、箱规、起订量和保质期]分成理论需求与可下单数量。逐步标出每次取整多出的库存，比较合单和延期。
+
+> Convert [net demand, case size, minimum order and shelf life] to feasible orders. Track rounding surplus and compare pooling with delay.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](36.md#zh-36-05) · [Original EN](36.md#en-36-05)　/　[课程对读 · Courses](#courses)
 
 **安全库存 · Safety stock**　为吸收波动而额外持有的缓冲量。 Extra buffer held to absorb demand or lead-time variation.
@@ -504,6 +510,12 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 <a id="t36-09"></a>
 
 ## 36.09　包装装载与运费测算 · Packing and freight estimates
+
+**[加练 M120　拼箱计费重与拆包比较 · Compare dimensional shipping charges · Practice](fieldbook/practice-21.md#m120)**
+
+> 按[承运规则和包裹尺寸]分别算每件实重、体积重、最低计费及进位。对照合箱和拆箱，标明先逐件还是先求和。
+
+> Use [carrier rules and dimensions] to compare actual weight, volumetric weight, minima and rounding per parcel versus combined shipment.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](36.md#zh-36-09) · [Original EN](36.md#en-36-09)　/　[课程对读 · Courses](#courses)
 

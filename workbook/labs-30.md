@@ -575,6 +575,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 472　体育赛事从报名到颁奖 · Sports event delivery
 
+**[加练 M113　多人同分怎样逐级判名次 · Apply nested tiebreak rules · Practice](fieldbook/practice-20.md#m113)**
+
+> 用[模拟赛果和给定规程]只为同分队伍重建小积分表。分出一队后核对是否要从第一条重新比较，逐步保留依据。
+
+> Build a mini-table for tied teams using [mock results and rules]. Check whether criteria restart after one team separates. Show each step.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1114　赛事计时与实时比分系统 · Live scoring system](prompts/cases-43.md#c1114)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1114)

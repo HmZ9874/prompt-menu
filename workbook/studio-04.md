@@ -405,6 +405,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 04.04　数学解题与证明讲解 · Math problems and proof walkthroughs
 
+**[加练 M100　必要条件与充分条件怎么分 · Check logical implications · Practice](fieldbook/practice-17.md#m100)**
+
+> 把[自然语言命题]分别改成原命题、逆命题、否命题和逆否命题。给不成立的方向找最小日常反例，保留原量词。
+
+> Translate [claim] into statement, converse, inverse and contrapositive. Give small everyday counterexamples for invalid directions and preserve quantifiers.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](04.md#zh-04-04) · [Original EN](04.md#en-04-04)　/　[课程对读 · Courses](#courses)
 
 **反证法 · Proof by contradiction**　假设结论不成立推出矛盾。 Assume the negation and derive a contradiction.

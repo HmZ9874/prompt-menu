@@ -166,6 +166,12 @@ Fluent answers can lack evidence. For Chart and table reasoning, the check in re
 
 ## C573　数据标注团队与质控 · Annotation operations
 
+**[加练 M153　标注有争议时要不要保留多种答案 · Preserve legitimate label disagreement · Practice](../fieldbook/practice-26.md#m153)**
+
+> 对[匿名多标注记录]区分定义缺口、证据不足和存在多种合理读法。给每类安排修订说明、补材料或多标签处理。
+
+> Group [anonymous annotations] into unclear definitions, missing evidence and valid alternate readings. Propose guideline changes, more evidence or multiple labels.
+
 [39.02　训练数据整理与标注 · Training data and annotation](../../workbook/studio-39.md#t39-02)
 
 **原课词卡 · Related vocabulary**　[标注一致性 · Label consistency](../atlas-17.md#k39-02)
@@ -204,6 +210,12 @@ Fluent answers can lack evidence. For Annotation operations, the check in traini
 <a id="c574"></a>
 
 ## C574　评测集污染与近重复检查 · Evaluation data overlap audit
+
+**[加练 M157　老题见过所以得分高 · Check for evaluation overlap · Practice](../fieldbook/practice-26.md#m157)**
+
+> 在[练习与评估题]中对照改写、同源和近似重复，移除高度重合项后再比较结果。
+
+> Check [practice and test items] for paraphrases, shared sources and near-duplicates. Compare results after exclusion.
 
 [106　模型评测与回归平台 · Model evaluation platform](../../workbook/labs-02.md#l106)
 
@@ -283,6 +295,12 @@ Fluent answers can lack evidence. For AI fairness review, the check in explainab
 
 ## C576　模型裁判与人类评分校准 · Human calibration of AI judges
 
+**[加练 M005　评分器偏爱更长的答案 · Check whether judges favor length · Practice](../fieldbook/practice-01.md#m005)**
+
+> 把[两个回答]等长改写并交换次序，按原量表盲评，列出随位置或篇幅改变的分数。
+
+> Match the lengths of [two answers], swap order and rescore blindly. Show changes by order and length.
+
 [106　模型评测与回归平台 · Model evaluation platform](../../workbook/labs-02.md#l106)
 
 **原课词卡 · Related vocabulary**　[成对盲评 · Blind paired review](../labs-02.md#l106)　/　[评分锚点 · Rating anchor](../atlas-15.md#k22-03)
@@ -360,6 +378,12 @@ Fluent answers can lack evidence. For Inference cost engineering, the check in i
 <a id="c579"></a>
 
 ## C579　长期记忆管理与用户更正 · Editable assistant memory
+
+**[加练 M003　让 AI 忘掉过时偏好 · Retire an outdated preference · Practice](../fieldbook/practice-01.md#m003)**
+
+> 对[偏好记录]区分仅本次例外和长期变更。给出待修改清单，未确认前不要声称已经更新记忆。
+
+> Separate one-off exceptions from lasting changes in [preferences]. List proposed edits without claiming a memory update.
 
 [65.10　状态与短期记忆 · State and working memory](../../workbook/project-65.md#s10)
 
@@ -477,6 +501,24 @@ Fluent answers can lack evidence. For Long-video event retrieval, the check in s
 <a id="c582"></a>
 
 ## C582　会议决议溯源与任务追踪 · Meeting decision tracker
+
+**[加练 M037　纪要里的任务是谁接的 · Recover meeting owners · Practice](../fieldbook/practice-06.md#m037)**
+
+> 给[纪要]每条任务附一段原话，分开提出人、实际接受人和协助人。未确认的负责人留空。
+
+> Attach source words to each [action]. Separate proposer, confirmed owner and helper. Leave unassigned actions open.
+
+**[加练 M035　决议撤销后通知到哪一层 · Trace the impact of reversed decisions · Practice](../fieldbook/practice-06.md#m035)**
+
+> 把[旧决议、通知记录和撤销消息]串起来。找已执行、仅收到、转发过和仍未收到更正的人群，分别写补救消息。
+
+> Trace [decision, notices and reversal]. Separate acted-on, received, forwarded and uncorrected cases. Draft appropriate follow-ups.
+
+**[加练 M034　会上一句“可以考虑”算不算承诺 · Distinguish commitments from possibilities · Practice](../fieldbook/practice-06.md#m034)**
+
+> 从[会议原话]提取提议、意向、条件承诺和明确承诺。标出谁有权答应、前提是否达成，别把“可以考虑”写成已决定。
+
+> Classify [meeting remarks] as proposals, intentions, conditional or firm commitments. Check authority and conditions before recording decisions.
 
 [03.04　会议决议跟进 · Decision follow-up](../../workbook/studio-03.md#t03-04)
 

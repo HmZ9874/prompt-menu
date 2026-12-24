@@ -251,6 +251,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 295　绩效与职业发展体系 · Performance and development
 
+**[加练 M126　用行为样例校准能力等级 · Anchor ratings in observable behavior · Practice](fieldbook/practice-22.md#m126)**
+
+> 按[岗位与脱敏行为记录]给相邻两级各写正例、反例和介于两级的边界例。删掉“有潜力”这类无法从证据核对的句子。
+
+> Use [role and anonymized observations] to anchor adjacent ratings with positive, negative and boundary cases. Remove unverifiable personality judgments.
+
 **交付 · Deliverable**　目标样表、反馈演练与成长计划 · Goals, feedback rehearsal and development plan
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f17)

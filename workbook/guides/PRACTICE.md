@@ -319,6 +319,12 @@ A static sketch cannot specify how to recover after failed loading. Asking the m
 
 ## B08　通过对照题定位误解 · Diagnosing misconceptions with paired problems
 
+**[加练 M091　粗心还是没学懂 · Distinguish a slip from misunderstanding · Practice](../fieldbook/practice-15.md#m091)**
+
+> 对[一次错答]设计一道换数字题和一道换表达题，等我做完后按两种错误假设解释表现。
+
+> Make one numeric and one representational variation of [mistake]. Wait, then compare two explanations for the result.
+
 返回原课 · Original lesson　[04.03　错题诊断与再练习 · Mistake analysis and retry sets](../studio-04.md#t04-03)
 
 **试算或试读 · Worked example**　算错面积或单位 → 同图只换单位再问一次。<br>
@@ -400,6 +406,12 @@ Withdrawing all help can obscure which step still needs modeling. Asking the mod
 <a id="b10"></a>
 
 ## B10　声调变化与音标对齐 · Tone changes and phonetic alignment
+
+**[加练 M071　方言字音与录音对齐 · Align dialect readings · Practice](../fieldbook/practice-12.md#m071)**
+
+> 按[自有录音]标音节起止和听不清的字，词典音仅作对照，不拿文字反推实际发音。
+
+> Time-align [recording] syllables. Mark unclear sounds and keep dictionary readings separate.
 
 返回原课 · Original lesson　[25.02　发音、重音与跟读 · Pronunciation, stress and shadowing](../studio-25.md#t25-02)
 
@@ -483,6 +495,12 @@ Relative positions and visible shapes require different viewpoints. Asking the m
 
 ## B12　多篇报道是否同源 · Source independence
 
+**[加练 M148　看似很多新闻其实只有一条来源 · Count independent news sources · Practice](../fieldbook/practice-25.md#m148)**
+
+> 追踪[多篇报道]中同一句引语的最早可核实版本，分别列出采访数和转载数。
+
+> Trace a shared quote in [reports] to its earliest verifiable version. Count interviews separately from republications.
+
 返回原课 · Original lesson　[09.03　追溯原始出处 · Tracing original sources](../studio-09.md#t09-03)
 
 **试算或试读 · Worked example**　三家都转同一稿 → 这句话只追到一个来源。<br>
@@ -523,6 +541,12 @@ Reposts can repeat a claim without independent confirmation. Asking the model to
 <a id="b13"></a>
 
 ## B13　因果图与变量选择 · Causal diagrams and variable selection
+
+**[加练 M098　控制变量选错怎么办 · Question a proposed adjustment · Practice](../fieldbook/practice-16.md#m098)**
+
+> 给[假设]画两种因果结构，说明同一个变量在两种图里扮演什么角色，哪些依据不足。
+
+> Draw two causal structures for [hypothesis]. Compare the role of one variable and flag unsupported assumptions.
 
 返回原课 · Original lesson　[38.10　回归分析与因果推断 · Regression and causal analysis](../studio-38.md#t38-10)
 
@@ -605,6 +629,12 @@ Clearance on a straight path may disappear during a turn. Asking the model to �
 <a id="b15"></a>
 
 ## B15　只用现有食材做替换 · Substituting by culinary function
+
+**[加练 M177　食材换了做法需不需要换 · Adapt a substitution by function · Practice](../fieldbook/practice-30.md#m177)**
+
+> 对[原料与家中替代品]分增稠、乳化、香气和结构四项，写明哪些作用保留、哪些变差，没证据的留空。
+
+> Compare [ingredient and substitute] for thickening, emulsification, aroma and structure. State retained and lost roles and leave unknowns open.
 
 返回原课 · Original lesson　[44.06　食材替代与口味调整 · Ingredient substitutions](../studio-44.md#t44-06)
 

@@ -450,6 +450,12 @@ Assign proposal, production and approval separately. Interviews cannot quantify 
 
 ## 01.05　中英文字体搭配 · Bilingual typography
 
+**[加练 M160　中英文混排如何处理断行禁则 · Review bilingual line-breaking rules · Practice](fieldbook/practice-27.md#m160)**
+
+> 用[双语版面与排版规范]标行首行尾禁排标点、数字单位拆分和英文长词。试两种栏宽，给保留意义的最小断行修改。
+
+> Check [bilingual layout and house rules] for prohibited punctuation, split units and long words. Test two column widths and make minimal meaningful edits.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](01.md#zh-01-05) · [Original EN](01.md#en-01-05)　/　[课程对读 · Courses](#courses)
 
 **字重 · Font weight**　同一字体家族中笔画粗细的等级。 Stroke thickness level within a font family.

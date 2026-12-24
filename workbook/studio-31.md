@@ -239,6 +239,12 @@ Keep disclosures accurate and assess craft and information separately. Engagemen
 
 ## 31.04　短视频账号运营 · Short-form video channels
 
+**[加练 M145　视频观众在哪一句开始流失 · Locate retention changes in a script · Practice](fieldbook/practice-25.md#m145)**
+
+> 把[观众留存曲线]对齐逐句台词、镜头和字幕，圈出突降、回看与自然衰减。每处给两种可被数据区分的解释。
+
+> Align [retention curve] to lines, shots and captions. Mark drops, rewatches and normal decay. Offer two distinguishable explanations for each.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](31.md#zh-31-04) · [Original EN](31.md#en-31-04)　/　[课程对读 · Courses](#courses)
 
 **钩子句 · Hook line**　开头三秒抓住注意力的问句或冲突。 A question or conflict that grabs attention in three seconds.
@@ -340,6 +346,12 @@ Separate conversation quality from clicks. A short controlled platform differs f
 <a id="t31-06"></a>
 
 ## 31.06　标题、封面与缩略图测试 · Headline and thumbnail tests
+
+**[加练 M149　两个缩略图怎样公平比较 · Compare thumbnails fairly · Practice](fieldbook/practice-25.md#m149)**
+
+> 固定[标题和观众来源]，缩略图只换一个元素，分别检查点击和后续观看表现。
+
+> Hold [title and audience source] fixed. Change one thumbnail element and compare clicks with subsequent viewing.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](31.md#zh-31-06) · [Original EN](31.md#en-31-06)　/　[课程对读 · Courses](#courses)
 

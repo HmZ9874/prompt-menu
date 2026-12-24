@@ -463,6 +463,12 @@ Check values, formulas and charts separately. Offsetting errors can preserve a t
 
 ## 53.08　成本分摊与毛利分析 · Cost allocation and margins
 
+**[加练 M122　多个成本动因如何分摊 · Allocate costs across activities · Practice](fieldbook/practice-21.md#m122)**
+
+> 从[订单、工时、换线与检验记录]按活动分费用池。比较按件数与按作业量分摊，核对总额并解释产品排名变化。
+
+> Pool [orders, labor, setups and inspections] by activity. Compare unit and activity allocations, reconcile totals and explain product rank shifts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](53.md#zh-53-08) · [Original EN](53.md#en-53-08)　/　[课程对读 · Courses](#courses)
 
 **分摊基础 · Allocation base**　把共同成本分配到各对象的依据。 The criterion used to spread shared costs across units.

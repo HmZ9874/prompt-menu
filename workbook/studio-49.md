@@ -201,6 +201,12 @@ Keep traces after a material change. Small workshops cannot establish general cr
 
 ## 49.03　编织、钩针与针数换算 · Knitting and crochet
 
+**[加练 M077　钩织圈数和增减针守恒 · Check crochet stitch balance · Practice](fieldbook/practice-14.md#m077)**
+
+> 逐圈读[原创图解]，分开起立针、引拔针和实际计数针。算本圈消耗、产出及重复次数，找第一处无法闭合的位置。
+
+> Read [original pattern] round by round. Separate turning chains, joins and counted stitches. Balance stitches used and produced to locate the first mismatch.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-03) · [Original EN](49.md#en-49-03)　/　[课程对读 · Courses](#courses)
 
 **针目数 · Stitch count**　一行针织或钩织的针目总数。 Total number of stitches in one row.
@@ -579,6 +585,12 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 <a id="t49-10"></a>
 
 ## 49.10　书法临帖与练习计划 · Calligraphy practice
+
+**[加练 M081　书法结体如何从字帖反推 · Read the structure of a calligraphic character · Practice](fieldbook/practice-14.md#m081)**
+
+> 把[范字和习作]对齐同一外框，标主笔、重心、部件占宽和疏密。每次只给一个可观察的落笔位置修正。
+
+> Align [model and practice character] to one frame. Compare main stroke, visual center, widths and spacing. Offer one observable correction per attempt.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-10) · [Original EN](49.md#en-49-10)　/　[课程对读 · Courses](#courses)
 

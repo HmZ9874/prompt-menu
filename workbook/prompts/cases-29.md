@@ -49,6 +49,12 @@ Nominal values can diverge from observations. For Chip packaging and thermal con
 
 ## C917　模拟电路与测量误差仿真 · Analog circuit simulation
 
+**[加练 M104　波形触发点为何一直跑 · Interpret oscilloscope screenshots · Practice](../fieldbook/practice-18.md#m104)**
+
+> 用[教学波形截图]标每格时间、电压和触发条件。按格估周期和峰峰值，说明哪种变化只会移动显示起点。
+
+> Read [teaching waveform] for time, volts per division and trigger. Estimate period and peak-to-peak value. Explain what shifts the displayed start.
+
 [41.08　电子元件与原理图识读 · Components and schematics](../../workbook/studio-41.md#t41-08)
 
 **原课词卡 · Related vocabulary**　[引脚 · Pin](../atlas-18.md#k41-08)　/　[测量误差 · Measurement error](../atlas-06.md#ko15-11)

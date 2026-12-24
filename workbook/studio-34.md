@@ -132,6 +132,12 @@ Separate verified facts from leads a tool might pursue. Aspirations cannot verif
 
 ## 34.02　消息稿与新闻通稿 · News stories and releases
 
+**[加练 M144　一条消息怎样随新事实逐版更新 · Update a developing news story · Practice](fieldbook/practice-25.md#m144)**
+
+> 按[连续通报和发布时间]重建每个时点能确认的事实，写当时可供审阅的标题和摘要。区分后来补充、当时错误和目前仍未知。
+
+> Rebuild what was known at each point in [dated updates]. Write headlines and summaries without hindsight. Separate additions, errors and open facts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](34.md#zh-34-02) · [Original EN](34.md#en-34-02)　/　[课程对读 · Courses](#courses)
 
 **导语事实 · Lead facts**　开头段必须包含的关键要素。 Key elements required in the opening paragraph.

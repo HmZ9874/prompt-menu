@@ -440,6 +440,12 @@ Confirm the translated preferences before checking the route against live servic
 
 ## 50.08　通勤方式与换乘比较 · Commuting options
 
+**[加练 M022　大站换乘时间够不够 · Check a connection from platform to platform · Practice](fieldbook/practice-04.md#m022)**
+
+> 按[站内地图、车次和停止检票时间]分段计步行、等电梯、换层与检票。比较理论换乘和留有缓冲的版本，未知时长列区间。
+
+> Trace [station map, trains and gate cutoff] through walks, lifts, levels and checks. Compare minimum and buffered transfers with time ranges.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](50.md#zh-50-08) · [Original EN](50.md#en-50-08)　/　[课程对读 · Courses](#courses)
 
 **换乘衔接 · Transfer connection**　同一行程内不同交通工具之间的等待与步行时间。 Waiting and walking time between modes within one trip.

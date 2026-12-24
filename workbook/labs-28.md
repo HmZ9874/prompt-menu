@@ -135,6 +135,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 442　全屋收纳与家庭物资管理 · Household organisation
 
+**[加练 M017　收纳盒怎样套放和取出 · Pack containers with retrieval constraints · Practice](fieldbook/practice-03.md#m017)**
+
+> 用[柜内净尺寸、盒内外径和取用频率]模拟摆放，区分能装下、能抽出和不用移开别件就能拿到。
+
+> Use [cabinet clearance, inner and outer box dimensions and frequency]. Separate fitting, extracting and reaching without moving another box.
+
 **交付 · Deliverable**　分区图、存量表与补货周期 · Storage map, stock list and restocking plan
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)

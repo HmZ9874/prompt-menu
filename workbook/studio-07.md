@@ -664,6 +664,12 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 
 ## 07.09　维修还是换新 · Repair or replace
 
+**[加练 M021　旧物到底要不要修 · Repair or replace an old item · Practice](fieldbook/practice-03.md#m021)**
+
+> 把[维修报价和替换资料]拆成已知成本、等待时间、剩余寿命假设与无法修复的情形，列出决定会翻转的条件。
+
+> Separate costs, delays, remaining-life assumptions and failed repairs in [quotes]. Show what would reverse the choice.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-09) · [Original EN](07.md#en-07-09)　/　[课程对读 · Courses](#courses)
 
 **维修成本比 · Repair cost ratio**　维修费占新购价格的比例。 The ratio of repair cost to the price of a new unit.
@@ -766,6 +772,12 @@ Use fictional histories to find omissions. An earlier review cannot guarantee a 
 
 ## 07.11　退换货与消费申诉 · Returns and complaints
 
+**[加练 M011　二手平台货不对板 · Document a secondhand listing discrepancy · Practice](fieldbook/practice-02.md#m011)**
+
+> 把[原描述、聊天与实物照片]按承诺、可见差异和待核实项排列，起草一段能让卖家逐项回应的消息。
+
+> Compare [listing, messages and photos]. Separate promises, visible gaps and open questions in a reply the seller can address point by point.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1068　网购退换与保修追踪 · Consumer returns tracker](prompts/cases-40.md#c1068)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1068)
@@ -824,6 +836,12 @@ Use fictional histories to find omissions. An earlier review cannot guarantee a 
 <a id="t07-12"></a>
 
 ## 07.12　礼物挑选与祝福 · Gift selection and notes
+
+**[加练 M013　送礼又不暴露价格 · Choose gifts with private budget limits · Practice](fieldbook/practice-02.md#m013)**
+
+> 用[公开偏好和私下预算]生成给家人的无价格清单和自己看的预算表，检查两版是否泄露私密备注。
+
+> Turn [preferences and private budget] into a public shortlist and private cost sheet. Check for leaked notes.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

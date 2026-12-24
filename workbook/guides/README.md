@@ -1,5 +1,7 @@
 # 从日常说法到专业提示词 · Prompt writing 604–673
 
+**[674–789　116 个新分区 · 116 new lessons](../fieldbook/README.md)**　/　[1,310 张图解卡 · Cards](../fieldbook/TERMS.md)　/　[177 条加练 · Exercises](../fieldbook/PRACTICE.md)
+
 [回首页 · Home](../../README.md)　/　[532–603](../prompts/README.md)　/　[术语图解 · Illustrated terms](TERMS.md)　/　[旧课加练 · Practice](PRACTICE.md)
 
 ## [我不知道专业术语 · I don’t know the term](START.md)

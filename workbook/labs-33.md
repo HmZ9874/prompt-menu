@@ -141,6 +141,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 506　可交付的电子表格模板 · Reusable spreadsheet product
 
+**[加练 M027　表格拖拽哪部分应该锁住 · Trace copied spreadsheet references · Practice](fieldbook/practice-05.md#m027)**
+
+> 在[原公式]上模拟向右和向下各复制两格。列出每个引用变到哪里，给出只锁行、只锁列或都锁的理由。
+
+> Copy [formula] two cells down and right. Trace each reference and explain which row or column must stay fixed.
+
 **交付 · Deliverable**　带校验、样例、空表和使用说明的工作簿 · Validated workbook, fixtures, blank copy and guide
 
 23 个技能分区 · units　/　138 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f33)
@@ -232,6 +238,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l507"></a>
 
 ## 507　批量文档与报告生成 · Report generation system
+
+**[加练 M030　一个收件人多条明细怎样套打 · Handle one-to-many document merges · Practice](fieldbook/practice-05.md#m030)**
+
+> 按[客户和多笔订单]每人生成一封样稿。检查换页时表头、跨页小计和下一位收件人的边界，先用虚构姓名试跑。
+
+> Merge [customers and orders] into one letter per recipient. Test repeated headers, page subtotals and recipient boundaries with fictional names.
 
 **交付 · Deliverable**　多份模板、模拟输入与逐页检查 · Templates, test inputs and page-by-page checks
 

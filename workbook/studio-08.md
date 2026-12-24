@@ -85,6 +85,12 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 08.01　让 AI 反问并帮我选 · Guided prompting through questions
 
+**[加练 M001　下一问怎样最省事 · Choose the most informative question · Practice](fieldbook/practice-01.md#m001)**
+
+> 对[几个可能的需求]，列出每个问题能排除哪些选项。先问最能缩小范围且我最容易回答的一题，答完重排。
+
+> For [possible needs], show what each question rules out. Ask the easiest high-value question first and rerank after my answer.
+
 **[加练 B01　用二选一找出审美偏好 · Preference elicitation by comparison · Practice](guides/PRACTICE.md#b01)**
 
 > 我说不清[想要的感觉]。每轮给两个只差一个特征的选项。三轮后总结我的选择，再用一个反例让我纠正。
@@ -462,6 +468,12 @@ Test independent transfer without AI separately from prompt quality. Which part 
 
 ## 08.08　处理互相冲突的要求 · Resolving conflicting constraints
 
+**[加练 M002　老板和客户的要求互相冲突 · Conflicting stakeholder requests · Practice](fieldbook/practice-01.md#m002)**
+
+> 对[两份要求]按来源、硬约束、偏好分栏。只问会改变方案的冲突，等确认后再合成一版。
+
+> Separate sources, constraints and preferences in [two briefs]. Ask only about conflicts affecting the result before combining them.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-08) · [Original EN](08.md#en-08-08)　/　[课程对读 · Courses](#courses)
 
 **优先级排序 · Priority ordering**　明确冲突要求中哪个优先。 Declaring which conflicting requirement wins.
@@ -620,6 +632,12 @@ Attach one consequential revision. Cases suggest what to inspect without estimat
 <a id="t08-11"></a>
 
 ## 08.11　分析提示词失效原因 · Diagnosing failed prompts
+
+**[加练 M004　同一条提示词反复跑偏 · Diagnose inconsistent answers · Practice](fieldbook/practice-01.md#m004)**
+
+> 对[三次回答]找共同误读，逐次只改目标、材料或格式中的一项，标出哪一改动解决了问题。
+
+> Compare [three replies]. Vary only goal, evidence or format per test and identify the change that fixed the error.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

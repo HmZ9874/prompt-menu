@@ -166,6 +166,12 @@ Rules and timing conventions affect comparisons. For Sports sponsorship exposure
 
 ## C1114　赛事计时与实时比分系统 · Live scoring system
 
+**[加练 M116　追逐赛的实际用时与到线顺序 · Separate pursuit starts from elapsed time · Practice](../fieldbook/practice-20.md#m116)**
+
+> 把[分批起跑与分段时间]换到统一时钟。分别列赛道上先后、净用时和规则排名，找第一次真正追上的区间。
+
+> Align [staggered starts and splits] to one clock. Compare physical order, elapsed time and official order. Locate the earliest catch interval.
+
 [472　体育赛事从报名到颁奖 · Sports event delivery](../../workbook/labs-30.md#l472)
 
 **原课词卡 · Related vocabulary**　[成绩确认期 · Results review window](../labs-30.md#l472)
@@ -399,6 +405,12 @@ Rules and timing conventions affect comparisons. For Orienteering course design,
 <a id="c1121"></a>
 
 ## C1121　在线棋赛配对与争议复盘 · Online chess tournaments
+
+**[加练 M117　瑞士制线上棋赛重复配对 · Review repeated tournament pairings · Practice](../fieldbook/practice-20.md#m117)**
+
+> 用[赛制和轮次记录]检查重复对手、轮空和颜色分配，指出需要裁判确认的例外。
+
+> Check [pairing records and format] for repeat opponents, byes and color assignments. Flag exceptions for review.
 
 [474　棋类社团与复盘教学 · Chess and board strategy club](../../workbook/labs-30.md#l474)
 

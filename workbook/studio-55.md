@@ -81,6 +81,12 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 55.01　公共服务办事指南 · Public service instructions
 
+**[加练 M131　跨部门办事材料能否复用 · Map document prerequisites across offices · Practice](fieldbook/practice-23.md#m131)**
+
+> 只按[两份办事清单]标原件、复印件、有效期和哪一步会收走材料。画出循环依赖及必须先向窗口确认的节点。
+
+> Use [two checklists] to track originals, copies, validity and retained documents. Map circular requirements and questions for the issuing offices.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](55.md#zh-55-01) · [Original EN](55.md#en-55-01)　/　[课程对读 · Courses](#courses)
 
 **受理条件 · Eligibility criteria**　受理机构列出的申请前提。 Prerequisites listed by the receiving office.

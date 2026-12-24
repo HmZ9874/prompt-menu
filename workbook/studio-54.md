@@ -83,6 +83,12 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 54.01　合同白话摘要 · Plain-language contract summaries
 
+**[加练 M039　约定里的前置条件没满足 · Check prerequisites in an agreement · Practice](fieldbook/practice-06.md#m039)**
+
+> 只按[已给条文]列出每项交付的前提和凭据，把文字歧义改成给双方确认的问题。
+
+> Map prerequisites and evidence for each deliverable in [terms]. Turn textual ambiguity into questions for both parties.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-01) · [Original EN](54.md#en-54-01)　/　[课程对读 · Courses](#courses)
 
 **权利义务清单 · Rights and obligations matrix**　把每一方可做、应做和不能做的事项按原文分列。 A table of what each party may, must or must not do according to the text.

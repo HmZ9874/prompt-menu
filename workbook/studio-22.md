@@ -186,6 +186,12 @@ Audit what documents can establish and leave gaps open. Model assumptions cannot
 
 ## 22.03　结构化面试与评分表 · Structured interviews and rubrics
 
+**[加练 M129　面试打分依据不一致 · Calibrate interview scoring · Practice](fieldbook/practice-22.md#m129)**
+
+> 用[同一份匿名答题记录]对比两位评分人的原文证据，区分量表歧义和个人印象，给复核问题。
+
+> Compare two raters on [anonymous answers]. Separate rubric ambiguity from impressions and propose review questions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-03) · [Original EN](22.md#en-22-03)　/　[课程对读 · Courses](#courses)
 
 **评分锚点 · Rating anchor**　每个分数对应的具体行为描述。 Concrete behavior tied to each score level.
@@ -507,6 +513,12 @@ Audit what documents can establish and leave gaps open. Model assumptions cannot
 <a id="t22-09"></a>
 
 ## 22.09　团队授权与任务分配 · Delegation and ownership
+
+**[加练 M125　多人负责为何没人拍板 · Separate responsibility from decision rights · Practice](fieldbook/practice-22.md#m125)**
+
+> 把[岗位说明和真实决策记录]按建议、否决、最终决定、执行排列。找双重拍板或无人授权的节点，写最少确认问题。
+
+> Map recommendation, veto, decision and execution in [roles and decisions]. Find duplicate or absent authority and draft clarifying questions.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-09) · [Original EN](22.md#en-22-09)　/　[课程对读 · Courses](#courses)
 

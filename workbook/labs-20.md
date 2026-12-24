@@ -45,6 +45,12 @@ The Nature Computational Science commentary discusses reproducibility with langu
 
 ## 334　系统综述与证据综合 · Systematic evidence review
 
+**[加练 M096　不同研究能不能合并一个数字 · Assess heterogeneity across studies · Practice](fieldbook/practice-16.md#m096)**
+
+> 按[公开研究摘要和效应表]统一方向、单位、对象和观察期。标出不能合并的理由，解释预测区间与总体均值区间分别回答什么。
+
+> Align direction, units, populations and windows in [study summaries]. Identify reasons to avoid pooling and distinguish prediction from mean intervals.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C880　持续更新的证据地图 · Living evidence map](prompts/cases-26.md#c880)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c880)
@@ -430,6 +436,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l338"></a>
 
 ## 338　社会调查与问卷研究 · Survey research
+
+**[加练 M095　缺失值为什么会缺 · Model different kinds of missingness · Practice](fieldbook/practice-16.md#m095)**
+
+> 给[问卷缺失记录]区分设计跳题、拒答、漏填和失联。提出两种缺失机制，说明同一结论在两种假设下会怎样变。
+
+> Separate skips, refusals, omissions and loss in [survey data]. Compare conclusions under two plausible missingness assumptions.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
@@ -1097,6 +1109,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l345"></a>
 
 ## 345　数字人文与历史地图 · Digital humanities mapping
+
+**[加练 M073　同名地点与历史地名变迁 · Trace historical place identities · Practice](fieldbook/practice-13.md#m073)**
+
+> 按[各时期地图与地方志]区分改名、迁址、同名异地、拆分和并入。做带时间范围的地名对应表，不给未核地点编坐标。
+
+> Use [period maps and gazetteers] to separate renaming, relocation, namesakes, splits and mergers. Date each match and leave unknown coordinates open.
 
 **交付 · Deliverable**　史料索引、地名变迁与时间地图 · Source index, changing place names and timeline map
 

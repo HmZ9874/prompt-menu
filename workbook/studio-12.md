@@ -400,6 +400,12 @@ Name what the crop removes. Aesthetic scores cannot establish documentary integr
 
 ## 12.07　建筑与室内实拍 · Architecture and interiors
 
+**[加练 M051　镜头畸变还是透视汇聚 · Separate optical distortion from perspective · Practice](fieldbook/practice-09.md#m051)**
+
+> 看[建筑照片]，分开标弯曲的直线与仍然笔直但相交的边。给两种校正的次序和各自会损失的画面范围。
+
+> In [building photo], separate bent lines from straight converging edges. Order the two corrections and show cropping costs.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C668　大画幅摄影与透视控制 · Large-format photography](prompts/cases-11.md#c668)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c668)

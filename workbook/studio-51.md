@@ -353,6 +353,12 @@ Use retelling to surface questions. Repetition cannot confirm understanding of p
 
 ## 51.06　医嘱原文整理与待确认事项 · Care instructions and clarification lists
 
+**[加练 M143　就诊后听到的和纸上写的不一致 · Clarify conflicting visit notes · Practice](fieldbook/practice-24.md#m143)**
+
+> 把[脱敏记录]按原文和本人理解对照，列出需要向专业人员确认的原句，不推断治疗调整。
+
+> Compare [redacted notes] with personal understanding. Quote questions for the clinician without inferring treatment changes.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1095　出院到家庭的资料交接 · Hospital discharge handoff](prompts/cases-42.md#c1095)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1095)

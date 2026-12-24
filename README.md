@@ -8,6 +8,8 @@
 
 **从你想做的事出发，学会把要求说清楚。**
 
+**[674–789　116 个新分区](workbook/fieldbook/README.md)**　·　[1,310 张双语图解卡](workbook/fieldbook/TERMS.md)　·　[177 条旧课加练](workbook/fieldbook/PRACTICE.md)　·　[离线选词器](workbook/fieldbook/README.md#picker)
+
 **[我不知道专业术语，从这里开始](workbook/guides/START.md)**　·　[604–673　70 个新分区](workbook/guides/README.md)　·　[674 张双语图解卡](workbook/guides/TERMS.md)　·　[20 条旧课加练](workbook/guides/PRACTICE.md)
 
 **[532–603　怎样把需求写成提示词](workbook/prompts/README.md)**　·　[72 个分区，743 张双语术语卡](workbook/prompts/TERMS.md)　·　[613 条旧课加练](workbook/prompts/CASES.md)　·　[检查手指与遮挡](workbook/prompts/534.md#t03)
@@ -132,6 +134,8 @@
 # Prompt Menu
 
 **Start with something you want to do. Learn what details a specialist would ask about.**
+
+**[674–789　116 new lessons](workbook/fieldbook/README.md)**　·　[1,310 illustrated cards](workbook/fieldbook/TERMS.md)　·　[177 practice cases](workbook/fieldbook/PRACTICE.md)　·　[Offline picker](workbook/fieldbook/README.md#picker)
 
 **[I don’t know the term](workbook/guides/START.md)**　·　[604–673　70 new lessons](workbook/guides/README.md)　·　[674 illustrated cards](workbook/guides/TERMS.md)　·　[20 practice cases](workbook/guides/PRACTICE.md)
 

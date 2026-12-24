@@ -205,6 +205,12 @@ Hierarchy can disappear at another size. For Bidirectional typography, the check
 
 ## C644　包装结构与开箱体验 · Structural packaging
 
+**[加练 M078　纸盒刀线、折线与文字朝向 · Read folding-carton dielines · Practice](../fieldbook/practice-14.md#m078)**
+
+> 在[纸盒展开图]标切口、山折、谷折、糊口和正反面，按成盒顺序追踪各面方向，找合盖后倒置的文字。
+
+> Mark cuts, folds, glue tabs and faces on [dieline]. Trace panel orientation through closure and flag upside-down text.
+
 [150　系列包装与印刷落地 · Packaging and print production](../../workbook/labs-05.md#l150)
 
 **原课词卡 · Related vocabulary**　[刀线避让 · Dieline clearance](../labs-05.md#l150)
@@ -282,6 +288,12 @@ Hierarchy can disappear at another size. For Consumer label readability, the che
 <a id="c646"></a>
 
 ## C646　印刷色彩管理与对色打样 · Print colour management
+
+**[加练 M052　不同灯下同色为何变色 · Check matches under different lighting · Practice](../fieldbook/practice-09.md#m052)**
+
+> 把[两份色样在三种光源下的记录]排成矩阵，标同灯相近、换灯分离的组合。分清实物观察与屏幕推测，列打样问题。
+
+> Arrange [two swatches under three lights] in a matrix. Mark matches that split under another light. Separate physical observations from screen guesses.
 
 [01.15　印刷打样与交付 · Print proofs and handoff](../../workbook/studio-01.md#t01-15)
 

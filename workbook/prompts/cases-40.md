@@ -127,6 +127,18 @@ Individual preferences may differ from shared commitments. For Consumer returns 
 
 ## C1069　家庭采购大件比选 · Major purchase comparison
 
+**[加练 M009　宣传参数的测试条件一样吗 · Normalize product claims by test conditions · Practice](../fieldbook/practice-02.md#m009)**
+
+> 把[三款设备的续航宣传页]还原成负载、亮度、环境与停止条件表。圈出同口径项目，再问商家补缺失数据。
+
+> Normalize [battery-life claims] by load, brightness, environment and stopping rule. Compare matched tests and draft questions for missing conditions.
+
+**[加练 M007　大包装到底有没有省钱 · Compare usable cost rather than pack size · Practice](../fieldbook/practice-02.md#m007)**
+
+> 按[包装规格、净含量、使用速度与保质期]折算每次实际可用成本。区分标价便宜、单价低和用不完的损耗。
+
+> Use [pack sizes, usable quantity, consumption and shelf life] to compare cost per use, including likely waste.
+
 [经典 20　选购比较 · Product comparisons](../../GUIDE.md#f20)
 
 **原课词卡 · Related vocabulary**　[对比表 · Comparison table](../atlas-02.md#ko5-2)　/　[验收标准 · Acceptance criteria](../atlas-13.md#k05-09)
@@ -438,6 +450,12 @@ Individual preferences may differ from shared commitments. For Hobby exploration
 <a id="c1078"></a>
 
 ## C1078　轮班家庭日程协调 · Shift-worker family calendar
+
+**[加练 M020　轮班家庭的安静时间 · Protect quiet hours in rotating shifts · Practice](../fieldbook/practice-03.md#m020)**
+
+> 从[轮班表]找睡眠与家务冲突的时段，给出两种轮换办法，同时保留双方不可动的时间。
+
+> Find sleep and chore clashes in [shift plans]. Offer two rotations while preserving fixed availability.
 
 [45.02　家庭作息与接送表 · Family routines and school runs](../../workbook/studio-45.md#t45-02)
 

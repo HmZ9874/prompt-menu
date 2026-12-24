@@ -313,6 +313,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 212　分支叙事与视觉小说 · Interactive fiction and visual novels
 
+**[加练 M064　多条阅读路线都能独立成篇 · Make nonlinear reading paths coherent · Practice](fieldbook/practice-11.md#m064)**
+
+> 把[可跳读章节]画成入口与依赖图。沿三条路线检查陌生指代、提前剧透和重复说明，把必要背景移到各自首次需要的位置。
+
+> Map entry points and dependencies in [nonlinear chapters]. Test three paths for unexplained references, spoilers and repeated setup. Place context where first needed.
+
 **交付 · Deliverable**　多结局脚本和可玩路径图 · Branching script and playable paths
 
 20 个技能分区 · units　/　31 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f10)

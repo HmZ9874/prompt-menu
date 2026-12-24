@@ -134,6 +134,12 @@ Use net usable area to produce this evidence — measured plan. Use scale refere
 
 ### 90.04　使用者与邻接 · Adjacencies
 
+**[加练 M133　房间相邻与必须隔离的关系 · Translate adjacency into a room plan · Practice](fieldbook/practice-23.md#m133)**
+
+> 把[空间需求]改为必须相邻、尽量靠近、不能直接连通三类矩阵。比较两种平面草图，逐条指出违反哪项使用要求。
+
+> Turn [room brief] into required, preferred and forbidden adjacencies. Compare two plans and trace each conflict to a stated need.
+
 **作业 · Evidence**　功能关系表 · adjacency table
 
 用“邻接矩阵”完成功能关系表，再用“开放式提问”指出一处需要复查的决定。
@@ -171,6 +177,12 @@ Use section drawing to produce this evidence — room section. Use countertop he
 <a id="s07"></a>
 
 ### 90.07　视线与可见性 · Sightlines
+
+**[加练 M058　观众能否从不同座区看到关键动作 · Test stage blocking from audience zones · Practice](fieldbook/practice-10.md#m058)**
+
+> 按[台口、布景和走位图]从前排侧座、后排中座各走一遍视线，找关键道具被遮住的时刻，试改一次站位再复查。
+
+> Trace [stage layout and blocking] from side-front and center-back seats. Find hidden props, move one performer and recheck visibility.
 
 **作业 · Evidence**　满座视线图 · sightline study
 

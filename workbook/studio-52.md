@@ -302,6 +302,12 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 
 ## 52.05　贷款报价与总成本对照 · Loan quote comparisons
 
+**[加练 M012　租用与买断的费用分界 · Find a rental break-even point · Practice](fieldbook/practice-02.md#m012)**
+
+> 按[两张报价]列固定费、使用费、退还条件和缺项，比较不同使用月数下总成本何时换序。
+
+> Break [two offers] into fixed and variable fees, returns and unknowns. Find where total costs change order across durations.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C833　住房贷款报价拆解 · Mortgage offer comparison](prompts/cases-23.md#c833)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c833)

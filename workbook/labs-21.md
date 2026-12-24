@@ -350,6 +350,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 353　遥感与土地变化研究 · Remote sensing
 
+**[加练 M109　同一片地颜色变了是不是变化 · Check apparent changes in satellite images · Practice](fieldbook/practice-19.md#m109)**
+
+> 对齐[两期影像的日期、波段和分辨率]，先标云影、季节和错位。用不变地物复核后再列可能变化的区域。
+
+> Compare [two image dates, bands and resolution]. Mask cloud, seasonal and alignment issues. Verify stable landmarks before listing possible changes.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C1046　海滩侵蚀与岸线变化 · Coastal erosion observation](prompts/cases-38.md#c1046)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1046)
@@ -652,6 +658,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l356"></a>
 
 ## 356　营销效果与因果分析 · Marketing effectiveness
+
+**[加练 M146　新广告抢走旧渠道了吗 · Check channel cannibalization · Practice](fieldbook/practice-25.md#m146)**
+
+> 针对[新旧渠道上线前后数据]区分总量增量、来源迁移和重复归因，设计能识别替代效应的留出比较。
+
+> Use [before and after channel data] to separate net growth, migration and duplicated credit. Propose a holdout comparison for substitution.
 
 **交付 · Deliverable**　对照设计、增量估计与局限说明 · Comparison design, lift and limitations
 

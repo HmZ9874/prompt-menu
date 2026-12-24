@@ -788,6 +788,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 381　退货与逆向物流 · Reverse logistics
 
+**[加练 M121　多件套只退其中一件 · Trace a partial bundle return · Practice](fieldbook/practice-21.md#m121)**
+
+> 按[套装明细和退回规则]追踪主体、赠品、组合折扣和运费。列整套退与缺件退的不同结果，不替商家补未写的规则。
+
+> Apply [bundle return terms] to main items, gifts, discounts and shipping. Compare complete and incomplete returns without inventing policy.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C777　全渠道门店自提与退换 · Omnichannel returns](prompts/cases-19.md#c777)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c777)
@@ -1184,6 +1190,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l385"></a>
 
 ## 385　备件与维修网点管理 · Service parts network
+
+**[加练 M008　配件能不能互相替用 · Check accessory compatibility · Practice](fieldbook/practice-02.md#m008)**
+
+> 从[主机铭牌和配件规格]分开核对接口形状、协议、代际、尺寸和功能限制。列出能接上但缺功能的组合，缺原厂资料就标未知。
+
+> Compare [device and accessory sheets] for connector, protocol, generation, fit and functions. Flag physical fits with missing features and unverified combinations.
 
 **交付 · Deliverable**　配件兼容清单、库存与调拨规则 · Compatibility, stock and transfer rules
 

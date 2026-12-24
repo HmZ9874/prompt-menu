@@ -478,6 +478,12 @@ Collaboration can put access and versions out of sync. For Inbox and task workfl
 
 ## C1171　跨时区日历与预约协调 · Cross-zone scheduling
 
+**[加练 M023　远程团队跨夏令时开会 · Schedule through clock changes · Practice](../fieldbook/practice-04.md#m023)**
+
+> 按[地点、日期和本地工作时间]分别计算换时前后两周的重叠时段，写明以哪个地区时钟为准。
+
+> Compare overlap before and after clock changes using [places, dates and hours]. State which local clock anchors the meeting.
+
 [300　远程团队协作与知识传承 · Remote team knowledge transfer](../../workbook/labs-17.md#l300)
 
 **原课词卡 · Related vocabulary**　[异步决策记录 · Async decision record](../labs-17.md#l300)

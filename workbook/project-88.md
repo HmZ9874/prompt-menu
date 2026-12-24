@@ -171,6 +171,12 @@ Use missingness pattern to produce this evidence — blank vs zero. Use imputati
 
 ### 88.07　关联与重复 · Join multiplicity
 
+**[加练 M028　为什么两张表一连接金额就翻倍 · Explain totals inflated by joins · Practice](fieldbook/practice-05.md#m028)**
+
+> 用[两份匿名明细]列连接键的出现次数。预测每个键会展开几行，指出金额重复来自哪一边，再核对汇总前后结果。
+
+> Profile key counts in [two tables]. Predict rows per key, identify duplicated amounts and reconcile totals before and after aggregation.
+
 **作业 · Evidence**　关联前后行数 · join counts
 
 用“外键约束”完成关联前后行数，再用“多对多”指出一处需要复查的决定。
@@ -221,6 +227,12 @@ Use SUM to produce this evidence — duration distribution. Use RANK.EQ to flag 
 
 ### 88.11　比率和分母 · Rates and bases
 
+**[加练 M029　透视表里的百分比到底除以什么 · Trace pivot table denominators · Practice](fieldbook/practice-05.md#m029)**
+
+> 为[同一份明细]分别做按行、按列和按总计的占比。加一个筛选条件，标哪些分母重算、哪些仍保留全量。
+
+> Compute row, column and grand-total shares from [records]. Apply a filter and show which denominators change or remain fixed.
+
 **作业 · Evidence**　借阅率分母说明 · rate denominator
 
 用“绝对变化量”完成借阅率分母说明，再用“加权平均”指出一处需要复查的决定。
@@ -232,6 +244,12 @@ Use absolute change to produce this evidence — rate denominator. Use weighted 
 <a id="s12"></a>
 
 ### 88.12　拆分与归因 · Segmentation
+
+**[加练 M093　总体趋势为什么与分组相反 · Explain Simpson’s paradox · Practice](fieldbook/practice-16.md#m093)**
+
+> 从[分组人数和成功数]计算各组与总体比例，固定组别权重重算。说明反转来自组内表现还是构成变化，不自动解释因果。
+
+> Compute group and pooled rates in [counts]. Hold group weights fixed and recompute. Separate composition from performance without assuming causation.
 
 **作业 · Evidence**　人群拆分明细 · segment breakdown
 

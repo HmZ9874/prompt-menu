@@ -302,6 +302,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 106　模型评测与回归平台 · Model evaluation platform
 
+**[加练 M154　结果相同，过程有没有违反要求 · Check a tool-use trace against constraints · Practice](fieldbook/practice-26.md#m154)**
+
+> 把[模拟工具记录]与任务约定逐步对齐。分别检查最终结果、有没有多做一步、是否漏了授权与是否能从日志证明做过。
+
+> Align [simulated tool log] with the task. Score outcome, extra actions, missing approval and whether the log proves execution separately.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C574　评测集污染与近重复检查 · Evaluation data overlap audit](prompts/cases-04.md#c574)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c574)
@@ -487,6 +493,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l108"></a>
 
 ## 108　企业知识问答与引用审计 · Enterprise retrieval and citation audit
+
+**[加练 M150　引用支持的是整句话还是半句话 · Audit citation support at claim level · Practice](fieldbook/practice-26.md#m150)**
+
+> 把[带引用的回答]拆成最小事实，每个事实指向原文短段，分充分支持、仅部分相关、相反和无证据。只改过度延伸的部分。
+
+> Split [cited answer] into atomic claims. Map each to a passage as supported, partial, contradicted or absent. Revise only overreach.
 
 **交付 · Deliverable**　按权限检索的问答库与引文抽检 · Access-aware answers and citation audit
 
@@ -1113,6 +1125,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 115　垂直搜索引擎 · Domain search engine
 
+**[加练 M152　搜索要找一个答案还是尽量不漏 · Evaluate different search goals · Practice](fieldbook/practice-26.md#m152)**
+
+> 把[查询和人工相关性标签]分成唯一答案、多个合格结果与全面搜集三类。分别检查首个正确位置、前几条质量与漏检项。
+
+> Group [queries and relevance labels] by single answer, acceptable options or exhaustive search. Measure first hit, top results and omissions separately.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C546　垂直资源导航与收录平台 · Curated resource directory](prompts/cases-02.md#c546)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c546)
@@ -1300,6 +1318,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l117"></a>
 
 ## 117　实时语音助手 · Real-time voice assistant
+
+**[加练 M172　语音助手被打断后接着说 · Resume after interruption · Practice](fieldbook/practice-29.md#m172)**
+
+> 根据[对话时间线]标用户插话处、系统已经播出的词和取消的动作，写恢复时的一句最短确认。
+
+> Use [turn timeline] to mark interruptions, spoken words and canceled actions. Draft the shortest confirmation to resume.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

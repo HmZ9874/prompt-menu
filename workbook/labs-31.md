@@ -345,6 +345,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 479　社区议事与参与式预算 · Participatory budgeting
 
+**[加练 M130　预算内怎样兼顾小群体项目 · Compare participatory budget rules · Practice](fieldbook/practice-23.md#m130)**
+
+> 给[匿名投票、项目成本和总预算]分别按得票顺序和给定分摊规则选项目。算剩余预算与未获任何入选项目的人数。
+
+> Compare vote ordering with a supplied cost-sharing rule on [votes, costs and budget]. Count unused funds and voters with no selected choice.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C984　住宅业主共同维修决策 · Shared property repairs](prompts/cases-33.md#c984)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c984)
@@ -545,6 +551,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l481"></a>
 
 ## 481　政务办事指南再设计 · Public service navigation
+
+**[加练 M136　线上办事说明写给第一次办理的人 · Write for first-time applicants · Practice](fieldbook/practice-23.md#m136)**
+
+> 用[已公布的指南]整理顺序、受理渠道、补正和咨询路径，未写出的要求只列为待问。
+
+> Extract order, channels, corrections and contacts from [published guide]. List unstated requirements only as questions.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
@@ -1400,6 +1412,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l489"></a>
 
 ## 489　辅助技术共同评测 · Assistive technology evaluation
+
+**[加练 M137　用开关扫描怎样少按几次 · Reduce steps in switch scanning · Practice](fieldbook/practice-24.md#m137)**
+
+> 根据[选项频率和扫描顺序]比较逐项、分组和行列扫描的平均选择次数。把误选撤回步骤也算进去。
+
+> Compare linear, grouped and row-column scanning using [frequencies and order]. Count actions including error recovery.
 
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 

@@ -559,6 +559,12 @@ Score tone and action separately. An association with positivity cannot establis
 
 ## 25.10　中英互译与语气调整 · Chinese–English translation and tone
 
+**[加练 M067　称呼和敬语随关系变化 · Choose forms of address by relationship · Practice](fieldbook/practice-12.md#m067)**
+
+> 把[同一请求]分别写给熟人、上级和第一次见面的客户。逐处解释称谓、敬语和请求强度，保持事实和期限不变。
+
+> Rewrite [request] for a friend, supervisor and new client. Explain address, honorifics and request strength without changing facts or deadlines.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](25.md#zh-25-10) · [Original EN](25.md#en-25-10)　/　[课程对读 · Courses](#courses)
 
 **本地化 · Localization**　让产品适应目标市场习惯的调整。 Adapting content to local conventions.
@@ -609,6 +615,12 @@ Separate sense, register and cultural cues. Literary results need fresh checks f
 <a id="t25-11"></a>
 
 ## 25.11　多语种术语表与译文审校 · Multilingual glossaries and QA
+
+**[加练 M072　译名首现与简称 · Introduce translated names consistently · Practice](fieldbook/practice-12.md#m072)**
+
+> 给[长译稿]检查全称首次出现和简称启用时点，列出章节独立阅读时需要补回的全称。
+
+> Check [translation] for first use of names and abbreviations. Identify full names needed in standalone chapters.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](25.md#zh-25-11) · [Original EN](25.md#en-25-11)　/　[课程对读 · Courses](#courses)
 
@@ -864,6 +876,12 @@ Score tone and action separately. An association with positivity cannot establis
 <a id="t25-16"></a>
 
 ## 25.16　汉语学习与识字 · Learning Chinese and literacy
+
+**[加练 M069　部首、笔顺与字形规范 · Compare stroke order conventions · Practice](fieldbook/practice-12.md#m069)**
+
+> 对照[两份指定地区笔顺资料]给同一字逐笔编号，找首次分歧，分开呈现字形差异和书写顺序差异。
+
+> Compare [two regional stroke guides] stroke by stroke. Identify the first divergence and distinguish shape differences from order differences.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](25.md#zh-25-16) · [Original EN](25.md#en-25-16)　/　[课程对读 · Courses](#courses)
 

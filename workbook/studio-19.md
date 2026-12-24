@@ -190,6 +190,12 @@ Map timing and space. An exhibition account cannot establish a uniform visitor r
 
 ## 19.03　舞蹈编排与队形 · Choreography and formations
 
+**[加练 M165　群舞谱中的朝向与换位 · Translate movement notation into blocking · Practice](fieldbook/practice-28.md#m165)**
+
+> 按[授权舞谱和符号表]先固定舞者自身与观众的左右，逐拍段写朝向、支撑脚和空间路径。标出仅靠谱面无法确定的动作质感。
+
+> Use [authorized notation and legend] to align performer and audience perspectives. Trace facing, support and floor paths. Flag qualities the notation leaves open.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](19.md#zh-19-03) · [Original EN](19.md#en-19-03)　/　[课程对读 · Courses](#courses)
 
 **队形 · Formation**　舞者相对位置构成的整体图案。 The overall pattern created by dancers’ relative positions.

@@ -505,6 +505,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 141　离线优先应用 · Offline-first applications
 
+**[加练 M044　离线编辑重新联网 · Reconcile offline changes · Practice](fieldbook/practice-07.md#m044)**
+
+> 比较[本地和服务端版本]，逐字段保留共同修改、单侧修改和冲突，写需要人选的最少问题。
+
+> Compare [local and server revisions] field by field and flag shared, one-sided and conflicting edits. Ask only necessary questions.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C553　可安装的离线网页应用 · Installable web app](prompts/cases-02.md#c553)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c553)
@@ -799,6 +805,12 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l144"></a>
 
 ## 144　预约排班平台 · Booking platforms
+
+**[加练 M040　多人同时抢最后一个名额 · Explain competing reservations · Practice](fieldbook/practice-07.md#m040)**
+
+> 用[预约时间线]模拟两人同时选最后一位、一人支付超时。标明何时占位、释放、确认，给双方各写一版可见状态。
+
+> Simulate two people claiming the last slot in [timeline] and one timeout. Mark hold, release and confirmation and show each person’s view.
 
 **交付 · Deliverable**　时段预订、候补、取消与冲突测试 · Slots, waiting list, cancellation and conflict tests
 
