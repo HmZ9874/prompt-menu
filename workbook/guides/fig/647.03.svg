@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">并联系统 · Parallel system</title><desc id="desc">A/B → Either · 只保留一条正常路径再判断 · Test with one working path</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">647.03</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">并联系统</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Parallel system</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">A/B → Either</text>
+<path d="M55 166H198V141H397V191H198V166 M397 166H457" stroke="#122e43" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268 126h67v30h-67Z" stroke="#006d65" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301" y="148" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="19" fill="#006d65">A</text>
+<path d="M268 176h67v30h-67Z" stroke="#006d65" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301" y="198" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="19" fill="#006d65">B</text>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">只保留一条正常路径再判断</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Test with one working path</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">所列支路中任一成功即可</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Any one branch suffices</text>
+</svg>

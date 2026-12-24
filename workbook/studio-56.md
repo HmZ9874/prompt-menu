@@ -496,6 +496,12 @@ Treat synthetic failures as hypotheses for user testing. Simulations cannot stan
 
 ## 56.09　易读版与低识字门槛表达 · Easy-read communication
 
+**[加练 B19　把任务改成一次只看一步 · Single-step task guidance · Practice](guides/PRACTICE.md#b19)**
+
+> 把[复杂任务]改成每次只出现一个动作的引导。每步给一个完成信号、暂停点和回来后第一句提示。
+
+> Guide [complex task] one action at a time. Give each step a completion cue, pause point and resumption prompt.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](56.md#zh-56-09) · [Original EN](56.md#en-56-09)　/　[课程对读 · Courses](#courses)
 
 **短句改写 · Short sentence rewrite**　把长句拆成简单句。 Breaking long sentences into simple ones.

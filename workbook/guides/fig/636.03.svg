@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">毛尺寸 · Cut size</title><desc id="desc">10+2 → 12 · 计算两边各加一厘米的裁片 · Add one centimeter on both sides</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">636.03</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">毛尺寸</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Cut size</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">10 + 1 + 1 = 12 cm</text>
+<path d="M67 128h384v77h-384Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="68" y="129" width="31" height="75" rx="0" fill="#fae3be"/>
+<rect x="419" y="129" width="31" height="75" rx="0" fill="#fae3be"/>
+<path d="M99 128V205M419 128V205" stroke="#ba4a09" stroke-width="2" stroke-dasharray="5 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="83" y="175" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">1</text>
+<text x="259" y="175" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">10 cm</text>
+<text x="435" y="175" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">1</text>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">计算两边各加一厘米的裁片</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Add one centimeter on both sides</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">裁下时包含缝份的尺度</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Size before seams are sewn</text>
+</svg>

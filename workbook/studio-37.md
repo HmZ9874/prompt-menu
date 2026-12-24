@@ -186,6 +186,12 @@ Treat synthetic failures as hypotheses for user testing. Simulations cannot stan
 
 ## 37.03　关键任务流程与线框图 · Task flows and wireframes
 
+**[加练 B07　草图转交互状态 · Wireframes to interaction states · Practice](guides/PRACTICE.md#b07)**
+
+> 根据[手绘网页]给每个控件编号。写出点击后的内容、返回位置、加载中、空白和失败状态，未知流程先提问。
+
+> Number the controls in [sketch]. Define click results, return locations, loading, empty and failure states. Ask about unknown flows.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](37.md#zh-37-03) · [Original EN](37.md#en-37-03)　/　[课程对读 · Courses](#courses)
 
 **关键用户路径 · Critical user journey**　用户最常且必须成功完成的任务路线。 The most frequent task route that must succeed.

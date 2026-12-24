@@ -8,6 +8,8 @@
 
 **从你想做的事出发，学会把要求说清楚。**
 
+**[我不知道专业术语，从这里开始](workbook/guides/START.md)**　·　[604–673　70 个新分区](workbook/guides/README.md)　·　[674 张双语图解卡](workbook/guides/TERMS.md)　·　[20 条旧课加练](workbook/guides/PRACTICE.md)
+
 **[532–603　怎样把需求写成提示词](workbook/prompts/README.md)**　·　[72 个分区，743 张双语术语卡](workbook/prompts/TERMS.md)　·　[613 条旧课加练](workbook/prompts/CASES.md)　·　[检查手指与遮挡](workbook/prompts/534.md#t03)
 
 **[91–531 项目工作室 · 441 个新项目](workbook/LABS.md)**　·　[AI 插画系列](workbook/labs-01.md#l091)　·　[组装提示词](workbook/LABS.md#offline)　·　[4,059 张图解卡](workbook/LAB-INDEX.md)　·　[课程与研究](workbook/LAB-RESEARCH.md)
@@ -130,6 +132,8 @@
 # Prompt Menu
 
 **Start with something you want to do. Learn what details a specialist would ask about.**
+
+**[I don’t know the term](workbook/guides/START.md)**　·　[604–673　70 new lessons](workbook/guides/README.md)　·　[674 illustrated cards](workbook/guides/TERMS.md)　·　[20 practice cases](workbook/guides/PRACTICE.md)
 
 **[532–603　Prompt writing in 72 lessons](workbook/prompts/README.md)**　·　[743 bilingual term cards](workbook/prompts/TERMS.md)　·　[613 new exercises](workbook/prompts/CASES.md)　·　[Check fingers and occlusion](workbook/prompts/534.md#t03)
 

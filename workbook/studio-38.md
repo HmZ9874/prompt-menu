@@ -549,6 +549,12 @@ Group related variants in the same split. Rewording alone cannot ensure independ
 
 ## 38.10　回归分析与因果推断 · Regression and causal analysis
 
+**[加练 B13　因果图与变量选择 · Causal diagrams and variable selection · Practice](guides/PRACTICE.md#b13)**
+
+> 针对[研究问题]画两种可能的因果图，逐条注明箭头依据。比较同一变量在不同假设下适不适合作为控制项。
+
+> Draw two causal diagrams for [question]. State the basis for each arrow and compare whether the same variable should be controlled under each assumption.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](38.md#zh-38-10) · [Original EN](38.md#en-38-10)　/　[课程对读 · Courses](#courses)
 
 **混杂变量 · Confounding variable**　同时影响处理组和结果的外部因素。 An external factor affecting both treatment and outcome.

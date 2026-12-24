@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">简单效应 · Simple effect</title><desc id="desc">A₂−A₁ → +3 · 在同一布局下比较两条文案 · Compare both wordings within one layout</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">646.05</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">简单效应</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Simple effect</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">A₂−A₁ → +3</text>
+<text x="80" y="154" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">A</text>
+<path d="M118 129h96v35h-96Z" stroke="#006d65" stroke-width="2" fill="#c8eae4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166" y="154" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">10</text>
+<path d="M222 129h96v35h-96Z" stroke="#006d65" stroke-width="2" fill="#c8eae4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="154" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">13</text>
+<text x="355" y="154" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#ba4a09">+3</text>
+<text x="80" y="197" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">B</text>
+<path d="M118 172h96v35h-96Z" stroke="#006d65" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166" y="197" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">10</text>
+<path d="M222 172h96v35h-96Z" stroke="#006d65" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="197" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="21" fill="#122e43">8</text>
+<text x="355" y="197" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#ba4a09">−2</text>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">在同一布局下比较两条文案</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Compare both wordings within one layout</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">固定另一个因素时的差异</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Difference at a fixed level of another factor</text>
+</svg>

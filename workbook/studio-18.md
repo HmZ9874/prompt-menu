@@ -292,6 +292,12 @@ Separate ensemble coherence from wearer preference. Comfort requires individual 
 
 ## 18.05　版型、尺码与试穿记录 · Fit and sizing notes
 
+**[加练 B16　跨品牌尺码与版型对照 · Cross-brand garment fit · Practice](guides/PRACTICE.md#b16)**
+
+> 对齐[两张尺码表和我合身的旧衣尺寸]，分别标人体尺寸、成衣尺寸、测量位置与宽松量。不能直接换算的项目单列。
+
+> Align [size charts and a garment that fits]. Separate body and finished measurements, measuring points and ease. Flag incompatible values.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](18.md#zh-18-05) · [Original EN](18.md#en-18-05)　/　[课程对读 · Courses](#courses)
 
 **围度 · Body measurement**　用软尺量出的胸腰臀等关键尺寸。 Key body sizes taken with a soft tape measure.

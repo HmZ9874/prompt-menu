@@ -137,6 +137,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 25.02　发音、重音与跟读 · Pronunciation, stress and shadowing
 
+**[加练 B10　声调变化与音标对齐 · Tone changes and phonetic alignment · Practice](guides/PRACTICE.md#b10)**
+
+> 把[授权录音和逐字稿]逐音节对齐，分列词典读音、实际听到的读音和听不清的部分，不凭文字猜发音。
+
+> Align [recording and transcript] by syllable. Separate dictionary sounds, observed pronunciation and unclear portions.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C872　发音辨识与口语反馈语料 · Pronunciation coaching corpus](prompts/cases-25.md#c872)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c872)

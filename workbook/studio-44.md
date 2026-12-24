@@ -341,6 +341,12 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 
 ## 44.06　食材替代与口味调整 · Ingredient substitutions
 
+**[加练 B15　只用现有食材做替换 · Substituting by culinary function · Practice](guides/PRACTICE.md#b15)**
+
+> 对[菜谱和现有食材]逐项说明原料承担的作用，再提出能代替哪些功能、会改变哪些口感。没有把握的地方标出。
+
+> For [recipe and pantry], identify each ingredient’s function. Suggest substitutions, note texture trade-offs and flag unknowns.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-06) · [Original EN](44.md#en-44-06)　/　[课程对读 · Courses](#courses)
 
 **食材功能替代 · Functional ingredient substitution**　按原料在菜里的作用寻找替代品。 Choosing a substitute by its role in the recipe.

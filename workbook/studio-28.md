@@ -522,6 +522,12 @@ Interpret supplied classroom graphs and separate observation from mechanism. Mod
 
 ## 28.09　天文观测与星图 · Astronomy and sky maps
 
+**[加练 B11　月相、日食与月食的视角 · Moon phases and eclipses · Practice](guides/PRACTICE.md#b11)**
+
+> 把[天体位置图]分成俯视图和地面所见两栏，标明光照方向、观察位置与遮挡，指出示意图中未按比例的部分。
+
+> Show [orbital diagram] from above and from the ground. Label light, observer and occlusion, and mark departures from scale.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-09) · [Original EN](28.md#en-28-09)　/　[课程对读 · Courses](#courses)
 
 **赤纬 · Declination**　天体在天球上的南北角坐标。 North-south angular coordinate on the celestial sphere.

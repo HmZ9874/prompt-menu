@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">顶点占份 · Corner contribution</title><desc id="desc">8×⅛ → 1 · 列出八个角点的合计贡献 · Sum the eight corner shares</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">642.05</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">顶点占份</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Corner contribution</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">8 × ⅛ = 1</text>
+<path d="M197 148h88v58h-88Z M197 148l38 -22h88l-38 22 M323 126v58l-38 22" stroke="#006d65" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 206l38 -22h88 M235 184v-58" stroke="#37566b" stroke-width="1" stroke-dasharray="5 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="197" cy="148" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="235" cy="126" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="197" cy="206" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="235" cy="184" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="285" cy="148" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="323" cy="126" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="285" cy="206" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="323" cy="184" r="4" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">列出八个角点的合计贡献</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Sum the eight corner shares</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">立方晶胞一个角点计八分之一</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">One eighth per corner in a cubic cell</text>
+</svg>

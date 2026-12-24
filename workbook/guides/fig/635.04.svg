@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">空格 · Empty cell</title><desc id="desc">Blank → 0 · 用圆点表示空位 · Mark blanks with dots</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">635.04</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">空格</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Empty cell</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">4 − 1 = 3</text>
+<path d="M56 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="168" r="15" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="77" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M99 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120" cy="168" r="15" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="120" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M142 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="206" cy="168" r="15" stroke="#006d65" fill="#006d65" stroke-width="2"/>
+<circle cx="206" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M298 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="319" cy="168" r="15" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="319" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M341 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="362" cy="168" r="15" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<circle cx="362" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M384 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427 147h42v42h-42Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="448" cy="168" r="15" stroke="#006d65" fill="#006d65" stroke-width="2"/>
+<circle cx="448" cy="168" r="5" stroke="white" fill="white" stroke-width="2"/>
+<path d="M241 167H281M273 161L281 167L273 173" stroke="#006d65" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">用圆点表示空位</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Mark blanks with dots</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">无需放置材料的位置</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Position requiring no bead</text>
+</svg>

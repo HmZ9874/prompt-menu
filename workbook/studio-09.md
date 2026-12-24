@@ -187,6 +187,12 @@ Preserve the original question before decomposition. Submitters need not represe
 
 ## 09.03　追溯原始出处 · Tracing original sources
 
+**[加练 B12　多篇报道是否同源 · Source independence · Practice](guides/PRACTICE.md#b12)**
+
+> 追踪[几篇报道]中同一句话最初来自哪里，画出采访、通稿和转引的关系。把独立证据数与转载篇数分开。
+
+> Trace a claim through [articles], interviews and press releases. Map the reuse chain and count independent sources separately from reprints.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](09.md#zh-09-03) · [Original EN](09.md#en-09-03)　/　[课程对读 · Courses](#courses)
 
 **一手来源 · Primary source**　直接产生信息的原始文件或当事人。 The original document or person who created it.

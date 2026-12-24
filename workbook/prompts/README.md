@@ -2,6 +2,8 @@
 
 [首页 · Home](../../README.md)　/　[按术语检索 · Terms](TERMS.md)　/　[旧课的 613 个场景 · Cases](CASES.md)　/　[708 个例子对照表 · Crosswalk](MAP.md)
 
+[我不知道专业术语 · Start in plain language](../guides/START.md)　/　[604–673　新课 · Next lessons](../guides/README.md)　/　[674 张图解 · Cards](../guides/TERMS.md)
+
 **72 个分区，743 张双语术语卡。** 先按问题选课，再选一个会改变结果的词。复制一档提示词，把方括号里的文字换成自己的材料。还拿不准时，试试同一张卡上的检查方法。
 
 **72 lessons and 743 bilingual term cards.** Find your question, choose a term that will change the answer, then copy a prompt and replace the bracketed text. Each card includes a check and the reason for it.

@@ -862,6 +862,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 409　多代与无障碍旅行 · Accessible family travel
 
+**[加练 B17　旅行行李的多约束取舍 · Packing across itinerary constraints · Practice](guides/PRACTICE.md#b17)**
+
+> 按[天气、活动、洗衣日和行李限额]排每天物品。找出只用一次的大件，比较替换、复用和删掉后哪一天会缺东西。
+
+> Allocate items across [weather, activities, laundry and baggage limits]. Test substitutions and identify dates that would lose coverage.
+
 **交付 · Deliverable**　行程、交通衔接与替代路线 · Itinerary, transfers and fallback routes
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)

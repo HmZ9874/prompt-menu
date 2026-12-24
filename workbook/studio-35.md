@@ -185,6 +185,12 @@ Ask separately about operations, programme and experience. A destination event d
 
 ## 35.03　会场座位与人流动线 · Seating and circulation
 
+**[加练 B18　宴席座次与关系约束 · Seating under social constraints · Practice](guides/PRACTICE.md#b18)**
+
+> 按[匿名来宾关系和桌型]先排必须同桌、需要分开与方便出入的条件，再给两版座次，说明哪项偏好暂时无法满足。
+
+> Use [anonymized guest relations and tables] to respect must-sit, separation and access constraints. Provide two plans and name unmet preferences.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](35.md#zh-35-03) · [Original EN](35.md#en-35-03)　/　[课程对读 · Courses](#courses)
 
 **动线 · Guest flow**　宾客从入口到各功能区的行走路径。 The walking path guests follow from entry to each area.

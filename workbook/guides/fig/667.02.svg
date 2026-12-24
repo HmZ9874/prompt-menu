@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">目标球 · Object ball</title><desc id="desc">Object → O · 标出目标球和目的袋口 · Identify the object ball and target pocket</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">667.02</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">目标球</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Object ball</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">O</text>
+<path d="M65 194L200 160H450" stroke="#006d65" stroke-width="2" stroke-dasharray="5 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 160H447M436 154L447 160L436 166" stroke="#37566b" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86" cy="189" r="28" stroke="#006d65" fill="white" stroke-width="3"/>
+<circle cx="86" cy="189" r="2" stroke="#006d65" fill="#006d65" stroke-width="2"/>
+<circle cx="200" cy="160" r="28" stroke="#006d65" fill="none" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="200" cy="160" r="2" stroke="#006d65" fill="#006d65" stroke-width="2"/>
+<circle cx="256" cy="160" r="28" stroke="#ba4a09" fill="#aedbd2" stroke-width="3"/>
+<circle cx="256" cy="160" r="2" stroke="#ba4a09" fill="#ba4a09" stroke-width="2"/>
+<path d="M200 160 H256" stroke="#37566b" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121" y="206" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="18" fill="#122e43">C</text>
+<text x="187" y="208" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="18" fill="#122e43">C′</text>
+<text x="250" y="208" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="18" fill="#122e43">O</text>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">标出目标球和目的袋口</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Identify the object ball and target pocket</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">计划首先碰撞的球</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Ball intended for first contact</text>
+</svg>

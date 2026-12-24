@@ -188,6 +188,12 @@ Keep the exact edits. Teacher revision alone cannot establish learning. Which pa
 
 ## 26.03　分层教案设计 · Differentiated lesson plans
 
+**[加练 B09　逐步撤掉辅助 · Fading instructional support · Practice](guides/PRACTICE.md#b09)**
+
+> 将[完整范例]变成先填一步、再填半题、最后独立完成的练习。只撤掉我已经掌握的帮助，注明退回条件。
+
+> Turn [worked example] into a one-gap exercise, a partial solution and independent practice. Fade only mastered support and define a fallback.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-03) · [Original EN](26.md#en-26-03)　/　[课程对读 · Courses](#courses)
 
 **分层任务 · Differentiated tasks**　同一知识点按能力水平设计的不同难度练习。 Exercises at varying difficulty levels for the same concept.

@@ -1163,6 +1163,12 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 487　无障碍会议与活动 · Accessible events
 
+**[加练 B20　现场沟通失灵时的替代通道 · Switching communication channels · Practice](guides/PRACTICE.md#b20)**
+
+> 模拟[活动]中字幕延迟、看不见投影或临时听不清的情形。给主持人切换方式、补回遗漏内容和确认参与者跟上的话术。
+
+> Simulate caption delays, a hidden screen or inaudible speech at [event]. Script a channel switch, recap and participation check.
+
 **情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
 
 **[C743　剧场前台与观众服务 · Theatre front of house](prompts/cases-16.md#c743)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c743)

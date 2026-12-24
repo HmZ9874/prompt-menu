@@ -348,6 +348,12 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 04.03　错题诊断与再练习 · Mistake analysis and retry sets
 
+**[加练 B08　通过对照题定位误解 · Diagnosing misconceptions with paired problems · Practice](guides/PRACTICE.md#b08)**
+
+> 看[我的错误解答]，先列两种可能错因。设计一道能区分二者的短题，等我回答后再给有针对性的解释。
+
+> Infer two plausible misconceptions from [my attempt]. Give a short diagnostic question that separates them and wait before explaining.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](04.md#zh-04-03) · [Original EN](04.md#en-04-03)　/　[课程对读 · Courses](#courses)
 
 **错题归因 · Error attribution**　判断错误属于知识盲区还是粗心。 Whether the mistake is a knowledge gap or carelessness.

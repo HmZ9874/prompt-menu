@@ -2,6 +2,8 @@
 
 # 841 个任务 · 841 practical tasks
 
+[我不知道专业术语 · Start in plain language](guides/START.md)　/　[604–673　新课 · Next lessons](guides/README.md)　/　[674 张图解 · Cards](guides/TERMS.md)
+
 [532–603　双语提示词 · Prompt writing](prompts/README.md)　/　[术语图解 · Terms](prompts/TERMS.md)　/　[613 条加练 · Extra cases](prompts/CASES.md)
 
 **[91–531 项目工作室 · 441 new studios](LABS.md)**　·　[交互式提示词菜单 · Prompt builder](LABS.md#offline)　·　[分区与图解词库 · Illustrated terms](LAB-INDEX.md)　·　[34 组研究导读 · Seminars](LAB-RESEARCH.md)

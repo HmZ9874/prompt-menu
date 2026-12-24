@@ -85,6 +85,12 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 08.01　让 AI 反问并帮我选 · Guided prompting through questions
 
+**[加练 B01　用二选一找出审美偏好 · Preference elicitation by comparison · Practice](guides/PRACTICE.md#b01)**
+
+> 我说不清[想要的感觉]。每轮给两个只差一个特征的选项。三轮后总结我的选择，再用一个反例让我纠正。
+
+> I struggle to describe [look]. Offer pairs differing in one feature. After three choices summarize my preferences and test a counterexample.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-01) · [Original EN](08.md#en-08-01)　/　[课程对读 · Courses](#courses)
 
 **澄清式提问 · Clarifying questions**　让 AI 先反问再作答的指令。 Instructing the AI to ask before answering.
@@ -348,6 +354,12 @@ Test independent transfer without AI separately from prompt quality. Which part 
 
 ## 08.06　用示例和反例描述标准 · Examples and counterexamples
 
+**[加练 B02　把形容词变成可调参数 · Turning adjectives into adjustable settings · Practice](guides/PRACTICE.md#b02)**
+
+> 把[高级但别太冷]拆成能看见的变化。各写轻、中、强三档，每次只改一项，让我说哪里过头了。
+
+> Translate [polished but warm] into observable changes. Vary one feature across three levels and ask where it goes too far.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-06) · [Original EN](08.md#en-08-06)　/　[课程对读 · Courses](#courses)
 
 **对照示例 · Contrastive examples**　用正确和错误样例界定标准。 Setting standards with correct and wrong examples.
@@ -552,6 +564,12 @@ Test independent transfer without AI separately from prompt quality. Which part 
 
 ## 08.10　对比两版结果与修改 · Comparing and revising outputs
 
+**[加练 B04　拼合多个版本中的优点 · Combining selected parts of drafts · Practice](guides/PRACTICE.md#b04)**
+
+> 从[三稿]取甲的开头、乙的论证、丙的例子。逐段标来源，修好接口，列出拼接后新增的矛盾。
+
+> Use the opening of A, argument of B and examples of C from [three drafts]. Track each source and flag contradictions introduced by the merge.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-10) · [Original EN](08.md#en-08-10)　/　[课程对读 · Courses](#courses)
 
 **差异比对 · Diff comparison**　逐条对比两版输出的改动。 Comparing two outputs change by change.
@@ -661,6 +679,18 @@ Attach one consequential revision. Cases suggest what to inspect without estimat
 <a id="t08-12"></a>
 
 ## 08.12　多轮对话与上下文交接 · Conversation handoffs
+
+**[加练 B03　分批发材料与收齐确认 · Multi-part input and completion checks · Practice](guides/PRACTICE.md#b03)**
+
+> 我将分批发[材料]。先回报已收编号、重复件和缺件。收到结束语且清单齐全后再分析，缺件时先问我。
+
+> As I send [files] in parts, track arrivals, duplicates and gaps. Start analysis after my closing signal and a complete manifest.
+
+**[加练 B05　长对话中的要求变更 · Tracking changed requirements · Practice](guides/PRACTICE.md#b05)**
+
+> 对[多轮聊天]逐条标明哪一轮新增、替换或撤销了什么。只把仍有效的条件写进最终提示词，保留未解决的分歧。
+
+> Trace additions, replacements and withdrawals across [conversation]. Build a final prompt from active requirements and retain unresolved disputes.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-12) · [Original EN](08.md#en-08-12)　/　[课程对读 · Courses](#courses)
 

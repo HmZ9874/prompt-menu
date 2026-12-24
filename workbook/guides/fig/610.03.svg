@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="head desc"><title id="head">栅格 · Grid</title><desc id="desc">12 → 3×4 · 把三列卡片拆成复用单元 · Split three columns into reusable cards</desc>
+<rect x="0" y="0" width="1080" height="300" rx="14" fill="#f3f7f8"/>
+<rect x="21" y="19" width="123" height="42" rx="9" fill="#122e43"/>
+<text x="82" y="48" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="middle" font-size="24" fill="white">610.03</text>
+<text x="163" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="30" fill="#122e43">栅格</text>
+<text x="1046" y="49" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="28" fill="#006d65">Grid</text>
+<rect x="22" y="80" width="477" height="142" rx="12" fill="#deeeef"/>
+<rect x="512" y="80" width="546" height="142" rx="12" fill="#ffffff"/>
+<text x="42" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#006d65">示例  /  EXAMPLE</text>
+<text x="534" y="114" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="19" fill="#9a3f0c">提示词动作  /  ASK FOR</text>
+<text x="479" y="113" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="end" font-size="19" fill="#122e43">12 → 3×4</text>
+<path d="M52 128h255v80h-255Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58" y="133" width="243" height="12" rx="3" fill="#a6cec9"/>
+<path d="M62 151h75v49h-75Z" stroke="#006d65" stroke-width="2" fill="#f6faf9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="160" width="59" height="9" rx="2" fill="#006d65"/>
+<rect x="70" y="174" width="52" height="4" rx="2" fill="#a6cec9"/>
+<rect x="70" y="183" width="58" height="4" rx="2" fill="#a6cec9"/>
+<path d="M142 151h75v49h-75Z" stroke="#006d65" stroke-width="2" fill="#f6faf9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150" y="160" width="59" height="9" rx="2" fill="#006d65"/>
+<rect x="150" y="174" width="52" height="4" rx="2" fill="#a6cec9"/>
+<rect x="150" y="183" width="58" height="4" rx="2" fill="#a6cec9"/>
+<path d="M222 151h75v49h-75Z" stroke="#006d65" stroke-width="2" fill="#f6faf9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="230" y="160" width="59" height="9" rx="2" fill="#006d65"/>
+<rect x="230" y="174" width="52" height="4" rx="2" fill="#a6cec9"/>
+<rect x="230" y="183" width="58" height="4" rx="2" fill="#a6cec9"/>
+<path d="M379 128h81v80h-81Z" stroke="#37566b" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="385" y="133" width="69" height="12" rx="3" fill="#a6cec9"/>
+<path d="M389 151h61v49h-61Z" stroke="#006d65" stroke-width="2" fill="#f6faf9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="397" y="160" width="45" height="9" rx="2" fill="#006d65"/>
+<rect x="397" y="174" width="38" height="4" rx="2" fill="#a6cec9"/>
+<rect x="397" y="183" width="44" height="4" rx="2" fill="#a6cec9"/>
+<path d="M321 166H362M352 158L363 166L352 174" stroke="#006d65" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="534" y="150" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="24" fill="#122e43">把三列卡片拆成复用单元</text>
+<text x="534" y="190" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="20" fill="#37566b">Split three columns into reusable cards</text>
+<text x="32" y="253" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="22" fill="#122e43">组织内容的行列规则</text>
+<text x="32" y="282" font-family="Arial,Arial Unicode MS,PingFang SC,Noto Sans CJK SC,sans-serif" text-anchor="start" font-size="21" fill="#37566b">Row and column structure</text>
+</svg>

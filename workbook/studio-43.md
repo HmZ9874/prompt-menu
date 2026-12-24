@@ -344,6 +344,12 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 
 ## 43.06　家具布局与空间动线 · Furniture layout and circulation
 
+**[加练 B14　家具搬运路径与转角 · Furniture clearance at turns · Practice](guides/PRACTICE.md#b14)**
+
+> 给[家具尺寸、门宽和走廊图]逐段标静态净空与转弯所需空间。列出还要补量的尺寸，不凭门宽就断言能搬进。
+
+> Use [furniture and corridor measurements] to separate straight clearance from turning space. Ask for missing dimensions before judging fit.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](43.md#zh-43-06) · [Original EN](43.md#en-43-06)　/　[课程对读 · Courses](#courses)
 
 **动线 · Circulation path**　人在房间内行走的主要路线。 The main walking route inside a room.
