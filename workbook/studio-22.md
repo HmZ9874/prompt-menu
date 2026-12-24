@@ -237,6 +237,14 @@ Audit information elicitation only. No inference about an individual applicant f
 
 ## 22.04　面试官训练与偏差检查 · Interviewer calibration
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C802　结构化面试官认证 · Interviewer certification](prompts/cases-21.md#c802)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c802)
+
+> 给[面试回答]写评分锚点，用同一答案演示评分分歧。
+>
+> Define scoring anchors and disagreements for [answer].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-04) · [Original EN](22.md#en-22-04)　/　[课程对读 · Courses](#courses)
 
 **确认偏误 · Confirmation bias**　先入印象影响后续提问和判断。 Prior impressions shaping questions and judgments.
@@ -389,6 +397,14 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 <a id="t22-07"></a>
 
 ## 22.07　一对一谈话 · Manager one-on-ones
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1203　新任主管一对一沟通 · First-time manager conversations](prompts/cases-50.md#c1203)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1203)
+
+> 用[一对一主题]写开放提问、复述确认和下一步。
+>
+> Draft open questions, reflection and next steps for [meeting].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-07) · [Original EN](22.md#en-22-07)　/　[课程对读 · Courses](#courses)
 
@@ -645,6 +661,14 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 
 ## 22.12　岗位能力模型与人才梯队 · Competency maps and succession
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C805　关键岗位继任与人才盘点 · Succession planning](prompts/cases-21.md#c805)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c805)
+
+> 依据[岗位要求]列替补能力证据、缺口与试岗题。
+>
+> Map [role criteria] to backup evidence, gaps and work trials.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-12) · [Original EN](22.md#en-22-12)　/　[课程对读 · Courses](#courses)
 
 **继任者准备度 · Succession readiness**　候选人接手关键岗位的成熟程度。 How ready a candidate is for a key role.
@@ -746,6 +770,14 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 <a id="t22-14"></a>
 
 ## 22.14　离职访谈与经验沉淀 · Exit interviews and lessons
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C812　离职交接与知识保全 · Employee exit handover](prompts/cases-21.md#c812)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c812)
+
+> 从[未完工作]提取责任人、依赖和接手者演练题。
+>
+> Extract owners, dependencies and handover trials from [open tasks].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](22.md#zh-22-14) · [Original EN](22.md#en-22-14)　/　[课程对读 · Courses](#courses)
 

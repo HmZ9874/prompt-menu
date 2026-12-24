@@ -988,6 +988,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 529　交互式提示词菜单产品 · Interactive prompt menu
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C534　让新手试用专业术语菜单 · Novice terminology testing](prompts/cases-01.md#c534)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c534)
+
+> 把[误选记录]中的术语改成新手能选的问句，用同一任务设计复测。
+>
+> Turn terms in [selection errors] into plain questions and retest the same task.
+
+**[C539　职业术语投稿与专家审校 · Expert-reviewed glossary submissions](prompts/cases-01.md#c539)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c539)
+
+> 审阅[术语投稿]，分列定义、反例、待查证据和不同专业的异义。
+>
+> Review [term submission] for definition, counterexample, missing evidence and field-specific meanings.
+
 **交付 · Deliverable**　按目标反问、选项示意、双语组装与一键复制 · Guided questions, illustrated choices, bilingual assembly and copy
 
 28 个技能分区 · units　/　153 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f34)
@@ -1180,6 +1194,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l531"></a>
 
 ## 531　个人 AI 工作台 · Personal AI workspace
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C541　个人偏好和工作习惯迁移 · Portable AI preferences](prompts/cases-01.md#c541)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c541)
+
+> 将[常用指令]分成长期偏好和本次要求，标出换工具后必须重新确认的项。
+>
+> Separate persistent preferences from task instructions in [defaults]. Flag settings to reconfirm.
 
 **交付 · Deliverable**　按任务切换模型、材料库与费用记录 · Task routing, reference library and usage log
 

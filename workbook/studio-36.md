@@ -183,6 +183,14 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 
 ## 36.03　比价与到岸成本 · Landed cost comparison
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C787　进口选品与到岸成本核算 · Import landed costs](prompts/cases-19.md#c787)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c787)
+
+> 统一[进口报价]的币种、交付口径和费用分摊，未知税费留空。
+>
+> Normalize [quotes] by currency, delivery terms and allocation. Leave unknown duties blank.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](36.md#zh-36-03) · [Original EN](36.md#en-36-03)　/　[课程对读 · Courses](#courses)
 
 **到岸成本 · Landed cost**　含运费关税税费的总取得成本。 Total acquisition cost including freight, duties and taxes.
@@ -386,6 +394,14 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 <a id="t36-07"></a>
 
 ## 36.07　盘点与差异追查 · Inventory reconciliation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1232　小店扫码盘点与损耗工具 · Shop stocktake utility](prompts/cases-52.md#c1232)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1232)
+
+> 将[扫码与账面数]比对，区分漏扫、重复扫码和待复盘点。
+>
+> Reconcile [scans and ledger] for omissions, duplicates and recounts.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](36.md#zh-36-07) · [Original EN](36.md#en-36-07)　/　[课程对读 · Courses](#courses)
 

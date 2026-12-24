@@ -2,6 +2,14 @@
 
 # 75　短视频完整制作 · Short-form video
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1178　TikTok 跨文化内容试验 · TikTok cultural adaptation](prompts/cases-48.md#c1178)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1178)
+
+> 为[同一短片]写两种 TikTok 地区开场，保持事实不变。
+>
+> Localize [TikTok opening] for two audiences without changing facts.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **拍一条三十秒纸艺示范 · Make a thirty-second paper craft demo**

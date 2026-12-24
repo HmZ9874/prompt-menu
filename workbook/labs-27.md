@@ -41,6 +41,38 @@ A study compares simulations and measurements for 149 retrofitted public buildin
 
 ## 429　建筑节能改造评估 · Building energy retrofit study
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C894　热传递与室内舒适度建模 · Heat transfer modelling](prompts/cases-27.md#c894)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c894)
+
+> 按[房间边界]说明传热路径、温度场和未纳入因素。
+>
+> Describe heat paths, temperature fields and omissions for [room].
+
+**[C972　建筑幕墙与围护性能评审 · Facade performance review](prompts/cases-33.md#c972)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c972)
+
+> 从[幕墙剖面]提取遮阳、得热路径和模拟边界。
+>
+> Describe shading, heat gain and model limits for [facade].
+
+**[C974　暖通空调与室内环境仿真 · HVAC concept modelling](prompts/cases-33.md#c974)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c974)
+
+> 根据[用途与时段]给热区划分、负荷假设和舒适度比较。
+>
+> Define zones, load assumptions and comfort options for [occupancy].
+
+**[C1032　既有建筑改造后实测验证 · Retrofit verification](prompts/cases-37.md#c1032)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1032)
+
+> 对[改造前后账单]统一天气和开放时间后解释偏差。
+>
+> Normalize [bills] by weather and hours before comparing.
+
+**[C1033　建筑冷热源方案比选 · Heating and cooling options](prompts/cases-37.md#c1033)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1033)
+
+> 用[季节负荷]比较冷热源方案，标费用期限与假设。
+>
+> Compare heating and cooling using [loads], costs and assumptions.
+
 **交付 · Deliverable**　能耗基线、方案对照与改造后验证 · Baseline, retrofit options and verification plan
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f27)
@@ -127,6 +159,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 430　分布式光伏项目评估 · Solar feasibility study
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1029　屋顶光伏共享与收益分配 · Community solar sharing](prompts/cases-37.md#c1029)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1029)
+
+> 将[模拟发电量]按分配约定试算到户，复核自用和余电。
+>
+> Allocate [mock solar output] and check self-use and surplus.
+
 **交付 · Deliverable**　发电假设、场地资料与收益情景 · Yield assumptions, site evidence and scenarios
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f27)
@@ -212,6 +252,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 431　储能与用能调度仿真 · Energy storage simulation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1030　园区微电网供需仿真 · Microgrid simulation](prompts/cases-37.md#c1030)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1030)
+
+> 给[逐时负荷]列发电、储能和未满足需求，保持时段连续。
+>
+> Balance [hourly loads] against generation, storage and unmet demand.
+
 **交付 · Deliverable**　负荷曲线、容量对照和调度模拟 · Load curves, capacity comparison and simulated dispatch
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f27)
@@ -294,6 +342,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l432"></a>
 
 ## 432　企业温室气体盘查 · Organisational emissions inventory
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1036　供应商排放数据征集 · Supplier emissions reporting](prompts/cases-37.md#c1036)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1036)
+
+> 依[排放边界]写供应商问卷，要求活动量、因子出处和单位。
+>
+> Ask for activity, factor sources and units within [scope].
+
+**[C1215　船运航线能耗强度分析 · Shipping energy intensity](prompts/cases-51.md#c1215)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1215)
+
+> 按[航线记录]对齐运量与航程，注明能耗强度的分母。
+>
+> Align cargo and distance in [voyage logs]. Define energy intensity.
 
 **交付 · Deliverable**　核算边界、数据来源与缺口记录 · Boundaries, activity data and gaps
 
@@ -381,6 +443,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 433　产品生命周期评估 · Product life cycle assessment
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1037　产品环境声明资料准备 · Product declaration dossier](prompts/cases-37.md#c1037)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1037)
+
+> 将[生命周期资料]按功能单位、阶段和证据缺口整理。
+>
+> Group [life-cycle evidence] by functional unit, stage and gaps.
+
 **交付 · Deliverable**　功能单位、物料流与替代方案 · Functional unit, material flows and alternatives
 
 18 个技能分区 · units　/　49 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f27)
@@ -467,6 +537,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l434"></a>
 
 ## 434　循环包装与回收试点 · Reusable packaging pilot
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C960　物流周转箱与托盘共用 · Returnable pallet pool](prompts/cases-32.md#c960)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c960)
+
+> 用[周转箱流水]核对跨站借还、损耗与计费天数。
+>
+> Reconcile returns, losses and billable days in [container log].
 
 **交付 · Deliverable**　循环次数、损耗与回收路径记录 · Use cycles, losses and return routes
 
@@ -721,6 +799,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 437　生物多样性与自然观察 · Biodiversity survey
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1012　公开渔业资源趋势分析 · Fishery indicators](prompts/cases-35.md#c1012)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1012)
+
+> 按[渔业统计]对齐作业努力量，区分总量与单位努力渔获。
+>
+> Normalize [fishery data] by effort and compare catch rates.
+
+**[C1043　候鸟迁徙公民观测 · Bird migration observations](prompts/cases-38.md#c1043)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1043)
+
+> 按[鸟类记录]消除重复观测并比较等努力下的到达时间。
+>
+> Deduplicate [bird logs] and compare arrival dates at matched effort.
+
 **交付 · Deliverable**　物种名录、观察努力量与季节对照 · Species log, effort and seasonal comparison
 
 13 个技能分区 · units　/　14 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f27)
@@ -802,6 +894,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l438"></a>
 
 ## 438　气候适应与社区韧性 · Climate adaptation planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C996　城市积水情景与通行评估 · Urban flood access scenarios](prompts/cases-34.md#c996)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c996)
+
+> 对[积水情景图]标受影响服务点、未覆盖地段和不确定性。
+>
+> Map affected services and unknowns on [flood scenario].
+
+**[C1035　企业气候风险与转型计划 · Climate transition planning](prompts/cases-37.md#c1035)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1035)
+
+> 根据[情景资料]分开物理影响、转型压力与短期行动。
+>
+> Separate physical risks, transition pressures and near-term actions from [scenarios].
+
+**[C1047　海平面情景与沿岸社区 · Sea level scenarios](prompts/cases-38.md#c1047)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1047)
+
+> 按[海平面情景]列设施暴露、年份和模型局限。
+>
+> Map exposed services, dates and limitations for [sea scenarios].
 
 **交付 · Deliverable**　情景地图、重点人群与行动优先序 · Scenario map, priority groups and actions
 

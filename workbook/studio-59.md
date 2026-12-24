@@ -284,6 +284,14 @@ Align functional units and boundaries before ranking quantities. Which part tran
 
 ## 59.05　资源消耗与节约情景 · Resource savings scenarios
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1034　数据中心能效与用水评估 · Data centre resource review](prompts/cases-37.md#c1034)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1034)
+
+> 按[机房数据]统一负载、用电和用水边界后再比较。
+>
+> Align load, power and water boundaries across [data centres].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](59.md#zh-59-05) · [Original EN](59.md#en-59-05)　/　[课程对读 · Courses](#courses)
 
 **边际成本 · Marginal cost**　多生产一单位产品所增加的投入费用。 The extra input required for one more unit of output.
@@ -436,6 +444,14 @@ Align functional units and boundaries before ranking quantities. Which part tran
 <a id="t59-08"></a>
 
 ## 59.08　废物分类与循环利用 · Waste streams and reuse
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1039　建筑拆除材料再利用 · Construction material salvage](prompts/cases-37.md#c1039)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1039)
+
+> 按[拆除构件清单]分类潜在用途、损伤和待专业复核条件。
+>
+> Sort [salvage] by reuse potential, condition and review needs.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](59.md#zh-59-08) · [Original EN](59.md#en-59-08)　/　[课程对读 · Courses](#courses)
 

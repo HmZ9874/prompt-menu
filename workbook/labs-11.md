@@ -41,6 +41,20 @@ ClaimDB draws evidence from multiple tables. Retain join keys and filters becaus
 
 ## 219　儿童绘本创作与出版 · Picture book publishing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C654　低龄无字叙事绘本 · Wordless picture narratives](prompts/cases-10.md#c654)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c654)
+
+> 为[无字故事]写跨页动作和视线提示，用复述检验因果。
+>
+> Plan action and gaze across [wordless spreads] and test recall.
+
+**[C733　儿童读者试读与绘本修订 · Child reader panels](prompts/cases-15.md#c733)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c733)
+
+> 将[匿名试读记录]分为看不懂、读错和兴趣转移，逐页建议改法。
+>
+> Classify [reading notes] by confusion, misreading and disengagement. Revise by page.
+
 **交付 · Deliverable**　翻页样书、试读记录与印刷稿 · Book dummy, reading trial and print files
 
 16 个技能分区 · units　/　29 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f11)
@@ -125,6 +139,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l220"></a>
 
 ## 220　漫画与条漫连载 · Serial comics and webtoons
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C666　连环画与长卷叙事 · Continuous scroll narratives](prompts/cases-10.md#c666)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c666)
+
+> 把[故事]拆成连续长卷，指定展开方向、视线接力和留白。
+>
+> Plan unfolding direction, gaze and pauses for [scroll story].
 
 **交付 · Deliverable**　角色、前三话与连载计划 · Cast, three chapters and release schedule
 
@@ -301,6 +323,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l222"></a>
 
 ## 222　家族回忆录与口述史 · Family memoir and oral history
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C728　代笔采访与署名协作 · Collaborative ghostwriting](prompts/cases-15.md#c728)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c728)
+
+> 用[获准访谈]保留说话习惯，分开原话、转述和待本人确认句。
+>
+> Preserve voice in [interviews] and distinguish quotes, paraphrases and pending approval.
 
 **交付 · Deliverable**　录音、逐字稿与获准公开的故事集 · Recordings, transcripts and approved stories
 
@@ -639,6 +669,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l226"></a>
 
 ## 226　深度报道专题 · Long-form reporting
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C730　新闻编辑部日常编采 · Newsroom production desk](prompts/cases-15.md#c730)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c730)
+
+> 按[线索清单]分派核查、标消息可信度并拟撤改通知。
+>
+> Assign checks, tag reliability and draft corrections for [leads].
 
 **交付 · Deliverable**　多源报道、回应记录与证据档案 · Multi-source feature, replies and evidence file
 

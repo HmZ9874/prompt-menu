@@ -2,6 +2,8 @@
 
 # 91–531　项目工作室 · Project studios
 
+[532–603　双语提示词 · Prompt writing](prompts/README.md)　/　[术语图解 · Terms](prompts/TERMS.md)　/　[613 条加练 · Extra cases](prompts/CASES.md)
+
 [首页 · Home](../README.md)　/　[61–90](PROJECTS.md)　/　[术语与分区 · Vocabulary](LAB-INDEX.md)　/　[课程与论文 · Research](LAB-RESEARCH.md)　/　[离线菜单 · Offline](#offline)
 
 **先选你想交付的成果。** 每项从小样开始，加入一次条件变化，依据图解复核，再交接。点主词看三级提示词，点小分区看更多术语。可以先试 [91　AI 插画系列创作 · AI illustration series](labs-01.md#l091)、[511　社区报名与候补小程序 · Community booking mini program](labs-33.md#l511) 或 [529　交互式提示词菜单产品 · Interactive prompt menu](labs-34.md#l529)。

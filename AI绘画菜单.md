@@ -6,6 +6,14 @@
 
 # AI 绘画菜单 · 同一家咖啡店，怎么画出不同的感觉？
 
+**情境加练 · More prompts**　[按场景查找 · Browse](workbook/prompts/CASES.md)
+
+**[C664　水彩写生与颜料样本册 · Watercolour field journal](workbook/prompts/cases-10.md#c664)**　[三级提示词与图解 · Three levels and diagram](workbook/prompts/cases-10.md#c664)
+
+> 为[水彩场景]写纸白、湿画晕边、干笔和叠色对照。
+>
+> Contrast reserved whites, wet edges, dry brush and glazing in [scene].
+
 > [**437 项双语绘画菜单**](01-画图与设计/01-AI绘画/atlas/README.md) · [看三组对照图](01-画图与设计/01-AI绘画/atlas/gallery.md)
 
 **固定场景**　雨天，街角有一家亮着灯的咖啡店。一个穿黄雨衣的人正在推门。

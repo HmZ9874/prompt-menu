@@ -550,6 +550,14 @@ Review classroom copies blind before discussion. Credibility ratings cannot veri
 
 ## 02.07　问答社区长回答 · Long-form Q&A
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1175　知乎专业问答专栏 · Zhihu expert Q&A](prompts/cases-48.md#c1175)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1175)
+
+> 根据[知乎问题]写直接回答、可核实理由、证据局限和更新日期。
+>
+> Answer [Zhihu question] with evidence, limits and update date.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](02.md#zh-02-07) · [Original EN](02.md#en-02-07)　/　[课程对读 · Courses](#courses)
 
 **结论前置 · Conclusion first**　第一段就给出核心答案。 Give the core answer in the first paragraph.
@@ -753,6 +761,14 @@ Separate verified facts from leads a tool might pursue. Aspirations cannot verif
 <a id="t02-11"></a>
 
 ## 02.11　跨平台内容改编 · Cross-platform adaptations
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1186　旧内容再版与跨平台校订 · Content backlist management](prompts/cases-48.md#c1186)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1186)
+
+> 按[内容档案]列可复用段、过时事实与各平台需重写项。
+>
+> Identify reusable parts, expired facts and platform revisions in [archive].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](02.md#zh-02-11) · [Original EN](02.md#en-02-11)　/　[课程对读 · Courses](#courses)
 

@@ -80,6 +80,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 18.01　衣橱盘点与胶囊衣橱 · Wardrobe audits and capsules
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C752　个人色彩与胶囊衣橱 · Capsule wardrobe consulting](prompts/cases-17.md#c752)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c752)
+
+> 用[现有衣物]按色系和场合排一周穿搭，优先重复使用单品。
+>
+> Build a week of looks from [wardrobe] by palette and occasion. Reuse pieces.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](18.md#zh-18-01) · [Original EN](18.md#en-18-01)　/　[课程对读 · Courses](#courses)
 
 **胶囊衣橱 · Capsule wardrobe**　一套能互相搭配的少量核心单品。 A small set of core pieces that all mix and match.

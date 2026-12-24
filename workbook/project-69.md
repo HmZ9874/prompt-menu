@@ -2,6 +2,14 @@
 
 # 69　个人知识库搭建 · Personal knowledge base
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1163　Notion 项目与资料关联库 · Notion relational workspace](prompts/cases-47.md#c1163)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1163)
+
+> 将[项目和资料]映射为 Notion 关联字段与逾期视图。
+>
+> Map [projects and sources] to Notion relations and overdue views.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **搭一座能回查原文的读书库 · Build a traceable reading library**
@@ -286,6 +294,14 @@ Use knowledge staleness to produce this evidence — stale citations. Use expiry
 <a id="s17"></a>
 
 ### 69.17　迁移、导出与恢复 · Portability and recovery
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1164　Obsidian 研究笔记迁移 · Obsidian archive migration](prompts/cases-47.md#c1164)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1164)
+
+> 为[笔记迁移]列 Obsidian 双链、附件路径和断链抽检项。
+>
+> Check Obsidian backlinks, attachments and broken references for [migration].
 
 **作业 · Evidence**　恢复后的链接抽查 · restored link check
 

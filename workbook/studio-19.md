@@ -80,6 +80,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 19.01　戏剧角色分析与试镜 · Character study and auditions
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C681　选角与试镜管理 · Casting and auditions](prompts/cases-12.md#c681)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c681)
+
+> 把[人物弧线]转成两段试镜任务和可观察评分点。
+>
+> Turn [arc] into two audition tasks with observable criteria.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](19.md#zh-19-01) · [Original EN](19.md#en-19-01)　/　[课程对读 · Courses](#courses)
 
 **潜台词 · Subtext**　角色嘴上没说但真正想表达的意思。 The meaning a character intends but does not say aloud.
@@ -538,6 +546,14 @@ Map cues by time and location. Team agreement still needs an audience test. Whic
 <a id="t19-10"></a>
 
 ## 19.10　展签、导览词与语音讲解 · Labels and audio guides
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C652　展览图录与展签系统 · Exhibition catalogue and labels](prompts/cases-09.md#c652)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c652)
+
+> 按[展品表]生成长短展签，统一编号、年代和存疑标记。
+>
+> Draft two label lengths from [objects], preserving IDs and uncertainty.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](19.md#zh-19-10) · [Original EN](19.md#en-19-10)　/　[课程对读 · Courses](#courses)
 

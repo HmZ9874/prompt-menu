@@ -42,6 +42,14 @@ Packaging attention varied with the combination of unit size and visibility. Iso
 
 ## 148　品牌识别系统全案 · Brand identity programme
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C640　动态品牌识别系统 · Motion identity system](prompts/cases-09.md#c640)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c640)
+
+> 规定[标志]起止形态、节奏、不可变轮廓及静态替代版。
+>
+> Define [logo] motion, fixed outline and still alternative.
+
 **交付 · Deliverable**　定位、完整 VI 手册与多场景样件 · Positioning, identity manual and applications
 
 18 个技能分区 · units　/　62 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f05)
@@ -216,6 +224,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 150　系列包装与印刷落地 · Packaging and print production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C644　包装结构与开箱体验 · Structural packaging](prompts/cases-09.md#c644)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c644)
+
+> 对[刀模图]标出折线、开口和易撕点，写首次开箱测试。
+>
+> Label folds, openings and tear points on [dieline]. Draft an opening trial.
+
+**[C939　运输防护包装验证 · Transit packaging validation](prompts/cases-30.md#c939)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c939)
+
+> 依[包装破损照片]写冲击位置、缓冲改版和模拟复测要求。
+>
+> Map damage and request cushioning revisions and retests for [packaging].
+
+**[C1018　食品净含量与包装规格规划 · Pack-size planning](prompts/cases-36.md#c1018)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1018)
+
+> 按[包装系列]统一净含量单位，对照单价、陈列和规格辨识。
+>
+> Compare net contents, unit price and visual distinctions in [pack range].
+
 **交付 · Deliverable**　多规格刀模、货架样机和印前检查 · Dielines, shelf mock-ups and preflight
 
 17 个技能分区 · units　/　37 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f05)
@@ -301,6 +329,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l151"></a>
 
 ## 151　双语字体设计 · Bilingual type design
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C588　字体排版与文档渲染引擎 · Text layout engine](prompts/cases-05.md#c588)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c588)
+
+> 给[多语文档]写断行、字体回退和跨页禁则，提供三段压力测试文本。
+>
+> Define wrapping, font fallback and pagination for [document] with three stress samples.
+
+**[C642　可变字体与网页字体工程 · Variable type engineering](prompts/cases-09.md#c642)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c642)
+
+> 给[字体样张]指定字重轴、字号范围与缺字回退。
+>
+> Specify weight axis, sizes and fallback for [type specimen].
 
 **交付 · Deliverable**　可测试字样、字距和排版样张 · Test glyphs, spacing and type specimens
 
@@ -473,6 +515,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 153　数据新闻与信息图专题 · Infographic stories
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C548　交互式长篇专题网站 · Scrollytelling feature](prompts/cases-02.md#c548)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c548)
+
+> 把[报道]拆成滚动节点，每屏只推进一个事实，补一版关闭动效后的阅读顺序。
+>
+> Break [story] into one fact per scroll step and give a motion-free sequence.
+
+**[C729　数据调查新闻与复核发布 · Investigative data reporting](prompts/cases-15.md#c729)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c729)
+
+> 用[原表]重算新闻结论，公开分母、筛选与更正说明。
+>
+> Recompute claims from [table] and document filters, base and corrections.
+
 **交付 · Deliverable**　原始数据、图形叙事和来源标注 · Source data, visual story and citations
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f05)
@@ -642,6 +698,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l155"></a>
 
 ## 155　公共空间导视系统 · Environmental wayfinding
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C647　交通线路图与换乘信息 · Transit diagram design](prompts/cases-09.md#c647)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c647)
+
+> 把[线路表]写成拓扑图指令，区分换乘、同名站和出口。
+>
+> Describe topology, transfers, namesakes and exits for [network].
+
+**[C1099　医院院内寻路与无障碍导诊 · Hospital wayfinding](prompts/cases-42.md#c1099)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1099)
+
+> 从[院区地图]提炼地标、无台阶路径与人工帮助点。
+>
+> Identify landmarks, step-free routes and help points in [hospital map].
+
+**[C1132　公共标识多语译名一致性检查 · Public sign translation audit](prompts/cases-44.md#c1132)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1132)
+
+> 从[站牌与地图]找出同地异译，附依据与复检位置。
+>
+> Match [signs and maps] for inconsistent names and recheck sites.
 
 **交付 · Deliverable**　点位图、标识样张与寻路实测 · Sign locations, prototypes and route tests
 
@@ -985,6 +1061,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 159　商务演示与发布会设计 · Presentation design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1160　PowerPoint 母版与团队演示规范 · PowerPoint template system](prompts/cases-47.md#c1160)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1160)
+
+> 按[品牌规范]写 PowerPoint 母版、占位符和超长标题处理要求。
+>
+> Specify PowerPoint masters, placeholders and title overflow from [brand rules].
+
 **交付 · Deliverable**　演讲稿、演示模板与舞台版文件 · Script, deck template and stage-ready slides
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f05)
@@ -1070,6 +1154,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l160"></a>
 
 ## 160　商业设计接单与交付 · Commercial design commissions
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C653　设计文件交接与源稿管理 · Design source handover](prompts/cases-09.md#c653)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c653)
+
+> 对[设计文件]列源稿、嵌字许可、链接素材与重开检查。
+>
+> Check editable originals, font rights and linked assets in [files].
+
+**[C1233　设计稿在线批注与客户签样 · Visual approval portal](prompts/cases-52.md#c1233)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1233)
+
+> 对[两版稿]以页面坐标写批注、改动理由和待签样问题。
+>
+> Anchor comments on [design versions] by coordinates, reasons and approval needs.
 
 **交付 · Deliverable**　真实需求拆解、校样与源文件包 · Client brief, proof and source package
 

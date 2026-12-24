@@ -184,6 +184,14 @@ Track saved time and quality separately. Users form a subset of those assigned a
 
 ## 23.03　时间记录与专注时段 · Time audits and focus blocks
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1235　个人时间使用与注意力日记 · Personal time-use diary](prompts/cases-52.md#c1235)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1235)
+
+> 把[时间日记]分成主动专注、被打断与过渡时段，保留不确定项。
+>
+> Classify [time log] into focus, interruptions, transitions and unknowns.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](23.md#zh-23-03) · [Original EN](23.md#en-23-03)　/　[课程对读 · Courses](#courses)
 
 **时间块 · Time block**　日历上为某类工作预留的整段时段。 A reserved calendar slot for one kind of work.

@@ -441,6 +441,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 11.08　多步骤状态与断点续跑 · Workflow state and resumption
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C569　智能体长任务中断恢复 · Resumable agent tasks](prompts/cases-04.md#c569)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c569)
+
+> 把[长任务]分成可保存步骤，列重启时读取哪些证据、哪些操作不得重复。
+>
+> Break [task] into checkpoints. Identify resume evidence and actions that must not repeat.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](11.md#zh-11-08) · [Original EN](11.md#en-11-08)　/　[课程对读 · Courses](#courses)
 
 **检查点 · Checkpoint**　记录流程已完成的步骤以便中断后恢复。 A record of completed steps so a run can resume after interruption.

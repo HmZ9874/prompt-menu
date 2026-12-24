@@ -2,6 +2,20 @@
 
 # 68　游戏完整项目开发 · Game production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C712　关卡编辑器与玩家创作 · Level editor and user content](prompts/cases-14.md#c712)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c712)
+
+> 将[自制关卡规则]写成编辑器提示、非法摆放反馈与发布检查。
+>
+> Turn [level rules] into editor hints, invalid placement errors and release checks.
+
+**[C713　游戏无障碍与替代输入 · Accessible game controls](prompts/cases-14.md#c713)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c713)
+
+> 给[操作表]拟单键替代方案，保持挑战目标并测试能否通关。
+>
+> Adapt [controls] to one switch without removing the core challenge.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **制作原创桌游《灯塔补给》 · Make an original game called Lighthouse Supply**
@@ -173,6 +187,14 @@ Use resource sink to produce this evidence — fuel ledger. Use quest reward to 
 <a id="s08"></a>
 
 ### 68.08　角色行为 · Actor behaviours
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C715　游戏角色行为与寻路 · Game character AI](prompts/cases-14.md#c715)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c715)
+
+> 根据[地图]写角色状态转换、避障优先级与卡住后的退出规则。
+>
+> Define states, avoidance priorities and stuck exits on [map].
 
 **作业 · Evidence**　可选巡逻规则 · optional patrol rule
 

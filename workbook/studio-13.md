@@ -2,6 +2,14 @@
 
 # 13　AI 视频生成与影视后期 · AI video & post-production　/　工作室 · Studio
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C590　非线性视频剪辑工具 · Nonlinear video editor](prompts/cases-05.md#c590)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c590)
+
+> 按[剪辑工程]描述时间线和代理切换，列回连原片后应逐帧核对的位置。
+>
+> Describe timeline and proxy switching for [edit]. List frames to verify after relinking.
+
 [全部工作室 · All studios](STUDIOS.md)　/　[原分区 · Original](13.md)　/　[16 项练习 · Labs](#tasks)　/　[研究 · Research](#reading)　/　[评分 · Review](STUDIOS.md#review)
 
 **剪辑连续性 · Continuity**　遮住图底的结论，先写下 A、B 分别支持什么判断。

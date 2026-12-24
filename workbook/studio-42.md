@@ -81,6 +81,20 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 42.01　可制造性评审 · Design for manufacturing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C932　注塑件设计与模具评审 · Injection moulding review](prompts/cases-30.md#c932)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c932)
+
+> 由[注塑件草图]列分型、脱模方向与外观风险问题。
+>
+> Ask about parting, release direction and finish for [moulding].
+
+**[C933　钣金展开与折弯设计评审 · Sheet metal design](prompts/cases-30.md#c933)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c933)
+
+> 核对[钣金展开图]折弯标记、尺寸来源和干涉疑点。
+>
+> Review folds, dimensions and clashes on [flat pattern].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-01) · [Original EN](42.md#en-42-01)　/　[课程对读 · Courses](#courses)
 
 **可制造性 · Manufacturability**　设计阶段核对零件能否用现有工艺做出。 Check at design stage whether parts can be made with current processes.
@@ -131,6 +145,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 <a id="t42-02"></a>
 
 ## 42.02　工艺路线与工序卡 · Process routes and work instructions
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C934　机加工工艺与数控仿真 · Machining process simulation](prompts/cases-30.md#c934)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c934)
+
+> 把[零件图]改成虚拟工序卡，逐道写余量和检查点。
+>
+> Draft a simulated process sheet with stock allowances for [part].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-02) · [Original EN](42.md#en-42-02)　/　[课程对读 · Courses](#courses)
 
@@ -234,6 +256,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 
 ## 42.04　车间布局与工位平衡 · Factory layout and line balancing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C935　夹具治具与工位防错 · Fixture and error-proofing design](prompts/cases-30.md#c935)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c935)
+
+> 根据[误装案例]写定位提示、反装识别与复核要求。
+>
+> Use [assembly error] to specify orientation cues and review.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-04) · [Original EN](42.md#en-42-04)　/　[课程对读 · Courses](#courses)
 
 **价值流图 · Value stream map**　同时呈现物料、信息流转和等待的流程图。 Map showing material, information and waits across a process.
@@ -284,6 +314,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 <a id="t42-05"></a>
 
 ## 42.05　首件确认与来料检验 · First article and incoming inspections
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C950　供应商首件与样品批准 · First article approval](prompts/cases-31.md#c950)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c950)
+
+> 按[首件标准]逐项配对结果、偏差和复验要求。
+>
+> Pair [first-article criteria] with results, deviations and retests.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-05) · [Original EN](42.md#en-42-05)　/　[课程对读 · Courses](#courses)
 
@@ -387,6 +425,20 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 
 ## 42.07　量具校验与测量一致性 · Measurement system checks
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C949　量具测量系统能力评估 · Measurement system analysis](prompts/cases-31.md#c949)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c949)
+
+> 将[重复测量]拆分为同人重复、人员间差异和样件差异。
+>
+> Separate repeat, operator and part effects in [measurements].
+
+**[C1221　计量参考件与溯源档案 · Metrology traceability](prompts/cases-51.md#c1221)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1221)
+
+> 依据[参考件证书]追溯编号、测量范围和复校日期，标缺失证据。
+>
+> Trace [reference certificates] to IDs, ranges, recalibration and gaps.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-07) · [Original EN](42.md#en-42-07)　/　[课程对读 · Courses](#courses)
 
 **测量重复性 · Measurement repeatability**　在相同条件下反复测同一件时读数的接近程度。 Closeness of repeated measurements of one item under the same conditions.
@@ -489,6 +541,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 
 ## 42.09　失效模式与影响分析 · Failure mode and effects analysis
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C938　消费产品耐用性测试设计 · Durability test planning](prompts/cases-30.md#c938)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c938)
+
+> 就[消费品]列失效模式、样本限制和提前停止标准。
+>
+> List failure modes, sample limits and stop criteria for [product].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-09) · [Original EN](42.md#en-42-09)　/　[课程对读 · Courses](#courses)
 
 **失效模式与影响分析 · Failure mode and effects analysis (FMEA)**　系统列出可能出错点及其后果和对策。 Systematically list possible errors their consequences and countermeasures.
@@ -539,6 +599,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 <a id="t42-10"></a>
 
 ## 42.10　质量异常与纠正措施 · Nonconformities and corrective actions
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C951　客诉根因与纠正措施 · Corrective action management](prompts/cases-31.md#c951)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c951)
+
+> 从[投诉记录]区分现象、根因假设、临时处置与效果复查。
+>
+> Separate symptoms, cause hypotheses, containment and review in [complaints].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-10) · [Original EN](42.md#en-42-10)　/　[课程对读 · Courses](#courses)
 
@@ -641,6 +709,14 @@ Route uncertain items for review. Synthetic performance cannot replace field acc
 <a id="t42-12"></a>
 
 ## 42.12　设备保养与停机分析 · Maintenance and downtime analysis
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C954　设备停机与产能损失分析 · Downtime analytics](prompts/cases-31.md#c954)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c954)
+
+> 从[停机日志]按原因统计损失时长，扣除重叠区间。
+>
+> Sum downtime by cause in [logs] removing overlaps.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](42.md#zh-42-12) · [Original EN](42.md#en-42-12)　/　[课程对读 · Courses](#courses)
 

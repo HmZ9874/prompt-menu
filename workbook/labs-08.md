@@ -41,6 +41,14 @@ PodBench considers instructions and scripts meant for listening. Accurate quotat
 
 ## 184　播客整季制作与发行 · Podcast season production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1185　视频播客与跨媒介发行 · Video podcast distribution](prompts/cases-48.md#c1185)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1185)
+
+> 对照[节目时间线]标视频、纯音频和章节标题的差异。
+>
+> Align video, audio-only and chapter versions to [show timeline].
+
 **交付 · Deliverable**　三期节目、订阅源、逐字稿与发布计划 · Three episodes, feed, transcripts and calendar
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f08)
@@ -722,6 +730,32 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 192　环境采声与声音地图 · Field recording and sound maps
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C591　音频素材检索与波形编辑器 · Audio asset editor](prompts/cases-05.md#c591)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c591)
+
+> 为[自有录音]设计波形标记和检索字段，编辑时保留原始片段与选区。
+>
+> Specify searchable markers and regions for [owned recordings] while preserving originals.
+
+**[C694　拟音棚与道具声音资料库 · Foley stage and library](prompts/cases-13.md#c694)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c694)
+
+> 将[自录声音]按材质、动作、距离和时间码编目。
+>
+> Index [owned sounds] by material, action, distance and timecode.
+
+**[C702　城市噪声调查与声景设计 · Urban noise and soundscape](prompts/cases-13.md#c702)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c702)
+
+> 按[分时观测]标声源、持续时间和主观感受，不把感受写成分贝。
+>
+> Map sources, durations and perceptions from [sound logs] without inventing decibels.
+
+**[C1045　被动声学自然观察 · Acoustic ecology archive](prompts/cases-38.md#c1045)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1045)
+
+> 为[自然录音]写时段、听辨置信度和复核标记。
+>
+> Tag [field recordings] by time, confidence and review.
+
 **交付 · Deliverable**　带位置和授权的声音档案 · Location-tagged recordings with permissions
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f08)
@@ -804,6 +838,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l193"></a>
 
 ## 193　现场音乐会扩声规划 · Live sound planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C693　公共广播与语音清晰度 · Public address clarity](prompts/cases-13.md#c693)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c693)
+
+> 按[分区试听记录]找漏听词，改写更清晰的短广播稿。
+>
+> Find missed words in [listening notes] and simplify announcements.
 
 **交付 · Deliverable**　舞台输入表、监听需求与彩排记录 · Input list, monitor needs and rehearsal log
 

@@ -41,6 +41,14 @@ MSESpace separates edit scope from preservation. Count missed and unwanted chang
 
 ## 172　纪录片项目 · Documentary film
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C686　调查纪录片素材核证 · Documentary evidence review](prompts/cases-12.md#c686)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c686)
+
+> 把[旁白断言]逐条连到素材依据，区分原拍和重现。
+>
+> Link [narration claims] to original footage or reenactment.
+
 **交付 · Deliverable**　选题调查、授权访谈、成片与事实核对 · Research, interviews, final cut and fact check
 
 28 个技能分区 · units　/　158 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f07)
@@ -137,6 +145,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l173"></a>
 
 ## 173　系列剧集开发 · Series development
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C678　编剧室与剧集开发管理 · Writers’ room operations](prompts/cases-12.md#c678)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c678)
+
+> 从[分集大纲]查人物知情时间和前后矛盾，标需联改集数。
+>
+> Track character knowledge in [outline] and flag linked revisions.
 
 **交付 · Deliverable**　剧集手册、季纲与试播集 · Series bible, season outline and pilot
 
@@ -407,6 +423,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 176　多机位演出摄制 · Multicamera performance capture
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C687　演播室访谈栏目 · Studio interview series](prompts/cases-12.md#c687)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c687)
+
+> 按[访谈提纲]标三机切换、反应镜头与越轴风险。
+>
+> Cue three cameras, reactions and axis risks for [interview].
+
 **交付 · Deliverable**　导播台本、同步素材和演出母版 · Cue script, synchronised footage and master
 
 19 个技能分区 · units　/　61 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f07)
@@ -494,6 +518,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l177"></a>
 
 ## 177　影视特效与合成 · VFX and compositing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C684　影视镜头清理与合成审片 · VFX shot review](prompts/cases-12.md#c684)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c684)
+
+> 按[镜头帧号]写遮罩边缘、跟踪滑移和光向的返修意见。
+>
+> Flag mask edges, drift and light direction by [frame].
 
 **交付 · Deliverable**　跟踪、抠像、合成和镜头分解 · Tracking, keying, composites and breakdown
 
@@ -669,6 +701,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l179"></a>
 
 ## 179　影视调色与母版交付 · Colour grading and mastering
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C685　数字影院放映包制作 · Digital cinema delivery](prompts/cases-12.md#c685)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c685)
+
+> 从[放映方规格]提取版本、声道和字幕要求，未知值待核。
+>
+> Extract versions, channels and subtitles from [cinema specs].
 
 **交付 · Deliverable**　镜头匹配、监看记录与交付母版 · Shot matching, review log and masters
 
@@ -847,6 +887,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 181　独立电影发行与影展投递 · Independent film distribution
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C691　影视版权分区与发行窗口 · Film rights and windowing](prompts/cases-12.md#c691)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c691)
+
+> 按[授权表]交叉检查地区、语言、平台与发行期冲突。
+>
+> Cross-check territories, languages, platforms and windows in [rights table].
+
 **交付 · Deliverable**　放映包、媒体资料与投递计划 · Screening copy, press kit and submissions
 
 16 个技能分区 · units　/　60 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f07)
@@ -931,6 +979,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l182"></a>
 
 ## 182　直播间搭建与节目导播 · Live studio production
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C701　网络电台编排与值班 · Internet radio scheduling](prompts/cases-13.md#c701)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c701)
+
+> 按[已授权节目时长]排播出钟，给超时与空档替代安排。
+>
+> Fit [authorized items] into a broadcast clock with overrun and gap options.
+
+**[C1182　Twitch 互动直播节目 · Twitch interactive streams](prompts/cases-48.md#c1182)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1182)
+
+> 把[Twitch 直播流程]标成观众触发、导播回应和回放切片点。
+>
+> Mark triggers, host responses and replay cues in [Twitch rundown].
 
 **交付 · Deliverable**　机位、收音、切换脚本与故障彩排 · Cameras, sound, switching script and rehearsal
 

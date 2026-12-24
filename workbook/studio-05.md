@@ -604,6 +604,14 @@ Inspect starting conditions before averages. Group differences cannot guarantee 
 
 ## 05.08　定价与套餐设计 · Pricing and bundles
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C762　产品定价与付费意愿研究 · Pricing research](prompts/cases-18.md#c762)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c762)
+
+> 根据[访谈、成本与销量]设计价格梯度和付费意愿问题，比较每档单位贡献，不能把口头意愿当成交。
+>
+> Use [interviews, costs and sales] to draft price tiers and willingness-to-pay questions. Compare unit contribution margins and distinguish stated intent from sales.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](05.md#zh-05-08) · [Original EN](05.md#en-05-08)　/　[课程对读 · Courses](#courses)
 
 **价格锚点 · Price anchor**　套餐里故意放高的选项用来衬托性价比。 An intentionally high option that highlights value.

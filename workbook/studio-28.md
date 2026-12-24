@@ -135,6 +135,14 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 28.02　几何作图与空间想象 · Geometry and spatial reasoning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C888　交互式几何与证明作图 · Interactive geometry proofs](prompts/cases-27.md#c888)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c888)
+
+> 根据[几何命题]区分已知、辅助线与待证明结论，要求反例检查。
+>
+> Separate givens, constructions and claims in [geometry]. Test counterexamples.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-02) · [Original EN](28.md#en-28-02)　/　[课程对读 · Courses](#courses)
 
 **辅助线 · Construction line**　为证明而添加的非原图线段。 Extra segment added for proof.
@@ -288,6 +296,14 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 28.05　力学受力图与运动分析 · Force diagrams and motion
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C890　计算物理与力学虚拟实验 · Computational mechanics lab](prompts/cases-27.md#c890)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c890)
+
+> 给[运动模型]写受力假设、单位和守恒核对。
+>
+> State forces, units and conservation checks for [motion].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-05) · [Original EN](28.md#en-28-05)　/　[课程对读 · Courses](#courses)
 
 **自由体图 · Free-body diagram**　隔离物体并画出全部外力的示意图。 Isolated object with all external forces drawn.
@@ -338,6 +354,20 @@ Interpret supplied classroom graphs and separate observation from mechanism. Mod
 <a id="t28-06"></a>
 
 ## 28.06　电磁与波动概念 · Electricity and waves
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C891　几何光学与成像模拟 · Geometric optics](prompts/cases-27.md#c891)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c891)
+
+> 按[透镜位置]标光轴、焦点、光线走向和像差来源。
+>
+> Label axis, focus, rays and aberrations for [lens diagram].
+
+**[C892　声学与波动可视化 · Wave and acoustics visualization](prompts/cases-27.md#c892)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c892)
+
+> 对[波形图]标振幅、相位与驻波节点，说明改变频率的预期。
+>
+> Label amplitude, phase and nodes on [waves]. Predict frequency effects.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](28.md#zh-28-06) · [Original EN](28.md#en-28-06)　/　[课程对读 · Courses](#courses)
 

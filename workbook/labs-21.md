@@ -39,6 +39,26 @@ CleanBench focuses on real data cleaning. Count both missed errors and false rem
 
 ## 350　数据仓库与数据治理 · Data warehousing and governance
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C615　数据目录与血缘追踪 · Data catalogue and lineage](prompts/cases-07.md#c615)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c615)
+
+> 从[字段映射]反查源表，列改名会影响的下游报告。
+>
+> Trace [columns] to sources and report rename impacts.
+
+**[C616　数据质量服务与契约 · Data quality contracts](prompts/cases-07.md#c616)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c616)
+
+> 为[入库字段]写类型、缺失阈值和异常责任人。
+>
+> Specify types, missingness limits and owners for [fields].
+
+**[C617　客户与商品主数据合并 · Master data reconciliation](prompts/cases-07.md#c617)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c617)
+
+> 对[重复记录]列匹配依据，疑似同名先分开，给拆分规则。
+>
+> Justify matches for [records], preserve namesakes and allow splits.
+
 **交付 · Deliverable**　统一数据模型、字典、血缘和质量规则 · Models, catalogue, lineage and quality rules
 
 20 个技能分区 · units　/　62 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f21)
@@ -127,6 +147,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l351"></a>
 
 ## 351　实时数据管道 · Streaming data pipeline
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C619　实时异常监测与值班台 · Anomaly monitoring desk](prompts/cases-07.md#c619)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c619)
+
+> 为[事件流]写告警窗口、重复合并与恢复标准。
+>
+> Define alert windows, grouping and recovery for [events].
 
 **交付 · Deliverable**　可回放事件、延迟监测与补数测试 · Replayable events, latency and backfill tests
 
@@ -218,6 +246,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 352　地理信息系统 GIS · GIS project
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C624　地址标准化与地名匹配 · Address matching](prompts/cases-07.md#c624)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c624)
+
+> 从[地址样本]统一别名、保留原文，给重名地的澄清问题。
+>
+> Normalize [addresses], preserve originals and query ambiguous names.
+
+**[C987　工程测量与地形底图 · Survey and terrain mapping](prompts/cases-34.md#c987)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c987)
+
+> 依据[模拟测点]写坐标系、高程基准和闭合误差检查。
+>
+> Specify reference system, datum and closure checks for [survey points].
+
+**[C1104　社区健康服务可及性地图 · Health access atlas](prompts/cases-42.md#c1104)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1104)
+
+> 用[公共服务点]估算交通时间，标明覆盖和缺数据区域。
+>
+> Estimate travel times to [public services] and map data gaps.
+
 **交付 · Deliverable**　空间数据层、专题地图与精度说明 · Spatial layers, maps and accuracy notes
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f21)
@@ -301,6 +349,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l353"></a>
 
 ## 353　遥感与土地变化研究 · Remote sensing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1046　海滩侵蚀与岸线变化 · Coastal erosion observation](prompts/cases-38.md#c1046)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1046)
+
+> 对[多期岸线图]统一潮位参考，标出位置误差带。
+>
+> Align [shorelines] to tidal reference and map uncertainty.
+
+**[C1212　地球观测数据产品交付 · Earth observation data products](prompts/cases-51.md#c1212)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1212)
+
+> 根据[遥感产品]写覆盖日期、质量掩膜和不可判读区域说明。
+>
+> Describe coverage, quality masks and unobservable areas in [imagery].
 
 **交付 · Deliverable**　跨期影像对照、分类结果与误差表 · Change maps, classification and error matrix
 
@@ -387,6 +449,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l354"></a>
 
 ## 354　销量预测与补货策略 · Demand forecasting
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C748　时尚商品企划与季末清货 · Fashion merchandising](prompts/cases-17.md#c748)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c748)
+
+> 对[款色码销量]区分真滞销与缺码，按剩余季长比较折扣。
+>
+> Separate slow stock from missing sizes in [sales]. Compare markdowns.
 
 **交付 · Deliverable**　回测、预测区间与订货模拟 · Backtests, intervals and order simulation
 
@@ -475,6 +545,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l355"></a>
 
 ## 355　配送路径与资源优化 · Routing and resource planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C959　偏远地区共同配送 · Rural pooled logistics](prompts/cases-32.md#c959)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c959)
+
+> 对[村镇订单]比较合并站点和上门配送的等待与成本。
+>
+> Compare collection and home delivery for [rural orders].
+
+**[C967　共享单车站点再平衡 · Bike-share rebalancing](prompts/cases-32.md#c967)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c967)
+
+> 由[借还差值]排调度优先级，说明早晚高峰怎样反转。
+>
+> Prioritize redistribution using [bike flows] and compare peaks.
+
+**[C1040　城市生活垃圾收运规划 · Waste collection planning](prompts/cases-37.md#c1040)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1040)
+
+> 依据[垃圾点位]比较装载、车次和溢满风险。
+>
+> Compare capacity, routes and overflow at [collection points].
 
 **交付 · Deliverable**　约束清单、候选路线与异常调度 · Constraints, routes and exception handling
 
@@ -737,6 +827,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 358　经济数据观察与解读 · Economic data observatory
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C910　城市住房可负担性研究 · Housing affordability study](prompts/cases-28.md#c910)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c910)
+
+> 按[租金和收入分位]比较区域负担，统一家庭规模。
+>
+> Compare rent burdens by [income group] at matched household size.
+
 **交付 · Deliverable**　指标口径、修订记录与季度解读 · Definitions, revisions and quarterly commentary
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f21)
@@ -823,6 +921,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l359"></a>
 
 ## 359　开放数据发布 · Open data publishing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C549　公共数据查询与下载门户 · Public data portal](prompts/cases-02.md#c549)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c549)
+
+> 按[数据字典]写字段检索、版本选择和下载提示，保留更新时间及缺失值含义。
+>
+> Write search, version and download copy from [schema], preserving dates and missing-value meanings.
+
+**[C618　公开数据去标识与发布审查 · Open data privacy review](prompts/cases-07.md#c618)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c618)
+
+> 对[拟公开样本]逐字段说明用途，标记可删与需复核组合。
+>
+> Justify fields in [release sample] and flag sensitive combinations.
 
 **交付 · Deliverable**　去标识样本、数据字典与复用示例 · De-identified dataset, dictionary and examples
 

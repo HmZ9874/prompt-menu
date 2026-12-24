@@ -133,6 +133,14 @@ Keep a conforming example beside a seeded error. Benchmark scores cannot stand i
 
 ## 53.02　应收、应付与账龄 · Receivables, payables and aging
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C818　应收账款与逾期协商 · Receivables management](prompts/cases-22.md#c818)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c818)
+
+> 从[账龄表]分开已逾期和有争议款，写两种跟进语气。
+>
+> Distinguish overdue and disputed [invoices]. Draft two follow-ups.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](53.md#zh-53-02) · [Original EN](53.md#en-53-02)　/　[课程对读 · Courses](#courses)
 
 **账龄分析 · Aging analysis**　按欠款时间分段统计余额的报表。 A report that groups balances by how long they are overdue.
@@ -183,6 +191,14 @@ Keep a conforming example beside a seeded error. Benchmark scores cannot stand i
 <a id="t53-03"></a>
 
 ## 53.03　银行流水与账务核对 · Bank reconciliation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C824　多门店收银日结对账 · Retail settlement audit](prompts/cases-22.md#c824)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c824)
+
+> 按[门店日结单]比对支付渠道、入账日与未达款。
+>
+> Reconcile channels, dates and pending receipts from [daily settlements].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](53.md#zh-53-03) · [Original EN](53.md#en-53-03)　/　[课程对读 · Courses](#courses)
 
@@ -336,6 +352,14 @@ Keep a conforming example beside a seeded error. Benchmark scores cannot stand i
 <a id="t53-06"></a>
 
 ## 53.06　现金流预测与资金缺口 · Cash flow forecasting
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C817　小企业十三周现金流预警 · 13-week cash forecast](prompts/cases-22.md#c817)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c817)
+
+> 把[模拟流水]排成十三周现金表，将一笔回款推迟两周，找最早缺口。
+>
+> Build a 13-week [cash forecast]. Delay one receipt two weeks and locate the first shortfall.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](53.md#zh-53-06) · [Original EN](53.md#en-53-06)　/　[课程对读 · Courses](#courses)
 

@@ -133,6 +133,14 @@ Use retelling to surface questions. Repetition cannot confirm understanding of p
 
 ## 51.02　病历整理与跨院沟通 · Record organization and handover
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1096　多机构就诊记录合并 · Multi-provider records](prompts/cases-42.md#c1096)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1096)
+
+> 合并[跨院记录]时保留原件号、事件日和出具日，矛盾处并列。
+>
+> Merge [records] retaining source IDs, event dates, issue dates and conflicts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](51.md#zh-51-02) · [Original EN](51.md#en-51-02)　/　[课程对读 · Courses](#courses)
 
 **既往史 · Past medical history**　既往确诊疾病手术及长期治疗记录。 Confirmed diagnoses surgeries and long-term treatments.
@@ -235,6 +243,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 51.04　用药清单与药师提问 · Medication lists and pharmacist questions
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1097　药品信息核对与药师沟通 · Pharmacist consultation file](prompts/cases-42.md#c1097)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1097)
+
+> 对照[药品原文与已有清单]只列差异和给药师的问题，不改剂量。
+>
+> Compare [labels and list] for pharmacist questions only. Leave doses unchanged.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](51.md#zh-51-04) · [Original EN](51.md#en-51-04)　/　[课程对读 · Courses](#courses)
 
 **药物相互作用 · Drug interaction**　两种药同用可能改变彼此效果。 Two medicines changing each other’s effect when taken together.
@@ -336,6 +352,14 @@ Use retelling to surface questions. Repetition cannot confirm understanding of p
 <a id="t51-06"></a>
 
 ## 51.06　医嘱原文整理与待确认事项 · Care instructions and clarification lists
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1095　出院到家庭的资料交接 · Hospital discharge handoff](prompts/cases-42.md#c1095)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1095)
+
+> 逐字保留[脱敏出院记录]里的要求，分列疑问与需找谁确认。
+>
+> Preserve instructions in [redacted discharge notes]. List questions and contacts.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](51.md#zh-51-06) · [Original EN](51.md#en-51-06)　/　[课程对读 · Courses](#courses)
 

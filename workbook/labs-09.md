@@ -42,6 +42,14 @@ DB-3DME compares mesh metrics with human judgments. Track disagreement by viewin
 
 ## 196　游戏美术资产制作 · Game art assets
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C709　实时渲染性能与画质优化 · Real-time rendering performance](prompts/cases-14.md#c709)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c709)
+
+> 用[帧耗时表]区分几何、材质和灯光瓶颈，列画质取舍。
+>
+> Isolate geometry, shading and light costs in [timings]. List trade-offs.
+
 **交付 · Deliverable**　可入引擎的低模、材质和性能记录 · Engine-ready meshes, materials and performance notes
 
 17 个技能分区 · units　/　21 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f09)
@@ -127,6 +135,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l197"></a>
 
 ## 197　三维角色制作与绑定 · 3D character rigging
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C705　角色面部表情与口形驱动 · Facial rig and lip sync](prompts/cases-14.md#c705)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c705)
+
+> 按[对白时间码]写口形、眉眼和闭唇关键帧，标穿插风险。
+>
+> Cue mouth, eyes and lip closures from [dialogue times].
 
 **交付 · Deliverable**　可摆姿模型、控制器与动作测试 · Poseable rig, controls and motion tests
 
@@ -300,6 +316,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 199　三维环境与场景搭建 · 3D environments
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C659　世界观概念美术设定集 · Visual world bible](prompts/cases-10.md#c659)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c659)
+
+> 依据[世界设定]约束地貌、建筑尺度与道具材质，写跨场景一致性规则。
+>
+> Set terrain, scale and material rules across [fictional world].
+
 **交付 · Deliverable**　模块化场景、灯光与镜头漫游 · Modular set, lighting and walkthrough
 
 15 个技能分区 · units　/　82 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f09)
@@ -383,6 +407,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l200"></a>
 
 ## 200　产品三维可视化 · Product visualisation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C589　三维模型查看与标注器 · 3D model viewer](prompts/cases-05.md#c589)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c589)
+
+> 对[三维装配]说明模型树命名、剖切方向和批注坐标如何跟随部件。
+>
+> Specify object names, section direction and attached annotation coordinates for [assembly].
 
 **交付 · Deliverable**　棚拍级渲染、爆炸图和转台动画 · Renders, exploded view and turntable
 
@@ -893,6 +925,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 206　虚拟现实体验 · VR experience
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C690　360 度沉浸式纪录片 · Immersive documentary](prompts/cases-12.md#c690)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c690)
+
+> 给[全景纪录素材]安排初始朝向、视线提示与背后事件提醒。
+>
+> Cue orientation, gaze and offscreen events in [360 footage].
+
+**[C695　空间音频体验评审 · Spatial audio review](prompts/cases-13.md#c695)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c695)
+
+> 把[试听反馈]分成方位、远近、遮挡和移动连续性问题。
+>
+> Sort [listening notes] by direction, distance, occlusion and movement.
+
 **交付 · Deliverable**　可体验场景、移动方式与舒适度走查 · VR scene, locomotion and comfort review
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f09)
@@ -1064,6 +1110,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l208"></a>
 
 ## 208　互动投影装置 · Interactive projection
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C710　多人互动展项与现场运维 · Multi-user exhibit operations](prompts/cases-14.md#c710)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c710)
+
+> 为[互动装置]写多人抢占、无人超时与复位规则。
+>
+> Specify multi-user conflicts, timeout and reset for [installation].
 
 **交付 · Deliverable**　空间映射、交互原型和现场校准图 · Projection map, interaction and calibration
 

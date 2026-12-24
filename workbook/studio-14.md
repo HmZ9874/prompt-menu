@@ -2,6 +2,26 @@
 
 # 14　声音、播客与音乐 · Audio, podcasts & music　/　工作室 · Studio
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C696　多平台音频母版交付 · Multi-platform audio mastering](prompts/cases-13.md#c696)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c696)
+
+> 按[平台规范]对照授权成品的响度、峰值与导出格式。
+>
+> Compare licensed master loudness, peaks and formats with [specs].
+
+**[C699　合唱团招募与排练运营 · Choir operations](prompts/cases-13.md#c699)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c699)
+
+> 按[声部和出勤]安排分组排练与缺席补练，不生成乐谱。
+>
+> Schedule rehearsals and catch-up from [parts and attendance].
+
+**[C700　器乐练习档案与错因复盘 · Instrument practice portfolio](prompts/cases-13.md#c700)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c700)
+
+> 根据[自有练习笔记]按节奏、指法和稳定度归纳复测目标。
+>
+> Group [practice notes] by timing, fingering and consistency.
+
 [全部工作室 · All studios](STUDIOS.md)　/　[原分区 · Original](14.md)　/　[15 项练习 · Labs](#tasks)　/　[研究 · Research](#reading)　/　[评分 · Review](STUDIOS.md#review)
 
 **声音剪辑 · Audio edits**　遮住图底的结论，先写下 A、B 分别支持什么判断。

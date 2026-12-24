@@ -44,6 +44,20 @@ LEDGER separates retrieval and extraction in long reports. Verify table selectio
 
 ## 303　小企业记账与月结 · Small-business month-end close
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C820　固定资产与折旧台账 · Fixed asset accounting](prompts/cases-22.md#c820)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c820)
+
+> 根据[既定折旧政策与模拟资产卡]列期间费用和账实差异。
+>
+> Apply [given policy] to mock asset cards and report discrepancies.
+
+**[C822　订阅收入与递延核算模拟 · Subscription accounting](prompts/cases-22.md#c822)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c822)
+
+> 依据[给定会计政策]对照订阅收款、分期确认与退款。
+>
+> Compare subscription receipts, recognition and refunds under [policy].
+
 **交付 · Deliverable**　凭证、对账、模拟报表与差异解释 · Entries, reconciliation, sample statements and variances
 
 17 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -129,6 +143,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l304"></a>
 
 ## 304　年度预算与滚动预测 · Budgeting and forecasting
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C829　持续经营压力情景演练 · Going-concern scenarios](prompts/cases-22.md#c829)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c829)
+
+> 对[模拟停工]逐周列现金余量、恢复假设和未核成本。
+>
+> Model weekly cash, recovery assumptions and unknown costs in [shutdown].
+
+**[C830　新项目资本开支评审 · Capital expenditure review](prompts/cases-22.md#c830)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c830)
+
+> 把[设备投资备选]按初始成本、运行费与预期收益并列。
+>
+> Compare upfront costs, running expenses and benefits for [options].
 
 **交付 · Deliverable**　分部门预算、现金情景与调整表 · Department budgets, cash scenarios and revisions
 
@@ -216,6 +244,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 305　成本核算与产品盈利分析 · Product costing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C823　项目制工时与利润核算 · Project profitability](prompts/cases-22.md#c823)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c823)
+
+> 把[工时表]分成可计费、返工和管理时间，重算毛利。
+>
+> Recalculate margin from [timesheet] by billing, rework and overhead.
+
 **交付 · Deliverable**　物料、工时、分摊依据与利润桥 · Materials, labour, allocations and profit bridge
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -300,6 +336,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l306"></a>
 
 ## 306　内控与模拟审计 · Internal controls and audit rehearsal
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C827　公益基金专款与项目审计 · Restricted fund audit](prompts/cases-22.md#c827)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c827)
+
+> 逐笔核对[专项支出]与用途约定，标出缺失凭证。
+>
+> Match [restricted expenses] to terms and flag missing receipts.
+
+**[C828　企业风险登记与管理层报告 · Enterprise risk register](prompts/cases-22.md#c828)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c828)
+
+> 将[风险记录]压缩成管理层摘要，保留阈值、责任人与复查日。
+>
+> Condense [risks] into thresholds, owners and review dates.
 
 **交付 · Deliverable**　流程风险表、抽样证据与整改追踪 · Risk matrix, sample evidence and remediation log
 
@@ -473,6 +523,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 308　上市公司公开资料研究 · Public company research
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C826　企业估值假设对照 · Valuation assumptions](prompts/cases-22.md#c826)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c826)
+
+> 用[虚构现金流]对比估值假设，指出区间对哪些变量最敏感。
+>
+> Compare valuation ranges and sensitivities using [fictional flows].
+
 **交付 · Deliverable**　报表勾稽、行业对照与待证假设 · Statement checks, peers and open hypotheses
 
 21 个技能分区 · units　/　22 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -563,6 +621,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 309　家庭年度财务规划 · Household financial planning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C837　家庭资产负债与跨代协商 · Family balance sheet](prompts/cases-23.md#c837)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c837)
+
+> 按[家庭模拟清单]区分个人、共有和待确认项，拟沟通问题。
+>
+> Group [sample household assets] by ownership and draft questions.
+
 **交付 · Deliverable**　收支账本、目标与压力情景 · Budget, goals and stress scenarios
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -649,6 +715,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l310"></a>
 
 ## 310　家庭保险档案与理赔协作 · Insurance records and claims
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C838　小企业财产险理赔准备 · Business insurance claim file](prompts/cases-23.md#c838)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c838)
+
+> 对[损失清单]索引财产保单原文与待提交证据，不推断赔付。
+>
+> Index [losses] to policy wording and evidence without predicting payment.
+
+**[C839　车辆事故理赔资料协作 · Motor claim coordination](prompts/cases-23.md#c839)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c839)
+
+> 用[虚构车损档案]核对维修单与照片日期，标疑点。
+>
+> Reconcile repair and photo dates in [mock claim].
 
 **交付 · Deliverable**　保障对照、材料目录与进度表 · Coverage comparison, documents and tracking
 
@@ -904,6 +984,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 313　合同全生命周期管理 · Contract lifecycle management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C855　合同条款库和谈判授权 · Clause library and negotiation](prompts/cases-24.md#c855)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c855)
+
+> 根据[授权范围]对照首选、替代和需升级审批的条文。
+>
+> Compare preferred, alternate and escalation clauses under [mandate].
+
 **交付 · Deliverable**　修订对照、签署状态与履约日历 · Version comparison, status and obligations
 
 20 个技能分区 · units　/　21 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -993,6 +1081,32 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 314　品牌与创意版权管理 · Creative rights management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C555　内容转载授权与嵌入组件 · Syndication and embeddable content](prompts/cases-02.md#c555)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c555)
+
+> 把[转载许可]写成可嵌入的署名模板，说明过期、撤回和来源变更的显示方式。
+>
+> Turn [license] into embed attribution and handle expiration, withdrawal and source changes.
+
+**[C719　图书引进与版权输出 · Book rights licensing](prompts/cases-15.md#c719)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c719)
+
+> 从[书籍授权]提取语种、地域、期限与保留权利。
+>
+> Extract languages, territories, term and retained rights from [license].
+
+**[C742　博物馆开放资源再利用 · Museum open collections](prompts/cases-16.md#c742)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c742)
+
+> 从[馆藏许可]提取可改编范围、署名格式和不得商用项。
+>
+> Extract permitted adaptations, credits and restrictions from [collection license].
+
+**[C848　商标近似案例与申请资料 · Trademark dossier](prompts/cases-24.md#c848)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c848)
+
+> 对[商标公开记录]列字形、读音和使用类别差异，留专业判断项。
+>
+> Compare [mark records] by lettering, sound and classes for professional review.
+
 **交付 · Deliverable**　作品来源、使用许可与到期提醒 · Provenance, permissions and renewal dates
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f18)
@@ -1075,6 +1189,32 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l315"></a>
 
 ## 315　数据隐私与留存治理 · Privacy and data retention
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C609　数据误发响应桌面演练 · Data disclosure tabletop](prompts/cases-06.md#c609)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c609)
+
+> 对[模拟误发]分开写已知影响、待核人员和通知草案。
+>
+> Separate known impact, unknowns and notices for [mock disclosure].
+
+**[C842　金融客户档案质量治理 · Financial record quality](prompts/cases-23.md#c842)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c842)
+
+> 从[虚构资料]找过期、重复和超出用途的字段。
+>
+> Find stale, duplicate and unnecessary fields in [mock records].
+
+**[C852　个人资料访问与删除请求 · Data rights requests](prompts/cases-24.md#c852)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c852)
+
+> 按[已给流程]起草资料查询、删除和未能处理的回执。
+>
+> Draft access, deletion and exception receipts under [policy].
+
+**[C853　数据跨境流转盘点 · Cross-border data inventory](prompts/cases-24.md#c853)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c853)
+
+> 从[数据清册]列出流向、用途、接收方与待核条款。
+>
+> Map [data inventory] to recipients, uses and clauses for review.
 
 **交付 · Deliverable**　数据流、用途记录与删除演练 · Data flows, purposes and deletion rehearsal
 
@@ -1161,6 +1301,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l316"></a>
 
 ## 316　消费争议与调解准备 · Consumer dispute preparation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C786　订单支付争议与证据协作 · Payment dispute operations](prompts/cases-19.md#c786)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c786)
+
+> 以[交易争议]整理扣款、发货和沟通时间线，标证据空缺。
+>
+> Trace charges, delivery and correspondence in [dispute]. Flag evidence gaps.
+
+**[C840　金融服务投诉与调解档案 · Financial complaint dossier](prompts/cases-23.md#c840)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c840)
+
+> 从[账单和往来]提取争议金额、答复期限依据与诉求。
+>
+> Extract disputed amounts, documented deadlines and requests from [correspondence].
 
 **交付 · Deliverable**　事件线、证据目录与诉求草案 · Timeline, evidence and resolution request
 

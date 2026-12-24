@@ -218,6 +218,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 492　天文公开数据分析 · Open astronomy data
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C899　系外行星凌日数据分析 · Exoplanet transit analysis](prompts/cases-27.md#c899)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c899)
+
+> 从[公开光变曲线]标下降段、重复周期与拟合残差。
+>
+> Mark dips, recurrence and residuals in [light curve].
+
+**[C1213　公开航天任务科学数据归档 · Space science archiving](prompts/cases-51.md#c1213)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1213)
+
+> 给[公开任务数据]补仪器、单位、版本和可复用示例索引。
+>
+> Index [public mission data] by instrument, units, version and reuse.
+
 **交付 · Deliverable**　公开星表、测光曲线和观测报告 · Public catalogue, light curves and report
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -305,6 +319,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 493　航空客流与机场服务模拟 · Airport passenger flow
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C963　机场行李追踪与错运处置 · Airport baggage recovery](prompts/cases-32.md#c963)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c963)
+
+> 按[行李扫描点]找最后确认位置，拟失物追踪与旅客回告。
+>
+> Locate the last confirmed [bag scan] and draft updates.
+
+**[C964　航班延误与旅客改签服务 · Flight disruption assistance](prompts/cases-32.md#c964)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c964)
+
+> 用[已核实航班信息]写改签选择、资格待核和后续通知。
+>
+> Draft rebooking options and pending checks from [confirmed flights].
+
 **交付 · Deliverable**　队列模型、客流情景和服务改进建议 · Queue model, demand scenarios and service changes
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -390,6 +418,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l494"></a>
 
 ## 494　港口与码头运营模拟 · Port operations simulation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1048　港区船舶废物接收记录 · Port waste reception](prompts/cases-38.md#c1048)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1048)
+
+> 核对[港区接收单]的废物类别、转交量与最终去向。
+>
+> Reconcile type, volume and destination in [port receipts].
 
 **交付 · Deliverable**　泊位计划、堆场流向和延误情景 · Berth plan, yard flows and delays
 
@@ -479,6 +515,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 495　铁路与轨道站点服务 · Rail station service design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C966　轨道交通票制与票务服务 · Transit fare design](prompts/cases-32.md#c966)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c966)
+
+> 按[票制原文]编换乘、跨日和退款示例，逐条附依据。
+>
+> Illustrate transfers, overnight trips and refunds under [fare rules].
+
+**[C1217　轨道站点改造与临时客流组织 · Station renovation access](prompts/cases-51.md#c1217)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1217)
+
+> 从[施工分期]提取封站、绕行与无障碍替代路线通知。
+>
+> Write closure, detour and access updates from [station phases].
+
 **交付 · Deliverable**　换乘动线、导向与客流复核 · Transfers, wayfinding and passenger flow audit
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -566,6 +616,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l496"></a>
 
 ## 496　矿区地表变化与复绿评估 · Land reclamation monitoring
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1211　矿区闭矿与土地再利用 · Mine closure land reuse](prompts/cases-51.md#c1211)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1211)
+
+> 对[闭矿资料]分开现状、土地再用情景与待监测指标。
+>
+> Separate current state, reuse scenarios and monitoring in [closure file].
 
 **交付 · Deliverable**　历史影像、土地覆盖与复绿对照 · Historical imagery, land cover and recovery map
 
@@ -740,6 +798,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 498　电力负荷与用电分析 · Electric demand analytics
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1031　分时电价与需求响应试算 · Demand response scenarios](prompts/cases-37.md#c1031)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1031)
+
+> 在[给定电价]下改排可移负荷，对比费用与生产限制。
+>
+> Compare shifting costs and constraints under [tariffs].
+
 **交付 · Deliverable**　峰谷对照、负荷预测与误差评估 · Peak analysis, forecast and error study
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -825,6 +891,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l499"></a>
 
 ## 499　实验室仪器共享管理 · Shared instrument facility
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C634　设备借还与资产盘点系统 · Asset checkout system](prompts/cases-08.md#c634)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c634)
+
+> 用[借还记录]区分在借、逾期、待修和盘点差异。
+>
+> Classify [loans] by due date, repairs and stock discrepancies.
+
+**[C1219　检测实验室样品流转管理 · Testing laboratory custody](prompts/cases-51.md#c1219)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1219)
+
+> 按[机械样件]生成交接编号、保管状态与报告引用。
+>
+> Map [mechanical samples] to custody IDs and report references.
 
 **交付 · Deliverable**　预约、校准、培训与维护档案 · Booking, calibration, training and maintenance
 
@@ -913,6 +993,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l500"></a>
 
 ## 500　数字遗产与个人资料交接 · Digital legacy planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C857　遗产与身后事务材料整理 · Estate document inventory](prompts/cases-24.md#c857)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c857)
+
+> 把[本人授权清单]整理为文件位置、联系人和待专业确认事项，勿写密码。
+>
+> Organize [authorized inventory] by document location, contacts and open questions without passwords.
 
 **交付 · Deliverable**　资料目录、访问意愿和专业咨询问题 · Asset index, access preferences and questions
 
@@ -1003,6 +1091,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 501　少数语言与方言记录 · Community language documentation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C580　小语种语料与语言工具 · Low-resource language tools](prompts/cases-04.md#c580)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c580)
+
+> 按[授权语料]列切词歧义、方言差别和需要母语者复核的例句。
+>
+> Identify segmentation issues, dialect variants and examples needing speaker review in [approved corpus].
+
 **交付 · Deliverable**　获授权录音、双语转写与社群审校 · Consented recordings, transcripts and community review
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -1090,6 +1186,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 502　公民科学协作项目 · Citizen science
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1238　公民观测数据核实平台 · Citizen observation review](prompts/cases-52.md#c1238)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1238)
+
+> 对[公众报告]核对时间、重复事件和证据等级，标需复查项。
+>
+> Review [citizen reports] for dates, duplicates and evidence gaps.
+
 **交付 · Deliverable**　志愿者采集规范、数据核验与公众反馈 · Collection guide, data review and public feedback
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f32)
@@ -1176,6 +1280,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l503"></a>
 
 ## 503　跨语种新闻监测 · Multilingual news monitoring
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C911　媒体框架与话语比较 · Media framing analysis](prompts/cases-28.md#c911)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c911)
+
+> 对照[多家报道]标标题框架、引述来源和省略背景。
+>
+> Compare framing, attribution and omissions in [coverage].
 
 **交付 · Deliverable**　信源清单、事件对齐与每周简报 · Source list, matched events and weekly brief
 

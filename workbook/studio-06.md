@@ -649,6 +649,14 @@ Check an end-to-end path. A passing example leaves interactions untested. Which 
 
 ## 06.09　SQL 查询与结果核对 · SQL queries and result checks
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C570　企业自然语言查数助手 · Conversational analytics](prompts/cases-04.md#c570)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c570)
+
+> 依据[表结构和业务问题]先反问统计粒度，再写只读查询。用一单三行明细演示如何避免重复计数。
+>
+> Using [schema and business question], clarify what to count before writing a read-only query. Use one order with three line items to show how to avoid double counting.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](06.md#zh-06-09) · [Original EN](06.md#en-06-09)　/　[课程对读 · Courses](#courses)
 
 **关联基数 · Join cardinality**　连接键在两侧各自对应多少行。 The number of rows matching a key on each side of a join.

@@ -385,6 +385,14 @@ Time review and independent creation separately. A proposed risk cannot predict 
 
 ## 24.07　修改轮次与追加需求 · Revision rounds and scope changes
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1205　客户反复改稿与追加报价 · Scope change negotiation](prompts/cases-50.md#c1205)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1205)
+
+> 对照[原委托和新要求]写范围差异、追加费用与工期确认。
+>
+> Draft scope, price and date changes from [original and revised brief].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](24.md#zh-24-07) · [Original EN](24.md#en-24-07)　/　[课程对读 · Courses](#courses)
 
 **修改额度 · Revision allowance**　合同中约定的免费修改次数上限。 Contractual limit on complimentary revisions.
@@ -537,6 +545,14 @@ Time review and independent creation separately. A proposed risk cannot predict 
 <a id="t24-10"></a>
 
 ## 24.10　客户案例与推荐语授权 · Case studies and testimonial consent
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C774　销售案例库与客户证明 · Sales enablement library](prompts/cases-18.md#c774)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c774)
+
+> 从[获准案例]写客户难题、证据和适用边界，禁止编造背书。
+>
+> State pain points, evidence and limits from [approved cases]. Invent no endorsements.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](24.md#zh-24-10) · [Original EN](24.md#en-24-10)　/　[课程对读 · Courses](#courses)
 

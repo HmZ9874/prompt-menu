@@ -185,6 +185,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 54.03　付款、交付与续约日期 · Obligation calendars
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1222　家庭保单与合同到期提醒工具 · Household obligation tracker](prompts/cases-52.md#c1222)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1222)
+
+> 从[保单和合同]提取日期、触发条款和提前量，标版本冲突。
+>
+> Extract dates, clauses and lead times from [policies]. Flag conflicting versions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-03) · [Original EN](54.md#en-54-03)　/　[课程对读 · Courses](#courses)
 
 **履约期限 · Performance deadline**　合同中必须按期履行的时间节点。 Key deadlines for payment, delivery and renewal.
@@ -338,6 +346,14 @@ Check the source version and scope. A similar citation cannot establish legal ap
 
 ## 54.06　消费者争议与证据目录 · Consumer dispute evidence
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C847　电子材料审阅与证据编号 · Document review operations](prompts/cases-24.md#c847)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c847)
+
+> 为[材料副本]编证据号，保留来源、日期、版本和遮盖说明。
+>
+> Index [copies] with sources, dates, versions and redactions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-06) · [Original EN](54.md#en-54-06)　/　[课程对读 · Courses](#courses)
 
 **证据目录 · Evidence index**　登记投诉、凭证和沟通记录的清单。 An index of complaints, receipts and messages.
@@ -439,6 +455,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 <a id="t54-08"></a>
 
 ## 54.08　素材使用与肖像授权记录 · Media and image releases
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C851　肖像、场地与素材授权管理 · Production releases](prompts/cases-24.md#c851)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c851)
+
+> 核对[授权文件]所含人物、场地、媒体、地区和期限。
+>
+> Check people, locations, media, regions and dates in [releases].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-08) · [Original EN](54.md#en-54-08)　/　[课程对读 · Courses](#courses)
 
@@ -644,6 +668,14 @@ Use anonymous group records to audit training coverage. Aggregates cannot label 
 
 ## 54.12　律师咨询提纲与事实陈述 · Legal consultation briefs
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C844　法律咨询前案情整理 · Legal intake preparation](prompts/cases-24.md#c844)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c844)
+
+> 把[脱敏案情]分成事实、证据、转述和给律师的问题。
+>
+> Classify [redacted case] into facts, evidence, accounts and counsel questions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-12) · [Original EN](54.md#en-54-12)　/　[课程对读 · Courses](#courses)
 
 **事实陈述 · Statement of facts**　标明说法来源和证据状态的事件叙述。 A narrative identifying the sources and evidence status of events.
@@ -694,6 +726,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 <a id="t54-13"></a>
 
 ## 54.13　争议双方观点与待证事实 · Disputes and disputed facts
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C846　商事仲裁与调解演练 · Commercial dispute simulation](prompts/cases-24.md#c846)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c846)
+
+> 对[争议]列双方主张、支持材料和可协商议题。
+>
+> Summarize claims, evidence and negotiable issues in [dispute].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](54.md#zh-54-13) · [Original EN](54.md#en-54-13)　/　[课程对读 · Courses](#courses)
 

@@ -2,6 +2,14 @@
 
 # 84　独立产品设计与量产 · Product design and manufacturing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C937　可维修设计与拆解评分 · Design for repair](prompts/cases-30.md#c937)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c937)
+
+> 将[拆解记录]转成可替换件、工具依赖与维修时间评分。
+>
+> Score replaceability, tools and service time from [teardown].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **开发一款可折叠纸质书架模型 · Develop a folding paper bookstand model**

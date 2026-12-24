@@ -2,6 +2,32 @@
 
 # 76　电影与短片完整制作 · Film and short production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C679　影视项目打包与制片融资 · Film packaging](prompts/cases-12.md#c679)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c679)
+
+> 按[剧本和预算]写制片推介，区分已确认与计划资源。
+>
+> Pitch [script and budget], separating secured and planned resources.
+
+**[C680　勘景、置景与场地交还 · Location management](prompts/cases-12.md#c680)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c680)
+
+> 依据[场地照]列机位、环境声、许可与复原条件。
+>
+> Note angles, ambient noise, permits and restoration from [location].
+
+**[C682　剧组统筹与拍摄排期 · Production scheduling](prompts/cases-12.md#c682)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c682)
+
+> 按[演员档期和场景]排拍摄顺序，遇雨只调整受影响场次。
+>
+> Schedule [cast and scenes] with a rain alternative.
+
+**[C683　片场数据管理与后期交接 · On-set media management](prompts/cases-12.md#c683)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c683)
+
+> 将[素材目录]按卡号和镜次配对，标缺失与重名。
+>
+> Match [media] by card and take. Flag missing or duplicate names.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **拍一场原创的归还钥匙戏 · Film an original key-return scene**

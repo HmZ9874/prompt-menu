@@ -133,6 +133,14 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 
 ## 52.02　不规则收入与现金流 · Irregular income and cash flow
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C831　不规则收入家庭预算 · Irregular income budgeting](prompts/cases-23.md#c831)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c831)
+
+> 用[虚构收入]区分固定支出、季节支出和淡季缺口。
+>
+> Map fixed costs, seasonality and gaps in [mock income].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-02) · [Original EN](52.md#en-52-02)　/　[课程对读 · Courses](#courses)
 
 **月度结余 · Monthly surplus**　收入减去全部支出后的余额。 Income left after all expenses are paid.
@@ -235,6 +243,14 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 
 ## 52.04　账单、订阅与还款日历 · Bills and repayment calendars
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C834　家庭债务清册与偿付情景 · Household debt inventory](prompts/cases-23.md#c834)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c834)
+
+> 把[虚构借款]按到期日排序，比较两种还款时点的利息差。
+>
+> Order [mock loans] by due date and compare payment timing.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-04) · [Original EN](52.md#en-52-04)　/　[课程对读 · Courses](#courses)
 
 **账单到期日 · Payment due date**　账单写明应付的日期。 The payment deadline shown on a bill.
@@ -285,6 +301,14 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 <a id="t52-05"></a>
 
 ## 52.05　贷款报价与总成本对照 · Loan quote comparisons
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C833　住房贷款报价拆解 · Mortgage offer comparison](prompts/cases-23.md#c833)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c833)
+
+> 统一[模拟贷款报价]的本金与期限，列明费用和提前还款条件。
+>
+> Normalize [loan examples] and list fees and prepayment terms.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-05) · [Original EN](52.md#en-52-05)　/　[课程对读 · Courses](#courses)
 
@@ -541,6 +565,14 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 
 ## 52.10　基金资料与费用对照 · Fund documents and fees
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C835　公开基金资料与费用读解 · Fund disclosure review](prompts/cases-23.md#c835)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c835)
+
+> 按[基金公开文件]提取费用层级、基准和对应页码。
+>
+> Extract fee tiers, benchmarks and pages from [fund disclosure].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-10) · [Original EN](52.md#en-52-10)　/　[课程对读 · Courses](#courses)
 
 **费用率 · Expense ratio**　年度基金运营费用相对平均净资产的比例。 Annual fund operating expenses relative to average net assets.
@@ -643,6 +675,14 @@ Keep a conforming example beside a seeded error. Benchmark scores cannot stand i
 
 ## 52.12　资产分布与历史波动复盘 · Portfolio exposure and past volatility
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C836　模拟投资组合与历史收益归因 · Simulated portfolio attribution](prompts/cases-23.md#c836)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c836)
+
+> 依[模拟组合]拆分历史收益贡献、权重变化与回撤，勿外推。
+>
+> Attribute historical returns, weights and drawdown in [mock portfolio] without forecasts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-12) · [Original EN](52.md#en-52-12)　/　[课程对读 · Courses](#courses)
 
 **资产权重 · Portfolio weight**　某类资产价值占组合总值的比例。 One asset category’s share of total portfolio value.
@@ -693,6 +733,14 @@ Separate perceived risk from contract text. Model results cannot settle a real c
 <a id="t52-13"></a>
 
 ## 52.13　退休与教育费用情景 · Retirement and education scenarios
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C832　教育资金与留学费用情景 · Education cost scenarios](prompts/cases-23.md#c832)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c832)
+
+> 根据[费用清单]按学年列学费、生活费和汇率情景。
+>
+> Break [education costs] down by year and exchange scenario.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](52.md#zh-52-13) · [Original EN](52.md#en-52-13)　/　[课程对读 · Courses](#courses)
 

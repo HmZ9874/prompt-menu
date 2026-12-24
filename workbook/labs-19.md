@@ -45,6 +45,14 @@ The fluency study examines perceived ease and self-judgment. Compare confidence 
 
 ## 318　学校整学期课程建设 · Semester course design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C859　幼儿园活动区与成长观察 · Early learning environments](prompts/cases-25.md#c859)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c859)
+
+> 按[年龄与教室布局]分区，写可观察行为，避免给孩子贴标签。
+>
+> Zone [classroom] by age and describe observable behaviour without labels.
+
 **交付 · Deliverable**　单元路线、试教、作业与评价方案 · Unit sequence, trial class, tasks and grading
 
 24 个技能分区 · units　/　49 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -225,6 +233,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 320　题库与考试质量分析 · Assessment design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C554　在线代码演练与作业评阅站 · Programming practice site](prompts/cases-02.md#c554)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c554)
+
+> 根据[题意和样例]写判分规则，区分语法错误、逻辑错误和边界遗漏，不提前泄露答案。
+>
+> Grade [exercise] by syntax, logic and boundary errors without revealing the answer.
+
+**[C863　AI 辅助作业与学术诚信设计 · AI-aware assessment](prompts/cases-25.md#c863)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c863)
+
+> 按[作业目标]写允许的 AI 协助、披露方式和口头核验题。
+>
+> Define permitted AI use, disclosure and oral checks for [assignment].
+
+**[C1226　在线考试组卷与阅卷协作 · Exam assembly and marking workflow](prompts/cases-52.md#c1226)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1226)
+
+> 按[题库]描述组卷约束、匿名分发和分差复核规则。
+>
+> Specify test assembly, anonymous marking and score review from [items].
+
 **交付 · Deliverable**　命题蓝图、试卷、试测与修订 · Test blueprint, items, pilot and revision
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -309,6 +337,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l321"></a>
 
 ## 321　融合教育与差异化教学 · Inclusive instruction
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C864　个别化学习支持计划 · Individual learning supports](prompts/cases-25.md#c864)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c864)
+
+> 按[观察记录]拟可量化目标、辅助材料与复查日期。
+>
+> Draft measurable goals, supports and reviews from [observations].
 
 **交付 · Deliverable**　同一目标的多种学习路径与评价材料 · Alternative learning routes and assessments
 
@@ -490,6 +526,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 323　自学一门新技能 · Self-directed learning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1077　成人兴趣探索与长期练习 · Hobby exploration](prompts/cases-40.md#c1077)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1077)
+
+> 依[兴趣和时间预算]排低成本试学，给继续或暂停的观察标准。
+>
+> Plan a low-cost [hobby trial] with review criteria.
+
 **交付 · Deliverable**　阶段作品、反馈记录与独立挑战 · Milestones, feedback and independent challenge
 
 20 个技能分区 · units　/　55 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -666,6 +710,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l325"></a>
 
 ## 325　升学与留学申请 · Admissions and study abroad
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C877　博士课题与导师匹配 · Doctoral project matching](prompts/cases-26.md#c877)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c877)
+
+> 仅据[导师主页与研究计划]列契合证据、缺口与面谈问题。
+>
+> Compare [faculty profile and proposal] for fit, gaps and questions.
 
 **交付 · Deliverable**　选校依据、申请包与模拟面试 · Shortlist, application materials and interview
 
@@ -845,6 +897,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 327　奖学金与资助申请 · Scholarship application
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C867　学生资助申请受理与复核 · Student aid administration](prompts/cases-25.md#c867)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c867)
+
+> 从[资助细则]提取匿名评审证据和回避要求。
+>
+> Extract review evidence and recusals from [aid rules].
+
 **交付 · Deliverable**　资格对照、预算、材料与答辩 · Eligibility, budget, application and defence
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -1019,6 +1079,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 329　校园社团创办与传承 · Student society launch
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C861　校园创客空间运营 · School makerspace](prompts/cases-25.md#c861)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c861)
+
+> 针对[创客空间]起草借用资格、入门任务和作品记录格式。
+>
+> Draft borrowing criteria, induction tasks and portfolios for [makerspace].
+
+**[C1079　兴趣小组从招募到自治 · Local interest group](prompts/cases-40.md#c1079)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1079)
+
+> 用[小组目标]写入组说明、轮值和交接约定。
+>
+> Draft membership, rotation and succession for [group].
+
 **交付 · Deliverable**　章程、首场活动与换届交接 · Charter, inaugural event and handover
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -1191,6 +1265,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 331　汉语分级阅读教学 · Graded Chinese reading
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C725　分级读物系列编辑 · Graded reader series](prompts/cases-15.md#c725)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c725)
+
+> 根据[学习者词表]重写章节，控制新词密度并保留关键情节。
+>
+> Rewrite [chapter] for a vocabulary band without losing the plot.
+
 **交付 · Deliverable**　分级读物、识字活动和理解测验 · Graded texts, literacy activities and comprehension tests
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f19)
@@ -1276,6 +1358,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l332"></a>
 
 ## 332　双语会议口译项目 · Conference interpreting
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C723　同声传译会场与远程接力 · Relay interpreting operations](prompts/cases-15.md#c723)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c723)
+
+> 按[多语议程]写接力语种、轮班、断线与回接话术。
+>
+> Plan relay languages, shifts and recovery cues for [agenda].
+
+**[C1135　多语社区口译服务调度 · Community interpreter dispatch](prompts/cases-44.md#c1135)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1135)
+
+> 从[语言需求]排译员、接力语种、保密确认与替班。
+>
+> Schedule interpreters, relay languages, confidentiality and cover from [requests].
 
 **交付 · Deliverable**　双语词库、模拟口译和回听评议 · Glossary, practice interpretation and audio review
 
@@ -1364,6 +1460,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l333"></a>
 
 ## 333　专业翻译项目管理 · Translation project management
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C721　翻译记忆库与术语资产 · Translation memory operations](prompts/cases-15.md#c721)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c721)
+
+> 指定[双语语料]切句、禁用译法、术语冲突与旧译更新规则。
+>
+> Define alignment, prohibited terms and updates for [parallel text].
+
+**[C722　机器翻译译后编辑评估 · Post-editing evaluation](prompts/cases-15.md#c722)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c722)
+
+> 对[机译与审校稿]标错误类别、严重度和必要修改。
+>
+> Label type, severity and essential edits in [translation pair].
 
 **交付 · Deliverable**　翻译记忆、统一术语与质量抽检 · Translation memory, terminology and quality checks
 

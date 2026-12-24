@@ -807,6 +807,14 @@ Compare structure and diction separately. A writing chain differs from a solo no
 
 ## 01.12　表情包与贴纸系列 · Sticker and reaction packs
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C650　表情包与跨文化符号库 · Cross-cultural reaction set](prompts/cases-09.md#c650)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c650)
+
+> 给[贴纸]写表情幅度与使用语境，指出跨文化误读。
+>
+> Describe expressions, contexts and cultural risks for [stickers].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](01.md#zh-01-12) · [Original EN](01.md#en-01-12)　/　[课程对读 · Courses](#courses)
 
 **贴纸轮廓 · Die-cut outline**　贴纸外缘可撕下的封闭曲线。 Closed edge that defines a sticker shape.
@@ -959,6 +967,14 @@ Assign proposal, production and approval separately. Interviews cannot quantify 
 <a id="t01-15"></a>
 
 ## 01.15　印刷打样与交付 · Print proofs and handoff
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C646　印刷色彩管理与对色打样 · Print colour management](prompts/cases-09.md#c646)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c646)
+
+> 对[纸张与色样]区分光源、印刷条件和签样差异。
+>
+> Compare lighting, print conditions and proof differences for [swatches].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](01.md#zh-01-15) · [Original EN](01.md#en-01-15)　/　[课程对读 · Courses](#courses)
 

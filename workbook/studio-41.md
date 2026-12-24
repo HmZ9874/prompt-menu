@@ -133,6 +133,14 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 
 ## 41.02　人机尺寸与握持体验 · Ergonomics and fit
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C926　工业产品人机尺寸验证 · Ergonomic product trials](prompts/cases-30.md#c926)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c926)
+
+> 从[手部尺寸]写握持、触达和姿势样本差异。
+>
+> Compare grip, reach and posture across [hand sizes].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-02) · [Original EN](41.md#en-41-02)　/　[课程对读 · Courses](#courses)
 
 **抓握区 · Grip zone**　手掌自然包覆的持握区域。 The area the hand naturally wraps around.
@@ -235,6 +243,14 @@ Compare connection records with renders. Appearance cannot establish fit or stru
 
 ## 41.04　零件尺寸与公差标注 · Dimensioning and tolerances
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C927　机械装配公差链分析 · Tolerance stack analysis](prompts/cases-30.md#c927)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c927)
+
+> 对[装配图]标尺寸基准、公差方向和最坏组合假设。
+>
+> Mark datums, tolerance signs and worst-case assumptions on [drawing].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-04) · [Original EN](41.md#en-41-04)　/　[课程对读 · Courses](#courses)
 
 **配合间隙 · Fit clearance**　两零件之间预留的活动空间。 Intentional space between mating parts.
@@ -286,6 +302,14 @@ Compare connection records with renders. Appearance cannot establish fit or stru
 
 ## 41.05　机械装配与干涉检查 · Assembly and clearance checks
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C928　传动机构运动与干涉仿真 · Mechanism simulation](prompts/cases-30.md#c928)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c928)
+
+> 依据[运动草图]列极限位置与潜在干涉，要求仿真截图。
+>
+> List endpoints and potential clashes for [motion sketch]. Request simulation views.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-05) · [Original EN](41.md#en-41-05)　/　[课程对读 · Courses](#courses)
 
 **装配体 · Assembly**　多个零件组合成的总成模型。 Multiple parts combined into one model.
@@ -336,6 +360,14 @@ Compare connection records with renders. Appearance cannot establish fit or stru
 <a id="t41-06"></a>
 
 ## 41.06　材料选型与成本比较 · Materials and cost trade-offs
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C931　材料选择与可回收性评估 · Materials selection](prompts/cases-30.md#c931)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c931)
+
+> 按[选材要求]同时比较性能、成本和回收限制。
+>
+> Compare performance, cost and recovery for [materials].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-06) · [Original EN](41.md#en-41-06)　/　[课程对读 · Courses](#courses)
 
@@ -438,6 +470,14 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 <a id="t41-08"></a>
 
 ## 41.08　电子元件与原理图识读 · Components and schematics
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C917　模拟电路与测量误差仿真 · Analog circuit simulation](prompts/cases-29.md#c917)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c917)
+
+> 按[模拟电路图]说明输入、响应、容差与误差对照。
+>
+> Explain input, response and tolerance in [virtual circuit].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-08) · [Original EN](41.md#en-41-08)　/　[课程对读 · Courses](#courses)
 
@@ -693,6 +733,14 @@ Compare connection records with renders. Appearance cannot establish fit or stru
 <a id="t41-13"></a>
 
 ## 41.13　样机测试与改版记录 · Prototyping and test logs
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C919　硬件在环测试台仿真 · Hardware-in-the-loop test model](prompts/cases-29.md#c919)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c919)
+
+> 由[模拟接口]构造正常、延迟与失联三组预期日志。
+>
+> Draft expected logs for normal, delayed and missing [signals].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](41.md#zh-41-13) · [Original EN](41.md#en-41-13)　/　[课程对读 · Courses](#courses)
 

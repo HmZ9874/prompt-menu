@@ -400,6 +400,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 272　产品众筹发布 · Crowdfunding campaign
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C794　最小产品预售与交付验证 · Presale validation](prompts/cases-20.md#c794)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c794)
+
+> 给[预售计划]写需求验证问题、交付承诺和退款触发条件。
+>
+> Draft demand checks, delivery promises and refund triggers for [presale].
+
 **交付 · Deliverable**　样机证据、回报档位与履约情景 · Prototype proof, tiers and fulfilment scenarios
 
 19 个技能分区 · units　/　55 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f15)
@@ -488,6 +496,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 273　外贸跟单与出口协作 · Export order coordination
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C788　国际贸易单证一致性核对 · Trade document reconciliation](prompts/cases-19.md#c788)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c788)
+
+> 逐字段比对[订单、箱单与发票]的品名、数量和单位，列更正请求。
+>
+> Reconcile names, quantities and units across [trade documents].
+
 **交付 · Deliverable**　询盘、模拟单证与交付跟踪 · Enquiry, mock documents and delivery tracker
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f15)
@@ -574,6 +590,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l274"></a>
 
 ## 274　B2B 销售从线索到签约 · B2B sales cycle
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C789　大客户年度经营计划 · Key account planning](prompts/cases-19.md#c789)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c789)
+
+> 按[客户记录]列决策人、影响者、未证实关系与下次沟通目标。
+>
+> Map decision roles, uncertain ties and next steps from [account notes].
+
+**[C790　企业售前概念验证 · Enterprise proof of concept](prompts/cases-19.md#c790)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c790)
+
+> 把[客户需求]转成售前验证题、成功证据和提前终止条件。
+>
+> Turn [needs] into trial questions, evidence and exit criteria.
 
 **交付 · Deliverable**　客户清单、演示方案与模拟谈判 · Account list, demo and negotiation rehearsal
 
@@ -662,6 +692,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 275　招投标项目管理 · Bid management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1129　公共采购需求与评标模拟 · Public procurement simulation](prompts/cases-44.md#c1129)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1129)
+
+> 根据[采购需求]写统一评标问题、评分证据与回避项。
+>
+> Turn [requirements] into common scoring questions and recusals.
+
+**[C1158　无障碍采购与供应商验收 · Accessible procurement](prompts/cases-46.md#c1158)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1158)
+
+> 将[无障碍要求]转成可演示任务、合格证据和整改期限。
+>
+> Convert [access requirements] into demonstrations, evidence and deadlines.
+
 **交付 · Deliverable**　响应矩阵、澄清记录与交付审查 · Compliance matrix, clarifications and bid review
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f15)
@@ -749,6 +793,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l276"></a>
 
 ## 276　客户关系管理实施 · CRM implementation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C637　多品牌统一会员档案 · Cross-brand membership](prompts/cases-08.md#c637)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c637)
+
+> 对[会员资料]区分可合并字段、需授权权益与冲突项。
+>
+> Separate mergeable fields, consent needs and conflicts in [profiles].
+
+**[C1166　企业微信客户交接 · WeCom customer handover](prompts/cases-47.md#c1166)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1166)
+
+> 从[企业微信交接单]提取已授权联系人、跟进状态与未兑现承诺。
+>
+> Extract permitted contacts, follow-ups and promises from [WeCom handover].
 
 **交付 · Deliverable**　商机阶段、数据迁移与跟进报表 · Opportunity stages, migration and follow-up report
 
@@ -924,6 +982,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 278　客服中心与工单运营 · Support desk operations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C772　用户满意度与投诉闭环 · Customer feedback program](prompts/cases-18.md#c772)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c772)
+
+> 将[匿名投诉]按根因编码，起草不诱导评分的回访问题。
+>
+> Code [complaints] by cause and ask neutral follow-up questions.
+
+**[C1126　城市服务热线派单与复核 · Municipal service hotline](prompts/cases-44.md#c1126)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1126)
+
+> 将[匿名诉求]按地点、职责与紧急程度分派，设计回访。
+>
+> Route [requests] by area and role. Draft follow-up.
+
 **交付 · Deliverable**　服务分级、话术库、质检与升级流程 · Service tiers, replies, QA and escalation
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f15)
@@ -1094,6 +1166,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l280"></a>
 
 ## 280　二手商品与循环交易 · Resale and reuse
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C785　二手设备翻新与质量分级 · Refurbished device sales](prompts/cases-19.md#c785)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c785)
+
+> 给[翻新商品]分开写外观等级、功能检测与保修范围。
+>
+> Distinguish cosmetic grade, function tests and warranty in [listing].
 
 **交付 · Deliverable**　品相分级、定价依据与纠纷记录 · Condition grades, pricing and dispute log
 

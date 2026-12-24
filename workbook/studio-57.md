@@ -540,6 +540,14 @@ Align functional units and boundaries before ranking quantities. Which part tran
 
 ## 57.10　竣工资料与设施运维交接 · As-built and facilities handover
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C979　竣工资料与设施数字交付 · As-built asset handover](prompts/cases-33.md#c979)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c979)
+
+> 将[竣工模型]的设备号匹配到保修和维护文件。
+>
+> Link equipment IDs in [as-built model] to warranties and maintenance.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](57.md#zh-57-10) · [Original EN](57.md#en-57-10)　/　[课程对读 · Courses](#courses)
 
 **竣工图 · As-built drawing**　反映实际建成状态的最终图纸。 Final drawing reflecting what was actually built.

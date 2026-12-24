@@ -960,6 +960,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 04.15　研究图表与学术海报 · Scientific figures and posters
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C651　科研海报与图形摘要 · Research posters and visual abstracts](prompts/cases-09.md#c651)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c651)
+
+> 将[研究摘要]改成图形摘要，突出比较组、结果和证据局限。
+>
+> Visualize [abstract] with groups, results and limits.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](04.md#zh-04-15) · [Original EN](04.md#en-04-15)　/　[课程对读 · Courses](#courses)
 
 **坐标轴标签 · Axis label**　图表横纵轴所代表的变量与单位。 Variables and units shown on chart axes.

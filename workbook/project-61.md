@@ -446,6 +446,14 @@ Use MFA to produce this evidence — field retention plan. Use redaction review 
 
 ### 61.27　性能优化 · Performance
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C552　高访问量网站性能改造 · High-traffic web performance](prompts/cases-02.md#c552)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c552)
+
+> 从[加载记录]找最慢请求，区分传输和渲染延迟，为首屏设可复测预算。
+>
+> Find slow requests in [trace]. Separate transfer and rendering delays and set a testable first-view budget.
+
 **作业 · Evidence**　首屏加载记录与布局位移图 · load trace and shift map
 
 用“延迟加载”完成首屏加载记录与布局位移图，再用“推理延迟”指出一处需要复查的决定。
@@ -519,6 +527,14 @@ Use unit economics model to produce this evidence — cost per use. Use customer
 <a id="s33"></a>
 
 ### 61.33　网站改版 · Redesign and migration
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C543　网站改版与旧链接迁移 · Website relaunch and URL migration](prompts/cases-02.md#c543)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c543)
+
+> 按[新旧网址表]逐页匹配内容等价的新网址。输出旧网址、新网址和匹配依据，单列没有去处、跳转循环和资料不足的项，给出抽检样例。
+>
+> Map [old and new URLs] by equivalent content. List old URL, new URL and supporting evidence. Separate unmatched pages, redirect loops and missing data. Give sample checks.
 
 **作业 · Evidence**　新旧页面对照与回退条件 · parity and rollback criteria
 

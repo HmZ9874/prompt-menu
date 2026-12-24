@@ -41,6 +41,14 @@ The survey relates AI use to tasks within occupations. Adoption alone cannot qua
 
 ## 281　自由职业从接单到收款 · Freelance client delivery
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C799　专业服务产品化 · Productized services](prompts/cases-20.md#c799)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c799)
+
+> 把[过往委托]归成标准套餐、额外计费与拒接边界。
+>
+> Convert [past commissions] into packages, extras and exclusions.
+
 **交付 · Deliverable**　报价、修改、验收、收款与复购包 · Quote, revisions, sign-off, payment and renewal
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f16)
@@ -394,6 +402,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 285　商业计划与融资准备 · Fundraising readiness
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C792　创业股权与融资稀释模拟 · Cap table simulation](prompts/cases-20.md#c792)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c792)
+
+> 依[虚构股本表]比较两轮增资前后持股，明示分母与新增份额。
+>
+> Compare ownership after two rounds using [mock cap table]. Show denominators.
+
+**[C793　创业孵化器项目筛选 · Incubator selection](prompts/cases-20.md#c793)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c793)
+
+> 把[孵化申请]改成匿名证据评分表，注明需回避事项。
+>
+> Score evidence in [anonymized applications] and flag conflicts.
+
+**[C801　投资人定期沟通 · Investor updates](prompts/cases-20.md#c801)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c801)
+
+> 基于[两季指标]写更新信，区分口径变化、经营变化和待解问题。
+>
+> Explain methodology shifts, performance and open questions in [quarterly update].
+
 **交付 · Deliverable**　商业模型、路演稿与证据资料室 · Business model, pitch and evidence room
 
 22 个技能分区 · units　/　37 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f16)
@@ -661,6 +689,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 288　求职全流程与入职准备 · Job search and onboarding
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C813　工作邀约比较与薪酬谈判 · Job offer negotiation](prompts/cases-21.md#c813)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c813)
+
+> 对比[两份邀约]的固定、浮动和非现金项，起草澄清问题。
+>
+> Compare fixed, variable and noncash terms in [offers]. Draft questions.
+
 **交付 · Deliverable**　职位对照、定制简历、面试与入职计划 · Role fit, applications, interviews and onboarding
 
 20 个技能分区 · units　/　21 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f16)
@@ -837,6 +873,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l290"></a>
 
 ## 290　晋升与管理岗位交接 · Promotion and leadership transition
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C798　家族企业代际接班 · Family business succession](prompts/cases-20.md#c798)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c798)
+
+> 将[家族职责]拆成能力验证、阶段授权与分歧复议问题。
+>
+> Break [family roles] into readiness, delegated authority and review questions.
 
 **交付 · Deliverable**　成果档案、述职与交接计划 · Achievements, presentation and transition plan
 

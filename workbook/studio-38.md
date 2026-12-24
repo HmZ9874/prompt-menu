@@ -82,6 +82,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 38.01　业务指标树与统一口径 · Metric trees and definitions
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C614　统一指标与语义层建设 · Metrics and semantic layer](prompts/cases-07.md#c614)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c614)
+
+> 为[同名指标]明确分母、时间窗、粒度和复算样例。
+>
+> Define denominator, period, grain and test cases for [metrics].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](38.md#zh-38-01) · [Original EN](38.md#en-38-01)　/　[课程对读 · Courses](#courses)
 
 **指标口径 · Metric definition**　同一指标在各部门的统一定义与计算规则。 The shared definition and calculation rule for a metric across teams.
@@ -642,6 +650,14 @@ Group related variants in the same split. Rewording alone cannot ensure independ
 <a id="t38-12"></a>
 
 ## 38.12　路径规划与资源优化 · Routing and allocation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C622　多目标资源分配优化 · Multi-objective allocation](prompts/cases-07.md#c622)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c622)
+
+> 按[资源上限]同时比较成本、时长和公平性，列三个不能兼得的选择，说明放宽哪条约束才能改善。
+>
+> Compare cost, time and fairness under [limits]. Give three trade-offs and identify which constraint to relax.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](38.md#zh-38-12) · [Original EN](38.md#en-38-12)　/　[课程对读 · Courses](#courses)
 

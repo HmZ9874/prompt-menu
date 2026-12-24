@@ -86,6 +86,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 29.01　历史时间线与人物关系 · Historical timelines and people
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C902　历史人物关系与事件考证 · Historical network research](prompts/cases-28.md#c902)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c902)
+
+> 将[人物异名和史料]连成年表，冲突年代分列。
+>
+> Build a timeline from [aliases and sources] preserving disputed dates.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](29.md#zh-29-01) · [Original EN](29.md#en-29-01)　/　[课程对读 · Courses](#courses)
 
 **系年 · Chronology**　按先后顺序排列事件的时间框架。 A time framework that orders events sequentially.
@@ -187,6 +195,14 @@ Check the same term in two periods. Coverage and semantic drift can affect frequ
 <a id="t29-03"></a>
 
 ## 29.03　文学作品细读 · Literary analysis
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C903　多译本比较与文学细读 · Comparative literary reading](prompts/cases-28.md#c903)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c903)
+
+> 对照[两个译本]逐句分析叙述距离、措辞与省略。
+>
+> Compare narrative distance, diction and omissions in [translations].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](29.md#zh-29-03) · [Original EN](29.md#en-29-03)　/　[课程对读 · Courses](#courses)
 
@@ -290,6 +306,14 @@ Check the same term in two periods. Coverage and semantic drift can affect frequ
 
 ## 29.05　哲学问题与思想流派 · Philosophical debates
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C904　哲学原典注释与论证地图 · Philosophy argument mapping](prompts/cases-28.md#c904)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c904)
+
+> 把[原典片段]分成前提、推论、隐含条件与可能反驳。
+>
+> Extract premises, implications, assumptions and objections from [text].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](29.md#zh-29-05) · [Original EN](29.md#en-29-05)　/　[课程对读 · Courses](#courses)
 
 **范畴 · Category**　用来划分概念边界的分类框架。 A classification frame that sets conceptual boundaries.
@@ -391,6 +415,14 @@ Check the same term in two periods. Coverage and semantic drift can affect frequ
 <a id="t29-07"></a>
 
 ## 29.07　美术史与作品赏析 · Art history and criticism
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C906　艺术史图像谱系研究 · Art historical image atlas](prompts/cases-28.md#c906)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c906)
+
+> 对比[作品图]的图像母题、年代与来源，区分类似和影响。
+>
+> Compare motifs, dates and sources in [works]. Distinguish similarity from influence.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](29.md#zh-29-07) · [Original EN](29.md#en-29-07)　/　[课程对读 · Courses](#courses)
 
@@ -697,6 +729,14 @@ Specify who summarises, checks and can dissent. Separate stated willingness from
 <a id="t29-13"></a>
 
 ## 29.13　宗教、民俗与跨文化礼仪 · Beliefs, customs and etiquette
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C905　社区节俗与宗教文化记录 · Ritual documentation](prompts/cases-28.md#c905)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c905)
+
+> 按[获准口述]写节俗流程，区分本人说法与群体概括。
+>
+> Describe [ritual accounts] without generalizing personal views.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](29.md#zh-29-13) · [Original EN](29.md#en-29-13)　/　[课程对读 · Courses](#courses)
 

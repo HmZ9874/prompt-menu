@@ -128,6 +128,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 137　UI 设计系统 · Interface design system
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C641　跨品牌设计资产治理 · Multi-brand asset governance](prompts/cases-09.md#c641)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c641)
+
+> 为[多品牌组件]区分共用规范、品牌变量和例外审批。
+>
+> Separate shared rules, brand tokens and exceptions for [components].
+
 **交付 · Deliverable**　设计令牌、组件状态和设计交付规范 · Tokens, states and design handoff
 
 23 个技能分区 · units　/　106 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f04)
@@ -397,6 +405,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 140　多语言产品本地化 · Product localisation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C643　复杂文字与双向排版 · Bidirectional typography](prompts/cases-09.md#c643)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c643)
+
+> 为[双向混排]标出段落方向、数字顺序与括号位置。
+>
+> Mark paragraph direction, number order and brackets in [mixed text].
+
+**[C1154　从右向左界面适配 · Right-to-left interface design](prompts/cases-46.md#c1154)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1154)
+
+> 给[双向界面]标需镜像和保留方向的图标、数字与控件。
+>
+> Identify mirrored and fixed icons, numbers and controls in [bidirectional UI].
+
 **交付 · Deliverable**　译文、长文本测试与多地区首发包 · Localised release and text expansion checks
 
 17 个技能分区 · units　/　39 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f04)
@@ -483,6 +505,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 141　离线优先应用 · Offline-first applications
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C553　可安装的离线网页应用 · Installable web app](prompts/cases-02.md#c553)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c553)
+
+> 给[离线页面]写缓存更新规则，模拟断网修改、重连冲突和旧版清退。
+>
+> Specify cache updates, disconnected edits, reconnect conflicts and stale version removal for [page].
+
+**[C566　弱网野外数据采集应用 · Field survey app](prompts/cases-03.md#c566)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c566)
+
+> 按[现场表单]说明离线编号、坐标精度与重传去重，冲突保留原始值。
+>
+> Define offline IDs, location precision and retry deduplication for [field form]. Retain originals on conflict.
+
+**[C594　文件同步与历史版本工具 · File synchronization tool](prompts/cases-05.md#c594)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c594)
+
+> 用[两份修改记录]说明同步冲突，保留双方副本并写出恢复条件。
+>
+> Explain sync conflicts in [edits]. Keep both copies and specify recovery conditions.
+
 **交付 · Deliverable**　断网编辑、跨端同步与冲突演示 · Offline edits, sync and conflict demo
 
 16 个技能分区 · units　/　70 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f04)
@@ -567,6 +609,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l142"></a>
 
 ## 142　交互式地图与位置服务 · Interactive mapping
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C625　室内空间定位与楼层地图 · Indoor mapping](prompts/cases-07.md#c625)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c625)
+
+> 按[楼层图]写跨层路径，标出楼梯替代路线与定位误差。
+>
+> Describe floor transitions, alternatives and uncertainty on [plans].
+
+**[C1231　无障碍出行障碍上报地图 · Access barrier reporting map](prompts/cases-52.md#c1231)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1231)
+
+> 为[障碍点报告]写时间、影响、替代路线与复核状态。
+>
+> Describe timing, impact, detours and review status for [access report].
 
 **交付 · Deliverable**　可筛选地点、路线与无定位模式 · Place filters, routes and location-free access
 
@@ -830,6 +886,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 145　会员订阅与数字权益 · Membership services
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C600　按用量计费与账单核对 · Usage-based billing](prompts/cases-05.md#c600)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c600)
+
+> 用[阶梯费率]计算临界用量示例，标出重复上报与冲正前后的账单变化。
+>
+> Test [tiered rates] at boundaries and show how duplicate events and reversals affect bills.
+
+**[C773　忠诚度积分与权益成本 · Loyalty economics](prompts/cases-18.md#c773)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c773)
+
+> 按[积分规则]模拟发放、兑换、过期和退款，核对余额。
+>
+> Simulate earning, redemption, expiry and returns under [points rules].
+
 **交付 · Deliverable**　订阅状态、权益核对与退出流程 · Subscription states, entitlement audit and cancellation
 
 15 个技能分区 · units　/　44 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f04)
@@ -913,6 +983,32 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l146"></a>
 
 ## 146　实时协作编辑工具 · Collaborative editing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C551　在线文献批注与共读平台 · Shared reading and annotation site](prompts/cases-02.md#c551)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c551)
+
+> 为[两版文章]设计批注锚点，区分已迁移、失去原句和需人工认领的批注。
+>
+> Map comments across [two drafts]. Separate moved, orphaned and ambiguous anchors.
+
+**[C558　平板手写笔记与批注工具 · Tablet handwriting workspace](prompts/cases-03.md#c558)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c558)
+
+> 给[手写页]规定笔迹层、批注层和导出范围，说明擦除影响哪一层。
+>
+> Define ink, annotation and export layers for [note]. Specify eraser scope.
+
+**[C562　手机与电脑跨端接力 · Phone-to-desktop continuity](prompts/cases-03.md#c562)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c562)
+
+> 列出[跨设备草稿]接续时应保留的光标、选区和版本，模拟两端同时修改。
+>
+> Specify cursor, selection and version state for [draft] and test concurrent edits.
+
+**[C586　富文本编辑器开发 · Rich-text editor](prompts/cases-05.md#c586)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c586)
+
+> 依据[富文本样本]写粘贴、撤销和往返导出规则，列应保留的格式。
+>
+> Specify paste, undo and round-trip formatting for [rich text].
 
 **交付 · Deliverable**　双人并发编辑与历史还原样机 · Concurrent editing and version recovery demo
 

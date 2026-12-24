@@ -295,6 +295,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 469　徒步露营项目策划 · Hiking and camping planning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1050　步道修复与户外影响复查 · Trail impact monitoring](prompts/cases-38.md#c1050)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1050)
+
+> 根据[同路段复测]区分步道磨损、季节干扰与改线建议。
+>
+> Separate erosion, seasonality and rerouting from [trail surveys].
+
 **交付 · Deliverable**　路线资料、装备表与变更预案 · Route information, gear list and alternatives
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f30)
@@ -381,6 +389,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 470　运动动作影像分析 · Movement video analysis
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1111　球员观察与球队招募 · Player scouting](prompts/cases-43.md#c1111)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1111)
+
+> 把[获准录像]改成带时间码的观察表，分开可见动作和主观评价。
+>
+> Tag [approved footage] by time and separate observation from judgment.
+
 **交付 · Deliverable**　关键帧标注、角度对照与回放剪辑 · Key frames, angle comparison and playback
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f30)
@@ -466,6 +482,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 471　业余球队赛季运营 · Amateur team season
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1110　青少年体育俱乐部治理 · Youth sports governance](prompts/cases-43.md#c1110)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1110)
+
+> 按[青少年队规]写监护沟通、轮换与匿名参与统计。
+>
+> Draft guardian messages, rotations and anonymous counts from [team rules].
+
 **交付 · Deliverable**　招募、赛程、战术板与赛季复盘 · Roster, fixture list, tactics and season review
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f30)
@@ -550,6 +574,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l472"></a>
 
 ## 472　体育赛事从报名到颁奖 · Sports event delivery
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1114　赛事计时与实时比分系统 · Live scoring system](prompts/cases-43.md#c1114)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1114)
+
+> 对[计时流水]标冲突、改判和同分处理，再按赛规复算。
+>
+> Check [timing log] for conflicts, corrections and ties under supplied rules.
+
+**[C1118　越野赛事补给站运营 · Trail race aid station logistics](prompts/cases-43.md#c1118)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1118)
+
+> 依据[主办方方案]整理补给站物资、轮班和回收交接。
+>
+> Organize station inventory, staff and returns from [event plan].
+
+**[C1229　球队联赛赛程与积分平台 · League management portal](prompts/cases-52.md#c1229)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1229)
+
+> 根据[联赛规则]核对轮次、弃权和同分排名。
+>
+> Check fixtures, withdrawals and ties under [league rules].
 
 **交付 · Deliverable**　赛制、报名、分组、成绩与颁奖流程 · Format, entries, draws, results and ceremony
 
@@ -638,6 +682,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 473　电竞赛事与转播 · Esports tournament broadcast
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1122　电竞战队训练与复盘运营 · Esports team operations](prompts/cases-43.md#c1122)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1122)
+
+> 将[训练对局]按回合和决策点标记，列复盘问题。
+>
+> Tag [practice matches] by round and decision for review.
+
 **交付 · Deliverable**　赛程、观战导播与高光回放 · Brackets, observer plan and highlights
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f30)
@@ -724,6 +776,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 474　棋类社团与复盘教学 · Chess and board strategy club
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1121　在线棋赛配对与争议复盘 · Online chess tournaments](prompts/cases-43.md#c1121)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1121)
+
+> 按[赛规]写配对、同分判定与申诉复核示例。
+>
+> Demonstrate pairings, tie rules and appeals using [rules].
+
 **交付 · Deliverable**　示范棋局、分级练习和联赛记录 · Annotated games, graded exercises and league log
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f30)
@@ -808,6 +868,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l475"></a>
 
 ## 475　包容性运动活动 · Inclusive sport sessions
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1123　适应性运动器材体验日 · Adaptive sport trial day](prompts/cases-43.md#c1123)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1123)
+
+> 根据[参与需求]写器材试用站选项与无压力反馈问题。
+>
+> Create equipment trials and neutral prompts for [access needs].
 
 **交付 · Deliverable**　参与者需求、适配器材清单与活动反馈 · Participant needs, adapted equipment and feedback
 

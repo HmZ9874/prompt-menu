@@ -43,6 +43,14 @@ A randomized trial examines waste training in small hospitality firms. Before-an
 
 ## 415　农场生产与经营管理 · Farm operations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1002　农田地块信息与投入台账 · Field records and mapping](prompts/cases-35.md#c1002)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1002)
+
+> 用[地块编码]统一面积与投入单位，列缺测项。
+>
+> Align areas and input units by [plot ID]. Flag gaps.
+
 **交付 · Deliverable**　地块台账、投入、收成与损耗记录 · Plots, inputs, yield and losses
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f26)
@@ -298,6 +306,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 418　林地调查与树木管理 · Forest inventory
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1008　城市行道树普查与更新 · Urban tree inventory](prompts/cases-35.md#c1008)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1008)
+
+> 根据[街树调查]标树冠空缺、编号与复查位置。
+>
+> Mark canopy gaps, IDs and revisit points from [tree survey].
+
 **交付 · Deliverable**　样地、树木档案与复测计划 · Plots, tree register and repeat survey
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f26)
@@ -467,6 +483,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 420　农场直销与季节订购 · Farm subscription programme
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1007　花卉苗圃与订单交付 · Nursery order fulfilment](prompts/cases-35.md#c1007)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1007)
+
+> 从[苗圃订单]提取规格、替代品边界与交付日期。
+>
+> Extract grades, substitutes and delivery dates from [nursery orders].
+
 **交付 · Deliverable**　可供清单、订购周期与履约对账 · Availability, ordering cycles and reconciliation
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f26)
@@ -551,6 +575,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l421"></a>
 
 ## 421　牧场与水产经营台账 · Livestock and aquaculture records
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1013　牧场设备更新与经营成本核算 · Livestock enterprise costing](prompts/cases-35.md#c1013)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1013)
+
+> 依[牧场设备账]比较继续使用、维修与更新成本。
+>
+> Compare retain, repair and replace costs for [farm assets].
 
 **交付 · Deliverable**　投入、环境记录与产出报表 · Inputs, environment and production records
 
@@ -721,6 +753,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l423"></a>
 
 ## 423　咖啡馆与饮品研发 · Café and beverage development
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1020　精品咖啡豆采购与烘焙档案 · Specialty coffee records](prompts/cases-36.md#c1020)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1020)
+
+> 关联[咖啡批次、烘焙与杯测]，只比较同条件的风味描述。
+>
+> Link [coffee lots and tasting notes] and compare matched conditions.
 
 **交付 · Deliverable**　风味试样、出品记录与单杯成本 · Tasting samples, preparation log and unit costs
 
@@ -990,6 +1030,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 426　团餐与宴会服务 · Catering operations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1022　中央厨房与门店供配 · Commissary kitchen dispatch](prompts/cases-36.md#c1022)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1022)
+
+> 按[门店需求]排中央厨房分拨批次、份数与交接。
+>
+> Schedule batches, servings and handoffs from [store demand].
+
 **交付 · Deliverable**　人数情景、备餐计划和现场分工 · Guest scenarios, preparation and service roles
 
 24 个技能分区 · units　/　115 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f26)
@@ -1173,6 +1221,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l428"></a>
 
 ## 428　厨房食物浪费改善 · Food waste reduction
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1027　余量食品捐赠协调 · Surplus donation coordination](prompts/cases-36.md#c1027)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1027)
+
+> 从[接收方要求]列捐赠交接、拒收和待核项，缺信息不判定可食。
+>
+> Extract handoff and rejection rules from [recipient policy] without guessing suitability.
 
 **交付 · Deliverable**　采购、剩余分类和前后称量 · Purchases, waste categories and before-after weights
 

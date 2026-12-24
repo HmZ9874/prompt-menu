@@ -135,6 +135,20 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 
 ## 45.02　家庭作息与接送表 · Family routines and school runs
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1078　轮班家庭日程协调 · Shift-worker family calendar](prompts/cases-40.md#c1078)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1078)
+
+> 叠加[轮班和接送表]找无人覆盖时段，给替补确认话术。
+>
+> Find uncovered intervals in [rotas] and draft backup requests.
+
+**[C1083　分居家庭共同照顾日历 · Shared care calendar](prompts/cases-41.md#c1083)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1083)
+
+> 根据[共同照护约定]排接送、物品和变更确认，只复述已达成项。
+>
+> Schedule handoffs from [shared-care agreement] without assuming consent.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](45.md#zh-45-02) · [Original EN](45.md#en-45-02)　/　[课程对读 · Courses](#courses)
 
 **接送接力 · Pickup handoff**　家长之间交接孩子时间的安排。 The agreed time when parents exchange care of the child.
@@ -236,6 +250,14 @@ Record child-initiated turns. Short interactions cannot predict long-term develo
 <a id="t45-04"></a>
 
 ## 45.04　分龄游戏与周末活动 · Age-appropriate activities
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1085　儿童零用钱与消费选择 · Pocket money practice](prompts/cases-41.md#c1085)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1085)
+
+> 用[虚构零用钱]设计三种购物选择，追问为什么放弃另一项。
+>
+> Offer three purchases under [mock allowance] and ask about trade-offs.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](45.md#zh-45-04) · [Original EN](45.md#en-45-04)　/　[课程对读 · Courses](#courses)
 
@@ -644,6 +666,14 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 <a id="t45-12"></a>
 
 ## 45.12　照护轮班与信息交接 · Caregiver rosters and handovers
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1086　异地家庭照护分工 · Long-distance family care](prompts/cases-41.md#c1086)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1086)
+
+> 按[家庭成员时段]分配在场与远程协助，标替补缺口。
+>
+> Assign local and remote care from [availability]. Flag gaps.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](45.md#zh-45-12) · [Original EN](45.md#en-45-12)　/　[课程对读 · Courses](#courses)
 

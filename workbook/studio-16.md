@@ -390,6 +390,14 @@ Check still frames and motion separately. Geometry alone cannot establish expres
 
 ## 16.07　材质节点与着色器 · Materials and shaders
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C704　材质扫描与数字材料库 · Digital material library](prompts/cases-14.md#c704)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c704)
+
+> 给[材质样本]分列底色、粗糙度、法线和跨光照检查。
+>
+> Describe albedo, roughness, normals and relighting for [material].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](16.md#zh-16-07) · [Original EN](16.md#en-16-07)　/　[课程对读 · Courses](#courses)
 
 **置换贴图 · Displacement map**　用灰度图推动表面起伏。 Use grayscale to push surface relief.
@@ -594,6 +602,20 @@ Check still frames and motion separately. Geometry alone cannot establish expres
 
 ## 16.11　二维逐帧与骨骼动画 · 2D frame and rig animation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C706　二维逐帧动画生产 · Hand-drawn animation production](prompts/cases-14.md#c706)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c706)
+
+> 把[动作]拆成关键姿势、中间帧和停顿，指定逐帧节奏。
+>
+> Break [movement] into poses, in-betweens and holds.
+
+**[C707　二维骨骼与纸偶动画 · 2D puppet animation](prompts/cases-14.md#c707)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c707)
+
+> 说明[纸偶]的部件层级、旋转轴与遮挡顺序。
+>
+> Specify [puppet] hierarchy, pivots and occlusion order.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](16.md#zh-16-11) · [Original EN](16.md#en-16-11)　/　[课程对读 · Courses](#courses)
 
 **洋葱皮 · Onion skinning**　半透明显示前后帧辅助作画。 Show previous frames faintly for drawing.
@@ -695,6 +717,14 @@ Check still frames and motion separately. Geometry alone cannot establish expres
 <a id="t16-13"></a>
 
 ## 16.13　布料、粒子与物理模拟 · Cloth, particles and simulation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C708　布料与粒子特效仿真 · Cloth and particle simulation](prompts/cases-14.md#c708)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c708)
+
+> 用[效果参考]分开写布料约束、粒子寿命和缓存条件。
+>
+> Describe cloth constraints, particle lifetime and cache needs for [effect].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](16.md#zh-16-13) · [Original EN](16.md#en-16-13)　/　[课程对读 · Courses](#courses)
 

@@ -647,6 +647,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 44.12　家庭清洁与家务分配 · Cleaning and chore rotations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1072　家政服务委托与验收 · Home service handoff](prompts/cases-40.md#c1072)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1072)
+
+> 给[家务清单]补范围、不可移动物品与验收标准。
+>
+> Define boundaries, protected belongings and checks for [housework].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](44.md#zh-44-12) · [Original EN](44.md#en-44-12)　/　[课程对读 · Courses](#courses)
 
 **责任到人 · Task assignment**　每项家务明确指定唯一负责人。 Each chore has exactly one named owner.

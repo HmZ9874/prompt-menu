@@ -593,6 +593,14 @@ Separate conversation quality from clicks. A short controlled platform differs f
 
 ## 30.11　渠道组合与预算分配 · Channel mix and media budgets
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C763　跨渠道媒体预算编排 · Media planning](prompts/cases-18.md#c763)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c763)
+
+> 在[预算]内分配渠道，按受众重叠修正覆盖，比较边际效果。
+>
+> Split [budget] across channels accounting for overlap and marginal lift.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](30.md#zh-30-11) · [Original EN](30.md#en-30-11)　/　[课程对读 · Courses](#courses)
 
 **渠道组合 · Channel mix**　各推广渠道所占预算比例。 The budget share of each promotion channel.

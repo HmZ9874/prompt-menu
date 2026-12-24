@@ -83,6 +83,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 49.01　手账设计与拼贴 · Journaling and collage
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1188　个人手账与习惯复盘册 · Personal journaling system](prompts/cases-49.md#c1188)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1188)
+
+> 将[习惯目标]改成月度页面、记录符号和复盘题。
+>
+> Turn [habits] into monthly layouts, marks and reflection prompts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-01) · [Original EN](49.md#en-49-01)　/　[课程对读 · Courses](#courses)
 
 **留白 · White space**　页面中未放素材的空白区域。 Blank area on a page left without material.
@@ -133,6 +141,14 @@ Keep traces after a material change. Small workshops cannot establish general cr
 <a id="t49-02"></a>
 
 ## 49.02　纸艺折叠与贺卡 · Paper crafts and cards
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C757　纸艺、折纸与立体书 · Paper engineering](prompts/cases-17.md#c757)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c757)
+
+> 按[立体书草图]标山折谷折、运动方向和合页干涉。
+>
+> Label mountain and valley folds, motion and interference in [pop-up sketch].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-02) · [Original EN](49.md#en-49-02)　/　[课程对读 · Courses](#courses)
 
@@ -235,6 +251,20 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 <a id="t49-04"></a>
 
 ## 49.04　布艺、缝纫与改衣 · Sewing and alterations
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C750　旧衣改造与服装修补服务 · Clothing repair service](prompts/cases-17.md#c750)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c750)
+
+> 依据[旧衣照片]区分可修补、需改版和待量尺寸，保留原有纹样。
+>
+> Identify repairs, alterations and missing measurements in [garment photos]. Preserve motifs.
+
+**[C1189　家庭缝纫与旧衣合体修改 · Home tailoring](prompts/cases-49.md#c1189)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1189)
+
+> 根据[试穿笔记]区分胸围、肩线和衣长问题，未量位置先问。
+>
+> Separate fit issues in [notes] and ask for missing measurements.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-04) · [Original EN](49.md#en-49-04)　/　[课程对读 · Courses](#courses)
 
@@ -440,6 +470,14 @@ Keep a rejected option and evidence that prompted change. Novice reasoning canno
 
 ## 49.08　模型、微缩景观与涂装 · Miniatures and painting
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1190　铁路模型与微缩城市沙盘 · Model railway layout](prompts/cases-49.md#c1190)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1190)
+
+> 按[沙盘比例]换算道路、建筑尺寸并检查视觉尺度。
+>
+> Scale roads and buildings consistently for [model layout].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-08) · [Original EN](49.md#en-49-08)　/　[课程对读 · Courses](#courses)
 
 **底漆 · Primer**　上色之前用来统一表面状态的基础涂层。 A preparatory coat used to even out a surface.
@@ -644,6 +682,26 @@ Keep traces after a material change. Small workshops cannot establish general cr
 
 ## 49.12　收藏品建档与来源记录 · Collection catalogs and provenance
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C734　博物馆藏品入藏与来源核验 · Museum acquisitions](prompts/cases-16.md#c734)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c734)
+
+> 对[藏品记录]串起来源、转手日期和凭证。年代冲突并列，空白时期不补写。
+>
+> Trace provenance, dates and evidence in [object records]. Preserve conflicting dates and gaps.
+
+**[C738　纸本文献修复档案 · Paper conservation records](prompts/cases-16.md#c738)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c738)
+
+> 根据[纸本文献逐页照片与修复档案]标出页码、受损部位、既往处理和复查日期。未见对应记录时标为待核。
+>
+> Use [page photos and treatment records] to map damage, prior treatment and review dates by page. Flag missing records.
+
+**[C1194　邮票与钱币主题展页 · Stamp and coin exhibit](prompts/cases-49.md#c1194)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1194)
+
+> 按[藏品信息]写品相、来源、编号与展页标题，未知项留空。
+>
+> Draft condition, provenance, ID and label from [collectibles]. Preserve unknowns.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-12) · [Original EN](49.md#en-49-12)　/　[课程对读 · Courses](#courses)
 
 **品相 · Condition grade**　藏品保存状态的等级描述。 Grade describing how well an item is preserved.
@@ -694,6 +752,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 <a id="t49-13"></a>
 
 ## 49.13　观鸟与自然观察笔记 · Birding and nature journals
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1193　观鸟写生与野外辨识手账 · Birding sketchbook](prompts/cases-49.md#c1193)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1193)
+
+> 根据[观察草图]提取可见特征，列易混物种与待补证据。
+>
+> Extract visible marks, lookalikes and missing evidence from [sketch].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](49.md#zh-49-13) · [Original EN](49.md#en-49-13)　/　[课程对读 · Courses](#courses)
 

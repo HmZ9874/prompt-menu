@@ -136,6 +136,14 @@ Test independent transfer without AI separately from prompt quality. Which part 
 
 ## 08.02　模糊需求变任务说明 · Turning vague goals into briefs
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C532　一句话需求变项目任务书 · One sentence to a working brief](prompts/cases-01.md#c532)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c532)
+
+> 把[一句话想法]写成任务说明。先逐次问用途、受众和不可改动项，确认后给一个合格样例。
+>
+> Turn [idea] into a brief. Ask about use, audience and fixed details one at a time, then give a passing example.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-02) · [Original EN](08.md#en-08-02)　/　[课程对读 · Courses](#courses)
 
 **任务规格化 · Task specification**　把模糊想法写成可执行说明。 Turning a vague idea into an actionable brief.
@@ -594,6 +602,14 @@ Attach one consequential revision. Cases suggest what to inspect without estimat
 <a id="t08-11"></a>
 
 ## 08.11　分析提示词失效原因 · Diagnosing failed prompts
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C538　AI 失败案例诊断课 · AI failure clinic](prompts/cases-01.md#c538)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c538)
+
+> 对照[要求和错误输出]，定位最可能失效的一句，只改这一句再给复测题。
+>
+> Compare [brief and failure], change the likeliest faulty line alone and supply a retest.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](08.md#zh-08-11) · [Original EN](08.md#en-08-11)　/　[课程对读 · Courses](#courses)
 

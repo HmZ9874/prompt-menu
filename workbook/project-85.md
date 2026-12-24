@@ -199,6 +199,14 @@ Use device availability to produce this evidence — event replay. Use timeout t
 
 ### 85.10　家庭成员权限 · Household access
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C565　亲子共用设备的多用户模式 · Shared family device profiles](prompts/cases-03.md#c565)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c565)
+
+> 根据[家庭成员角色]列共用设备可见项，切换访客后检查最近记录是否清空。
+>
+> Map visibility for [household roles] and check recent history when switching to guest.
+
 **作业 · Evidence**　角色可控范围 · role access
 
 用“角色访问控制”完成角色可控范围，再用“数据最小化”指出一处需要复查的决定。

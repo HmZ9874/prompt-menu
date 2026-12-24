@@ -2,6 +2,44 @@
 
 # 70　企业数字化系统 · Enterprise systems
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C627　中小企业 ERP 上线 · Small-business ERP rollout](prompts/cases-08.md#c627)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c627)
+
+> 用[跨月退货]串起进销存和应付，逐步写对账点。
+>
+> Trace [return] across months, stock and payables. Mark reconciliation points.
+
+**[C632　费用报销与审批平台 · Expense approval system](prompts/cases-08.md#c632)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c632)
+
+> 按[费用政策]写超标、重复票据与主管代审分支。
+>
+> Define excess, duplicate and delegate rules from [expense policy].
+
+**[C635　企业内网门户与员工自助 · Employee self-service portal](prompts/cases-08.md#c635)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c635)
+
+> 按[员工角色]写自助入口排序和常见办事问句。
+>
+> Prioritize self-service links and questions for [staff roles].
+
+**[C819　应付账款与付款复核 · Accounts payable review](prompts/cases-22.md#c819)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-22.md#c819)
+
+> 按[采购单、收货单、发票]列三单差异和待确认项。
+>
+> Reconcile [order, receipt and invoice] and flag exceptions.
+
+**[C1165　飞书多维表格项目台账 · Feishu project tracker](prompts/cases-47.md#c1165)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1165)
+
+> 用[岗位分工]写飞书多维表格的关联、可见范围和提醒条件。
+>
+> Specify Feishu relations, visibility and alerts from [roles].
+
+**[C1167　钉钉审批流程改造 · DingTalk approvals](prompts/cases-47.md#c1167)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1167)
+
+> 根据[钉钉审批规则]描述条件分支、代审和退回路径。
+>
+> Describe branching, delegation and returns for [DingTalk rules].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **把纸面采购转成可追踪的审批流程 · Turn purchasing forms into a traceable workflow**

@@ -2,6 +2,14 @@
 
 # 66　SaaS 产品开发 · SaaS products
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C599　多租户软件隔离与迁移 · Tenant lifecycle management](prompts/cases-05.md#c599)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c599)
+
+> 按[虚构租户清单]写开通、限额、迁出与数据可见范围的验收用例。
+>
+> Write onboarding, quota, exit and visibility checks for [mock tenants].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **交付多团队共享排期工具 · Deliver a multi-team scheduling service**

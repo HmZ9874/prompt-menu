@@ -388,6 +388,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 165　建筑与空间摄影 · Architectural photography
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C675　建筑施工定点延时记录 · Construction time-lapse](prompts/cases-11.md#c675)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c675)
+
+> 给[施工延时]指定构图锚点、时间间隔和缺帧标记。
+>
+> Set alignment, interval and missing-frame marks for [time-lapse].
+
 **交付 · Deliverable**　多时段内外景和尺度对照 · Interior and exterior series across time
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f06)
@@ -559,6 +567,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l167"></a>
 
 ## 167　长期纪实摄影 · Documentary photography
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C674　肖像授权与纪实伦理交付 · Documentary consent workflow](prompts/cases-11.md#c674)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c674)
+
+> 按[授权记录]标出可公开、需遮挡与已撤回的镜头。
+>
+> Classify [frames] by publication, masking and withdrawal rights.
 
 **交付 · Deliverable**　带采访、说明与授权的摄影专题 · Photo essay with interviews and consent
 

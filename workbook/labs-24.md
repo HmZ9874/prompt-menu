@@ -43,6 +43,20 @@ The accessibility review compares methods. Record perceived barriers beside dist
 
 ## 387　自住房装修全流程 · Home renovation management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C980　老旧住宅隐蔽工程档案 · Concealed works archive](prompts/cases-33.md#c980)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c980)
+
+> 按[隐蔽工程照片]标房间、参照物和拍摄时间，不猜暗埋路径。
+>
+> Label [concealed work photos] by room, landmarks and time without guessing routes.
+
+**[C981　家装分阶段采购与延期管控 · Renovation procurement](prompts/cases-33.md#c981)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c981)
+
+> 由[施工顺序]倒排采购节点，模拟主材晚到后的重排。
+>
+> Back-plan purchases from [build sequence] and model a late delivery.
+
 **交付 · Deliverable**　量房、报价对照、进度与验收资料 · Measurements, quotes, progress and handover
 
 28 个技能分区 · units　/　99 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f24)
@@ -227,6 +241,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l389"></a>
 
 ## 389　租赁房屋交接与维护 · Rental handover
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C983　多套出租房运营 · Rental portfolio operations](prompts/cases-33.md#c983)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c983)
+
+> 按[房源]分列空置日、维修期和收租缺口。
+>
+> Split vacancies, repair days and rent gaps by [property].
 
 **交付 · Deliverable**　房况影像、物品台账和报修档案 · Condition photos, inventory and repair history
 
@@ -489,6 +511,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 392　建筑信息模型 BIM 协作 · BIM coordination
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C975　建筑给排水管线综合 · Building plumbing coordination](prompts/cases-33.md#c975)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c975)
+
+> 从[模型冲突表]分管线碰撞、净高和检修空间问题。
+>
+> Classify clashes, headroom and service access in [model report].
+
+**[C976　楼宇机电系统联合调试模拟 · Building commissioning](prompts/cases-33.md#c976)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c976)
+
+> 依据[虚拟联动清单]写触发、预期状态、观测差异与复验项。
+>
+> List triggers, expected states and retests for [simulated systems].
+
+**[C993　城市地下管线协调模拟 · Utility coordination](prompts/cases-34.md#c993)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c993)
+
+> 用[虚构管线模型]标冲突部位、所属专业与协调问题。
+>
+> Assign clashes and coordination questions in [toy utility model].
+
 **交付 · Deliverable**　跨专业合模、冲突清单与版本交付 · Federated model, clashes and versioned handover
 
 22 个技能分区 · units　/　57 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f24)
@@ -579,6 +621,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l393"></a>
 
 ## 393　工程施工项目管理 · Construction management
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C977　工程变更、签证与索赔资料 · Construction variation records](prompts/cases-33.md#c977)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c977)
+
+> 根据[变更记录]串起通知、工期影响与计价证据，区分争议。
+>
+> Trace notices, schedule impact and evidence in [change register].
+
+**[C978　工程缺陷验收与销项 · Construction snagging](prompts/cases-33.md#c978)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c978)
+
+> 为[缺陷照片]加位置、整改要求、复验标准和关闭证据。
+>
+> Index [defect photos] by location, remedy and closure evidence.
 
 **交付 · Deliverable**　排期、变更签认、现场记录与竣工包 · Schedule, changes, site logs and closeout
 
@@ -761,6 +817,32 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 395　景观与庭院设计 · Landscape and garden design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C761　盆景造型与季节养护档案 · Bonsai design records](prompts/cases-17.md#c761)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c761)
+
+> 按[盆景照片]分析主干走势、枝片留白和观赏面，给两版造型描述。
+>
+> Compare trunk line, negative space and viewing sides in [bonsai]. Offer two descriptions.
+
+**[C997　河岸生态与亲水空间 · Riverfront restoration concept](prompts/cases-34.md#c997)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c997)
+
+> 按[岸线调查]写亲水点、缓冲带与季节通行要求。
+>
+> Specify access, buffer zones and seasonal constraints from [river survey].
+
+**[C1044　传粉昆虫友好花园 · Pollinator garden](prompts/cases-38.md#c1044)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1044)
+
+> 用[花期表]排连续开花与访花观察，标花期空档。
+>
+> Plan [flowering calendar] and visits. Flag gaps.
+
+**[C1191　小型水景与水草缸造景 · Aquascape design](prompts/cases-49.md#c1191)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1191)
+
+> 用[缸体尺寸]描述水景硬景比例、视线、前后层次与留白。
+>
+> Specify hardscape, sightlines and depth for [tank dimensions].
+
 **交付 · Deliverable**　场地平面、植物配置与季节维护 · Site plan, planting and seasonal maintenance
 
 19 个技能分区 · units　/　66 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f24)
@@ -848,6 +930,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l396"></a>
 
 ## 396　街区更新与公共空间 · Neighbourhood renewal
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C991　儿童友好街区与游戏场地 · Child-friendly neighbourhoods](prompts/cases-34.md#c991)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c991)
+
+> 把[儿童活动观察]转成分龄空间、照看视线和安静区要求。
+>
+> Define age zones, sightlines and quiet spaces from [observations].
+
+**[C992　公共厕所与母婴设施布点 · Public amenities access](prompts/cases-34.md#c992)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c992)
+
+> 结合[步行路网]标公共设施覆盖缺口与照护空间需求。
+>
+> Map amenity gaps and care needs on [walking network].
+
+**[C999　老街商户参与式更新 · Merchant-led street renewal](prompts/cases-34.md#c999)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c999)
+
+> 把[商户意见]映射到经营时段、送货窗口和分段施工。
+>
+> Map [merchant feedback] to trading, deliveries and works.
 
 **交付 · Deliverable**　居民访谈、空间对照与试点方案 · Interviews, spatial comparison and pilot
 
@@ -939,6 +1041,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 397　步行、自行车与公共交通规划 · Active travel and transit planning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C965　城市公交线网调频 · Bus frequency planning](prompts/cases-32.md#c965)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c965)
+
+> 对[分时客流]给班距备选，比较高峰等待和空驶。
+>
+> Compare headways, peak waits and empty runs from [ridership].
+
+**[C968　停车需求与路边装卸管理 · Curb and parking management](prompts/cases-32.md#c968)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c968)
+
+> 按[路段时段表]排停车与装卸窗口，标出需求冲突。
+>
+> Allocate parking and loading on [street schedule]. Flag conflicts.
+
+**[C990　街道路口与行人过街评估 · Crossing assessment](prompts/cases-34.md#c990)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c990)
+
+> 利用[过街观察]比较等待、绕行与不同人群可达性。
+>
+> Compare wait, detour and access across [crossing observations].
+
 **交付 · Deliverable**　可达性地图、换乘分析与改造建议 · Access map, transfer analysis and proposals
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f24)
@@ -1022,6 +1144,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l398"></a>
 
 ## 398　历史建筑保护与再利用 · Adaptive reuse
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1000　空置建筑临时再利用 · Temporary adaptive use](prompts/cases-34.md#c1000)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c1000)
+
+> 对[闲置空间]拟临时用途、可撤除设施与退出条件。
+>
+> Describe temporary uses, removable fittings and exit criteria for [vacancy].
 
 **交付 · Deliverable**　价值档案、保留范围与新用途概念 · Significance, retained elements and new use
 
@@ -1197,6 +1327,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l400"></a>
 
 ## 400　商业空间选址与改造 · Retail space feasibility
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C985　商业地产招商与租户组合 · Retail leasing strategy](prompts/cases-33.md#c985)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c985)
+
+> 从[铺位台账]分析业态互补、客流时段和集中到期风险。
+>
+> Analyze tenant mix, traffic and expiry clusters in [lease register].
 
 **交付 · Deliverable**　人流调查、布局试验与投入情景 · Footfall, layouts and investment scenarios
 

@@ -2,6 +2,14 @@
 
 # 88　数据分析平台 · Data analytics platform
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C626　高管经营例会数据包 · Executive performance review](prompts/cases-07.md#c626)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c626)
+
+> 把[经营报表]改写成异常、解释、待决事项和追踪指标。
+>
+> Turn [report] into exceptions, explanations, decisions and follow-up.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **建立可追溯的借阅运营看板 · Build a traceable lending dashboard**

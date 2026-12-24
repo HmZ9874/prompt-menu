@@ -42,6 +42,32 @@ Garment Particles relates flat patterns to draped geometry. Compare both directi
 
 ## 242　服装系列从设计到样衣 · Fashion collection
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C672　时装型录与季度形象片 · Fashion lookbook](prompts/cases-11.md#c672)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c672)
+
+> 按[款式表]写正侧背机位、动作和面料细节镜头。
+>
+> Plan front, side, back and texture shots for [lookbook].
+
+**[C746　服装工业制版与尺码放码 · Apparel pattern grading](prompts/cases-17.md#c746)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c746)
+
+> 按[基础版尺寸]描述放码点、分档增量和试穿需复核处。
+>
+> Specify grading points, increments and fit checks from [pattern].
+
+**[C747　服装供应链面辅料开发 · Textile sourcing](prompts/cases-17.md#c747)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c747)
+
+> 把[面料样卡]整理为色差、缩水、批次和替代料限制。
+>
+> Summarize shade, shrinkage, lots and substitution limits from [swatches].
+
+**[C749　适应性服装共创 · Adaptive apparel](prompts/cases-17.md#c749)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c749)
+
+> 从[穿衣困难]转成开合、抓握和坐姿需求，先询问穿着者偏好。
+>
+> Translate [dressing barriers] into closures, grip and seated fit. Ask user preferences.
+
 **交付 · Deliverable**　系列企划、纸样、试穿与样衣 · Collection plan, patterns, fittings and samples
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f13)
@@ -300,6 +326,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 245　商业妆发企划 · Hair and makeup editorial
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C754　美妆色号与试用反馈研究 · Cosmetic shade trials](prompts/cases-17.md#c754)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c754)
+
+> 对[同色号试色]标光源、底色和白平衡差异，不能确认时说明原因。
+>
+> Compare lighting, base and white balance in [swatches]. Flag uncertainty.
+
 **交付 · Deliverable**　妆面分区图、试妆与镜头记录 · Face charts, trial looks and camera tests
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f13)
@@ -467,6 +501,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l247"></a>
 
 ## 247　鞋履与箱包原型 · Footwear and bag prototypes
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C755　皮具纸样与手缝样品 · Leathercraft prototyping](prompts/cases-17.md#c755)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c755)
+
+> 把[皮具尺寸]写成纸样分片、缝份、孔位和用料核对要求。
+>
+> Specify pieces, allowances, holes and yield from [leather dimensions].
 
 **交付 · Deliverable**　结构样、五金选择与使用反馈 · Construction sample, hardware and user feedback
 
@@ -646,6 +688,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 249　陶艺器物系列 · Ceramic collection
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C760　茶器系列与器型评测 · Teaware collection](prompts/cases-17.md#c760)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c760)
+
+> 给[茶壶样品]做容量、握持、出水和断水的试用问卷。
+>
+> Test [teapot] volume, grip, pour and drip control.
+
 **交付 · Deliverable**　造型组、样片记录与作品册 · Forms, test records and catalogue
 
 13 个技能分区 · units　/　14 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f13)
@@ -727,6 +777,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l250"></a>
 
 ## 250　木作家具制作 · Furniture prototyping
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C940　家具五金与平板包装设计 · Flat-pack furniture](prompts/cases-30.md#c940)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c940)
+
+> 给[家具草图]写连接件编号、平板装箱与盲装说明。
+>
+> Specify fitting IDs, flat packing and unaided assembly for [furniture].
 
 **交付 · Deliverable**　尺寸图、连接样件与安装说明 · Dimensions, joint samples and assembly guide
 

@@ -2,6 +2,56 @@
 
 # 82　实体店开设与运营 · Physical retail
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C753　美发沙龙开业与预约经营 · Hair salon launch](prompts/cases-17.md#c753)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-17.md#c753)
+
+> 按[项目时长和工位]列预约间隔、延误通知和复约问句。
+>
+> Use [durations and stations] for booking gaps, delays and rebooking.
+
+**[C778　无人零售与智能售货柜 · Unattended retail](prompts/cases-19.md#c778)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c778)
+
+> 给[无人售货柜]写扣款未出货、缺货和现场求助提示。
+>
+> Write charge errors, stockouts and support prompts for [vending unit].
+
+**[C779　快闪店与短期商业验证 · Pop-up retail](prompts/cases-19.md#c779)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c779)
+
+> 为[快闪店]写短期客流假设、日销测试与撤场条件。
+>
+> Specify traffic assumptions, daily sales tests and closure conditions for [pop-up].
+
+**[C781　独立书店与读者活动 · Independent bookshop](prompts/cases-19.md#c781)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c781)
+
+> 用[读者画像]写选书理由、退书触发条件和阅读活动主题。
+>
+> Suggest titles, returns criteria and events for [reader profiles].
+
+**[C782　花店订阅与损耗控制 · Florist subscription service](prompts/cases-19.md#c782)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c782)
+
+> 以[花材库存]写订阅替代规则、损耗提示与顾客确认语。
+>
+> Specify substitutions, spoilage notes and confirmations from [flower stock].
+
+**[C783　洗衣护理与取送服务 · Laundry pickup service](prompts/cases-19.md#c783)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c783)
+
+> 按[衣物标签]写接收检查、原有污损和取送交接确认。
+>
+> Use [care labels] for intake, prior damage and pickup confirmation.
+
+**[C797　小店转让与经营交接 · Small-business transfer](prompts/cases-20.md#c797)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c797)
+
+> 按[店铺交接]核对库存、储值余额和未兑现承诺。
+>
+> Reconcile stock, credits and commitments in [store transfer].
+
+**[C1094　宠物服务门店运营 · Pet service business](prompts/cases-41.md#c1094)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1094)
+
+> 按[服务范围]写宠物接收、主人确认和拒接说明。
+>
+> Use [scope] to draft pet intake, consent and referral messages.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **开一间周末快闪文具店 · Plan a weekend stationery pop-up**

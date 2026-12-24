@@ -8,6 +8,8 @@
 
 **从你想做的事出发，学会把要求说清楚。**
 
+**[532–603　怎样把需求写成提示词](workbook/prompts/README.md)**　·　[72 个分区，743 张双语术语卡](workbook/prompts/TERMS.md)　·　[613 条旧课加练](workbook/prompts/CASES.md)　·　[检查手指与遮挡](workbook/prompts/534.md#t03)
+
 **[91–531 项目工作室 · 441 个新项目](workbook/LABS.md)**　·　[AI 插画系列](workbook/labs-01.md#l091)　·　[组装提示词](workbook/LABS.md#offline)　·　[4,059 张图解卡](workbook/LAB-INDEX.md)　·　[课程与研究](workbook/LAB-RESEARCH.md)
 
 想从零做出一件作品，选 **61–531 项目工作室**，从准备材料走到交付验收。想练一个具体技能，选 **01–60 领域工作室** 里的 862 道练习。每个术语都有图解、白话解释、三级提示词和专业人士的判断依据。
@@ -128,6 +130,8 @@
 # Prompt Menu
 
 **Start with something you want to do. Learn what details a specialist would ask about.**
+
+**[532–603　Prompt writing in 72 lessons](workbook/prompts/README.md)**　·　[743 bilingual term cards](workbook/prompts/TERMS.md)　·　[613 new exercises](workbook/prompts/CASES.md)　·　[Check fingers and occlusion](workbook/prompts/534.md#t03)
 
 **[Studios 91–531 · 441 new projects](workbook/LABS.md)**　·　[AI illustration series](workbook/labs-01.md#l091)　·　[Prompt builder](workbook/LABS.md#offline)　·　[4,059 illustrated cards](workbook/LAB-INDEX.md)　·　[Seminars](workbook/LAB-RESEARCH.md)
 

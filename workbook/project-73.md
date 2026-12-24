@@ -2,6 +2,32 @@
 
 # 73　自媒体账号运营 · Creator channels
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1174　微信视频号与私域活动 · WeChat Channels campaigns](prompts/cases-48.md#c1174)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1174)
+
+> 把[视频号主题]改成直播预告、群内问答和报名确认三段。
+>
+> Adapt [Channels topic] to teaser, group Q&A and registration.
+
+**[C1177　Instagram 视觉栏目 · Instagram editorial series](prompts/cases-48.md#c1177)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1177)
+
+> 给[Instagram 系列]写网格节奏、封面安全区和裁切检查。
+>
+> Plan grid rhythm, safe areas and crops for [Instagram series].
+
+**[C1179　Pinterest 视觉搜索专题 · Pinterest discovery boards](prompts/cases-48.md#c1179)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1179)
+
+> 依[图集]写 Pinterest 主题板命名、搜索短语和来源说明。
+>
+> Write Pinterest boards, queries and attribution for [gallery].
+
+**[C1181　Reddit 社区问答活动 · Reddit community Q&A](prompts/cases-48.md#c1181)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1181)
+
+> 为[Reddit 问答]整理嘉宾证明、问题分组和未答清单。
+>
+> Plan guest verification, topic clusters and unresolved [Reddit questions].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **启动一个城市步行观察栏目 · Launch a neighbourhood walking column**

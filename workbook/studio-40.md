@@ -237,6 +237,14 @@ Use redacted postmortems to distinguish notification from service restoration. C
 
 ## 40.04　域名、证书与上线核对 · Domains, certificates and launch checks
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C613　域名与证书生命周期管理 · Domain and certificate operations](prompts/cases-06.md#c613)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c613)
+
+> 从[域名台账]列到期、负责人和续期后验证清单。
+>
+> Extract expiry, ownership and renewal checks from [domain list].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](40.md#zh-40-04) · [Original EN](40.md#en-40-04)　/　[课程对读 · Courses](#courses)
 
 **证书有效期 · Certificate validity period**　证书规定的起止时间，校验还需检查域名等条件。 A certificate’s date range. Checks such as host name matching are also needed.
@@ -288,6 +296,14 @@ Use redacted postmortems to distinguish notification from service restoration. C
 
 ## 40.05　日志、指标与告警 · Logs, metrics and alerts
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C605　分布式服务观测平台 · Distributed observability](prompts/cases-06.md#c605)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c605)
+
+> 按请求编号串起[日志]，区分观测到的延迟和推测原因。
+>
+> Link [logs] by request ID and separate latency from hypotheses.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](40.md#zh-40-05) · [Original EN](40.md#en-40-05)　/　[课程对读 · Courses](#courses)
 
 **告警阈值 · Alert threshold**　触发通知的指标临界值。 The metric boundary that triggers a notification.
@@ -338,6 +354,14 @@ Use redacted postmortems to distinguish notification from service restoration. C
 <a id="t40-06"></a>
 
 ## 40.06　容量规划与云成本 · Capacity and cloud spending
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C604　季节高峰容量规划 · Seasonal capacity planning](prompts/cases-06.md#c604)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c604)
+
+> 用[高峰曲线]估算容量缺口，标出无法外推的时段。
+>
+> Estimate capacity gaps from [peaks] and flag extrapolation limits.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](40.md#zh-40-06) · [Original EN](40.md#en-40-06)　/　[课程对读 · Courses](#courses)
 
@@ -440,6 +464,14 @@ Use redacted postmortems to distinguish notification from service restoration. C
 <a id="t40-08"></a>
 
 ## 40.08　备份、恢复与容灾演练 · Backup and recovery drills
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C611　家庭账号与设备恢复演练 · Household account recovery](prompts/cases-06.md#c611)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c611)
+
+> 写[家庭设备]的恢复演练清单，不收集密码或验证码。
+>
+> Draft a [home device] recovery drill without requesting secrets.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](40.md#zh-40-08) · [Original EN](40.md#en-40-08)　/　[课程对读 · Courses](#courses)
 
@@ -593,6 +625,14 @@ Use anonymous group records to audit training coverage. Aggregates cannot label 
 <a id="t40-11"></a>
 
 ## 40.11　安全更新与依赖维护 · Patching and dependency hygiene
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C610　软件供应链依赖治理 · Dependency governance](prompts/cases-06.md#c610)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c610)
+
+> 把[组件清单]按维护状态、许可和升级测试分类。
+>
+> Group [dependencies] by maintenance, license and upgrade checks.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](40.md#zh-40-11) · [Original EN](40.md#en-40-11)　/　[课程对读 · Courses](#courses)
 

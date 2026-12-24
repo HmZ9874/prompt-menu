@@ -134,6 +134,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 256　市场研究与品牌追踪 · Market research and brand tracking
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C768　品类创新与概念筛选 · Concept screening](prompts/cases-18.md#c768)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c768)
+
+> 把[产品创意]改写成等长匿名概念卡，设计无暗示的淘汰问题。
+>
+> Turn [ideas] into equal-length blind cards and ask neutral screening questions.
+
 **交付 · Deliverable**　样本设计、认知基线与复测 · Sample plan, awareness baseline and repeat survey
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f14)
@@ -220,6 +228,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l257"></a>
 
 ## 257　搜索优化与内容站增长 · SEO and content growth
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C770　本地门店地图信息与搜索优化 · Local listing management](prompts/cases-18.md#c770)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c770)
+
+> 核对[门店资料]的名称、地址、营业时间和路线入口，保留来源。
+>
+> Check [listings] for name, address, hours and access with sources.
 
 **交付 · Deliverable**　关键词地图、页面改版与收录对照 · Keyword map, revisions and indexing checks
 
@@ -308,6 +324,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 258　广告投放与实验 · Paid media experiments
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C764　户外媒体点位与投放验收 · Out-of-home campaign](prompts/cases-18.md#c764)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c764)
+
+> 按[户外点位]写观看距离、停留时间、可读字数和上刊证明要求。
+>
+> Specify distance, dwell time, readable copy and posting evidence for [sites].
+
 **交付 · Deliverable**　创意矩阵、模拟预算与对照报告 · Creative variants, simulated spend and control study
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f14)
@@ -395,6 +419,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l259"></a>
 
 ## 259　邮件营销与客户培育 · Email lifecycle campaigns
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C765　用户许可与退订治理 · Marketing consent management](prompts/cases-18.md#c765)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c765)
+
+> 对[许可清单]分组写订阅确认、偏好修改与退订回执。
+>
+> Draft opt-in, preference and unsubscribe copy by [consent group].
 
 **交付 · Deliverable**　欢迎、教育、召回与退订测试 · Welcome, education, reactivation and opt-out tests
 
@@ -568,6 +600,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l261"></a>
 
 ## 261　付费社群从招募到续费 · Paid community operations
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1184　付费社群圆桌与同伴督导 · Peer accountability circles](prompts/cases-48.md#c1184)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1184)
+
+> 按[成员目标]写同伴圆桌的轮值、进展反馈和退出约定。
+>
+> Design peer meetings, feedback and exit rules for [member goals].
 
 **交付 · Deliverable**　首期会员、活动机制与续费复盘 · First cohort, events and renewal analysis
 
@@ -1004,6 +1044,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l266"></a>
 
 ## 266　用户增长与留存实验 · Product growth experiments
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C771　沉睡客户唤回试验 · Customer reactivation](prompts/cases-18.md#c771)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c771)
+
+> 为[沉睡用户]定义分组、对照和观察期，分开自然回流与增量。
+>
+> Set cohorts, controls and windows for [lapsed users]. Separate organic return.
 
 **交付 · Deliverable**　激活漏斗、同期群与干预复盘 · Activation funnel, cohorts and test review
 

@@ -46,6 +46,14 @@ Same fair, different scan order. The right side leads with the title before time
 
 ## 03　标志设计 · Logo design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](workbook/prompts/CASES.md)
+
+**[C639　中文标志字与品牌字形定制 · Custom brand lettering](workbook/prompts/cases-09.md#c639)**　[三级提示词与图解 · Three levels and diagram](workbook/prompts/cases-09.md#c639)
+
+> 针对[中文标志]写骨架、负空间、字距和小尺寸笔画修正指令。
+>
+> Specify structure, counters, spacing and small-size fixes for [wordmark].
+
 [新增 67 组对照图 · 67 new visual exercises](01-画图与设计/03-标志设计/studio.md#menu)　/　[山页 · Ridge Books](01-画图与设计/03-标志设计/studio.md#start)
 
 **63 张图 · Illustrated terms**　[中文索引](TERMS.md#zh-t03) · [English index](TERMS.md#en-t03)
@@ -147,6 +155,14 @@ Daily totals are 70, 100 and 120. Equal-height percentage bars hide the change i
 <a id="f09"></a>
 
 ## 09　沟通消息 · Difficult messages
+
+**情境加练 · More prompts**　[按场景查找 · Browse](workbook/prompts/CASES.md)
+
+**[C1199　一场难开口的对话排练 · Difficult conversation rehearsal](workbook/prompts/cases-50.md#c1199)**　[三级提示词与图解 · Three levels and diagram](workbook/prompts/cases-50.md#c1199)
+
+> 根据[真实诉求]先分开事实与感受，分别排练对方同意、拒绝和延期时的回应。
+>
+> Separate facts and feelings in [request] and rehearse agreement, refusal and delay.
 
 **60 张图 · Illustrated terms**　[中文索引](TERMS.md#zh-t09) · [English index](TERMS.md#en-t09)
 
@@ -308,6 +324,14 @@ Two orders for A each match two customer rows for A. An inner join gives four ro
 
 ## 19　旅行规划 · Trip planning
 
+**情境加练 · More prompts**　[按场景查找 · Browse](workbook/prompts/CASES.md)
+
+**[C1052　自由行行程与预算设计 · Independent trip planning](workbook/prompts/cases-39.md#c1052)**　[三级提示词与图解 · Three levels and diagram](workbook/prompts/cases-39.md#c1052)
+
+> 用[日期和预算]倒推预订，模拟关键换乘取消后的替代路线。
+>
+> Plan [dates and budget] with an alternative for a missed transfer.
+
 **62 张图 · Illustrated terms**　[中文索引](TERMS.md#zh-t19) · [English index](TERMS.md#en-t19)
 
 [共同时间窗](07-日常与选择/19-旅行规划/README.md#zh-11) · [折返路线](07-日常与选择/19-旅行规划/README.md#zh-x02) · [环线](07-日常与选择/19-旅行规划/field.md#zh-p11)　/　[Overlapping availability](07-日常与选择/19-旅行规划/README.md#en-11) · [Out-and-back route](07-日常与选择/19-旅行规划/README.md#en-x02) · [Loop route](07-日常与选择/19-旅行规划/field.md#en-p11)
@@ -323,6 +347,14 @@ Arrival at 9 plus a 12-minute walk makes 9.15. Arriving five minutes late means 
 <a id="f20"></a>
 
 ## 20　选购比较 · Product comparisons
+
+**情境加练 · More prompts**　[按场景查找 · Browse](workbook/prompts/CASES.md)
+
+**[C1069　家庭采购大件比选 · Major purchase comparison](workbook/prompts/cases-40.md#c1069)**　[三级提示词与图解 · Three levels and diagram](workbook/prompts/cases-40.md#c1069)
+
+> 对[备选商品]先列不可妥协项，再比较试用记录和持有成本。
+>
+> Compare must-haves, trials and ownership costs across [options].
 
 **63 张图 · Illustrated terms**　[中文索引](TERMS.md#zh-t20) · [English index](TERMS.md#en-t20)
 

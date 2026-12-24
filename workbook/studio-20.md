@@ -750,6 +750,14 @@ Audit information elicitation only. No inference about an individual applicant f
 
 ## 20.14　离职交接与职业空档说明 · Exits and career gaps
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C814　重返职场与职业空档说明 · Career re-entry](prompts/cases-21.md#c814)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c814)
+
+> 依据[真实经历]简述空档并以近期作品说明能力，不虚构职位。
+>
+> Explain [career gap] through recent work without inventing roles.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](20.md#zh-20-14) · [Original EN](20.md#en-20-14)　/　[课程对读 · Courses](#courses)
 
 **交接清单 · Handover checklist**　确保工作平稳移交的文档。 Documentation ensuring smooth work transfer.

@@ -43,6 +43,14 @@ The photo donation study explores motives for passing on local memory. Document 
 
 ## 441　搬家与跨城安置 · Relocation project
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C986　办公空间搬迁与混合工位 · Hybrid office relocation](prompts/cases-33.md#c986)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c986)
+
+> 按[到岗规律]拟共享工位、搬迁批次和试用反馈题。
+>
+> Plan desk sharing, move phases and feedback from [attendance].
+
 **交付 · Deliverable**　分箱编号、交接表和首周安置计划 · Box index, handover and first week plan
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)
@@ -383,6 +391,32 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 445　个人数字资产整理 · Digital housekeeping
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1074　家庭重要文件灾后恢复 · Household records recovery](prompts/cases-40.md#c1074)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1074)
+
+> 由[脱敏文件目录]设计找回演练，给缺件与副本核对表。
+>
+> Plan a recovery drill from [redacted index]. Check copies and gaps.
+
+**[C1172　跨云盘文件迁移与去重 · Personal cloud migration](prompts/cases-47.md#c1172)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1172)
+
+> 对照[云盘清单]标新旧路径、疑似重复和应保留双份的文件。
+>
+> Map [cloud files] to new paths, duplicates and copies to retain.
+
+**[C1173　换机与个人数据迁移 · Phone replacement and migration](prompts/cases-47.md#c1173)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1173)
+
+> 依[换机清单]列需单独导出、登录确认与抽样比对项。
+>
+> Identify exports, sign-in checks and sample comparisons in [device migration].
+
+**[C1224　个人数据导出包阅读器 · Personal data portability viewer](prompts/cases-52.md#c1224)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1224)
+
+> 用[个人导出包结构]解释字段、时间和附件关联，缺失标未知。
+>
+> Explain fields, dates and attachments in [personal export]. Label gaps.
+
 **交付 · Deliverable**　账号目录、订阅清单与恢复检查 · Account inventory, subscriptions and recovery checks
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)
@@ -469,6 +503,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 446　家庭照片与记忆档案 · Family photo archive
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1075　家庭老视频口述注释 · Family video annotation](prompts/cases-40.md#c1075)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1075)
+
+> 为[家庭录像]按时间码加人物与出处，对相互矛盾的记忆并列标注。
+>
+> Annotate [home video] with timestamps, sources and conflicting memories.
+
+**[C1197　毕业纪念册与校友档案 · Yearbook and alumni archive](prompts/cases-49.md#c1197)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1197)
+
+> 依[授权照片]排人物索引、征稿提醒与撤回截止说明。
+>
+> Index [approved photos] and write submission and withdrawal notices.
+
+**[C1239　儿童作品家庭私密展厅 · Private family art gallery](prompts/cases-52.md#c1239)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1239)
+
+> 按[家庭授权范围]写儿童作品说明、访客权限与撤回提示。
+>
+> Write child art captions, visitor access and withdrawal notices within [family consent].
+
 **交付 · Deliverable**　去重图库、人物年代与家庭相册 · Curated library, dates and family album
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)
@@ -552,6 +606,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l447"></a>
 
 ## 447　亲子阅读与家庭学习角 · Family reading programme
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1082　儿童成长作品档案 · Child development portfolio](prompts/cases-41.md#c1082)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1082)
+
+> 从[孩子作品]整理时间线和本人讲述，标记可分享范围。
+>
+> Index [child artwork] by date, creator comments and permission.
 
 **交付 · Deliverable**　分龄书单、共读记录与阅读空间 · Reading list, shared log and reading space
 
@@ -640,6 +702,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 448　家庭会议与共同生活规则 · Household agreements
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1071　共同居住分账与轮值 · Shared household ledger](prompts/cases-40.md#c1071)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1071)
+
+> 按[合住约定]分摊公共开支、垫付款和轮值，列争议项。
+>
+> Allocate shared costs, advances and duties under [house rules].
+
+**[C1073　家庭隐私与公开分享约定 · Family sharing agreement](prompts/cases-40.md#c1073)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1073)
+
+> 把[家庭意见]写成照片分享、撤回和再次授权的约定。
+>
+> Draft photo sharing and withdrawal rules from [family preferences].
+
 **交付 · Deliverable**　分工、冲突处理和定期复议机制 · Responsibilities, conflict process and review
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)
@@ -726,6 +802,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l449"></a>
 
 ## 449　青少年数字素养与家庭媒体 · Youth digital literacy
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1084　青少年首次使用智能设备 · First device for teens](prompts/cases-41.md#c1084)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1084)
+
+> 就[首次用机]写可协商的权限、公开边界和求助演练。
+>
+> Draft negotiable permissions and help scenarios for [first device].
 
 **交付 · Deliverable**　家庭媒体约定、练习案例和复盘 · Media agreement, practice scenarios and review
 
@@ -985,6 +1069,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 452　家庭收藏与实物编目 · Home collections
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C897　古生物化石数字编目 · Fossil cataloguing](prompts/cases-27.md#c897)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c897)
+
+> 给[化石样本]编写形态、地层、编号和鉴定置信说明。
+>
+> Describe morphology, strata, ID and identification confidence for [fossil].
+
+**[C1080　收藏品交换与展借 · Collection exchange](prompts/cases-40.md#c1080)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1080)
+
+> 按[藏品记录]写现状、交换条件和归还核对项。
+>
+> Write condition, exchange and return checks from [collection file].
+
 **交付 · Deliverable**　物件编号、来源记录与数字图册 · Item IDs, provenance and catalogue
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f28)
@@ -1153,6 +1251,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l454"></a>
 
 ## 454　动物救助与寄养协作 · Animal fostering coordination
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1092　动物收容所领养匹配 · Shelter adoption matching](prompts/cases-41.md#c1092)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1092)
+
+> 对照[领养意向与动物记录]列生活匹配点、未知项和回访问句。
+>
+> Compare [adoption profiles] for fit, uncertainties and follow-up.
+
+**[C1230　宠物走失与寻回协作平台 · Lost pet reunion platform](prompts/cases-52.md#c1230)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1230)
+
+> 根据[寻宠线索]写模糊地点、可辨特征与寻回后撤图说明。
+>
+> Draft a [pet alert] with approximate location, visible markings and removal notice.
 
 **交付 · Deliverable**　寄养匹配、回访与移交档案 · Foster matching, follow-up and transfer records
 

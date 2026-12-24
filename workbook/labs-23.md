@@ -42,6 +42,14 @@ The scheduling study incorporates maintenance windows. Compare with adding repai
 
 ## 374　工厂新产品导入 · New product introduction
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C633　产品生命周期管理系统 PLM · Product lifecycle management](prompts/cases-08.md#c633)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c633)
+
+> 对[物料两版]标替换件、受影响工单和旧件处置问题。
+>
+> Compare [BOM versions] for replacements, orders and legacy stock.
+
 **交付 · Deliverable**　试产、工艺冻结与量产移交 · Pilot run, frozen process and production handover
 
 26 个技能分区 · units　/　53 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f23)
@@ -136,6 +144,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l375"></a>
 
 ## 375　车间排产与精益改造 · Lean production planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C628　制造执行系统 MES · Manufacturing execution system](prompts/cases-08.md#c628)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c628)
+
+> 把[生产工单]拆成开工、报工、返工和在制数量校验。
+>
+> Map [work order] to starts, reports, rework and inventory checks.
+
+**[C952　自制与外包产能决策 · Make-or-buy analysis](prompts/cases-31.md#c952)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c952)
+
+> 统一[自制和外包报价]的批量与交期，列隐含产能成本。
+>
+> Compare [make-or-buy] at equal volume and timing, including capacity costs.
+
+**[C953　工厂搬迁与复产计划 · Factory relocation](prompts/cases-31.md#c953)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c953)
+
+> 依[设备依赖]排迁移批次，标停产窗口与复产验收条件。
+>
+> Phase [equipment moves] with downtime and restart checks.
 
 **交付 · Deliverable**　工序布局、节拍测量与产能验证 · Layout, timing study and capacity check
 
@@ -322,6 +350,44 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 377　设备预防性维护 · Preventive maintenance
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C929　机械振动与设备状态观察 · Vibration condition review](prompts/cases-30.md#c929)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c929)
+
+> 读[振动趋势]时区分工况变化、异常和待检查项。
+>
+> Distinguish load changes, anomalies and open checks in [vibration trends].
+
+**[C989　道路与桥梁巡检资料管理 · Road and bridge inspection records](prompts/cases-34.md#c989)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c989)
+
+> 依据[巡检照片]标位置、历史变化与转交复核项，不给安全结论。
+>
+> Map [inspection photos] to changes and referrals without declaring safety.
+
+**[C1102　医疗设备资产与维护档案 · Clinical equipment register](prompts/cases-42.md#c1102)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1102)
+
+> 用[设备档案]列保养到期、停用与专业复查记录。
+>
+> Extract service dates, downtime and review evidence from [device file].
+
+**[C1214　船舶坞修与证书档案管理 · Vessel service records](prompts/cases-51.md#c1214)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1214)
+
+> 用[船舶履历]写证书到期、维护事件和停航窗口冲突表。
+>
+> Compare certificates, service history and downtime in [vessel file].
+
+**[C1216　民航机队维修资料与停场计划 · Airline maintenance records](prompts/cases-51.md#c1216)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1216)
+
+> 根据[模拟机队档案]标停场冲突和记录缺口，不给适航判断。
+>
+> Flag downtime conflicts and gaps in [mock fleet] without judging airworthiness.
+
+**[C1220　大型设备全寿命更新评审 · Asset renewal strategy](prompts/cases-51.md#c1220)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1220)
+
+> 用[历年检修成本]比较更新情景，标寿命假设与资金缺口。
+>
+> Compare replacement scenarios from [cost history] with lifespan assumptions.
+
 **交付 · Deliverable**　设备台账、维护日历与停机分析 · Asset register, schedule and downtime analysis
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f23)
@@ -409,6 +475,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l378"></a>
 
 ## 378　采购与供应商管理 · Strategic sourcing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C638　企业客户采购与供应商门户 · Supplier collaboration portal](prompts/cases-08.md#c638)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c638)
+
+> 根据[采购条件]起草供应商补件、确认交期和延期回复。
+>
+> Draft document, date and delay requests from [purchase terms].
+
+**[C854　第三方合作合规评审 · Third-party compliance review](prompts/cases-24.md#c854)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c854)
+
+> 对[供应商声明]逐项配证，列未核事项与复审时间。
+>
+> Match [supplier claims] to evidence and schedule reviews.
 
 **交付 · Deliverable**　询价、样品对照、供应商评分与复审 · Requests, samples, scorecards and reviews
 
@@ -500,6 +580,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 379　仓库从选址到运营 · Warehouse operations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C629　仓储管理系统 WMS · Warehouse management system](prompts/cases-08.md#c629)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c629)
+
+> 依据[库位和订单]写波次拣货规则，演示一次错拣更正。
+>
+> Group [orders] into picking waves and correct a mispick.
+
+**[C955　多温区仓库运营 · Cold warehouse operations](prompts/cases-32.md#c955)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c955)
+
+> 按[温区规定]写库位分配、跨区交接与记录缺失提醒。
+>
+> Specify zoning, transfer and missing-record alerts from [rules].
+
+**[C956　快递分拣中心布局模拟 · Parcel sorting simulation](prompts/cases-32.md#c956)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c956)
+
+> 给[包裹流量]设计分拣波次与拥堵模拟，对照错分率。
+>
+> Model sorting waves, congestion and errors from [parcel counts].
+
 **交付 · Deliverable**　货位、盘点、拣货与差异追踪 · Locations, counts, picking and variance tracking
 
 19 个技能分区 · units　/　40 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f23)
@@ -588,6 +688,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 380　城市配送与末端履约 · Last-mile delivery
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C630　运输管理系统 TMS · Transport management system](prompts/cases-08.md#c630)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c630)
+
+> 从[派车与签收单]核对里程、计费口径和未签收异常。
+>
+> Reconcile [dispatch] mileage, fees and delivery exceptions.
+
+**[C957　大件商品入户与安装交付 · Bulky delivery service](prompts/cases-32.md#c957)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c957)
+
+> 按[入户尺寸]起草配送前追问、异常告知与签收确认。
+>
+> Draft access checks, exception notices and receipts for [delivery].
+
 **交付 · Deliverable**　分区线路、派送班次与异常签收 · Routes, shifts and delivery exceptions
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f23)
@@ -673,6 +787,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l381"></a>
 
 ## 381　退货与逆向物流 · Reverse logistics
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C777　全渠道门店自提与退换 · Omnichannel returns](prompts/cases-19.md#c777)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c777)
+
+> 按[异店退货]串起订单、退款与库存回写，列状态不一致例外。
+>
+> Trace [cross-store return] through order, refund and stock exceptions.
+
+**[C1038　废旧电子产品回收运营 · E-waste take-back](prompts/cases-37.md#c1038)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1038)
+
+> 对[电子回收单]核对设备来源、清除确认和去向凭证。
+>
+> Check origin, erasure records and destination for [e-waste].
 
 **交付 · Deliverable**　退件分级、库存去向与成本表 · Returns grading, stock disposition and costs
 
@@ -853,6 +981,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 383　批次追溯与模拟召回 · Traceability and mock recall
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1010　木材来源与流转追溯 · Timber chain of custody](prompts/cases-35.md#c1010)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1010)
+
+> 把[木材单据]串成来源、加工批号、去向和结存记录。
+>
+> Trace [timber records] through processing, dispatch and balances.
+
+**[C1011　渔获登陆与拍卖溯源 · Fish landing traceability](prompts/cases-35.md#c1011)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1011)
+
+> 按[渔获单]连接船次、登陆批次与拍卖去向，查断链。
+>
+> Trace [landings] from trip to auction and flag missing links.
+
+**[C1019　食品批次标签变更与撤换 · Food label change control](prompts/cases-36.md#c1019)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1019)
+
+> 对[两版标签]追到受影响批次，分开库存、已发与待核项。
+>
+> Trace [label changes] across stock, shipped and unresolved batches.
+
 **交付 · Deliverable**　原料至客户的批次查询与演习记录 · Batch lookup from input to customer and drill log
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f23)
@@ -939,6 +1087,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l384"></a>
 
 ## 384　上门维修服务运营 · Field repair services
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C948　汽车售后服务与保修管理 · Automotive warranty operations](prompts/cases-31.md#c948)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c948)
+
+> 由[保修记录]追查重复返修、工时和待客户确认点。
+>
+> Trace repeat repairs, labour and approvals in [warranty file].
 
 **交付 · Deliverable**　报修、派工、验收与回访档案 · Intake, dispatch, acceptance and follow-up
 
@@ -1117,6 +1273,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l386"></a>
 
 ## 386　场馆与物业设施运营 · Facilities management
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C636　多楼宇设施报修平台 · Facilities service platform](prompts/cases-08.md#c636)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-08.md#c636)
+
+> 按[报修描述]追问楼栋、房间和复发情况，再分派工单。
+>
+> Clarify site, room and recurrence for [repair request] before routing.
+
+**[C1115　体育场馆预约与利用率 · Sports venue operations](prompts/cases-43.md#c1115)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1115)
+
+> 用[预约与到场记录]分开预约率、实际上座与闲置时段。
+>
+> Compare booked, occupied and idle time from [venue logs].
 
 **交付 · Deliverable**　巡检、住户通知与工单结案记录 · Inspections, notices and closed work orders
 

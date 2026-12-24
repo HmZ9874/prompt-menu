@@ -402,6 +402,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 213　实景解谜与密室策划 · Live puzzle rooms
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C718　城市实景寻宝与定向游戏 · City treasure trail](prompts/cases-14.md#c718)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c718)
+
+> 依[开放路线]设计地标线索、递进提示和提前退出路径。
+>
+> Design landmark clues, hints and exits for [public route].
+
+**[C1119　定向运动地图与路线复测 · Orienteering course design](prompts/cases-43.md#c1119)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1119)
+
+> 为[定向地图]写检查点、路径备选与试走验证题。
+>
+> Draft checkpoints, routes and trials for [orienteering map].
+
 **交付 · Deliverable**　谜题链、提示机制和测试记录 · Puzzle chain, hint system and playtests
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f10)
@@ -746,6 +760,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l217"></a>
 
 ## 217　游戏上线与版本运营 · Game live operations
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C714　游戏存档跨版本迁移 · Game save compatibility](prompts/cases-14.md#c714)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c714)
+
+> 对[新旧存档]列字段迁移、缺省值和回读校验。
+>
+> Map [save versions] with defaults and read-back tests.
 
 **交付 · Deliverable**　赛季内容、更新计划与玩家反馈复盘 · Season content, update plan and player feedback
 

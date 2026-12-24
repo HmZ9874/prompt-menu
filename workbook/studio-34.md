@@ -183,6 +183,14 @@ Separate verified facts from leads a tool might pursue. Aspirations cannot verif
 
 ## 34.03　记者会问答与发言口径 · Press briefings and Q&A
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1207　媒体采访与临场追问训练 · Media interview rehearsal](prompts/cases-50.md#c1207)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1207)
+
+> 根据[获准事实]模拟尖锐追问，练习如何承认暂不确定。
+>
+> Rehearse challenges and uncertainty using [approved facts].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](34.md#zh-34-03) · [Original EN](34.md#en-34-03)　/　[课程对读 · Courses](#courses)
 
 **口径一致 · Message consistency**　不同发言人表达同一立场。 Different speakers expressing the same position.
@@ -335,6 +343,14 @@ Separate verified facts from leads a tool might pursue. Aspirations cannot verif
 <a id="t34-06"></a>
 
 ## 34.06　品牌舆情归类与跟踪 · Public sentiment tracking
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C767　品牌社交聆听与议题响应 · Social listening](prompts/cases-18.md#c767)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c767)
+
+> 按[公开评论]提取议题、情绪和反讽疑点，保留反例。
+>
+> Extract topics, sentiment and possible sarcasm from [comments] with counterexamples.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](34.md#zh-34-06) · [Original EN](34.md#en-34-06)　/　[课程对读 · Courses](#courses)
 

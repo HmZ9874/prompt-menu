@@ -443,6 +443,14 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 26.08　作业点评与评分量规 · Grading rubrics and feedback
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C862　艺术作品评分与评委校准 · Arts assessment panels](prompts/cases-25.md#c862)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c862)
+
+> 用[两件匿名作品]校准评分锚点，区分偏好与标准。
+>
+> Calibrate a rubric on [two samples]. Separate taste from criteria.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-08) · [Original EN](26.md#en-26-08)　/　[课程对读 · Courses](#courses)
 
 **评分量规 · Rubric**　对每项表现维度给出等级描述的评价标准。 Level descriptors for each performance dimension used in assessment.
@@ -748,6 +756,20 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 <a id="t26-14"></a>
 
 ## 26.14　成人工作坊与企业内训 · Workshops and corporate training
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C870　老年数字生活课堂与助教培训 · Digital skills tutor program](prompts/cases-25.md#c870)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c870)
+
+> 把[手机任务]写成大字步骤、助教提示和撤掉帮助后的测试。
+>
+> Write large-print steps, coaching cues and unaided trials for [phone task].
+
+**[C871　成人基础读写与生活算术 · Adult foundational skills](prompts/cases-25.md#c871)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c871)
+
+> 用[虚构账单]设计认字、找金额和核算找零练习。
+>
+> Create reading, amount and change exercises from [mock bill].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](26.md#zh-26-14) · [Original EN](26.md#en-26-14)　/　[课程对读 · Courses](#courses)
 

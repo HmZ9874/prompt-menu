@@ -132,6 +132,14 @@ Group related variants in the same split. Rewording alone cannot ensure independ
 
 ## 39.02　训练数据整理与标注 · Training data and annotation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C573　数据标注团队与质控 · Annotation operations](prompts/cases-04.md#c573)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c573)
+
+> 把[标签定义]改成互斥判断题，给边界例子和双人分歧仲裁步骤。
+>
+> Turn [labels] into exclusive tests with edge cases and adjudication.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](39.md#zh-39-02) · [Original EN](39.md#en-39-02)　/　[课程对读 · Courses](#courses)
 
 **标注一致性 · Label consistency**　不同标注者对同一样本给出相同标签的程度。 How often different annotators assign the same label to the same sample.
@@ -591,6 +599,14 @@ Group related variants in the same split. Rewording alone cannot ensure independ
 
 ## 39.11　模型解释与偏差评估 · Explainability and bias reviews
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C575　AI 公平性与群体差异评审 · AI fairness review](prompts/cases-04.md#c575)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c575)
+
+> 用[分组误差表]比较漏判与误判，标出样本太少而无法下结论的组。
+>
+> Compare misses and false alarms in [group errors] and flag undersampled groups.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](39.md#zh-39-11) · [Original EN](39.md#en-39-11)　/　[课程对读 · Courses](#courses)
 
 **SHAP值 · SHAP value**　相对于参考预测分配给各特征的贡献值。 A feature’s contribution relative to a reference prediction.
@@ -692,6 +708,14 @@ Log tools, hints and completion criteria. Scores across different setups need qu
 <a id="t39-13"></a>
 
 ## 39.13　推理速度与资源预算 · Inference performance and costs
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C577　模型推理成本与延迟优化 · Inference cost engineering](prompts/cases-04.md#c577)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c577)
+
+> 对照[基准记录]分开报告首响应、吞吐和单次成功成本，固定输入长度。
+>
+> Report first response, throughput and cost per success from [benchmark] at equal input lengths.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](39.md#zh-39-13) · [Original EN](39.md#en-39-13)　/　[课程对读 · Courses](#courses)
 

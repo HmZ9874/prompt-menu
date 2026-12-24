@@ -2,6 +2,14 @@
 
 # 90　建筑与室内设计项目 · Architecture and interiors
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C970　建筑竞赛与方案投标 · Architecture competitions](prompts/cases-33.md#c970)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c970)
+
+> 从[竞赛任务书]提取匿名要求、图纸尺度与展板叙事顺序。
+>
+> Extract anonymity, drawing scales and board sequence from [brief].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **为社区旧书店改造一间共读室 · Design a shared reading room for a bookshop**
@@ -187,6 +195,14 @@ Use accessible design to produce this evidence — cart conflict. Use visual hie
 <a id="s09"></a>
 
 ### 90.09　日照与照明 · Daylight and fixtures
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C971　室内公共空间照明设计 · Architectural lighting](prompts/cases-33.md#c971)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c971)
+
+> 按[空间用途和时段]分环境光、任务光与重点光，说明光束方向、眩光风险和待实测照度。
+>
+> Layer ambient, task and accent light for [space and schedule]. Specify beam direction, glare and measurements needed.
 
 **作业 · Evidence**　窗边阅读光照草图 · daylight sketch
 

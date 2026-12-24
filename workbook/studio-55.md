@@ -285,6 +285,14 @@ Ask front-line staff to flag handoff gaps. Local rules and responsibilities requ
 
 ## 55.05　政策征求意见与建议书 · Public comments and proposals
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1127　居民建议与意见征集平台 · Public comment portal](prompts/cases-44.md#c1127)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1127)
+
+> 对[公众意见]写采纳、部分采纳与待议理由，保留少数意见。
+>
+> Explain acceptance, partial use and deferral of [public comments].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](55.md#zh-55-05) · [Original EN](55.md#en-55-05)　/　[课程对读 · Courses](#courses)
 
 **公开征求意见 · Public consultation**　政府就草案向公众征集书面意见的程序。 Process inviting written public comments on a draft policy.
@@ -489,6 +497,14 @@ Ask front-line staff to flag handoff gaps. Local rules and responsibilities requ
 
 ## 55.09　公益项目设计与资助申请 · Nonprofit projects and grants
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1137　社区微基金申请与评选 · Community microgrants](prompts/cases-45.md#c1137)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1137)
+
+> 把[微基金规则]改写成申报提示、评审尺度与拨款追踪项。
+>
+> Translate [grant rules] into applicant guidance, criteria and tracking.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](55.md#zh-55-09) · [Original EN](55.md#en-55-09)　/　[课程对读 · Courses](#courses)
 
 **逻辑框架 · Logical framework**　公益项目中投入活动产出成果之间的因果链。 Causal chain linking inputs activities outputs and outcomes in a project.
@@ -539,6 +555,14 @@ Ask front-line staff to flag handoff gaps. Local rules and responsibilities requ
 <a id="t55-10"></a>
 
 ## 55.10　捐赠人沟通与资金披露 · Donor updates and disclosure
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1138　捐赠人长期关系与回访 · Donor stewardship](prompts/cases-45.md#c1138)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1138)
+
+> 按[捐赠人偏好]分别写致谢、用途回报和暂停联系选项。
+>
+> Draft thanks, impact reports and contact pauses for [preferences].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](55.md#zh-55-10) · [Original EN](55.md#en-55-10)　/　[课程对读 · Courses](#courses)
 

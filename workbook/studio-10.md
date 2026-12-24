@@ -287,6 +287,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 10.05　图片、图表与截图解读 · Reading screenshots and charts
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C571　复杂表格与图表问答 · Chart and table reasoning](prompts/cases-04.md#c571)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c571)
+
+> 根据[跨页表格]回答问题，给页码、行列头、单位和换算过程，空格不按零算。
+>
+> Answer from [multi-page table] with page, headers, units and conversion. Do not treat blanks as zero.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](10.md#zh-10-05) · [Original EN](10.md#en-10-05)　/　[课程对读 · Courses](#courses)
 
 **图注核对 · Caption check**　确认图题与图中数据一致。 Verifying that captions match chart data.
@@ -389,6 +397,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 
 ## 10.07　文档格式转换与重排 · Document conversion and reflow
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1161　Word 长文档自动编排 · Word long-document production](prompts/cases-47.md#c1161)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1161)
+
+> 让 Word 按[目录]统一标题层级、分节页码与交叉引用。
+>
+> Specify Word headings, section numbering and cross-references from [outline].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](10.md#zh-10-07) · [Original EN](10.md#en-10-07)　/　[课程对读 · Courses](#courses)
 
 **样式保留 · Style preservation**　转换时维持标题层级与字体。 Keeping heading levels and fonts intact.
@@ -439,6 +455,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 <a id="t10-08"></a>
 
 ## 10.08　文档脱敏与共享版本 · Redacted sharing copies
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1223　本地文档隐私遮盖与导出复核 · Local document redaction tool](prompts/cases-52.md#c1223)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1223)
+
+> 针对[虚构文件]写遮盖清单，复核导出后的复制文本、搜索与属性。
+>
+> Draft a redaction checklist for [mock file]. Verify exported text, search and properties.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](10.md#zh-10-08) · [Original EN](10.md#en-10-08)　/　[课程对读 · Courses](#courses)
 

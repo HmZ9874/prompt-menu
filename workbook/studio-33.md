@@ -338,6 +338,14 @@ Mark proposer and beneficiary separately. A lab game cannot predict a continuing
 
 ## 33.06　异议处理与谈判演练 · Objection handling and negotiation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1206　供应商谈判与备选方案 · Supplier negotiation](prompts/cases-50.md#c1206)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1206)
+
+> 按[报价差异]设计澄清、条件交换和备选回应。
+>
+> Plan clarification, concessions and fallback for [quotes].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](33.md#zh-33-06) · [Original EN](33.md#en-33-06)　/　[课程对读 · Courses](#courses)
 
 **让步阶梯 · Concession ladder**　谈判中预设的逐步退让顺序。 A planned sequence of negotiated give-ups.

@@ -128,6 +128,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 92　原创角色形象开发 · Original character development
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C660　非人形生物概念设计 · Creature concept design](prompts/cases-10.md#c660)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c660)
+
+> 给[原创生物]写轮廓、肢体支撑和多角度运动限制。
+>
+> Specify silhouette, support and movement for [original creature].
+
+**[C665　品牌吉祥物动作与表情规范 · Mascot expression system](prompts/cases-10.md#c665)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c665)
+
+> 按[吉祥物设定]写六种情绪姿态，锁定标志性比例。
+>
+> Describe six poses for [mascot] with fixed proportions.
+
 **交付 · Deliverable**　转面图、表情表与跨场景一致性测试 · Turnarounds, expressions and scene continuity tests
 
 15 个技能分区 · units　/　166 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f01)
@@ -296,6 +310,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l094"></a>
 
 ## 94　AI 广告片制作 · AI commercial production
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C689　竖屏互动广告与可选结局 · Interactive vertical advertising](prompts/cases-12.md#c689)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-12.md#c689)
+
+> 把[广告主张]写成竖屏两条分支，标互动点和共用结尾。
+>
+> Branch [ad] into two vertical paths with a shared ending.
 
 **交付 · Deliverable**　同一卖点的三个时长版本与镜头记录 · Three timed edits and shot log
 
@@ -816,6 +838,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l100"></a>
 
 ## 100　影像修复与数字化 · Visual restoration and digitisation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C667　胶片摄影与底片档案 · Film and negative archive](prompts/cases-11.md#c667)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c667)
+
+> 给[底片]生成卷号、格号、接触样与扫描件对应说明。
+>
+> Map [negatives] to rolls, frames, contact sheets and scans.
+
+**[C676　老录像带与家庭影像抢救 · Analogue video preservation](prompts/cases-11.md#c676)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c676)
+
+> 根据[载体记录]区分转录母版、观看副本与不可读片段。
+>
+> Distinguish preservation masters, viewing copies and gaps in [tape log].
+
+**[C677　历史影像修复真实性审查 · Restoration authenticity audit](prompts/cases-11.md#c677)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c677)
+
+> 对[修复前后图]逐区标明原貌、修补和无法验证的变化。
+>
+> Mark original, repaired and unverified areas in [restoration pair].
 
 **交付 · Deliverable**　原件、修复版与修改位置图 · Originals, restored copies and change maps
 

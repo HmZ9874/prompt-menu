@@ -302,6 +302,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 106　模型评测与回归平台 · Model evaluation platform
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C574　评测集污染与近重复检查 · Evaluation data overlap audit](prompts/cases-04.md#c574)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c574)
+
+> 对照[训练与测试样例]找近重复和同源改写，建议按来源重划并复评。
+>
+> Check [train and test cases] for duplicates and paraphrases. Propose a source-based split.
+
+**[C576　模型裁判与人类评分校准 · Human calibration of AI judges](prompts/cases-04.md#c576)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c576)
+
+> 按[人工评分和模型评分]找系统分歧，改写评分锚点并设计匿名复评。
+>
+> Find systematic disagreement in [ratings], refine anchors and plan blind rescoring.
+
 **交付 · Deliverable**　固定题库、误差分析与上线门槛 · Test suite, error analysis and release criteria
 
 17 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f02)
@@ -909,6 +923,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 113　计算机视觉质检 · Computer vision inspection
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C924　机器视觉光学选型与标定 · Machine vision optics](prompts/cases-29.md#c924)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c924)
+
+> 用[标定板数据]写视场要求、误差分布和重标条件。
+>
+> Specify field of view, residuals and recalibration from [target data].
+
 **交付 · Deliverable**　缺陷样本集与误检漏检清单 · Defect samples and error catalogue
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f02)
@@ -994,6 +1016,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l114"></a>
 
 ## 114　个性化推荐系统 · Recommender systems
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C585　冷启动推荐实验 · Cold-start recommendations](prompts/cases-04.md#c585)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c585)
+
+> 为[没有历史记录的用户]设计首轮选择题，比较相关性和多样性，允许跳过。
+>
+> Ask optional first-use questions for [new users] and compare relevance with variety.
 
 **交付 · Deliverable**　冷启动方案和推荐清单对照 · Cold-start strategy and ranked lists
 
@@ -1083,6 +1113,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 115　垂直搜索引擎 · Domain search engine
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C546　垂直资源导航与收录平台 · Curated resource directory](prompts/cases-02.md#c546)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c546)
+
+> 给[资源列表]设计收录条件、同义标签和过期链接的处置提示。
+>
+> Define inclusion, synonyms and stale-link handling for [resources].
+
 **交付 · Deliverable**　行业索引、相关性题库与排序评估 · Index, relevance set and ranking evaluation
 
 17 个技能分区 · units　/　45 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f02)
@@ -1169,6 +1207,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 116　语音转写与检索 · Speech transcription and search
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C581　长视频事件定位与检索 · Long-video event retrieval](prompts/cases-04.md#c581)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c581)
+
+> 按[时间码转写]找同一事件的多次出现，列起止、原句和无法确认的画面。
+>
+> Locate repeated events in [timed transcript]. Give spans, quotations and unverified visuals.
+
 **交付 · Deliverable**　带时间码、说话人和可回听索引的档案 · Timed transcript with speaker and playback index
 
 17 个技能分区 · units　/　21 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f02)
@@ -1254,6 +1300,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l117"></a>
 
 ## 117　实时语音助手 · Real-time voice assistant
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C535　语音引导的无键盘提示词菜单 · Hands-free prompt menu](prompts/cases-01.md#c535)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c535)
+
+> 将[选项]改成每轮两个口头选择，允许说“上一步”，提交前逐项回读。
+>
+> Offer [options] two at a time by voice, support going back and read choices aloud before confirmation.
 
 **交付 · Deliverable**　可打断、复述确认和转人工的样机 · Interruptible prototype with confirmation and handoff
 
@@ -1428,6 +1482,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l119"></a>
 
 ## 119　AI 使用治理与透明披露 · AI governance and disclosure
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C584　生成内容来源与编辑记录 · AI content provenance](prompts/cases-04.md#c584)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c584)
+
+> 依据[素材与编辑历史]写来源说明，区分原始、生成、人工修改和未知部分。
+>
+> Use [edit history] to separate original, generated, human-edited and unknown elements.
 
 **交付 · Deliverable**　用途清单、评审表与公开说明 · Use register, review form and public disclosure
 

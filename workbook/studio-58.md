@@ -81,6 +81,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 58.01　地块档案与农事日历 · Field records and farm calendars
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1001　农业气象与生产风险日历 · Farm weather calendar](prompts/cases-35.md#c1001)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1001)
+
+> 给[农事日历]叠加历史气象，区分同期记录与预测。
+>
+> Overlay [farm calendar] with historical weather. Separate forecasts.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](58.md#zh-58-01) · [Original EN](58.md#en-58-01)　/　[课程对读 · Courses](#courses)
 
 **休耕期 · Fallow period**　某块地计划不种作物的时段。 A planned break when a field stays unplanted.
@@ -233,6 +241,14 @@ Pair images with dated ground records. Colour change alone cannot identify a cau
 <a id="t58-04"></a>
 
 ## 58.04　水资源与灌溉记录 · Water-use records
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1003　农业用水预算与灌溉记录 · Farm water budgeting](prompts/cases-35.md#c1003)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1003)
+
+> 按[灌溉记录]核计划和实测水量，列差异来源。
+>
+> Reconcile planned and observed [irrigation volumes].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](58.md#zh-58-04) · [Original EN](58.md#en-58-04)　/　[课程对读 · Courses](#courses)
 
@@ -489,6 +505,14 @@ Pair images with dated ground records. Colour change alone cannot identify a cau
 
 ## 58.09　产量、损耗与投入核算 · Yield, loss and input costs
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1006　果园采摘与产量预估 · Orchard harvest forecasting](prompts/cases-35.md#c1006)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1006)
+
+> 用[抽样树记录]估采摘量范围，说明漏采、损耗和外推限制。
+>
+> Estimate yield ranges and sampling limits from [sample trees].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](58.md#zh-58-09) · [Original EN](58.md#en-58-09)　/　[课程对读 · Courses](#courses)
 
 **重量损耗率 · Shrinkage rate**　储存中重量减少的比例。 Weight loss ratio during storage.
@@ -641,6 +665,14 @@ Distinguish logging from truth. A model cannot certify an individual lot. Which 
 <a id="t58-12"></a>
 
 ## 58.12　食品标签与配料信息整理 · Food label documentation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1017　过敏原信息与餐单沟通 · Allergen information design](prompts/cases-36.md#c1017)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1017)
+
+> 按[供应商配料文件]标明原文、未确认项与点单核实问句，禁止猜测安全性。
+>
+> Use [ingredient records] for exact quotes, unknowns and order checks without safety guesses.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](58.md#zh-58-12) · [Original EN](58.md#en-58-12)　/　[课程对读 · Courses](#courses)
 

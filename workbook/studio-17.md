@@ -288,6 +288,14 @@ Treat synthetic failures as hypotheses for user testing. Simulations cannot stan
 
 ## 17.05　数值平衡与经济系统 · Balance and economies
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C711　游戏数值与虚拟经济平衡 · Game economy balancing](prompts/cases-14.md#c711)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c711)
+
+> 用[资源账]比较新老玩家的产出、消耗和囤积趋势。
+>
+> Compare earnings, sinks and hoarding across cohorts in [economy log].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](17.md#zh-17-05) · [Original EN](17.md#en-17-05)　/　[课程对读 · Courses](#courses)
 
 **经济通胀 · Economy inflation**　货币产出超过消耗导致价值缩水。 Currency supply outpacing demand until value erodes.
@@ -644,6 +652,14 @@ Pair the point of friction with its interpretation. A logging tool cannot establ
 <a id="t17-12"></a>
 
 ## 17.12　桌游与卡牌规则 · Board and card games
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C717　原创桌游从纸样到生产 · Board game publishing](prompts/cases-14.md#c717)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-14.md#c717)
+
+> 把[原创桌游]写成陌生人能读懂的回合规则、平局判定和组件清单。
+>
+> Explain [original game] turns, ties and pieces for blind playtesting.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](17.md#zh-17-12) · [Original EN](17.md#en-17-12)　/　[课程对读 · Courses](#courses)
 

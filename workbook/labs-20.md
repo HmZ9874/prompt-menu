@@ -45,6 +45,20 @@ The Nature Computational Science commentary discusses reproducibility with langu
 
 ## 334　系统综述与证据综合 · Systematic evidence review
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C880　持续更新的证据地图 · Living evidence map](prompts/cases-26.md#c880)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c880)
+
+> 对照[两轮检索]列新增、排除与结论变化的依据。
+>
+> Compare [search rounds] for additions, exclusions and changed conclusions.
+
+**[C1237　科研文献筛选与盲审工作台 · Literature screening desk](prompts/cases-52.md#c1237)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1237)
+
+> 根据[纳排规则]写独立筛选问题、排除原因与分歧仲裁提示。
+>
+> Design independent screening, exclusions and adjudication under [criteria].
+
 **交付 · Deliverable**　检索策略、筛选流程与证据表 · Search protocol, screening flow and evidence table
 
 21 个技能分区 · units　/　70 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f20)
@@ -313,6 +327,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 337　田野调查与质性研究 · Qualitative fieldwork
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C884　参与式研究与社区回馈 · Participatory research](prompts/cases-26.md#c884)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c884)
+
+> 把[研究发现]写成可由参与者纠正的摘要，保留异议。
+>
+> Draft a participant-checkable [summary] preserving dissent.
+
+**[C907　民族志观察与研究者反思 · Reflexive ethnography](prompts/cases-28.md#c907)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c907)
+
+> 在[田野笔记]里分开观察、当事人解释和研究者推测。
+>
+> Separate observation, participant accounts and inference in [notes].
+
+**[C1225　访谈素材编码与证据墙 · Interview coding workspace](prompts/cases-52.md#c1225)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1225)
+
+> 给[访谈摘录]标主题、原话定位、冲突编码和反例。
+>
+> Tag [interview excerpts] with themes, source locations, conflicts and negative cases.
+
 **交付 · Deliverable**　访谈许可、编码本与反例材料 · Consent, codebook and contrary cases
 
 15 个技能分区 · units　/　43 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f20)
@@ -396,6 +430,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l338"></a>
 
 ## 338　社会调查与问卷研究 · Survey research
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C882　长期追踪与样本流失管理 · Longitudinal panel study](prompts/cases-26.md#c882)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c882)
+
+> 比较[各波次样本]的失访结构，说明哪些人可能被低估。
+>
+> Compare attrition across [waves] and identify underrepresented groups.
+
+**[C883　混合方法研究与证据互证 · Mixed methods study](prompts/cases-26.md#c883)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c883)
+
+> 并列[访谈和问卷]的相符、互补与矛盾证据。
+>
+> Compare agreement, complementarity and conflicts in [mixed data].
 
 **交付 · Deliverable**　抽样说明、试填记录与调查报告 · Sampling, pilot responses and survey report
 
@@ -482,6 +530,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l339"></a>
 
 ## 339　随机对照产品实验 · Product experimentation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C620　多实验并行与流量治理 · Concurrent experiment platform](prompts/cases-07.md#c620)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c620)
+
+> 对[并行试验]检查人群交叠，列互斥分流和停试条件。
+>
+> Check [experiments] for overlap, exclusions and stop rules.
 
 **交付 · Deliverable**　实验方案、分流核查与效应估计 · Protocol, allocation audit and effect estimate
 
@@ -570,6 +626,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l340"></a>
 
 ## 340　数学建模与仿真 · Mathematical modelling
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C623　不确定性与情景压力测试 · Scenario stress testing](prompts/cases-07.md#c623)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-07.md#c623)
+
+> 让[关键假设]单独和联动变化，标出结论反转点。
+>
+> Vary [assumptions] alone and jointly to find reversals.
+
+**[C889　数值分析与计算误差实验 · Numerical methods lab](prompts/cases-27.md#c889)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c889)
+
+> 对[数值计算]比较步长、误差与运行量，标收敛判断依据。
+>
+> Compare step size, error, effort and convergence in [calculation].
+
+**[C930　流体力学与通风数值演示 · Computational airflow](prompts/cases-30.md#c930)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c930)
+
+> 为[气流演示]指定边界、网格对照与流线图例。
+>
+> Specify boundaries, grid tests and legends for [airflow demo].
 
 **交付 · Deliverable**　假设、模型、仿真和误差验证 · Assumptions, simulation and error checks
 
@@ -742,6 +818,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 342　天文观测与星图记录 · Astronomy field project
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C900　天文馆星空节目策划 · Planetarium program](prompts/cases-27.md#c900)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c900)
+
+> 按[观众年龄]写星空讲解，标初始朝向和观看停顿。
+>
+> Plan sky narration, orientation and pauses for [audience].
+
 **交付 · Deliverable**　观测日志、星图与多夜对照 · Observing log, star chart and night comparisons
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f20)
@@ -825,6 +909,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 343　地质与地貌调查 · Geology and terrain survey
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C896　地震公开记录与地震目录 · Public seismic data](prompts/cases-27.md#c896)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c896)
+
+> 依据[公开地震目录]对齐事件时刻、位置和记录波形，不预测事件。
+>
+> Align [public seismic events] with waveforms without forecasting.
+
+**[C1210　矿产资源公开资料与空间编目 · Public mineral resource atlas](prompts/cases-51.md#c1210)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-51.md#c1210)
+
+> 按[公开矿产报告]区分地层、分类口径和统计年份，引用页码。
+>
+> Extract strata, resource classes and years from [public report] with pages.
+
 **交付 · Deliverable**　地貌剖面、照片点位与解释图 · Terrain profile, photo points and interpretation
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f20)
@@ -907,6 +1005,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l344"></a>
 
 ## 344　气象数据观测站 · Weather data observatory
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C898　历史极端天气事件复盘 · Extreme weather reconstruction](prompts/cases-27.md#c898)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c898)
+
+> 对照[气象站记录]重建事件顺序，区分实测和后续报道。
+>
+> Reconstruct [weather event] and separate observations from reports.
 
 **交付 · Deliverable**　连续记录、缺测标识与月度气象图 · Time series, gaps and monthly weather charts
 

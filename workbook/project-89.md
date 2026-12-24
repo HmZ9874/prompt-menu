@@ -2,6 +2,14 @@
 
 # 89　科研项目完整流程 · Research projects
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C878　研究组日常管理与新人训练 · Research group onboarding](prompts/cases-26.md#c878)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c878)
+
+> 从[组内规范]提炼新人复现练习与求助路径。
+>
+> Draft a replication exercise and support path from [lab norms].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **用开放出行数据研究周末时长差异 · Study weekend trip duration using open data**
@@ -151,6 +159,20 @@ Use preregistration to produce this evidence — eligibility rules. Use unit of 
 
 ### 89.06　数据管理与伦理 · Data stewardship
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C875　研究伦理送审与知情同意 · Research ethics submissions](prompts/cases-26.md#c875)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c875)
+
+> 将[研究说明]改写为参与者易懂的同意、退出和资料使用说明。
+>
+> Explain consent, withdrawal and data use plainly from [protocol].
+
+**[C876　科研数据管理与长期归档 · Research data stewardship](prompts/cases-26.md#c876)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c876)
+
+> 依据[数据文件]生成字段、许可、版本和复用限制说明。
+>
+> Describe fields, rights, versions and reuse limits for [files].
+
 **作业 · Evidence**　数据出处和许可表 · licence log
 
 用“数据管理计划”完成数据出处和许可表，再用“匿名化”指出一处需要复查的决定。
@@ -261,6 +283,14 @@ Use null hypothesis to produce this evidence — test families. Use sample size 
 
 ### 89.15　敏感性与稳健性 · Sensitivity and robustness
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C885　统计方法稳健性比较 · Statistical robustness lab](prompts/cases-26.md#c885)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c885)
+
+> 对[分析结果]替换模型和样本范围，标明结论何时反转。
+>
+> Vary model and sample for [results]. Mark reversals.
+
 **作业 · Evidence**　排除假日后的复算 · holiday check
 
 用“敏感性分析”完成排除假日后的复算，再用“空间自相关”指出一处需要复查的决定。
@@ -310,6 +340,14 @@ Use study limitations to produce this evidence — claim boundaries. Use factual
 <a id="s19"></a>
 
 ### 89.19　同行评阅与修订 · Review and revision
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C873　学术论文投稿、返修与转投 · Journal submission and revision](prompts/cases-26.md#c873)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c873)
+
+> 对[评审意见]逐条写回应、修改位置和未能补证时的降调表述。
+>
+> Answer [reviews] point by point with revision locations and narrower claims.
 
 **作业 · Evidence**　逐条回复稿 · rebuttal
 

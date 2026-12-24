@@ -2,6 +2,20 @@
 
 # 83　餐饮品牌搭建 · Food-service brand
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1015　单品研发与餐饮菜单工程 · Menu engineering](prompts/cases-36.md#c1015)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1015)
+
+> 依[成本与销量]按受欢迎度和单份贡献分类，给菜单调整理由。
+>
+> Group [menu items] by popularity and contribution. Justify changes.
+
+**[C1024　移动餐车与市集经营 · Food truck operations](prompts/cases-36.md#c1024)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1024)
+
+> 按[市集摊位]给出品速度假设、缺货替代和收档复盘题。
+>
+> Estimate throughput, substitutions and closing checks for [stall].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **验证一份午间外带菜单 · Test a lunch takeaway concept**

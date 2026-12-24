@@ -43,6 +43,20 @@ X2Real studies gaps between simulation and real behaviour. Compare failure modes
 
 ## 360　嵌入式设备原型 · Embedded device prototype
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C918　嵌入式实时任务调度 · Real-time task scheduling](prompts/cases-29.md#c918)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c918)
+
+> 根据[任务周期]写优先级、截止时间和超时示例。
+>
+> Specify priorities, deadlines and overruns for [tasks].
+
+**[C920　设备固件升级与版本回退 · Firmware update lifecycle](prompts/cases-29.md#c920)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c920)
+
+> 按[设备版本]写兼容表和中断后恢复测试。
+>
+> Map compatibility and interrupted-update tests for [device versions].
+
 **交付 · Deliverable**　低压演示样机、状态图与测试记录 · Low-voltage demonstrator, states and tests
 
 18 个技能分区 · units　/　36 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -216,6 +230,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 362　物联网监测系统 · IoT monitoring
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C921　低功耗传感网络规划 · Low-power sensor networks](prompts/cases-29.md#c921)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c921)
+
+> 根据[采样计划]比较采样频次、耗电与丢失细节。
+>
+> Compare frequency, energy and lost detail in [sampling plan].
+
+**[C925　远程设备异常诊断界面 · Device diagnostics console](prompts/cases-29.md#c925)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c925)
+
+> 将[设备状态]写成在线、数据过期和失联三种界面反馈。
+>
+> Distinguish online, stale and offline states in [device UI].
+
 **交付 · Deliverable**　传感器模拟、看板和掉线补传测试 · Sensor simulation, dashboard and recovery tests
 
 19 个技能分区 · units　/　68 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -304,6 +332,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 363　机器人运动仿真 · Robotics simulation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C941　机械臂取放工作站仿真 · Robotic pick-and-place cell](prompts/cases-31.md#c941)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c941)
+
+> 在[仿真工位]改变零件尺寸，比较可达性和节拍，注明未实测。
+>
+> Vary part size in [simulation]. Compare reach and timing as estimates.
+
+**[C943　服务机器人交互与人工接管 · Service robot handoff](prompts/cases-31.md#c943)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c943)
+
+> 给[服务场景]写机器人提示、暂停和请求人工协助的触发条件。
+>
+> Describe prompts, pauses and human handoff for [service robot].
+
+**[C944　仿生步态与平衡教学 · Legged motion simulation](prompts/cases-31.md#c944)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c944)
+
+> 对[虚拟步态]逐帧标支撑区、重心和失衡迹象。
+>
+> Annotate support, centre of mass and imbalance in [simulated gait].
+
 **交付 · Deliverable**　虚拟机械臂、抓取任务与误差记录 · Virtual arm, pick task and error log
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -389,6 +437,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l364"></a>
 
 ## 364　移动机器人导航 · Mobile robot navigation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C942　仓储机器人多车调度 · Warehouse robot fleet](prompts/cases-31.md#c942)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c942)
+
+> 根据[仓库模型]描述多车让行、堵塞与等待热点。
+>
+> Model yielding, bottlenecks and waits in [warehouse simulation].
 
 **交付 · Deliverable**　室内仿真地图、避障与到达率测试 · Simulated map, obstacle trials and arrival rate
 
@@ -649,6 +705,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 367　3D 打印从模型到实物 · 3D printing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C936　增材制造批次一致性 · Additive manufacturing consistency](prompts/cases-30.md#c936)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-30.md#c936)
+
+> 对[打印样本]控制材料和方向，比较批次尺寸偏差。
+>
+> Compare [print lots] at matched material and orientation.
+
 **交付 · Deliverable**　切片对照、试件与尺寸检验 · Slicer comparison, prints and dimensional checks
 
 18 个技能分区 · units　/　49 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -735,6 +799,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l368"></a>
 
 ## 368　结构受力模拟 · Structural simulation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C916　芯片封装与散热概念评估 · Chip packaging and thermal concepts](prompts/cases-29.md#c916)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c916)
+
+> 针对[芯片封装剖面]标热路径、材料边界与假设。
+>
+> Map heat paths and assumptions on [package section].
+
+**[C988　桥梁结构概念比选 · Bridge concept comparison](prompts/cases-34.md#c988)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-34.md#c988)
+
+> 用[桥型模型]比较跨度、支承与传力路径，标出仿真假设。
+>
+> Compare spans, supports and load paths in [bridge models].
 
 **交付 · Deliverable**　教学模型、载荷假设与变形对照 · Teaching model, load assumptions and deformation
 
@@ -823,6 +901,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 369　辅助器具共创 · Assistive design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1106　辅具借用与随访服务 · Assistive device lending](prompts/cases-42.md#c1106)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1106)
+
+> 按[辅具借用流程]起草归还、转介与使用反馈问题。
+>
+> Write return, referral and follow-up questions for [loan process].
+
 **交付 · Deliverable**　用户任务、非临床模型和反馈 · User tasks, nonclinical mock-up and feedback
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -910,6 +996,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l370"></a>
 
 ## 370　可穿戴交互设备 · Wearable interaction
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C557　手表端独立应用 · Standalone watch app](prompts/cases-03.md#c557)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c557)
+
+> 把[手机任务]缩成手表一屏，限制操作次数，给误触撤销和无网状态。
+>
+> Adapt [phone task] to a watch screen with a tap limit, undo and offline states.
 
 **交付 · Deliverable**　佩戴样机与舒适度、续航记录 · Wearable prototype, comfort and battery log
 
@@ -1082,6 +1176,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 372　电动出行产品概念设计 · Electric mobility concepts
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C945　汽车座舱空间与人机评估 · Vehicle cabin ergonomics](prompts/cases-31.md#c945)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c945)
+
+> 用[座舱模型]说明视野、按键可达性与上下车空间。
+>
+> Describe visibility, reach and access in [cabin model].
+
+**[C946　电动车续航与热管理仿真 · EV range modelling](prompts/cases-31.md#c946)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-31.md#c946)
+
+> 对[模拟工况]固定路程，比较温度对能耗估算的影响。
+>
+> Compare temperature effects over equal [simulated trips].
+
 **交付 · Deliverable**　乘坐模型、使用场景与续航情景 · Ergonomic mock-up, use cases and range scenarios
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f22)
@@ -1167,6 +1275,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l373"></a>
 
 ## 373　航天任务与卫星数据模拟 · Space mission simulation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C901　卫星影像覆盖与观测排期 · Satellite coverage planning](prompts/cases-27.md#c901)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-27.md#c901)
+
+> 用[公开覆盖表]标观测时间窗、重访间隔和空缺。
+>
+> Identify observation windows and revisit gaps in [coverage table].
 
 **交付 · Deliverable**　观测任务书、可见窗口与模拟数据 · Mission brief, visibility windows and mock data
 

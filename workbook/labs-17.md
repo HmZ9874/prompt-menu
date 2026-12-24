@@ -39,6 +39,26 @@ The office-day study tracked calls in a particular setting. Compare throughput w
 
 ## 293　从岗位定义到新人转正 · Hiring and onboarding
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C775　企业雇主品牌建设 · Employer branding](prompts/cases-18.md#c775)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c775)
+
+> 用[员工访谈]写岗位真实体验，区分个人说法和公司承诺。
+>
+> Separate staff experiences from employer promises in [interviews].
+
+**[C803　招聘流程公平性审查 · Hiring process fairness](prompts/cases-21.md#c803)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c803)
+
+> 按[匿名阶段数据]比较通过率，披露小样本和不能推断的原因。
+>
+> Compare pass rates in [anonymous stages] with small-sample limits.
+
+**[C811　无障碍招聘与岗位适配 · Inclusive hiring and accommodations](prompts/cases-21.md#c811)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c811)
+
+> 将[岗位任务]转成无障碍面试选项，保持评价标准一致。
+>
+> Offer accessible [job task] alternatives with equal criteria.
+
 **交付 · Deliverable**　岗位画像、结构化面试与带教计划 · Role profile, interview rubric and mentoring
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f17)
@@ -123,6 +143,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l294"></a>
 
 ## 294　企业内训与岗位认证 · Workplace training
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C806　实习生与学徒培养 · Apprenticeship program](prompts/cases-21.md#c806)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c806)
+
+> 按[岗位能力]排轮岗任务，标每轮导师观察点。
+>
+> Design rotations and mentor observations for [competencies].
+
+**[C807　内部导师配对与教练计划 · Mentor matching](prompts/cases-21.md#c807)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c807)
+
+> 为[学习需求]写导师匹配理由、首次会谈和转配规则。
+>
+> Write mentor matching, intake and reassignment for [goals].
+
+**[C860　职业院校实训基地共建 · Vocational training facility](prompts/cases-25.md#c860)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c860)
+
+> 将[实训技能]拆为工位轮换、示范和独立完成条件。
+>
+> Map [skills] to rotations, demonstrations and independent checks.
 
 **交付 · Deliverable**　岗位任务、培训包与实操考核 · Job tasks, training kit and practical assessment
 
@@ -558,6 +598,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 299　多项目组合管理 · Project portfolio management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C815　项目管理办公室建设 · Project management office](prompts/cases-21.md#c815)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c815)
+
+> 按[项目池]写立项分级、阶段门槛与暂停条件。
+>
+> Define intake tiers, gates and pause rules for [portfolio].
+
 **交付 · Deliverable**　优先级、资源冲突与季度决策表 · Priorities, resource conflicts and quarterly decisions
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f17)
@@ -644,6 +692,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l300"></a>
 
 ## 300　远程团队协作与知识传承 · Remote team knowledge transfer
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1053　长住旅居与异地办公 · Long-stay remote work](prompts/cases-39.md#c1053)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1053)
+
+> 按[远程作息]比较旅居点的时差、网络备选和住宿条件。
+>
+> Compare time zones, connectivity and lodging for [remote schedule].
+
+**[C1168　Slack 异步工作与频道治理 · Slack workspace governance](prompts/cases-47.md#c1168)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1168)
+
+> 按[异步协作需求]写 Slack 频道用途、通知边界和归档提醒。
+>
+> Define Slack channel scope, notifications and archiving from [needs].
+
+**[C1171　跨时区日历与预约协调 · Cross-zone scheduling](prompts/cases-47.md#c1171)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1171)
+
+> 按[时区和日期]列可交叠时段，标夏令时疑点与改约选项。
+>
+> Find overlaps, daylight-saving questions and alternatives for [time zones and dates].
 
 **交付 · Deliverable**　异步决策、操作手册与替岗演练 · Decision log, manual and cover drill
 
@@ -821,6 +889,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l302"></a>
 
 ## 302　大型会议与决策执行 · Decision workshops
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C816　董事会决策与履职档案 · Board governance](prompts/cases-21.md#c816)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c816)
+
+> 依[董事会议案]区分表决、回避和待执行事项，保留原文编号。
+>
+> Track votes, recusals and actions by [motion ID].
 
 **交付 · Deliverable**　议程、备选方案、决议与追踪记录 · Agenda, options, decisions and follow-through
 

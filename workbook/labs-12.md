@@ -40,6 +40,20 @@ Visitor-flow analysis helps locate congestion. Pair routes with interviews becau
 
 ## 231　原创舞台剧排演 · Original theatre production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C732　戏剧文本围读与改稿 · Play reading laboratory](prompts/cases-15.md#c732)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c732)
+
+> 对照[围读记录]删重复台词，保留潜台词和停顿。
+>
+> Use [read-through notes] to trim repetitions while preserving subtext.
+
+**[C744　小剧场剧目轮换运营 · Repertory theatre operations](prompts/cases-16.md#c744)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c744)
+
+> 对照[两剧清单]排换景、共用道具与最晚交接时刻。
+>
+> Schedule changeovers, shared props and handoffs across [shows].
+
 **交付 · Deliverable**　台本、走位、提示表与试演 · Script, blocking, cues and preview
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f12)
@@ -644,6 +658,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 238　文化遗产数字档案 · Heritage archive
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C737　非遗传承人口述与技艺记录 · Living heritage documentation](prompts/cases-16.md#c737)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c737)
+
+> 依[传承人口述]分解工序，区分本人原话、编辑解释与禁公开段落。
+>
+> Separate original testimony, commentary and restricted passages in [craft interview].
+
+**[C913　饮食史与地方菜系档案 · Food history archive](prompts/cases-28.md#c913)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c913)
+
+> 用[老菜单与访谈]标菜名变体、地域和年代依据。
+>
+> Trace dish names, places and dates using [menus and interviews].
+
 **交付 · Deliverable**　采集许可、对象档案与公众查阅版 · Permissions, records and public edition
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f12)
@@ -817,6 +845,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 240　艺术驻留与作品发表 · Artist residency
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C661　个人绘画系列与展览自述 · Painting series and artist statement](prompts/cases-10.md#c661)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c661)
+
+> 从[作品序列]提取创作变化，引用画面细节写自述。
+>
+> Write an artist statement citing visual changes in [series].
+
 **交付 · Deliverable**　申请包、创作日志与开放工作室 · Proposal, process log and open studio
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f12)
@@ -902,6 +938,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l241"></a>
 
 ## 241　公共艺术委托 · Public art commission
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C663　公共壁画与建筑立面创作 · Public mural project](prompts/cases-10.md#c663)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-10.md#c663)
+
+> 按[墙面照片]写分格比例、观看距离与门窗避让。
+>
+> Specify grid scale, viewing distance and openings on [wall].
+
+**[C739　公共艺术长期维护 · Public art stewardship](prompts/cases-16.md#c739)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c739)
+
+> 由[巡检照片]生成位置、损伤趋势与专业复核优先级。
+>
+> Prioritize professional review by location and damage trends in [photos].
 
 **交付 · Deliverable**　场地提案、居民评议和维护说明 · Site proposal, public review and care guide
 

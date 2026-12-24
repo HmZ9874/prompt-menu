@@ -2,6 +2,20 @@
 
 # 87　自动化办公系统 · Office automation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1159　Excel 多来源月报自动汇总 · Excel reporting with Power Query](prompts/cases-47.md#c1159)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1159)
+
+> 让 Excel 按[列名映射]合并月报，缺列单列异常，保留来源文件名。
+>
+> Merge Excel reports by [column map], retaining file names and flagging missing columns.
+
+**[C1170　收件箱规则与邮件任务管理 · Inbox and task workflows](prompts/cases-47.md#c1170)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1170)
+
+> 从[邮件样本]提取分类规则、截止日和防漏件反例。
+>
+> Derive filters, deadlines and missed-mail tests from [messages].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **自动汇总部门月报并生成待审邮件 · Consolidate reports into draft email**

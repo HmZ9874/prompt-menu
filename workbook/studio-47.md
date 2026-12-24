@@ -287,6 +287,20 @@ Separate observed behaviour from caregiver feelings. Correlation leaves cause op
 
 ## 47.05　寄养交接与出行清单 · Sitter handovers and travel
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1090　宠物寄养与临时照护交接 · Pet sitter handoff](prompts/cases-41.md#c1090)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1090)
+
+> 把[宠物习惯]写成寄养卡，分清日常、异常联络与主人授权。
+>
+> Create a boarding card with routines, escalation and permissions from [notes].
+
+**[C1091　携宠跨城出行准备 · Pet travel preparation](prompts/cases-41.md#c1091)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1091)
+
+> 对照[承运与住宿规则]列携宠材料、时间限制和待核问题。
+>
+> Check pet paperwork and timing against [travel rules].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](47.md#zh-47-05) · [Original EN](47.md#en-47-05)　/　[课程对读 · Courses](#courses)
 
 **交接单 · Handover note**　记录日常安排、联系人和待确认事项的书面说明。 A written note of routines, contacts and open questions.
@@ -337,6 +351,14 @@ Separate observed behaviour from caregiver feelings. Correlation leaves cause op
 <a id="t47-06"></a>
 
 ## 47.06　兽医就诊资料整理 · Vet visit preparation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1093　宠物就诊与行为观察档案 · Veterinary visit records](prompts/cases-41.md#c1093)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1093)
+
+> 由[观察日记]按时间整理行为、环境变化和兽医提问，不推断病因。
+>
+> Turn [pet log] into observations, context and vet questions without diagnosis.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](47.md#zh-47-06) · [Original EN](47.md#en-47-06)　/　[课程对读 · Courses](#courses)
 
@@ -439,6 +461,14 @@ Separate aims from light records. A self-selected survey cannot prescribe care f
 <a id="t47-08"></a>
 
 ## 47.08　室内绿植养护日历 · Houseplant calendars
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1192　室内植物照护与换盆记录 · Houseplant care portfolio](prompts/cases-49.md#c1192)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1192)
+
+> 将[盆栽观察]按光照、位置、换盆与变化日期排序。
+>
+> Sort [plant observations] by light, position and repotting date.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](47.md#zh-47-08) · [Original EN](47.md#en-47-08)　/　[课程对读 · Courses](#courses)
 

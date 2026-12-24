@@ -338,6 +338,20 @@ Ask separately about operations, programme and experience. A destination event d
 
 ## 35.06　招商赞助与权益表 · Sponsor benefits
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1063　活动赞助与权益履约 · Sponsor fulfilment](prompts/cases-39.md#c1063)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1063)
+
+> 按[赞助约定]逐项匹配露出证明、缺交项与补救记录。
+>
+> Match [sponsorship promises] to proof, gaps and remedies.
+
+**[C1113　体育赞助媒体曝光测算 · Sports sponsorship exposure](prompts/cases-43.md#c1113)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1113)
+
+> 统计[赛事录像]里的有效露出时长，注明重复镜头与遮挡扣除规则。
+>
+> Measure [sponsor footage] with repeat and occlusion rules.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](35.md#zh-35-06) · [Original EN](35.md#en-35-06)　/　[课程对读 · Courses](#courses)
 
 **赞助权益 · Sponsorship benefits**　赞助商付费后获得的曝光与服务承诺。 The exposure and services a sponsor receives in exchange for payment.
@@ -644,6 +658,14 @@ Ask separately about operations, programme and experience. A destination event d
 
 ## 35.12　货架陈列与橱窗设计 · Displays and visual merchandising
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C780　超市品类管理与货架陈列 · Grocery category management](prompts/cases-19.md#c780)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-19.md#c780)
+
+> 根据[货架尺寸和销量]安排陈列面，区分缺货与低动销。
+>
+> Allocate facings from [shelf and sales data]. Separate stockouts from weak sales.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](35.md#zh-35-12) · [Original EN](35.md#en-35-12)　/　[课程对读 · Courses](#courses)
 
 **端架 · End cap**　货架尽头面向主通道的促销陈列位。 A promotional display position at the end of a shelf facing the main aisle.
@@ -745,6 +767,14 @@ Ask separately about operations, programme and experience. A destination event d
 <a id="t35-14"></a>
 
 ## 35.14　餐馆菜单与翻台安排 · Restaurant menus and table turns
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1025　餐厅订座与翻台模拟 · Restaurant seating simulation](prompts/cases-36.md#c1025)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1025)
+
+> 按[预约和桌型]模拟拼桌、爽约与候位顺序。
+>
+> Simulate seating, no-shows and waits from [bookings].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](35.md#zh-35-14) · [Original EN](35.md#en-35-14)　/　[课程对读 · Courses](#courses)
 

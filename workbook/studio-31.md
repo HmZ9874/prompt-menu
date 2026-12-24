@@ -545,6 +545,20 @@ Separate conversation quality from clicks. A short controlled platform differs f
 
 ## 31.10　社群规则与争议处理 · Community standards and conflicts
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C545　社区论坛搭建与内容仲裁 · Community forum and moderation](prompts/cases-02.md#c545)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c545)
+
+> 按[社区规则与匿名帖子]区分批评、骚扰和存疑，逐条引规则，分别起草处理通知和申诉答复。
+>
+> Classify [anonymized posts] under [community rules]. Cite clauses, flag ambiguity and draft decisions and appeal replies.
+
+**[C1180　Discord 社区自治与版主培训 · Discord moderator program](prompts/cases-48.md#c1180)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1180)
+
+> 用[Discord 社规]写版主轮班、举报回复和申诉模拟。
+>
+> Draft Discord moderation shifts, reports and appeals from [rules].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](31.md#zh-31-10) · [Original EN](31.md#en-31-10)　/　[课程对读 · Courses](#courses)
 
 **群规公示 · Rule posting**　在群公告里明确行为边界。 Stating behavior boundaries in the group announcement.

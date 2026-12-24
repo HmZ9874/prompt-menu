@@ -2,6 +2,14 @@
 
 # 72　个人品牌打造 · Personal branding
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1176　LinkedIn 职业内容与人脉 · LinkedIn professional publishing](prompts/cases-48.md#c1176)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-48.md#c1176)
+
+> 将[真实案例]改成 LinkedIn 帖子，分清团队成果与个人贡献。
+>
+> Turn [case] into a LinkedIn post distinguishing team and personal work.
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **把三个练习作品变成可信的个人主页 · Turn three practice pieces into a credible profile**

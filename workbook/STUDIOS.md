@@ -2,6 +2,8 @@
 
 # 60 个领域工作室 · Field Studios
 
+[532–603　双语提示词 · Prompt writing](prompts/README.md)　/　[术语图解 · Terms](prompts/TERMS.md)　/　[613 条加练 · Extra cases](prompts/CASES.md)
+
 **[91–531 项目工作室 · 441 new studios](LABS.md)**　·　[交互式提示词菜单 · Prompt builder](LABS.md#offline)　·　[分区与图解词库 · Illustrated terms](LAB-INDEX.md)　·　[34 组研究导读 · Seminars](LAB-RESEARCH.md)
 
 [提示词菜单 · Home](../README.md)　/　[任务目录 · Tasks](README.md)　/　[73 篇研究导读 · Readings](STUDIO-RESEARCH.md)　/　[评议记录 · Review](#review)

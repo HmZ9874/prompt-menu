@@ -83,6 +83,14 @@ Choose a reading. Append one method you can borrow and one inference you would w
 
 ## 27.01　专业探索与兴趣匹配 · Exploring majors
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C865　学生职业探索与校友访谈 · Student career exploration](prompts/cases-25.md#c865)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c865)
+
+> 围绕[目标职业]写校友访谈问题和一项尝试任务。
+>
+> Write alumni questions and a trial task for [career].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](27.md#zh-27-01) · [Original EN](27.md#en-27-01)　/　[课程对读 · Courses](#courses)
 
 **职业画像 · Career profile**　一份岗位的日常任务与能力要求摘要。 A summary of a role’s daily tasks and required skills.
@@ -643,6 +651,14 @@ Audit information elicitation only. No inference about an individual applicant f
 <a id="t27-12"></a>
 
 ## 27.12　交换、住宿与行前准备 · Study abroad and housing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C866　新生入学与第一学期适应 · First-term transition](prompts/cases-25.md#c866)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c866)
+
+> 把[入学手册]排成首周、首月与学期末核对表。
+>
+> Order [orientation guide] into week, month and term checks.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](27.md#zh-27-12) · [Original EN](27.md#en-27-12)　/　[课程对读 · Courses](#courses)
 

@@ -236,6 +236,14 @@ Record output and reported effort separately. An inventory of measures cannot pr
 
 ## 48.04　骑行路线与骑行数据 · Cycling routes and data
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1117　骑行功率与路线复盘 · Cycling power analysis](prompts/cases-43.md#c1117)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1117)
+
+> 比较[骑行数据]时对齐坡度、功率与采样缺口。
+>
+> Align gradient, power and gaps in [ride data].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](48.md#zh-48-04) · [Original EN](48.md#en-48-04)　/　[课程对读 · Courses](#courses)
 
 **爬升累计 · Cumulative elevation gain**　路线中所有上坡高度的总和。 Total of all uphill height on the route.
@@ -286,6 +294,14 @@ Record output and reported effort separately. An inventory of measures cannot pr
 <a id="t48-05"></a>
 
 ## 48.05　游泳练习记录 · Swimming practice notes
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1116　游泳分段与水下录像复盘 · Swim video log](prompts/cases-43.md#c1116)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1116)
+
+> 按[分段计时]对齐水下录像，缺失转身画面标未知。
+>
+> Align [splits] with footage and flag missing turns.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](48.md#zh-48-05) · [Original EN](48.md#en-48-05)　/　[课程对读 · Courses](#courses)
 
@@ -388,6 +404,14 @@ Record output and reported effort separately. An inventory of measures cannot pr
 <a id="t48-07"></a>
 
 ## 48.07　球类战术板与比赛分析 · Team tactics and match review
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1112　团队比赛战术复盘 · Team tactics review](prompts/cases-43.md#c1112)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-43.md#c1112)
+
+> 逐段标[比赛]阵型变化、空位和可选配合，不猜队员意图。
+>
+> Map formations, openings and options in [match] without guessing intent.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](48.md#zh-48-07) · [Original EN](48.md#en-48-07)　/　[课程对读 · Courses](#courses)
 

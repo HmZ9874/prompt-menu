@@ -88,6 +88,14 @@ Build a first version in the four steps above. Pick relevant units below. Each l
 
 ### 65.01　任务边界和转人工 · Scope and escalation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C542　AI 任务人工接手中心 · AI handoff desk](prompts/cases-01.md#c542)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-01.md#c542)
+
+> 按[服务边界]写自动回复、停止作答和转人工三种话术，交接时只带必要事实。
+>
+> Write reply, stop and handoff scripts for [service limits]. Transfer only necessary facts.
+
 **作业 · Evidence**　允许与禁止动作清单 · allowed and excluded actions
 
 用“工作流”完成允许与禁止动作清单，再用“升级路径”指出一处需要复查的决定。
@@ -99,6 +107,14 @@ Use workflow to produce this evidence — allowed and excluded actions. Use esca
 <a id="s02"></a>
 
 ### 65.02　模型选择 · Model selection
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C568　多模型网关与配额管理 · Multi-model gateway](prompts/cases-04.md#c568)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c568)
+
+> 按[模型能力与预算]写分流规则，区分额度耗尽、输入过长和需要转人工。
+>
+> Route by [capabilities and budget] and distinguish quota, context and human fallback.
 
 **作业 · Evidence**　同题模型比较 · model comparison
 
@@ -197,6 +213,14 @@ Use tool contract to produce this evidence — read-only request. Use contract t
 <a id="s10"></a>
 
 ### 65.10　状态与短期记忆 · State and working memory
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C579　长期记忆管理与用户更正 · Editable assistant memory](prompts/cases-04.md#c579)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c579)
+
+> 从[对话]区分临时要求、经确认的偏好和不得保留的信息，写查看与纠正指令。
+>
+> Separate temporary requests, confirmed preferences and excluded details in [chat]. Draft review and correction commands.
 
 **作业 · Evidence**　跨轮状态表 · turn history
 

@@ -43,6 +43,32 @@ This mixed-methods study compares automated interventions with screen reader exp
 
 ## 476　公益项目从需求到成效 · Nonprofit programme delivery
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C795　社会企业双重目标设计 · Social enterprise](prompts/cases-20.md#c795)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-20.md#c795)
+
+> 对[公益业务]同时列收入指标和社会成效，找可能冲突的目标。
+>
+> Contrast revenue and impact goals for [social program].
+
+**[C1051　自然保护投入成效评估 · Conservation outcomes](prompts/cases-38.md#c1051)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1051)
+
+> 对比[保护区与参照区]的同期趋势，列不能归因的变化。
+>
+> Compare [sites] over matched periods. Flag attribution limits.
+
+**[C1105　健康传播项目成效评估 · Health campaign evaluation](prompts/cases-42.md#c1105)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1105)
+
+> 把[科普反馈]分为看到、理解、行动三层，标不能推断的效果。
+>
+> Separate exposure, understanding and action in [feedback]. Limit inferences.
+
+**[C1136　公益组织注册准备与治理 · Nonprofit governance setup](prompts/cases-45.md#c1136)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1136)
+
+> 按[当地官方清单]整理筹备材料、职责和待核期限，不推定资格。
+>
+> Organize documents and roles from [local checklist] without assuming eligibility.
+
 **交付 · Deliverable**　需求基线、执行记录与影响评估 · Baseline, implementation and impact review
 
 21 个技能分区 · units　/　22 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -218,6 +244,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 478　志愿者组织与培训 · Volunteer management
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1139　志愿者留任与服务时数认证 · Volunteer retention](prompts/cases-45.md#c1139)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1139)
+
+> 从[志愿者日志]核对有效时长，拟中性退出访谈。
+>
+> Audit [volunteer hours] and draft neutral exit questions.
+
+**[C1228　公益志愿服务匹配平台 · Volunteer matching platform](prompts/cases-52.md#c1228)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1228)
+
+> 将[志愿者技能和空闲时段]匹配岗位，列缺岗和替补通知。
+>
+> Match [availability and skills] to roles and draft cover requests.
+
 **交付 · Deliverable**　招募、岗位培训、排班与退出交接 · Recruitment, training, shifts and exit process
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -305,6 +345,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 479　社区议事与参与式预算 · Participatory budgeting
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C984　住宅业主共同维修决策 · Shared property repairs](prompts/cases-33.md#c984)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-33.md#c984)
+
+> 为[共有维修提案]写分摊备选、表决问题和不同意见。
+>
+> Draft cost options, ballot questions and objections for [shared repair].
+
+**[C1131　公民审议与意见分歧记录 · Deliberative assembly](prompts/cases-44.md#c1131)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1131)
+
+> 将[争议材料]改成两方均衡的审议提纲，附异议记录格式。
+>
+> Build a balanced agenda and dissent record from [disputed material].
+
 **交付 · Deliverable**　提案、议事规则、模拟投票与反馈 · Proposals, deliberation, mock voting and feedback
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -390,6 +444,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l480"></a>
 
 ## 480　公共政策评估 · Policy evaluation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1041　环境影响公众意见整理 · Environmental consultation](prompts/cases-37.md#c1041)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-37.md#c1041)
+
+> 将[环境意见]按地点、关切和答复证据分组，保留争议。
+>
+> Group [environmental comments] by place, concern and evidence. Keep dissent.
+
+**[C1130　政策试点与实施跟踪 · Policy pilot monitoring](prompts/cases-44.md#c1130)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1130)
+
+> 用[政策试点记录]区分目标覆盖、实际执行与偏离原因。
+>
+> Contrast targets, delivery and deviations in [pilot log].
 
 **交付 · Deliverable**　问题树、受影响人群和实施评估 · Problem tree, affected groups and evaluation
 
@@ -477,6 +545,38 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l481"></a>
 
 ## 481　政务办事指南再设计 · Public service navigation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C556　公共服务进度追踪网站 · Public request tracker](prompts/cases-02.md#c556)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-02.md#c556)
+
+> 按[办事节点]分别写受理、补件和办结通知，说明下一步和查证入口。
+>
+> Write receipt, missing-document and completion notices for [service steps] with next actions.
+
+**[C856　公益法律服务分诊 · Legal aid intake](prompts/cases-24.md#c856)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c856)
+
+> 按[服务范围]生成援助需求分诊问题，避免收集无关身份信息。
+>
+> Screen [legal aid needs] without collecting irrelevant identifiers.
+
+**[C1124　政务信息公开与答复管理 · Public records requests](prompts/cases-44.md#c1124)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1124)
+
+> 依[公开规则]写受理、可披露与待审核材料说明，附期限出处。
+>
+> Draft intake and disclosure responses citing [provided rules].
+
+**[C1125　政务大厅一窗受理 · One-stop service centre](prompts/cases-44.md#c1125)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1125)
+
+> 用[办事流程]找重复材料，写一窗受理与部门转交话术。
+>
+> Identify duplicate requirements and script handoffs in [workflow].
+
+**[C1147　社会救助申请与转介跟踪 · Benefits referral support](prompts/cases-45.md#c1147)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1147)
+
+> 按[服务规则]写补件清单与转介回执，不承诺审批结果。
+>
+> Request missing documents and confirm referrals under [service rules].
 
 **交付 · Deliverable**　分支流程、材料清单与办事试走 · Decision paths, documents and test walkthrough
 
@@ -569,6 +669,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 482　移居与跨境办事资料包 · Relocation paperwork
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1134　新移居家庭城市安顿 · Newcomer settlement services](prompts/cases-44.md#c1134)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1134)
+
+> 按[新居地址与需求]整理已核学校、住房与服务转介入口。
+>
+> Group verified school, housing and service contacts for [newcomer needs].
+
 **交付 · Deliverable**　来源日期、材料状态和待核问题 · Source dates, document status and questions
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -655,6 +763,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l483"></a>
 
 ## 483　公共图书馆运营项目 · Library outreach
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C912　阅读会与公共哲学讨论 · Public philosophy forum](prompts/cases-28.md#c912)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-28.md#c912)
+
+> 围绕[文本]写两种立场的开放题与讨论收束语。
+>
+> Write balanced questions and closing remarks for [text].
 
 **交付 · Deliverable**　馆藏主题、读者活动和借阅复盘 · Collection theme, events and borrowing review
 
@@ -744,6 +860,26 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 484　社区应急沟通演练 · Community communication drill
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1133　公共服务临时停办与替代渠道 · Service interruption planning](prompts/cases-44.md#c1133)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-44.md#c1133)
+
+> 依据[停办信息]写分渠道通知，保留替代地点和复开确认方式。
+>
+> Adapt [closure notice] with alternate sites and reopening checks.
+
+**[C1145　临时安置点服务演练 · Temporary shelter service drill](prompts/cases-45.md#c1145)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1145)
+
+> 按[模拟接待方案]列无障碍需求、隐私保护与轮班交接项。
+>
+> List access, privacy and shift needs for [shelter drill].
+
+**[C1146　社区灾后需求与重建跟踪 · Recovery needs assessment](prompts/cases-45.md#c1146)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1146)
+
+> 将[重建需求]分成已核实、重复和待复访，公开版隐去身份。
+>
+> Deduplicate [recovery needs], mark verification gaps and redact names.
+
 **交付 · Deliverable**　模拟通知、渠道覆盖和演练复盘 · Mock notices, audience reach and drill review
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -829,6 +965,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l485"></a>
 
 ## 485　社区服务站建设 · Community service hub
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1141　公益物资银行运营 · Community goods bank](prompts/cases-45.md#c1141)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1141)
+
+> 按[物资清单]列接收标准、分配顺序和匿名领取记录。
+>
+> Set intake, priorities and anonymous collection records for [goods].
+
+**[C1142　社区维修咖啡馆 · Community repair café](prompts/cases-45.md#c1142)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1142)
+
+> 把[报修需求]配给志愿者，标技能边界与转专业服务条件。
+>
+> Match [repair requests] to volunteers and flag specialist referrals.
 
 **交付 · Deliverable**　资源目录、值班与转介记录 · Directory, shifts and referral log
 
@@ -916,6 +1066,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l486"></a>
 
 ## 486　无障碍文档出版 · Accessible document publishing
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1150　盲文出版与图文对位校对 · Braille publication review](prompts/cases-46.md#c1150)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1150)
+
+> 用[原文和已转写校样]核页码、图号和遗漏，列盲文审校员待核项。
+>
+> Align [source and proof] by pages and figures for a braille reviewer.
 
 **交付 · Deliverable**　可读 PDF、标题结构和阅读顺序核查 · Accessible PDF, heading structure and reading order
 
@@ -1005,6 +1163,32 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 487　无障碍会议与活动 · Accessible events
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C743　剧场前台与观众服务 · Theatre front of house](prompts/cases-16.md#c743)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c743)
+
+> 为[场馆]写迟到入场、轮椅席位和中途退场的服务话术。
+>
+> Script late admission, accessible seating and exits for [venue].
+
+**[C1026　餐厅无障碍点餐与服务 · Inclusive restaurant service](prompts/cases-36.md#c1026)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-36.md#c1026)
+
+> 将[餐单]改写为读屏顺序、图文替代和口头确认问句。
+>
+> Adapt [menu] for screen readers, alternatives and order confirmation.
+
+**[C1152　手语翻译视频与活动协作 · Sign language production](prompts/cases-46.md#c1152)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1152)
+
+> 为[手语活动]写译员构图、交接、字幕避让和社群审看问题。
+>
+> Specify interpreter framing, handoff, caption clearance and community review for [event].
+
+**[C1157　感官友好演出与安静空间 · Sensory-friendly performances](prompts/cases-46.md#c1157)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1157)
+
+> 根据[演出流程]写感官提示、可退出节点和安静区路线。
+>
+> Map sensory cues, exits and quiet routes to [show schedule].
+
 **交付 · Deliverable**　会前需求表、入场路径、字幕与反馈 · Needs form, arrival route, captions and feedback
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -1093,6 +1277,38 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 488　易读版与多语公共信息 · Plain-language public information
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C645　日化包装警示语与用法易读测试 · Consumer label readability](prompts/cases-09.md#c645)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c645)
+
+> 保留[警示语]原意，缩短句子并用复述题检查用量误读。
+>
+> Simplify [warning] and test quantity interpretation without changing meaning.
+
+**[C649　公共表单与账单易读设计 · Plain-language bills and forms](prompts/cases-09.md#c649)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-09.md#c649)
+
+> 重排[账单]，让读者先找到应付额、截止日和异议渠道。
+>
+> Reorder [bill] around amount, due date and dispute channel.
+
+**[C841　银行网点适老化服务 · Accessible branch banking](prompts/cases-23.md#c841)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-23.md#c841)
+
+> 给[柜面任务]写大字指引、人工协助和隐私确认话术。
+>
+> Draft large-print guidance and privacy checks for [branch task].
+
+**[C1103　患者知情材料易读性评测 · Patient information readability](prompts/cases-42.md#c1103)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1103)
+
+> 改写[已审核材料]为易读版，保留限制，设计回述题供专业复核。
+>
+> Simplify [approved text], keep caveats and draft teach-back questions for review.
+
+**[C1153　认知友好流程与图示日程 · Cognitive accessibility](prompts/cases-46.md#c1153)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1153)
+
+> 把[多步任务]改成一图一动作，给暂停和重新开始的选择。
+>
+> Convert [task] to single-action cards with pause and restart options.
+
 **交付 · Deliverable**　图文版、译文与读者理解测试 · Illustrated edition, translations and reader test
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f31)
@@ -1178,6 +1394,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l489"></a>
 
 ## 489　辅助技术共同评测 · Assistive technology evaluation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1156　眼动与开关输入交互原型 · Gaze and switch interaction](prompts/cases-46.md#c1156)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1156)
+
+> 对[眼控任务]写扫描次序、停留选择和误触撤销条件。
+>
+> Specify scan order, dwell selection and undo for [gaze tasks].
 
 **交付 · Deliverable**　用户参与的任务样本与问题优先级 · Participant tasks and prioritised issues
 

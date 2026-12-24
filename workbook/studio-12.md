@@ -290,6 +290,14 @@ Name what the crop removes. Aesthetic scores cannot establish documentary integr
 
 ## 12.05　商品棚拍布光 · Studio product lighting
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C673　反光透明材质棚拍 · Glass and metal photography](prompts/cases-11.md#c673)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c673)
+
+> 给[玻璃瓶参考图]写两条商品摄影提示词。一条要求亮底暗边，一条要求暗底亮边。分别注明灯位、柔光面和黑白反光板的位置，保留瓶身角度。
+>
+> Write two product photo prompts for [glass bottle reference]. Use dark edges on a bright background, then bright edges on a dark one. Place the lights, diffusion and black or white cards. Keep the bottle angle fixed.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](12.md#zh-12-05) · [Original EN](12.md#en-12-05)　/　[课程对读 · Courses](#courses)
 
 **主光方位 · Key light position**　塑造主体明暗的主要光源所在方向。 The direction of the light shaping the subject.
@@ -392,6 +400,14 @@ Name what the crop removes. Aesthetic scores cannot establish documentary integr
 
 ## 12.07　建筑与室内实拍 · Architecture and interiors
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C668　大画幅摄影与透视控制 · Large-format photography](prompts/cases-11.md#c668)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c668)
+
+> 为[建筑]区分移轴纠正透视与倾角改变焦平面，写同机位对照。
+>
+> Compare shift and tilt on [building] from one viewpoint.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](12.md#zh-12-07) · [Original EN](12.md#en-12-07)　/　[课程对读 · Courses](#courses)
 
 **垂直校正 · Vertical correction**　校正透视造成的竖线倾斜。 Correcting converging verticals caused by perspective.
@@ -493,6 +509,14 @@ Name what the crop removes. Aesthetic scores cannot establish documentary integr
 <a id="t12-09"></a>
 
 ## 12.09　运动抓拍与野生动物 · Sports and wildlife photography
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C670　野生动物低干扰观察摄影 · Wildlife observation photography](prompts/cases-11.md#c670)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c670)
+
+> 按[野外观察]写远距机位和裁切提示，公开版省略精确位置。
+>
+> Plan distant framing and cropping for [wildlife]. Omit exact locations.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](12.md#zh-12-09) · [Original EN](12.md#en-12-09)　/　[课程对读 · Courses](#courses)
 
@@ -646,6 +670,14 @@ Retain intermediate states. Visual preference cannot replace checking the origin
 <a id="t12-12"></a>
 
 ## 12.12　RAW 调色与批量统一 · RAW processing and color matching
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C671　艺术品复制与色彩还原 · Artwork reproduction](prompts/cases-11.md#c671)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-11.md#c671)
+
+> 依[原作与色卡]要求校色、纹理保留与反光标记，禁止美化补画。
+>
+> Match [artwork and target] for colour, texture and glare without embellishment.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](12.md#zh-12-12) · [Original EN](12.md#en-12-12)　/　[课程对读 · Courses](#courses)
 
@@ -850,6 +882,14 @@ Retain intermediate states. Visual preference cannot replace checking the origin
 <a id="t12-16"></a>
 
 ## 12.16　照片输出与相册制作 · Photo prints and albums
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1198　私人相册年度精选与打印 · Annual photo edition](prompts/cases-49.md#c1198)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1198)
+
+> 给[年度相册]写近似照片取舍、时间顺序与冲印抽样要求。
+>
+> Define selection, sequencing and print checks for [annual album].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](12.md#zh-12-16) · [Original EN](12.md#en-12-16)　/　[课程对读 · Courses](#courses)
 

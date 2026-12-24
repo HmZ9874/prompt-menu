@@ -554,6 +554,14 @@ Promote a preference to a constraint and compare again. Verify timetables separa
 
 ## 07.07　证件与办事材料整理 · Personal paperwork checklists
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1066　证件续期与办事日历 · Document renewal calendar](prompts/cases-40.md#c1066)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1066)
+
+> 按[官方材料]区分签发、到期和可申请日期，倒排提醒。
+>
+> Separate issue, expiry and application dates from [official text].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-07) · [Original EN](07.md#en-07-07)　/　[课程对读 · Courses](#courses)
 
 **要件清单 · Document checklist**　办理事项所需材料的逐项列表。 An itemized list of materials required for the procedure.
@@ -758,6 +766,14 @@ Use fictional histories to find omissions. An earlier review cannot guarantee a 
 
 ## 07.11　退换货与消费申诉 · Returns and complaints
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1068　网购退换与保修追踪 · Consumer returns tracker](prompts/cases-40.md#c1068)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1068)
+
+> 对[订单条款]追踪退货、保修和退款日期，附原文。
+>
+> Track return, warranty and refund dates from [order terms].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-11) · [Original EN](07.md#en-07-11)　/　[课程对读 · Courses](#courses)
 
 **凭证留存 · Proof retention**　保留发票截图和沟通记录的完整做法。 Keeping invoices screenshots and chat logs intact.
@@ -808,6 +824,20 @@ Use fictional histories to find omissions. An earlier review cannot guarantee a 
 <a id="t07-12"></a>
 
 ## 07.12　礼物挑选与祝福 · Gift selection and notes
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1195　家庭节日礼盒与个性化礼赠 · Personal gift collection](prompts/cases-49.md#c1195)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1195)
+
+> 根据[收礼偏好与预算]给三套礼盒搭配，解释避开项。
+>
+> Suggest three gift sets from [preferences and budget] and explain exclusions.
+
+**[C1236　家庭共享愿望清单与防重复购买 · Shared wish list](prompts/cases-52.md#c1236)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1236)
+
+> 按[家庭礼物清单]写匿名认领、撤销与重复购买提醒。
+>
+> Write private claims, undo instructions and duplicate alerts for [gift list].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-12) · [Original EN](07.md#en-07-12)　/　[课程对读 · Courses](#courses)
 
@@ -911,6 +941,14 @@ Log omitted slots. A selection cannot establish unanimous agreement. Which part 
 
 ## 07.14　家庭物资盘点 · Household supplies
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1070　家庭应急联络与物资轮换 · Household preparedness records](prompts/cases-40.md#c1070)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1070)
+
+> 按[家庭约定]列联系人角色、物资轮换和到期提醒。
+>
+> List contacts, supplies and expiry reminders from [household plan].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-14) · [Original EN](07.md#en-07-14)　/　[课程对读 · Courses](#courses)
 
 **日期标签 · Date label**　标注开封日期和保质期的贴纸。 A sticker noting the open date and shelf life.
@@ -1012,6 +1050,14 @@ Submit answers with page evidence. A challenge set cannot estimate everyday erro
 <a id="t07-16"></a>
 
 ## 07.16　数字订阅与续费管理 · Subscriptions and renewals
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1067　订阅清理与自动续费核查 · Subscription audit](prompts/cases-40.md#c1067)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-40.md#c1067)
+
+> 从[订阅账单]找续期、使用频率与取消后复核日。
+>
+> Extract usage, renewals and cancellation checks from [subscriptions].
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](07.md#zh-07-16) · [Original EN](07.md#en-07-16)　/　[课程对读 · Courses](#courses)
 

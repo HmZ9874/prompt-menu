@@ -263,6 +263,14 @@ Use conflict resolution to produce this evidence — conflict record. Use connec
 
 ### 62.15　登录与通知 · Sign-in and alerts
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C564　推送通知与打扰控制 · Notification preference service](prompts/cases-03.md#c564)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c564)
+
+> 给[消息清单]区分即时、摘要和静默，写跨时区免打扰及退出文案。
+>
+> Classify [alerts] as instant, digest or silent and write quiet-hour and opt-out copy.
+
 **作业 · Evidence**　通知撤回测试 · opt-out test
 
 用“推送通知”完成通知撤回测试，再用“授权”指出一处需要复查的决定。
@@ -324,6 +332,20 @@ Use crash report to produce this evidence — crash reproduction. Use flaky test
 <a id="s20"></a>
 
 ### 62.20　测试包与上架准备 · Beta and submission
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C563　应用商店多地区发行 · Multi-market app release](prompts/cases-03.md#c563)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-03.md#c563)
+
+> 按[地区要求]改写商店页，标出版本差异、不能承诺的功能和撤回条件。
+>
+> Localize a listing against [regional requirements]. Flag unsupported claims and withdrawal conditions.
+
+**[C769　应用商店搜索与下载转化 · App store optimization](prompts/cases-18.md#c769)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-18.md#c769)
+
+> 从[搜索词]区分下载意图和误点，写两版只改标题的商店页。
+>
+> Separate intent from accidental clicks in [queries] and vary listing titles only.
 
 **作业 · Evidence**　测试版说明 · beta notes
 

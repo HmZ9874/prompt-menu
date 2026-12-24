@@ -137,6 +137,14 @@ Add a delayed transfer task. Retention across disciplines remains open. Which pa
 
 ## 25.02　发音、重音与跟读 · Pronunciation, stress and shadowing
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C872　发音辨识与口语反馈语料 · Pronunciation coaching corpus](prompts/cases-25.md#c872)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c872)
+
+> 从[发音记录]提取易混音，按听辨、跟读和复测排序。
+>
+> Order [confusable sounds] into listening, practice and retesting.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](25.md#zh-25-02) · [Original EN](25.md#en-25-02)　/　[课程对读 · Courses](#courses)
 
 **最小对立对 · Minimal pair**　仅靠一个音位差异区分的词对。 Words differing by only one sound.

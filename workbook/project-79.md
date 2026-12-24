@@ -2,6 +2,14 @@
 
 # 79　电子书制作与发行 · E-book production
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C726　无障碍电子书与同步阅读 · Accessible synchronized books](prompts/cases-15.md#c726)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-15.md#c726)
+
+> 按[书稿]写阅读顺序、音文锚点与章节跳转检查。
+>
+> Set reading order, synchronized anchors and navigation for [book].
+
 [61–90 总目录 · Projects](PROJECTS.md)　/　[验收 · Test](#check)　/　[课程 · Courses](#study)　/　[术语菜单 · Menu](#menu)
 
 **将三篇随笔编成可重排电子书 · Publish three essays as a reflowable book**

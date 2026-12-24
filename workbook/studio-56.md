@@ -131,6 +131,14 @@ Test revision and undo as well. A text alternative cannot demonstrate full workf
 
 ## 56.02　复杂图表文字转述 · Chart descriptions
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1155　仪表盘非视觉数据导航 · Nonvisual dashboard access](prompts/cases-46.md#c1155)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-46.md#c1155)
+
+> 按[仪表盘]描述趋势、异常值、表格替代和键盘查看顺序。
+>
+> Describe [dashboard] trends, outliers, table alternatives and keyboard order.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](56.md#zh-56-02) · [Original EN](56.md#en-56-02)　/　[课程对读 · Courses](#courses)
 
 **图表转述 · Chart transcription**　把图表数据改写成文字。 Rewriting chart data as text.
@@ -538,6 +546,14 @@ Test revision and undo as well. A text alternative cannot demonstrate full workf
 <a id="t56-10"></a>
 
 ## 56.10　适老界面与大字版 · Large print and age-friendly interfaces
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1089　老年人手机个性化设置与交接 · Personalized phone setup](prompts/cases-41.md#c1089)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1089)
+
+> 依[本人偏好]写字体、常用入口和撤销步骤，保留本人操作权。
+>
+> Adapt text, shortcuts and undo to [preferences] while preserving user control.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](56.md#zh-56-10) · [Original EN](56.md#en-56-10)　/　[课程对读 · Courses](#courses)
 

@@ -43,6 +43,14 @@ SpreadsheetBench 2 tests complete business workflows. Check final totals and pre
 
 ## 505　零代码业务自动化 · No-code business automation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1162　Google 表单收集与协作核对 · Google Forms review workflow](prompts/cases-47.md#c1162)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1162)
+
+> 按[表单字段]设计 Google 表单的收件、去重与更正回执。
+>
+> Design Google Forms intake, deduplication and corrections for [fields].
+
 **交付 · Deliverable**　表单收集、审批、消息通知与失败补偿 · Form, approvals, notifications and recovery
 
 21 个技能分区 · units　/　127 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f33)
@@ -498,6 +506,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 510　门店扫码点单与自提 · Scan-to-order pickup
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C958　社区团购与集中取货 · Group buying pickup](prompts/cases-32.md#c958)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c958)
+
+> 从[团购明细]生成分拣签、核销规则与误领追溯问题。
+>
+> Create pickup labels, validation rules and error queries for [orders].
+
 **交付 · Deliverable**　桌码、缺货、叫号与核销模拟 · Table codes, stockouts, queues and pickup simulation
 
 26 个技能分区 · units　/　127 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f33)
@@ -592,6 +608,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l511"></a>
 
 ## 511　社区报名与候补小程序 · Community booking mini program
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1098　门诊爽约与候补管理 · Clinic appointment recovery](prompts/cases-42.md#c1098)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1098)
+
+> 按[门诊预约规则]写缺席提醒和候补顺位确认，不披露就诊内容。
+>
+> Write private no-show and standby notices under [clinic policy].
 
 **交付 · Deliverable**　报名名额、候补递补与现场核验 · Capacity, waitlist promotion and check-in
 

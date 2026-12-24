@@ -234,6 +234,14 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 
 ## 46.04　道歉与修复关系 · Apologies and repair
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1209　远程文字误解与沟通修复 · Remote communication repair](prompts/cases-50.md#c1209)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1209)
+
+> 标出[消息]里易误读的语气，给澄清和修复两个版本。
+>
+> Flag ambiguous tone in [message]. Write clarification and repair versions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](46.md#zh-46-04) · [Original EN](46.md#en-46-04)　/　[课程对读 · Courses](#courses)
 
 **具体致歉 · Specific apology**　指出自己做错了哪件事。 Naming the exact thing you did wrong.
@@ -284,6 +292,14 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 <a id="t46-05"></a>
 
 ## 46.05　伴侣沟通与家务协商 · Couples and shared responsibilities
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1200　家务隐性劳动与责任重分配 · Household workload review](prompts/cases-50.md#c1200)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1200)
+
+> 把[家务清单]补上提醒、计划与跟进时间，写两周试行分配。
+>
+> Include mental load in [chores] and propose a two-week split.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](46.md#zh-46-05) · [Original EN](46.md#en-46-05)　/　[课程对读 · Courses](#courses)
 
@@ -387,6 +403,14 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 
 ## 46.07　室友与邻里沟通 · Roommates and neighbors
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1201　邻里噪声与公共空间协商 · Neighbourhood conflict resolution](prompts/cases-50.md#c1201)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1201)
+
+> 将[邻里噪声记录]写成中性描述、具体请求与试行安排。
+>
+> Turn [noise log] into neutral observations and a trial agreement.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](46.md#zh-46-07) · [Original EN](46.md#en-46-07)　/　[课程对读 · Courses](#courses)
 
 **书面留言 · Written note**　用便签或消息说明事情。 Leaving a short written message about the issue.
@@ -437,6 +461,14 @@ Ask recipients whether they felt understood. A simulation cannot establish relat
 <a id="t46-08"></a>
 
 ## 46.08　跨文化相处与社交礼节 · Intercultural etiquette
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1202　跨文化社交与接待演练 · Cross-cultural hosting](prompts/cases-50.md#c1202)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1202)
+
+> 对[接待情境]写礼貌询问和失言修复用语，不假定文化偏好。
+>
+> Write respectful questions and repair phrases for [visit] without stereotyping.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](46.md#zh-46-08) · [Original EN](46.md#en-46-08)　/　[课程对读 · Courses](#courses)
 

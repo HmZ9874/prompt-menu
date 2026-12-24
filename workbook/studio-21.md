@@ -287,6 +287,14 @@ Include offline handoffs. Message counts cannot measure individual contribution.
 
 ## 21.05　人力排班与产能 · Staffing and capacity
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C808　员工工作量与排班公平 · Workload equity](prompts/cases-21.md#c808)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c808)
+
+> 依[匿名班次]比较夜班与临时加班负担，列换班方案。
+>
+> Compare shift burdens and propose swaps from [roster].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](21.md#zh-21-05) · [Original EN](21.md#en-21-05)　/　[课程对读 · Courses](#courses)
 
 **资源冲突 · Resource conflict**　同一人同一时段被排进两个任务。 One person scheduled for two tasks at the same time.

@@ -1,5 +1,7 @@
 # 图解词库与分区索引 · Vocabulary and units
 
+[532–603　双语提示词 · Prompt writing](prompts/README.md)　/　[术语图解 · Terms](prompts/TERMS.md)　/　[613 条加练 · Extra cases](prompts/CASES.md)
+
 [全部项目 · Labs](LABS.md)　·　[研究导读 · Research](LAB-RESEARCH.md)
 
 点击项目中的主词或下面的分卷。每张卡都有图、释义、三个层次的提示词和判断依据。原课示例保留其场景。离线菜单可将选词组合到当前项目中。

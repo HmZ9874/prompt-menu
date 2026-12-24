@@ -43,6 +43,26 @@ The tourism study uses portal data for peripheral European regions. Check agains
 
 ## 401　大型活动从策划到撤场 · Live event delivery
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C869　校园开放日与招生活动 · Campus open day](prompts/cases-25.md#c869)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c869)
+
+> 根据[开放日安排]分流访客、配置咨询台并写改线通知。
+>
+> Plan routes, desks and change notices for [open day].
+
+**[C1056　会奖旅游与企业团体接待 · Incentive travel](prompts/cases-39.md#c1056)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1056)
+
+> 从[团队需求]拟分组路线、接待责任与费用边界。
+>
+> Assign group routes, hosts and costs from [brief].
+
+**[C1062　大型活动票务与入场核验 · Event ticketing](prompts/cases-39.md#c1062)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1062)
+
+> 对[票种]列转赠、退票、重复核验与现场求助文案。
+>
+> Write transfer, refund and duplicate entry messages for [tickets].
+
 **交付 · Deliverable**　预算、场地、分钟流程与复盘 · Budget, venue, run sheet and review
 
 19 个技能分区 · units　/　20 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)
@@ -131,6 +151,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 402　商业展会与参展获客 · Trade show exhibition
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1064　展位搭建与展具复用 · Exhibition stand production](prompts/cases-39.md#c1064)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1064)
+
+> 从[展位图]整理展具编号、装箱顺序与异地复用限制。
+>
+> Map [stand plan] to fixtures, packing and reuse limits.
+
 **交付 · Deliverable**　展位、演示、线索与会后跟进 · Booth, demonstration, leads and follow-up
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)
@@ -215,6 +243,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l403"></a>
 
 ## 403　学术会议与征稿 · Academic conference
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C886　学术会议海报与口头报告 · Conference presentation](prompts/cases-26.md#c886)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-26.md#c886)
+
+> 把[摘要]改成限时口头报告，写三道针对局限的追问。
+>
+> Condense [abstract] into a timed talk with three challenges.
+
+**[C1227　学术会议投稿与匿名评审平台 · Conference submission system](prompts/cases-52.md#c1227)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-52.md#c1227)
+
+> 给[征稿规则]写匿名检查、冲突回避和评审结果通知。
+>
+> Draft anonymity checks, recusals and decision letters from [call].
 
 **交付 · Deliverable**　征稿、评审、日程与会议资料 · Call for papers, review, schedule and proceedings
 
@@ -301,6 +343,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 404　婚礼与家庭庆典 · Weddings and celebrations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1065　婚庆供应商协调与交付 · Wedding vendor coordination](prompts/cases-39.md#c1065)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1065)
+
+> 用[婚礼约定]提取供应商节点、签样与验收事项。
+>
+> Extract vendor milestones and approvals from [wedding agreement].
+
+**[C1187　家庭聚会互动游戏设计 · Family party games](prompts/cases-49.md#c1187)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1187)
+
+> 按[家庭成员年龄]写无需专用道具的回合规则和退出方式。
+>
+> Write simple rounds and opt-out rules for [family ages].
+
 **交付 · Deliverable**　宾客安排、供应商与当天执行手册 · Guest plan, suppliers and show book
 
 15 个技能分区 · units　/　16 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)
@@ -384,6 +440,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l405"></a>
 
 ## 405　音乐节与巡演运营 · Festival and tour operations
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C698　艺人经纪与演出统筹 · Artist booking operations](prompts/cases-13.md#c698)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-13.md#c698)
+
+> 按[演出邀约]抽取档期、技术需求、交通与结算疑点。
+>
+> Extract dates, technical needs, travel and settlement queries from [offer].
 
 **交付 · Deliverable**　场次、艺人接待、物资与对账 · Dates, hospitality, logistics and reconciliation
 
@@ -556,6 +620,44 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 407　民宿与精品酒店开业 · Boutique accommodation launch
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1057　酒店房价与收益管理 · Hotel revenue management](prompts/cases-39.md#c1057)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1057)
+
+> 把[预订节奏]分房型对照可售房晚，解释价格情景。
+>
+> Compare booking pace and sellable nights by [room type].
+
+**[C1058　酒店客房清扫与交房调度 · Hotel housekeeping](prompts/cases-39.md#c1058)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1058)
+
+> 按[离店时间]排清扫、检查和交房顺序，标冲突。
+>
+> Sequence cleaning and inspections from [checkout times].
+
+**[C1059　酒店超售与宾客补救 · Hotel service recovery](prompts/cases-39.md#c1059)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1059)
+
+> 根据[酒店政策]写超售说明、调房选项和同意确认。
+>
+> Write overbooking options and confirmation under [policy].
+
+**[C1060　住宿渠道同步与订单对账 · Accommodation channel sync](prompts/cases-39.md#c1060)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1060)
+
+> 对[渠道订单]核房量、佣金、取消与重复扣减。
+>
+> Audit availability, fees and duplicates in [channel bookings].
+
+**[C1061　露营地选址与营位经营 · Campsite operations](prompts/cases-39.md#c1061)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1061)
+
+> 按[营地条件]写营位差异、预约限制与淡季预算。
+>
+> Describe pitch types, rules and seasonal costs for [camp].
+
+**[C1196　家庭接待与短住客人指南 · Home guest guide](prompts/cases-49.md#c1196)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-49.md#c1196)
+
+> 按[住宿说明]写到达、设施、离开三段指南，隐去敏感信息。
+>
+> Draft arrival, amenities and departure notes from [house guide] without secrets.
+
 **交付 · Deliverable**　房型、预订、清洁交接和试住反馈 · Rooms, booking, housekeeping and trial stays
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)
@@ -641,6 +743,38 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l408"></a>
 
 ## 408　目的地旅游产品设计 · Tourism product design
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C745　地方文化研学路线 · Heritage learning trails](prompts/cases-16.md#c745)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-16.md#c745)
+
+> 给[地方遗址]设计观察、求证与反思各一道现场问题。
+>
+> Write observation, evidence and reflection questions for [site].
+
+**[C1014　农场体验与乡村研学 · Farm visitor program](prompts/cases-35.md#c1014)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1014)
+
+> 给[农场路线]写季节体验、人数上限和学习提问。
+>
+> Design seasonal tasks, group limits and questions for [farm visit].
+
+**[C1049　自然保护地游客承载量 · Visitor capacity in protected areas](prompts/cases-38.md#c1049)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-38.md#c1049)
+
+> 依据[场地规定与客流]模拟时段预约，标需保护区域。
+>
+> Model timed visits using [site rules and counts]. Flag protected zones.
+
+**[C1054　多语导游与城市步行解说 · Multilingual walking tours](prompts/cases-39.md#c1054)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1054)
+
+> 按[步行站点]写双语口播、停留节奏与听众追问。
+>
+> Draft bilingual stops, timing and audience prompts for [walk].
+
+**[C1055　文化演出目的地旅行 · Festival travel packages](prompts/cases-39.md#c1055)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-39.md#c1055)
+
+> 依[演出时间]倒排入场、散场和末班交通。
+>
+> Plan admission, exit and last service from [showtimes].
 
 **交付 · Deliverable**　踩线报告、行程定价与试团记录 · Route survey, price and pilot tour
 
@@ -985,6 +1119,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 412　车队调度与运营 · Fleet operations
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1004　农机共享与季节调度 · Machinery sharing service](prompts/cases-35.md#c1004)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-35.md#c1004)
+
+> 以[作业窗口]排农机共享、转场和费用分摊。
+>
+> Schedule shared machines, transfers and costs for [work windows].
+
 **交付 · Deliverable**　车辆计划、派车台账和利用率报告 · Fleet schedule, dispatch log and utilisation
 
 16 个技能分区 · units　/　17 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f25)
@@ -1154,6 +1296,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l414"></a>
 
 ## 414　多式联运方案 · Freight transport planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C962　船舶班期与港口衔接 · Liner schedule planning](prompts/cases-32.md#c962)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c962)
+
+> 将[船期]重排为挂靠、卸货和转运窗口，模拟一次延误。
+>
+> Trace [sailing schedule] through port calls and transfer windows under delay.
+
+**[C969　无车旅行与单车联运 · Car-free travel planning](prompts/cases-32.md#c969)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-32.md#c969)
+
+> 依[携车规则]排无车联运行程，列不可携车时的替代路径。
+>
+> Plan [bike and transit trip] with fallback for restricted segments.
 
 **交付 · Deliverable**　运输方式对照、换装节点与异常预案 · Mode comparison, transfer points and contingencies
 

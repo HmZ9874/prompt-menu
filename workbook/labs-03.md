@@ -45,6 +45,20 @@ The study starts with maintainer flags in selected communities. Translate critic
 
 ## 120　GitHub 开源项目运营 · Open-source project stewardship
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C596　开源项目分叉与补丁回流 · Open-source fork governance](prompts/cases-05.md#c596)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c596)
+
+> 给[分叉修改]区分应回传上游的修复与本地定制，起草维护者说明。
+>
+> Separate upstream fixes from local changes in [fork] and draft maintainer notes.
+
+**[C850　开源许可证合规交付 · Open-source licensing](prompts/cases-24.md#c850)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-24.md#c850)
+
+> 依据[许可原文]列组件、署名和分发条款出处，冲突留待审查。
+>
+> Index components and attribution to [license clauses]. Flag conflicts.
+
 **交付 · Deliverable**　首个公开版本、贡献指南与问题处理流程 · Public release, contribution guide and issue process
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f03)
@@ -131,6 +145,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l121"></a>
 
 ## 121　后端 API 服务 · API service engineering
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C597　API 版本退役与客户迁移 · API deprecation program](prompts/cases-05.md#c597)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c597)
+
+> 对照[两版接口]列破坏性变化、迁移样例与停用前客户核对项。
+>
+> Compare [API versions] for breaking changes, migration examples and retirement checks.
 
 **交付 · Deliverable**　可调用接口、样例请求与契约测试 · Working API, sample calls and contract tests
 
@@ -477,6 +499,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 125　自动化测试体系 · Test automation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C598　跨浏览器视觉回归实验室 · Visual regression lab](prompts/cases-05.md#c598)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c598)
+
+> 按[跨浏览器截图]排除动态时间区域，分类字体、错位和截断差异。
+>
+> Mask changing timestamps in [screenshots]. Classify font, layout and clipping differences.
+
 **交付 · Deliverable**　回归套件、测试数据和失败报告 · Regression suite, fixtures and failure reports
 
 16 个技能分区 · units　/　35 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f03)
@@ -561,6 +591,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l126"></a>
 
 ## 126　持续集成与发布平台 · Build and release automation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C602　内部开发者自助平台 · Internal developer platform](prompts/cases-06.md#c602)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c602)
+
+> 给[环境申请]写必填项、审批条件与过期自动回收提醒。
+>
+> Specify request fields, approvals and expiry for [environments].
+
+**[C603　基础设施配置与变更审查 · Infrastructure change review](prompts/cases-06.md#c603)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c603)
+
+> 对照[两版配置]列影响范围、验证顺序和恢复条件。
+>
+> Compare [configs] for impact, checks and rollback criteria.
 
 **交付 · Deliverable**　从提交到可回退版本的流水线 · Commit-to-release pipeline with rollback
 
@@ -907,6 +951,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 130　服务可靠性与故障演练 · Service reliability drills
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C606　服务中断客户沟通中心 · Service status and incident updates](prompts/cases-06.md#c606)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c606)
+
+> 按[故障时间线]写首报、更新和恢复通知，不承诺未知时间。
+>
+> Draft phased updates from [timeline] without guessing recovery.
+
 **交付 · Deliverable**　服务目标、告警、值班与复盘记录 · Service goals, alerts, on-call log and review
 
 16 个技能分区 · units　/　21 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f03)
@@ -991,6 +1043,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l131"></a>
 
 ## 131　小型办公室网络建设 · Office network planning
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C612　园区无线网络体验评估 · Campus Wi-Fi experience](prompts/cases-06.md#c612)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c612)
+
+> 按[已授权场地实测]整理覆盖盲点、设备差异与复测路线。
+>
+> Map coverage gaps and retest routes from [approved site readings].
+
+**[C922　无线链路与信号覆盖教学 · Wireless link simulation](prompts/cases-29.md#c922)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c922)
+
+> 用[教学场地模型]比较遮挡前后信号覆盖，标明估计值。
+>
+> Compare modeled coverage before and after obstructions in [toy site].
+
+**[C923　楼宇综合布线与机柜档案 · Structured cabling records](prompts/cases-29.md#c923)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-29.md#c923)
+
+> 将[机柜台账]改成标签、端口对应和移交核对表。
+>
+> Map [rack inventory] to labels, ports and handover checks.
 
 **交付 · Deliverable**　设备拓扑、覆盖测试与交接档案 · Topology, coverage tests and handover
 
@@ -1078,6 +1150,26 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l132"></a>
 
 ## 132　组织账号与权限治理 · Identity and access governance
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C607　混合办公设备集中管理 · Managed workplace devices](prompts/cases-06.md#c607)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c607)
+
+> 按[设备清单]列登记、授权、归还和注销凭证。
+>
+> List enrollment, access and return evidence for [devices].
+
+**[C608　企业文件对外共享权限审查 · Enterprise sharing audit](prompts/cases-06.md#c608)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-06.md#c608)
+
+> 按[共享记录]找无负责人外链，起草权限复核请求。
+>
+> Find ownerless links in [records] and request review.
+
+**[C1169　Microsoft 365 团队站点治理 · Microsoft 365 team sites](prompts/cases-47.md#c1169)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-47.md#c1169)
+
+> 对[团队站点列表]核 Microsoft 365 成员、外部共享与归档责任。
+>
+> Audit Microsoft 365 site members, sharing and ownership in [inventory].
 
 **交付 · Deliverable**　入转离权限矩阵和定期复核记录 · Access lifecycle matrix and review log
 
@@ -1252,6 +1344,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 134　专业软件插件开发 · Creative software plugins
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C601　插件市场与开发者生态 · Extension marketplace](prompts/cases-05.md#c601)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c601)
+
+> 为[插件清单]写上架标准、版本兼容矩阵、下架通知和用户迁移提示。
+>
+> Specify publication, compatibility, delisting and migration notices for [plugins].
+
 **交付 · Deliverable**　编辑器插件、示例文件与兼容清单 · Editor plugin, sample files and compatibility notes
 
 17 个技能分区 · units　/　40 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f03)
@@ -1337,6 +1437,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l135"></a>
 
 ## 135　编程语言与解释器入门 · Small language implementation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C592　编译器与调试器开发 · Compiler and debugger](prompts/cases-05.md#c592)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-05.md#c592)
+
+> 将[代码样例]拆成语法树、中间表示和执行轨迹，标出断点可观察值。
+>
+> Trace [code] through parsing and intermediate form and list values at breakpoints.
 
 **交付 · Deliverable**　能运行绘图指令的微型解释器 · A miniature drawing-language interpreter
 

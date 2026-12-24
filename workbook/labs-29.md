@@ -295,6 +295,20 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 458　老年生活支持网络 · Ageing support network
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1088　家庭照护者喘息服务协调 · Respite care coordination](prompts/cases-41.md#c1088)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-41.md#c1088)
+
+> 用[照护排班]找连续负担和喘息窗口，写替补交接确认。
+>
+> Locate breaks in [care rota] and confirm respite coverage.
+
+**[C1140　独居居民自愿探访计划 · Opt-in neighbour visits](prompts/cases-45.md#c1140)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-45.md#c1140)
+
+> 根据[本人同意范围]写探访预约、取消和未应答转介话术。
+>
+> Write visit, cancellation and referral scripts under [consent limits].
+
 **交付 · Deliverable**　生活需求图、轮班表和资源联络册 · Needs map, rota and support directory
 
 18 个技能分区 · units　/　19 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f29)
@@ -382,6 +396,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 459　康复过程与生活参与记录 · Rehabilitation participation log
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1107　康复后复工沟通准备 · Return-to-work communication](prompts/cases-42.md#c1107)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1107)
+
+> 把[本人目标与岗位要求]并排列出，拟给主管和专业人员的不同问题。
+>
+> Compare [goals and job demands]. Draft separate questions for supervisors and professionals.
+
 **交付 · Deliverable**　个人目标、活动记录与复诊提纲 · Personal goals, activity record and review questions
 
 14 个技能分区 · units　/　15 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f29)
@@ -464,6 +486,20 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l460"></a>
 
 ## 460　心理健康支持与咨询准备 · Mental health support preparation
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C868　校园心理支持资源导航 · Campus support navigation](prompts/cases-25.md#c868)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-25.md#c868)
+
+> 仅按[学校公布资料]整理支持入口、服务范围和查证时间。
+>
+> List support contacts, scope and dates from [campus sources] only.
+
+**[C1108　非临床同伴支持小组 · Peer support facilitation](prompts/cases-42.md#c1108)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1108)
+
+> 给[同伴小组]起草参与边界、保密例外和转介说明，注明待专业审核。
+>
+> Draft scope, privacy limits and referral copy for [peer group] for professional review.
 
 **交付 · Deliverable**　经历时间线、支持网络与咨询问题 · Timeline, support map and consultation questions
 
@@ -723,6 +759,14 @@ Compare the study task with the change tested here. Record a transferable measur
 
 ## 463　门诊服务体验改进 · Outpatient experience design
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1100　患者体验反馈与服务改进 · Patient experience program](prompts/cases-42.md#c1100)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1100)
+
+> 对[匿名就诊意见]分类，给不暗示答案的改进回访问句。
+>
+> Code [clinic feedback] and draft neutral follow-up questions.
+
 **交付 · Deliverable**　挂号至离院旅程、流程原型与走查 · Visit journey, prototype and walkthrough
 
 17 个技能分区 · units　/　18 张主词卡 · focus cards　/　[课程与研究 · Seminar](LAB-RESEARCH.md#f29)
@@ -894,6 +938,14 @@ Compare the study task with the change tested here. Record a transferable measur
 <a id="l465"></a>
 
 ## 465　医疗费用与报销资料管理 · Health expense records
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1109　医疗账单与保险给付差异复核 · Benefit reconciliation](prompts/cases-42.md#c1109)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-42.md#c1109)
+
+> 按[模拟账单与给付单]逐行核金额、条款与未解释差额。
+>
+> Compare [mock bills and benefits] by amount, clause and unresolved balance.
 
 **交付 · Deliverable**　账单对照、缺件和进度清单 · Bill reconciliation, gaps and status tracker
 

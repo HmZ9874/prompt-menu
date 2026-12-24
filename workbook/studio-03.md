@@ -397,6 +397,14 @@ Score tone and action separately. An association with positivity cannot establis
 
 ## 03.04　会议决议跟进 · Decision follow-up
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C582　会议决议溯源与任务追踪 · Meeting decision tracker](prompts/cases-04.md#c582)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-04.md#c582)
+
+> 从[会议记录]分开提议和已决事项，逐条附原话时间、责任人和未定期限。
+>
+> Separate proposals from decisions in [minutes] with timestamps, owners and unresolved dates.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](03.md#zh-03-04) · [Original EN](03.md#en-03-04)　/　[课程对读 · Courses](#courses)
 
 **行动项 · Action item**　会议后需完成并有人负责的条目。 A task with an owner after the meeting.
@@ -754,6 +762,14 @@ Score tone and action separately. An association with positivity cannot establis
 
 ## 03.11　跨部门协调 · Cross-team coordination
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1204　无职权跨部门协商 · Influence without authority](prompts/cases-50.md#c1204)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1204)
+
+> 依据[各方目标]写无直属关系的协作请求，列可交换条件。
+>
+> Request cross-team help using [goals] and mutual concessions.
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](03.md#zh-03-11) · [Original EN](03.md#en-03-11)　/　[课程对读 · Courses](#courses)
 
 **接口人 · Liaison**　跨部门协作中指定的对接人员。 The designated contact between departments.
@@ -856,6 +872,14 @@ Score tone and action separately. An association with positivity cannot establis
 
 ## 03.13　冲突调解与协商 · Workplace mediation
 
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C809　职场分歧调解演练 · Workplace mediation](prompts/cases-21.md#c809)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-21.md#c809)
+
+> 将[双方说法]重写为共同事实、分歧和下一次会谈问题。
+>
+> Separate shared facts, disputes and follow-up from [accounts].
+
 [本章目录 · Tasks](#tasks)　/　[原课中文](03.md#zh-03-13) · [Original EN](03.md#en-03-13)　/　[课程对读 · Courses](#courses)
 
 **共同利益 · Shared interest**　双方都能接受的折中方案基础。 The mutual benefit underlying a compromise.
@@ -906,6 +930,14 @@ Score tone and action separately. An association with positivity cannot establis
 <a id="t03-14"></a>
 
 ## 03.14　现场演讲与即兴问答 · Live speaking and Q&A
+
+**情境加练 · More prompts**　[按场景查找 · Browse](prompts/CASES.md)
+
+**[C1208　公众演讲与即兴表达训练 · Public speaking practicum](prompts/cases-50.md#c1208)**　[三级提示词与图解 · Three levels and diagram](prompts/cases-50.md#c1208)
+
+> 把[演讲内容]改成30秒和三分钟版，注明停顿与即兴衔接。
+>
+> Write 30-second and three-minute versions of [talk] with pauses and transitions.
 
 [本章目录 · Tasks](#tasks)　/　[原课中文](03.md#zh-03-14) · [Original EN](03.md#en-03-14)　/　[课程对读 · Courses](#courses)
 
