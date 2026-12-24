@@ -2,6 +2,8 @@
 
 # 60 个领域工作室 · Field Studios
 
+**[91–531 项目工作室 · 441 new studios](LABS.md)**　·　[交互式提示词菜单 · Prompt builder](LABS.md#offline)　·　[分区与图解词库 · Illustrated terms](LAB-INDEX.md)　·　[34 组研究导读 · Seminars](LAB-RESEARCH.md)
+
 [提示词菜单 · Home](../README.md)　/　[任务目录 · Tasks](README.md)　/　[73 篇研究导读 · Readings](STUDIO-RESEARCH.md)　/　[评议记录 · Review](#review)
 
 **[继续学习 · 61–90 项目工作室 / Project studios](PROJECTS.md)**　·　[网站搭建 / Build a website](project-61.md)　·　[论文与课程 / Research and courses](PROJECT-RESEARCH.md)

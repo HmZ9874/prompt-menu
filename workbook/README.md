@@ -2,6 +2,8 @@
 
 # 841 个任务 · 841 practical tasks
 
+**[91–531 项目工作室 · 441 new studios](LABS.md)**　·　[交互式提示词菜单 · Prompt builder](LABS.md#offline)　·　[分区与图解词库 · Illustrated terms](LAB-INDEX.md)　·　[34 组研究导读 · Seminars](LAB-RESEARCH.md)
+
 **[61–90 项目工作室 · 30 个完整项目](PROJECTS.md)**　·　[网站搭建](project-61.md)　·　[15 种网页风格](project-61.md#s06)　·　[549 个小分区与 2,088 张图解卡](PROJECTS.md)　·　[课程与论文](PROJECT-RESEARCH.md)
 
 ### [60 个领域工作室 · 862 道双语练习](STUDIOS.md)　/　[73 篇研究导读](STUDIO-RESEARCH.md)

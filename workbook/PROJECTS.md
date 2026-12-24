@@ -2,6 +2,8 @@
 
 # 项目工作室 61–90 · Project studios
 
+**[91–531 项目工作室 · 441 new studios](LABS.md)**　·　[交互式提示词菜单 · Prompt builder](LABS.md#offline)　·　[分区与图解词库 · Illustrated terms](LAB-INDEX.md)　·　[34 组研究导读 · Seminars](LAB-RESEARCH.md)
+
 [首页 · Home](../README.md)　/　[01–60 领域工作室 · Field studios](STUDIOS.md)　/　[论文与院校 · Research and courses](PROJECT-RESEARCH.md)
 
 **第一次做网站？** 用三张提示词卡做成能搜索、切换语言和复制的小站。[从第 61 课开始](project-61.md) · [同一网页的 15 种视觉风格](project-61.md#s06) · [下载单文件示例](first-site.html)
